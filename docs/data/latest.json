@@ -1,51 +1,51 @@
 {
- "generated_at": "2026-11-29T17:19:45.808030+00:00",
+ "generated_at": "2026-11-30T02:20:45.810822+00:00",
  "trends": [
   {
-   "term": "festival",
+   "term": "focker in law film",
+   "traffic": 500
+  },
+  {
+   "term": "ariana grande",
    "traffic": 200
   },
   {
-   "term": "az alkmaar",
-   "traffic": 100
-  },
-  {
-   "term": "onu",
-   "traffic": 100
-  },
-  {
-   "term": "celta de vigo x villarreal",
+   "term": "fernando henrique cardoso lula",
    "traffic": 1000
   },
   {
-   "term": "classificações de freiburg x rb leipzig",
-   "traffic": 500
-  },
-  {
-   "term": "felipe meligeni alves",
-   "traffic": 100
-  },
-  {
-   "term": "estatísticas de deportivo la coruña x barcelona",
+   "term": "liam neeson",
    "traffic": 200
   },
   {
-   "term": "sportv",
+   "term": "arautos do evangelho",
    "traffic": 200
   },
   {
-   "term": "fenerbahçe",
+   "term": "pachuca",
    "traffic": 500
   },
   {
-   "term": "zwolle x az",
+   "term": "feriado 30 de novembro",
    "traffic": 100
+  },
+  {
+   "term": "alcione",
+   "traffic": 500
+  },
+  {
+   "term": "ja morant",
+   "traffic": 200
+  },
+  {
+   "term": "tom holland",
+   "traffic": 200
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 355,
-  "used_today": 7,
+  "used": 360,
+  "used_today": 12,
   "daily_allowance": 226
  },
  "sources": [
@@ -64,31 +64,31 @@
   {
    "name": "TecMundo",
    "feed": "https://rss.tecmundo.com.br/feed",
-   "count": 25,
+   "count": 17,
    "ok": true
   },
   {
    "name": "The Verge",
    "feed": "https://www.theverge.com/rss/index.xml",
-   "count": 8,
+   "count": 10,
    "ok": true
   },
   {
    "name": "Ars Technica",
    "feed": "https://feeds.arstechnica.com/arstechnica/index",
-   "count": 1,
+   "count": 2,
    "ok": true
   },
   {
    "name": "ScienceDaily",
    "feed": "https://www.sciencedaily.com/rss/top/technology.xml",
-   "count": 6,
+   "count": 5,
    "ok": true
   },
   {
    "name": "Popsci",
    "feed": "https://www.popsci.com/feed/",
-   "count": 19,
+   "count": 22,
    "ok": true
   },
   {
@@ -106,7 +106,7 @@
   {
    "name": "Techcrunch",
    "feed": "https://techcrunch.com/feed/",
-   "count": 8,
+   "count": 15,
    "ok": true
   },
   {
@@ -149,70 +149,69 @@
  "manual": [],
  "stories": [
   {
-   "id": "thevergecomscience1045688iranstarlinkwar",
-   "title": "Iran reportedly used Starlink in war with US",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/science/1045688/iran-starlink-war",
-   "published": "2026-11-29T16:07:29+00:00",
-   "summary": "According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. The incident reportedly \"enraged\" CEO Elon Musk, and SpaceX imposed strict identity-verification requirements to try to rein in abuse of the Starlink system. Those […]",
-   "score": 6.62,
+   "id": "ntretenimentopioresseriesdetodosostempos",
+   "title": "7 piores séries de todos os tempos",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/entretenimento/piores-series-de-todos-os-tempos/",
+   "published": "2026-11-29T21:00:03+00:00",
+   "summary": "7 piores séries de todos os tempos Por maior que seja o hype antes da estreia, nem sempre uma série de TV consegue corresponder às expectativas do público e da crítica especializada. Algumas são tão desastrosas que até passam a ser consideradas as piores séries de todos os tempos . Da comédia ao drama, muitos programas televisivos apresentam diversos problemas de estrutura, narrativa e até mesmo p",
+   "score": 6.37,
    "why": [
     "2 sites cobrindo",
     "Tema de alto interesse"
    ],
    "also_in": [
     {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+     "source": "TecMundo",
+     "url": "https://www.estadao.com.br/tecmundo/voxel/conheca-todos-os-aplicativos-de-gta-6-e-suas-inspiracoes-reais/"
     }
    ],
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258152_Starlink_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "text": "Skip to main content\n\nThe homepageThe VergeThe Verge logo.\n\nSubscribe Sign In\n\nThe homepageThe VergeThe Verge logo.\n\nSubscribe\n\nNotifications\n\nNotifications\n\nHamburger Navigation Button\n\nNavigation Drawer\n\nThe VergeThe Verge logo.\n\n- Login\n/\nSign Up\n\ncloseClose\n\nSearch\n\nLightSystemDark\n\nSubscribe\n\n- Facebook\n- Threads\n- Instagram\n- Youtube\n- RSS\n\nComments Drawer\n\nNotifications\n\nComments\n\n- Science\n\n- News\n\n- Policy\n\n# Iran reportedly used Starlink in war with US\n\nElon Musk was apparently ‘furious’ about reports that Iran used Starlink in attacks on US military targets.\n\nElon Musk was apparently ‘furious’ about reports that Iran used Starlink in attacks on US military targets.\n\nbyTerrence O'Brien\n\nNov 29, 2026, 11:07 AM EST\n\n- Link\n\n- Share\n- Gift\n\nComments00Comments\n\nImage: Cath Virginia / The Verge, Getty Images\n\n[](https://www.theverge.com/authors/terrence-obrien)\n\nTerrence O'Brienis the Verge’s weekend editor. He’s covered the tech industry for over 18 years and knows a thing or two about synths.\n\nAccording to _The Washington Post_, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. The incident reportedly “enraged” CEO Elon Musk, and SpaceX imposed strict identity-verification requirements to try to rein in abuse of the Starlink system. Those restrictions followed the March 1st Iranian drone strike on a US military facility in Kuwait that killed six service members.\n\nMusk was also apparently furious to find out that the US military was using a cheaper version of Starshield (the military version of Starlink) meant for ground operations to execute drone missions. SpaceX has previously had to crack down on Russian use of its satellite system for strikes in Ukraine as well.\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\nPart of the challenge has been Starlink’s resale network, which has turned into a grey market. Eventually, SpaceX and Musk were forced to take steps to better track who was using its service. According to _The Post_:\n\n> It imposed new requirements on resellers to prove that they know the identities of each customer buying a terminal and activating its service. SpaceX also paused its Indirect Reselling Program, which had allowed authorized resellers to distribute terminals to sub-resellers, who could sell and activate Starlink satellite service.\n\nSpaceX did not immediately return a request for comment.\n\n0 Comments\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Terrence O'Brien\n- Elon Musk\n\n- News\n\n- Policy\n\n- Politics\n\n- Science\n\n- Space\n\n- SpaceX\n\n- Tech\n\n## Most Popular\n\nMost Popular\n\n1. Almost every great Black Friday deal is still available\n\n2. You can get a Pixel 11 Pro for what flagship phones used to cost\n\n3. People are pissed about Shrek 5’s new look\n\n4. The Alexa Photo Frame is the Echo Show without the bits you hate\n\n5. Disney Plus, Hulu, and HBO Max are all over 50 percent off for Black Friday\n\n## The Verge Daily\n\nA free daily digest of the news that matters most.\n\nEmail (required)\n\nSign Up\n\nBy providing your information, you agree to our Terms of Use and our Privacy Policy. We use vendors that may also process your information to help provide our services. This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.\n\nAdvertiser Content From\\\\\n\\\\\n\\\\\n\\\\\nThis is the title for the native ad\\\\\n\\\\\n\n## More in Science\n\nYou might lose your Oura health data if you’re still using an old Android phone\n\nEPA reports ‘zero’ airborne lead following controlled Army detonation in Iowa\n\nThe loneliest peptide party in New York\n\nFCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space\n\nWhy the US Army blew up nearly 10,000 pounds of unstable explosives in Iowa\n\nAI data centers throw another wrench into chaotic UN climate talks\n\nYou might lose your Oura health data if you’re still using an old Android phone\n\nTerrence O'BrienNov 27\n\nEPA reports ‘zero’ airborne lead following controlled Army detonation in Iowa\n\nAndrew LiszewskiNov 25CommentsComment Icon Bubble17\n\nThe loneliest peptide party in New York\n\nVictoria SongNov 25CommentsComment Icon Bubble15\n\nFCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space\n\nEmma RothNov 25CommentsComment Icon Bubble24\n\nWhy the US Army blew up nearly 10,000 pounds of unstable explosives in Iowa\n\nJustine CalmaNov 24CommentsComment Icon Bubble25\n\nAI data centers throw another wrench into chaotic UN climate talks\n\nJustine CalmaNov 23CommentsComment Icon Bubble10\n\nAdvertiser Content From\\\\\n\\\\\n\\\\\n\\\\\nThis is the title for the native ad\n\n## Top Stories\n\nTwo hours ago\n\nGTA VI’s Instagram clone is a time waster that’s worth your time\n\nAn hour ago\n\nThe best Cyber Monday deals you can already shop\n\n8:00 AM EST\n\nThe AO3 outage that threw the fanfic world into chaos\n\nNov 28\n\nHere’s how to make that new Black Friday TV look its best\n\nNov 28\n\nThe Alexa Photo Frame is the Echo Show without the bits you hate\n\nNotifications Drawer\n\nThe VergeThe Verge logo.\n\nSign in to see your notifications or create an account to join the conversation.\n\nSign in\n\n## Privacy Center\n\nWhen you visit our website, we store cookies on your browser to collect information. The information collected might relate to you, your preferences or your device, and is mostly used to make the site work as you expect it to and to provide a more personalized web experience. However, you can choose not to allow certain types of cookies, which may impact your experience of the site and the services we are able to offer. Click on the different category headings to find out more and change our default settings according to your preference. You cannot opt-out of our First Party Strictly Necessary Cookies as they are deployed in order to ensure the proper functioning of our website (such as prompting the cookie banner and remembering your settings, to log into your account, to redirect you when you log out, etc.). For more information about the First and Third Party Cookies used please follow this link.\n\nCookie Policy\nVendor List\n\nAllow All\n\n### Manage Consent Preferences\n\n#### Strictly Necessary Cookies\n\nEssential\n\nThese cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any personally identifiable information.\n\n- ##### Functional Cookies\n\nEssential\n\nThese cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.\n\nView Vendor Details\n\n#### Allow the Sale or Sharing/Targeted Advertising\n\nAllow the Sale or Sharing/Targeted Advertising\n\nAs a valued user, we are providing you the ability to opt-out from the sharing of your personal information to advertisers and social media companies at any time across business platform, services, businesses and devices. You can opt-out of the sharing of your personal information by using this toggle switch. For more information on your rights and options see our privacy notice.\n\n- ##### Performance Cookies\n\nSwitch Label\n\nThese cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site, and will not be able to monitor its performance.\n\n- ##### Social Media & Embedded Content\n\nSwitch Label\n\nContent embedded on our sites (e.g. social media posts, video clips, polls and games) originates from third party sources such as social media platforms, video sharing sites, or other third party websites. When this content loads on pages you visit, any cookies or similar tracking technologies set by the third party source in connection with that content may also load. Vox Media doesn't set these cookies and doesn't control them. These cookies may be capable of tracking your browser across sites and/or building a profile of your interests. Not allowing these cookies will impact what content you can see and engage with on our sites.\n\n- ##### Targeting Cookies\n\nSwitch Label\n\nThese cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly personal information, but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.\n\nView Vendor Details\n\nBack Button\n\n### Vendors List\n\nSearch Icon\n\nFilter Icon\n\nClear\n\n- checkbox labellabel\n\nApplyCancel\n\nConsentLeg.Interest\n\ncheckbox labellabel\n\ncheckbox labellabel\n\ncheckbox labellabel\n\nReject AllConfirm My Choices\n\n[](https://www.onetrust.com/products/cookie-consent/)",
+   "image": "https://tl.ctcdn.com.br/SsT6bW22pqd9joZE_fdQ5OIWV7A=/1200x675/smart/filters:format(webp):quality(85)/9e95737d-2970-409e-b550-292d738573d0.png",
+   "text": "Parceiro\n\nPublicidade\n\nHome\n\nListas\n\nTudo sobre Entretenimento\n\n# 7 piores séries de todos os tempos\n\nPor Jaqueline Sousa • Editado por Jones Oliveira \\| 29/11/2026 às 18:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mail\n\nPrefira o CT no Google\n\nCT Link\n\n:quality(85)/9e95737d-2970-409e-b550-292d738573d0.png)Divulgação/HBO/Hulu/Netflix\n\nPor maior que seja o hype antes da estreia, nem sempre uma série de TV consegue corresponder às expectativas do público e da crítica especializada. Algumas são tão desastrosas que até passam a ser consideradas as **piores séries de todos os tempos**.\n\nContinua após a publicidade\n\nDa comédia ao drama, muitos programas televisivos apresentam diversos problemas de estrutura, narrativa e até mesmo performances que atrapalham o desempenho da trama diante da audiência, que não perdoa nada e nem ninguém. Quando essas produções parecem estar propícias ao fracasso, então, o desastre é ainda maior.\n\nNão é à toa que sempre nos deparamos por aí com listas e rankings das piores séries de todos os tempos, que reúnem **o pior que a televisão tem para oferecer** ao público.\n\n## Piores séries de todos os tempos da TV\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nSe você já assistiu a um programa de TV tão ruim que até se sentiu ofendido por ele, saiba que não está sozinho. Foi pensando nisso que o **Canaltech** selecionou as **7 piores séries de todos os tempos**. Confira a seguir.\n\n### 1\\. The Idol\n\nCriada por Sam Levinson e The Weeknd, a série **The Idol** tinha tudo para ser mais um grande sucesso da HBO, mas acabou se tornando um dos casos mais infames da emissora. Apesar do orçamento alto e da divulgação frenética, a produção foi massacrada pelo roteiro irregular e a necessidade controversa de usar o choque gratuito como artifício de narrativa.\n\nEm The Idol, Jocelyn (Lily-Rose Depp) é uma estrela do pop que tenta retomar a carreira depois de sofrer um colapso nervoso que a afastou dos palcos. Enquanto se prepara para a turnê que vai marcar seu retorno, a jovem acaba se envolvendo com Tedros (The Weeknd), um empresário misterioso e líder de um culto com quem ela embarca em um relacionamento turbulento.\n\nOnde assistir The Idol: HBO Max.\n\n### 2\\. Invasão Secreta\n\nUma série que o Marvel Studios deve torcer para que ninguém se lembre de que foi lançada é **Invasão Secreta**. Estrelada por Samuel L. Jackson, o programa prometia entregar um drama de espionagem maduro com Nick Fury tentando impedir que alienígenas Skrulls infiltrados na Terra dominassem o planeta.\n\nContinua após a publicidade\n\nDetonada pela crítica especializada e pelos fãs do MCU, Invasão Secreta não conseguiu conquistar a audiência por manter um roteiro irregular e apostar no desenvolvimento fraco dos personagens. Os efeitos visuais também foram bastante criticados na época do lançamento.\n\nOnde assistir Invasão Secreta: Disney+.\n\n### 3\\. The I-Land\n\nContinua após a publicidade\n\nInicialmente comparada a **Lost**, a série **The I-Land** tinha tudo para ser um hit na Netflix, mas se tornou uma das piores produções televisivas de todos os tempos graças a um conjunto de fatores envolvendo péssimas atuações, reviravoltas sem sentido e um roteiro meia-boca.\n\nCom apenas sete episódios, The I-Land acompanha dez desconhecidos que inexplicavelmente acordam em uma ilha tropical sem memória. Lá, eles descobrem que estão presos em uma simulação virtual de reabilitação de condenados que pode ser fatal.\n\nOnde assistir The I-Land: Netflix.\n\nContinua após a publicidade\n\n### 4\\. Dads\n\nCom uma média de aprovação impressionante de 0% no Rotten Tomatoes, a série **Dads** bate ponto frequentemente em listas de piores séries de todos os tempos. Entre as principais críticas ao programa de comédia estão as piadas ofensivas e datadas, cenas forçadas e falta de criatividade.\n\nExibida pela Fox e cancelada após uma única temporada, Dads conta a história de Eli (Seth Green) e Warner (Giovanni Ribisi), dois amigos de infância que são sócios de uma empresa de videogames e que se veem no meio de uma enrascada quando seus pais decidem morar com eles.\n\nOnde assistir Dads: a série não está disponível para streaming no Brasil.\n\nContinua após a publicidade\n\n### 5\\. Work It\n\nOutra comédia que caiu mal no gosto do público foi **Work It**, mais um título que sempre aparece nas listas de piores séries de todos os tempos. No caso da sitcom exibida pela ABC, a situação foi tão feia que a emissora decidiu cancelar o programa depois de apenas dois episódios exibidos.\n\nMassacrada pela crítica por apresentar uma trama ofensiva e atuações exageradas, Work It já é controversa em sua premissa, que conta a história de dois homens desempregados que decidem se vestir de mulheres para conseguir trabalho.\n\nContinua após a publicidade\n\nOnde assistir Work It: a série não está disponível para streaming no Brasil.\n\n### 6\\. Cop Rock\n\nMais uma série que facilmente entra na lista de piores programas de todos os tempos é **Cop Rock**. Lançada nos anos 1990, a produção foi exibida pela ABC e apostava em um formato inusitado para a época ao misturar drama policial e musical, algo que não funcionou muito na prática.\n\nContinua após a publicidade\n\nEmbora tenha recebido um status de cult pela ousadia experimental, Cop Rock foi um completo desastre quando foi transmitida pela ABC. Situada em Los Angeles, a trama acompanhava a rotina de policiais e detetives que, durante investigações de crimes violentos, corrupção e drogas, cantavam e dançavam.\n\nOnde assistir Cop Rock: a série não está disponível para streaming no Brasil.\n\n### 7\\. Tudo é Justo\n\nContinua após a publicidade\n\nApesar de estar em sua segunda temporada e ter conquistado uma parcela do público que adora um novelão duvidoso, a série **Tudo é Justo**, o drama jurídico de Ryan Murphy com Kim Kardashian no elenco, também não é a melhor coisa que a televisão já produziu.\n\nLançada em 2025, a série foi detonada pela crítica especializada por apostar em clichês, situações absurdas e diálogos descabidos que transformaram o drama de tribunal em algo melodramático. Na trama, acompanhamos um grupo de advogadas de divórcio em Los Angeles que deixam um escritório dominado por homens para fundar a própria firma.\n\nOnde assistir Tudo é Justo: Disney+.\n\nContinua após a publicidade\n\n## O pior da TV\n\nPara quem tem curiosidade para entender o porquê uma série consegue a proeza de se tornar uma das piores já feitas, assisti-las pode ser considerado até mesmo um estudo de caso do que jamais fazer com um programa. Pensando nisso, aproveite também para conhecer 5 séries que são ruins do começo ao fim.",
    "text_source": "firecrawl",
    "images": [
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258152_Starlink_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258152_Starlink_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258152_Starlink_CVirginia.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/TERRENCE_BLURPLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
-    "https://www.theverge.com/science/1045688/iran-starlink-war",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/268600_oura_ring_5_AKrales_0176.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2306835116.jpg?quality=90&strip=all&crop=0%2C0.02891844997108%2C100%2C99.942163100058&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268815_Peptide_Party_JCalifano_0019.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/gettyimages-2269580650.jpg?quality=90&strip=all&crop=0%2C0.030090270812437%2C100%2C99.939819458375&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2305973751.jpg?quality=90&strip=all&crop=0.0051996672212979%2C0%2C99.989600665557%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2306098413.jpg?quality=90&strip=all&crop=0%2C0.022790909682882%2C100%2C99.954418180634&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/268600_oura_ring_5_AKrales_0176.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2306835116.jpg?quality=90&strip=all&crop=16.64737654321%2C0%2C66.70524691358%2C100&w=2400"
+    "https://tl.ctcdn.com.br/SsT6bW22pqd9joZE_fdQ5OIWV7A=/1200x675/smart/filters:format(webp):quality(85)/9e95737d-2970-409e-b550-292d738573d0.png",
+    "https://tl.ctcdn.com.br/LDWdCOvaxVimc3GtLBNzMJLbNwA=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "Starlink",
-    "US"
+    "7",
+    "piores",
+    "séries"
    ],
-   "searches": [
-    "starlink usb c",
-    "starlink usada",
-    "starlink usb",
-    "starlink uso",
-    "starlink usa",
-    "starlink user reviews"
-   ]
+   "searches": []
   },
   {
    "id": "cybermonday2026dealstechgadgetsgiftideas",
    "title": "The best Cyber Monday deals you can already shop",
    "source": "The Verge",
    "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
-   "published": "2026-11-29T15:14:28+00:00",
+   "published": "2026-11-30T01:12:28+00:00",
    "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are […]",
-   "score": 5.87,
+   "score": 5.93,
    "why": [
     "2 sites cobrindo"
    ],
    "also_in": [
     {
      "source": "The Verge",
-     "url": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday"
+     "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026"
+    },
+    {
+     "source": "The Verge",
+     "url": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026"
+    },
+    {
+     "source": "The Verge",
+     "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026"
+    },
+    {
+     "source": "The Verge",
+     "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer"
+    },
+    {
+     "source": "Popsci",
+     "url": "https://www.popsci.com/gear/lowes-cyber-monday-power-tool-deals/"
     },
     {
      "source": "Popsci",
@@ -264,53 +263,163 @@
    ]
   },
   {
-   "id": "llhappening2026dealstechgadgetsgiftideas",
-   "title": "Almost every great Black Friday deal is still available",
+   "id": "dgets1045951qobuzcybermonday2026dealsale",
+   "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
    "source": "The Verge",
-   "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-   "published": "2026-11-29T12:26:20+00:00",
-   "summary": "Editor’s note: Black Friday may be over, but we’ve already started pooling our favorite Cyber Monday discounts ahead of tomorrow. For an updated list of deals, check out our most recent guide. Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are […]",
-   "score": 5.69,
+   "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
+   "published": "2026-11-29T21:54:06+00:00",
+   "summary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads. As always, you can also try out the streaming service free for 30 days. So what is Qobuz, […]",
+   "score": 5.72,
    "why": [
     "2 sites cobrindo"
    ],
    "also_in": [
     {
      "source": "Popsci",
-     "url": "https://www.popsci.com/gear/ecovacs-robot-window-cleaner-vacuum-black-friday-deal/"
+     "url": "https://www.popsci.com/gear/rei-cyber-monday-jacket-deals/"
     }
    ],
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SATURDAY_Headers_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "text": "Skip to main content\n\nThe homepageThe VergeThe Verge logo.\n\nSubscribe Sign In\n\nThe homepageThe VergeThe Verge logo.\n\nSubscribe\n\nNotifications\n\nNotifications\n\nHamburger Navigation Button\n\nNavigation Drawer\n\nThe VergeThe Verge logo.\n\n- Login\n/\nSign Up\n\ncloseClose\n\nSearch\n\nLightSystemDark\n\nSubscribe\n\n- Facebook\n- Threads\n- Instagram\n- Youtube\n- RSS\n\nComments Drawer\n\nNotifications\n\nComments\n\n100+ Picks\n\n- Gadgets\n\n- Verge Shopping\n\n- Black Friday\n\n# Almost every great Black Friday deal is still happening this weekend\n\nMany of our favorite products are still cheaper than ever today, but several deals are flagged to end Sunday.\n\nMany of our favorite products are still cheaper than ever today, but several deals are flagged to end Sunday.\n\nbyCameron Faulkner\n\nNov 28, 2026, 8:57 AM EST\n\n- Link\n\n- Share\n\nComments00Comments\n\nIf you buy something from a link, The Verge may earn a commission. See our ethics statement.\n\nImage: Cath Virginia / The Verge, Getty Images\n\nPart Of\\\\\n\\\\\nThe Verge’s guide to Black Friday 2026\\\\\n\\\\\nsee all\n\n[](https://www.theverge.com/authors/cameron-faulkner)\n\nCameron Faulkneris an editor covering deals and gaming hardware. He joined in 2018, and after a two-year stint at Polygon, he rejoined _The Verge_ in May 2025.\n\nBlack Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, though there’s no guarantee of that happening.\n\n### Related\n\n- How The Verge is picking which Black Friday deals to share\n- Disney Plus, Hulu, and HBO Max are all over 50 percent off for Black Friday\n- Here are the best Black Friday deals you can grab for $30 or less\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\nIn the lead-up to the event yesterday, we sorted through thousands of deals to find the ones truly worth sharing, with an eye for the products and services we’ve tested here at _The Verge_. With prices up across multiple categories due to RAMageddon, some deals may not seem as big as in prior years. For example, Apple’s latest MacBook Air recently fell to its pre-price-hike level for the first time since July. That’s a good deal to us, and several other discounts are still taking a similar shape, even as we approach Cyber Monday.\n\n* * *\n\nWhat are you looking for?\n\nStreamingAppleHeadphonesGamingChargersSmart HomeMobileMiscellaneousHome TheaterLegoWearablesLaptops\n\nHow much do you want to spend?\n\nUnder $25$26 to $50$51 to $150$151 to $400$401+\n\n[](https://www.amazon.com/Apple-Cancellation-Translation-Headphones-High-Fidelity/dp/B0FQFB8FMG?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__782465________________google.com)[](https://www.amazon.com/Apple-Cancellation-Translation-Headphones-High-Fidelity/dp/B0FQFB8FMG?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__782465________________google.com)\n\n### AirPods Pro 3\n\n$149$24940% off\n\n$149\n\nApple’s AirPods Pro 3 deliver the best noise cancellation and sound quality of any AirPods yet, along with a more comfortable, secure fit and improved water resistance. They also feature built-in heart rate tracking for workouts and support live translations for a handful of languages. Read our review.\n\n$149 at Amazon $149 at Walmart $150 at Best Buy\n\n[](https://disneyplus.bn5x.net/c/482924/564546/9358?u=https%3A%2F%2Fwww.hulu.com%2Fstart&subId2=[vg1128awD][1045110][626982][n][][][][][][][google.com])[](https://disneyplus.bn5x.net/c/482924/564546/9358?u=https%3A%2F%2Fwww.hulu.com%2Fstart&subId2=[vg1128awD][1045110][626982][n][][][][][][][google.com])\n\n### Disney Plus, Hulu Bundle\n\n$5$1362% off\n\n$5\n\nYou can get an ad-supported Disney Plus and Hulu bundle for $4.99 a month ($8 off) for an entire year. Both streaming services feature a deep catalog of new and classic TV shows and movies, including _The Simpsons_, _Andor_, _Toy Story 5_, and _The Fantastic Four: First Steps_.\n\n$5 at Hulu (ad-supported, monthly) $15 at Hulu (ad-free, monthly)\n\n[](https://www.amazon.com/Anker-Universal-Charger-Compact-Charging/dp/B0GS5M96KD/?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__1039273________________google.com)[](https://www.amazon.com/Anker-Universal-Charger-Compact-Charging/dp/B0GS5M96KD/?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__1039273________________google.com)\n\n### Anker Universal Charger (100W)\n\n$60$8025% off\n\n$60\n\nAnker’s durable travel adapter delivers up to 100W of power and works in over 200 countries. It doesn’t support AC plugs, but it does offer a trio of USB-C ports and a nifty LCD display to keep tabs on the charge percentage.\n\n$60 at Amazon $60 at Amazon (silver) $60 at Anker\n\n[](https://www.amazon.com/dp/B0H8SZ945Y/?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__1039289________________google.com)[](https://www.amazon.com/dp/B0H8SZ945Y/?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__1039289________________google.com)\n\n### Xteink X4 Classic pocket e-reader\n\n$55$10950% off\n\n$55\n\nWith a 4.3-inch E Ink screen, the Xteink X4 is smaller and more pocketable than any Kindle and Kobo model currently available. It has some drawbacks — it’s limited to TXT and EPUB files — but it’s great for tinkering; it also has a magnetic mount so you can stick it to the back of MagSafe-ready phones.\n\n$55 at Amazon (black) $55 at Amazon (white) $59 at Xteink\n\n[](https://www.amazon.com/dp/B0HGHB3V16?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__1038655________________google.com)[](https://www.amazon.com/dp/B0HGHB3V16?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__1038655________________google.com)\n\n### Nintendo Switch 2 + Mario Kart World Bundle\n\n$499$5509% off\n\n$499\n\nThe Nintendo Switch 2 features a 7.9-inch LCD display, magnetically attached Joy-Con 2 controllers, backward compatibility with most original Switch games, and exclusive titles like _Donkey Kong Bananza_ and _The Legend of Zelda: Ocarina of Time._ Read our review.\n\n$499 at Amazon $499 at Walmart $500 at Best Buy\n\n[](https://www.hbomax.com/?utm_id=sa%7C22341445177%7C177853044913%7C791169408881&gclsrc=aw.ds&gad_source=1&gad_campaignid=22341445177&gbraid=0AAAAApH9fnqw-yvB4X4pbHPI_tF1Ou5xU&gclid=CjwKCAiA5Y_YBhBbEiwAK5Dl7ZaY9oEJ3vQkhHdoRe8uoRdEkONNSklTqLSBaNQffa5EyGRBkw_YAhoC978QAvD_BwE)[](https://www.hbomax.com/?utm_id=sa%7C22341445177%7C177853044913%7C791169408881&gclsrc=aw.ds&gad_source=1&gad_campaignid=22341445177&gbraid=0AAAAApH9fnqw-yvB4X4pbHPI_tF1Ou5xU&gclid=CjwKCAiA5Y_YBhBbEiwAK5Dl7ZaY9oEJ3vQkhHdoRe8uoRdEkONNSklTqLSBaNQffa5EyGRBkw_YAhoC978QAvD_BwE)\n\n### HBO Max\n\n$5$1155% off\n\n$5\n\nAn HBO Max Basic subscription provides access to shows like _A Knight of the Seven Kingdoms_, _The Last of Us_, and _The Pitt_, as well as films like _Superman_ and _Weapons_. You can get a year of the monthly ad-supported subscription for $5.49 a month (about $6 off) until December 1st.\n\n$5 at HBO Max (monthly, with ads) $79 at HBO Max (annual, basic) $133 at HBO Max (annual, standard)\n\n[](https://www.amazon.com/dp/B0FWK41WF2?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__950207________________google.com)[](https://www.amazon.com/dp/B0FWK41WF2?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__950207________________google.com)\n\n### Eufy Omni C28\n\n$380$80053% off\n\n$380\n\nThe Eufy Omni C28 combines excellent mopping performance with a small self-cleaning dock that’s well suited for apartments and other smaller spaces. It navigates around furniture and into tight areas with ease, while its roller mop does a great job cleaning hard floors.\n\n$380 at Amazon $380 at Eufy (with code WS24C28200NEW1)\n\n[](https://go.skimresources.com/?id=87443X1797501&xs=1&url=https%3A%2F%2Fwww.switch-bot.com%2Fproducts%2Fswitchbot-bot-rechargeable&xcust=__vg1128awD__1045110__909793__n______________google.com)[](https://go.skimresources.com/?id=87443X1797501&xs=1&url=https%3A%2F%2Fwww.switch-bot.com%2Fproducts%2Fswitchbot-bot-rechargeable&xcust=__vg1128awD__1045110__909793__n______________google.com)\n\n### SwitchBot Bot Rechargeable\n\n$24$3429% off\n\n$24\n\nDo you ever wish you could turn on your coffee maker or hit the light switch without getting up? The SwitchBot Bot lets you do that. All you need to do is stick the inexpensive contraption on a standard button or rocker switch, which will allow you to control or schedule your pet feeder, garage door, and a wide range of other devices from your smartphone.\n\n$24 at Amazon (white) $24 at SwitchBot (with code BFCMX30)\n\n[](https://www.amazon.com/dp/B0GJTFXNRX?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__875308________________google.com)[](https://www.amazon.com/dp/B0GJTFXNRX?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__875308________________google.com)\n\n### Apple AirTag (second-gen)\n\n$18$2938% off\n\n$18\n\nApple’s latest AirTags feature an upgraded ultra-wideband chip for more precise location tracking, a noticeably louder speaker, and an expanded Bluetooth range. Read our review.\n\n$18 at Amazon $18 at Walmart $18 at Best Buy\n\n[](https://www.amazon.com/KODAK-Recording-Simulation-Megapixels-Beginners/dp/B0FKBDT8FR/?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__863478________________google.com)[](https://www.amazon.com/KODAK-Recording-Simulation-Megapixels-Beginners/dp/B0FKBDT8FR/?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__863478________________google.com)\n\n### Kodak Charmera Keychain Digital Camera\n\n$30$3514% off\n\n$30\n\nThe Chamera is not a good camera, but that’s not the point. Kodak’s charming, keychain-friendly tchotchke lets you snap lo-fi memories on a whim, with an ultra-small 1.6-megapixel sensor, a built-in LED flash, and the tiniest amount of storage. Read our hands-on.\n\n$30 at Amazon $30 at B&H Photo $35 at Kodak\n\n[](https://www.amazon.com/dp/B0GR1JTFP8/?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__953911________________google.com)[](https://www.amazon.com/dp/B0GR1JTFP8/?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__953911________________google.com)\n\n### Apple MacBook Air 13 (M5)\n\n$999$129923% off\n\n$999\n\nApple’s latest MacBook Air features an M5 chip and starts with 512GB of storage, with significantly faster performance than prior generations. It’s still an excellent machine despite the higher base price, especially given the battery life and speakers. Read our review.\n\n$999 at Amazon (512GB) $999 at Best Buy (512GB) $1199 at Amazon (1TB)\n\n[](https://www.amazon.com/dp/B09KX1LKGR/?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__803093________________google.com)[](https://www.amazon.com/dp/B09KX1LKGR/?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__803093________________google.com)\n\n### Octobuddy Classic\n\n$10$1533% off\n\n$10\n\nWho needs magnets when you have suction cups? Octobuddy’s cheap silicone mount works with most phones to provide hands-free flexibility whenever necessary. It features 24 single-sided cups, which allow you to stick your phone to a mirror, window, or any other surface you think will provide that perfect TikTok angle.\n\n$10 at Amazon $10 at Walmart $10 at Octobuddy\n\n[](https://imp.i305175.net/c/482924/896948/11640?u=https%3A%2F%2Fwww.peacocktv.com%2Foffer%2Fblackfriday&subId2=[vg1128awD][1045110][667769][n][][][][][][][google.com])[](https://imp.i305175.net/c/482924/896948/11640?u=https%3A%2F%2Fwww.peacocktv.com%2Foffer%2Fblackfriday&subId2=[vg1128awD][1045110][667769][n][][][][][][][google.com])\n\n### Peacock\n\n$3$967% off\n\n$3\n\nPeacock is a great way to catch up on a wealth of content from NBC’s various networks, whether you plan to rewatch _The Office_ or catch up on all things Bravo. A Premium subscription also grants access to films from studios like Universal Pictures and DreamWorks, along with live sports and a host of Peacock Originals.\n\n$3 at Peacock (monthly, Select) $9 at Peacock (monthly, Premium) $30 at Peacock (annual, Select)\n\n[](https://www.amazon.com/dp/B0FT99KCV8?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__815951________________google.com)[](https://www.amazon.com/dp/B0FT99KCV8?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__815951________________google.com)\n\n### Samsung P9 microSD Express card\n\n$45$8044% off\n\n$45\n\nThe P9 is great if you need more storage for your Nintendo Switch 2. The microSD Express card offers sequential read speeds of up to 800MB/s, but only gadgets with a microSD Express card slot can take full advantage of the highest speeds. That includes certain cameras, tablets, and drones with a microSD USH-I slot.\n\n$45 at Amazon (256GB) $93 at Amazon (512GB)\n\n[](https://www.amazon.com/Fanttik-X9-Pro-Motorcycle-Compressor/dp/B0CJDZVDJN/?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__840500________________google.com)[](https://www.amazon.com/Fanttik-X9-Pro-Motorcycle-Compressor/dp/B0CJDZVDJN/?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__840500________________google.com)\n\n### Fanttik X9 Pro Portable Tire Inflator\n\n$40$8050% off\n\n$40\n\nThe Fanttik X9 Pro can inflate a car tire in under a minute, making routine maintenance fast and easy. There are four one-click presets for cars, motorcycles, bikes, and balls, along with a manual mode that reaches a maximum pressure of 150PSI.\n\n$40 at Amazon $40 at Fanttik (w/ code BFX9PRO)\n\n[](https://www.amazon.com/dp/B0DZ77D5HL?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__636340________________google.com)[](https://www.amazon.com/dp/B0DZ77D5HL?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__636340________________google.com)\n\n### Apple iPad (11th generation)\n\n$379$44916% off\n\n$379\n\nApple’s 11th-gen iPad follows up the 10th-gen model with a new A16 chip and few other changes — and is the only Apple tablet to not support Apple Intelligence.\n\n$379 at Amazon (128GB, Wi-Fi) $379 at Walmart (128GB, Wi-Fi) $399 at Best Buy (128GB, Wi-Fi)\n\n[](https://www.amazon.com/dp/B0CRZ6JJ6D/?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__848812________________google.com)[](https://www.amazon.com/dp/B0CRZ6JJ6D/?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__848812________________google.com)\n\n### Anker 140W 2-in-1 USB-C to USB-C Cable\n\n$14$1822% off\n\n$14\n\nNo one should have to deal with a rat’s nest behind their desk when devices like Anker’s 2-in-1 USB-C cable exist. The handy USB-C cable splits at the end, giving you the ability to charge up to two devices from a single port. That means you can split power between a phone and tablet or juice a 16-inch MacBook Pro to 50 percent in just 20 minutes using a single port.\n\n$14 at Amazon (4-foot) $15 at Amazon (6-foot) $15 at Anker (4-foot)\n\n[](https://www.amazon.com/dp/B0DT6SS412?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__954741________________google.com)[](https://www.amazon.com/dp/B0DT6SS412?tag=theverge02-20&ascsubtag=__vg0000zwD__1045110__954741________________google.com)\n\n### Wuben G5 rechargeable flashlight\n\n$18$3040% off\n\n$18\n\nThe Wuben G5 flashlight is as small as a Zippo lighter, yet far more versatile, with a bright, rotatable light tha",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/qobuz-player-redesign.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "text": "Skip to main content\n\nThe homepageThe VergeThe Verge logo.\n\nSubscribe Sign In\n\nThe homepageThe VergeThe Verge logo.\n\nSubscribe\n\nNotifications\n\nNotifications\n\nHamburger Navigation Button\n\nNavigation Drawer\n\nThe VergeThe Verge logo.\n\n- Login\n/\nSign Up\n\ncloseClose\n\nSearch\n\nLightSystemDark\n\nSubscribe\n\n- Facebook\n- Threads\n- Instagram\n- Youtube\n- RSS\n\nComments Drawer\n\nNotifications\n\nComments\n\n- Gadgets\n\n- Tech\n\n- Audio\n\n# Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday\n\nIt supports high-res, lossless music files up to 24-bit / 192kHz, now up to 20 percent off.\n\nIt supports high-res, lossless music files up to 24-bit / 192kHz, now up to 20 percent off.\n\nbyJohn Higgins\n\nNov 29, 2026, 3:00 PM EST\n\n- Link\n\n- Share\n\nComments22Comments (All New)\n\nIf you buy something from a link, The Verge may earn a commission. See our ethics statement.\n\nImage: Qobuz\n\nPart Of\\\\\n\\\\\nThe Verge’s guide to Cyber Monday 2026\\\\\n\\\\\nsee all\n\n[](https://www.theverge.com/authors/john-higgins)\n\nJohn Higginsis a senior reviewer covering TVs and audio. He has over 20 years experience in AV, and has previously been on staff at Digital Trends and Reviewed.\n\nEvery audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads. As always, you can also try out the streaming service free for 30 days.\n\nSo what is Qobuz, and why do I use it whenever I’m writing up some earbuds or headphones? It’s a French streaming service that’s been around since 2008 and focuses on high-resolution and lossless audio. It allows me to test the full capability of any audio product with those high-res tracks. Music can also be purchased through the service and downloaded to your music library at high-res quality.\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\n### Related\n\n- Qobuz redesigns its audio player.\n- The best Cyber Monday deals you can already shop\n\nStreaming and downloads are available lossless at up to 24-bit / 192kHz quality as WAV, AIFF, ALAC, and FLAC files. MP3 and AAC lossy files are also available up to 320kbps. Maximum streaming quality can be selected in the app.\n\nQobuz also includes original editorial articles that are accessible through the magazine tab on its app or on its website. These include music news, artist retrospectives (that are called “panoramas”), interviews, and song recommendations. Playlists are front and center on the app’s Discover tab and include new releases picked by Qobuz experts as well as curated playlists that could be artist-centric — right now my Qobuz page is suggesting playlists for Remi Wolf and Sade — or focus on different moods or music styles.\n\nThe app is available on both the Apple store and Google Play, and the company has partnered with a bunch of audio brands, including Bluesound, Denon, Marantz, WiiM, Dynaudio, and Samsung. There are also PC and Mac clients, as well as a web player through the Qobuz site.\n\n## Verge Shopping\n\nSign up to get the best deals on products we’ve found and tested sent to your inbox.\n\nEmail (required)\n\nSign Up\n\nBy providing your information, you agree to our Terms of Use and our Privacy Policy. We use vendors that may also process your information to help provide our services. This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.\n\n2 Comments\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- John Higgins\n- Audio\n\n- Cyber Monday\n\n- Deals\n\n- Gadgets\n\n- Tech\n\n- Verge Shopping\n\nClose\n\n## Get the best deals in your inbox\n\nCreate a free account and sign up for Verge Shopping, our newsletter featuring the best deals on products we’ve tested and recommend.\n\nCreate a free account\n\nor\n\nSubscribe to The Verge\n\nAlready have an account? Sign In\n\nBack to Verge Homepage\n\nNo thanks, keep reading\n\nThe Verge\n\n# Sign in or  create an account\n\nThis email will be used to sign into The Verge. By submitting your email, you agree to our Terms and Privacy Policy to receive email correspondence from us.\n\nEmail:\n\nContinue with email\n\nor\n\nSign in with GoogleSign in with FacebookSign in with Apple\n\n## Privacy Center\n\nWhen you visit our website, we store cookies on your browser to collect information. The information collected might relate to you, your preferences or your device, and is mostly used to make the site work as you expect it to and to provide a more personalized web experience. However, you can choose not to allow certain types of cookies, which may impact your experience of the site and the services we are able to offer. Click on the different category headings to find out more and change our default settings according to your preference. You cannot opt-out of our First Party Strictly Necessary Cookies as they are deployed in order to ensure the proper functioning of our website (such as prompting the cookie banner and remembering your settings, to log into your account, to redirect you when you log out, etc.). For more information about the First and Third Party Cookies used please follow this link.\n\nCookie Policy\nVendor List\n\nAllow All\n\n### Manage Consent Preferences\n\n#### Strictly Necessary Cookies\n\nEssential\n\nThese cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any personally identifiable information.\n\n- ##### Functional Cookies\n\nEssential\n\nThese cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.\n\nView Vendor Details\n\n#### Allow the Sale or Sharing/Targeted Advertising\n\nAllow the Sale or Sharing/Targeted Advertising\n\nAs a valued user, we are providing you the ability to opt-out from the sharing of your personal information to advertisers and social media companies at any time across business platform, services, businesses and devices. You can opt-out of the sharing of your personal information by using this toggle switch. For more information on your rights and options see our privacy notice.\n\n- ##### Performance Cookies\n\nSwitch Label\n\nThese cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site, and will not be able to monitor its performance.\n\n- ##### Social Media & Embedded Content\n\nSwitch Label\n\nContent embedded on our sites (e.g. social media posts, video clips, polls and games) originates from third party sources such as social media platforms, video sharing sites, or other third party websites. When this content loads on pages you visit, any cookies or similar tracking technologies set by the third party source in connection with that content may also load. Vox Media doesn't set these cookies and doesn't control them. These cookies may be capable of tracking your browser across sites and/or building a profile of your interests. Not allowing these cookies will impact what content you can see and engage with on our sites.\n\n- ##### Targeting Cookies\n\nSwitch Label\n\nThese cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly personal information, but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.\n\nView Vendor Details\n\nBack Button\n\n### Vendors List\n\nSearch Icon\n\nFilter Icon\n\nClear\n\n- checkbox labellabel\n\nApplyCancel\n\nConsentLeg.Interest\n\ncheckbox labellabel\n\ncheckbox labellabel\n\ncheckbox labellabel\n\nReject AllConfirm My Choices\n\n[](https://www.onetrust.com/products/cookie-consent/)\n\nBack to Verge Homepage\n\nClose\n\n## You’re in! Let’s get you the deals.\n\nYour account is ready. Sign up for Verge Shopping below, and add The Verge Daily if you’d like.\n\nSign Up and Continue Reading\n\n## More In The Verge’s guide to Cyber Monday 2026\n\nSee all\n\nThe best Cyber Monday deals you can already shop\n\nCameron Faulkner5:21 PM ESTCommentsComment Icon Bubble1\n\nMy Frame TV died on Black Friday, so I bought a Hisense instead\n\nJennifer Pattison Tuohy3:30 PM ESTCommentsComment Icon Bubble12\n\nThese are some of our favorite Cyber Monday deals under $100\n\nSheena Vasani2:48 PM ESTCommentsComment Icon Bubble2\n\n## Most Popular\n\nMost Popular\n\n1. The best Cyber Monday deals you can already shop\n\n2. Almost every great Black Friday deal is still available\n\n3. You can get a Pixel 11 Pro for what flagship phones used to cost\n\n4. People are pissed about Shrek 5’s new look\n\n5. Disney Plus, Hulu, and HBO Max are all over 50 percent off for Black Friday\n\n## Verge Shopping\n\nSign up to get the best deals on products we’ve found and tested sent to your inbox.\n\nEmail (required)\n\nSign Up\n\nBy providing your information, you agree to our Terms of Use and our Privacy Policy. We use vendors that may also process your information to help provide our services. This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.\n\nAdvertiser Content From\\\\\n\\\\\n\\\\\n\\\\\nThis is the title for the native ad\\\\\n\\\\\n\n## More in Gadgets\n\nThese Cyber Monday deals help take some of the sting out of buying a laptop\n\nSome of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday\n\nThese early Cyber Monday gaming laptop deals offer the most GPU for the least money\n\nHow GoPro built a better action camera at the exact right time\n\nDisney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday\n\nThe Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday\n\nThese Cyber Monday deals help take some of the sting out of buying a laptop\n\nAntonio G. Di Benedetto12:53 PM ESTCommentsComment Icon Bubble2\n\nSome of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday\n\nJohn Higgins12:46 PM EST\n\nThese early Cyber Monday gaming laptop deals offer the most GPU for the least money\n\nAntonio G. Di Benedetto12:17 PM EST\n\nHow GoPro built a better action camera at the exact right time\n\nDavid Pierce12:14 PM ESTCommentsComment Icon Bubble1\n\nDisney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday\n\nSheena Vasani12:12 PM ESTCommentsComment Icon Bubble9\n\nThe Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday\n\nVictoria Song11:30 AM EST\n\nAdvertiser Content From\\\\\n\\\\\n\\\\\n\\\\\nThis is the title for the native ad\n\n## Top Stories\n\n9:00 AM EST\n\nGTA VI’s Instagram clone is a time waster that’s worth your time\n\n5:21 PM EST\n\nThe best Cyber Monday deals you can already shop\n\n8:00 AM EST\n\nThe AO3 outage that threw the fanfic world into chaos\n\nNov 28\n\nHere’s how to make that new Black Friday TV look its best\n\nNov 28\n\nThe Alexa Photo Frame is the Echo Show without the bits you hate\n\nNotifications Drawer\n\nThe VergeThe Verge logo.\n\nSign in to see your notifications or create an account to join the conversation.\n\nSign in\n\n## Privacy Center\n\nWhen you visit our website, we store cookies on your browser to collect information. The information collected might relate to you, your preferences or your device, and is mostly used to make the site work as you expect it to and to provide a more personalized web experience. However, you can choose not to allow certain types of cookies, which may impact your experience of the site and the services we are able to offer. Click on the different category headings to find out more and change our default settings according to your preference. You cannot opt-out of our First Party Strictly Necessary Cookies as they are deployed in order to ensure the proper functioning of our website (such as prompting the cookie banner and remembering your settings, to log into your account, to redirect you when you log out, etc.). For more information about the First and Third Party Cookies used please follow this link.\n\nCookie Policy\nVendor List\n\nAllow All\n\n### Manage Consent Preferences\n\n#### Strictly Necessary Cookies\n\nEssential\n\nThese cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any personally identifiable information.\n\n- ##### Functional Cookies\n\nEssential\n\nThese cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.\n\nView Vendor Details\n\n#### Allow the Sale or Sharing/Targeted Advertising\n\nAllow the Sale or Sharing/Targeted Advertising\n\nAs a valued user, we are providing you the ability to opt-out from the sharing of your personal information to advertisers and social media companies at any time across business platform, services, businesses and devices. You can opt-out of the sharing of your personal information by using this toggle switch. For more information on your rights and options see our privacy notice.\n\n- ##### Performance Cookies\n\nSwitch Label\n\nThese cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site, and will not be able to monitor its performance.\n\n- ##### Social Media & Embedded Content\n\nSwitch Label\n\nContent embedded on our sites (e.g. social media posts, video clips, polls and games) originates from third party sources such as social media platforms, video sharing sites, or other third party websites. When this content loads on pages you visit, any cookies or similar tracking technologies set by the third party source in connection with that content may also load. Vox Media doesn't set these cookies and",
    "text_source": "firecrawl",
    "images": [
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SATURDAY_Headers_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SATURDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SATURDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/author_profile_images/195800/CAMERON_FAULKNER.0.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/257943_Airpods_Pro3_AKrales_0145.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/257943_Airpods_Pro3_AKrales_0145.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/acastro_STK061_hulu_03.webp?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/acastro_STK061_hulu_03.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Anker-Universal-Charger-Lifestyle-Image.jpg?quality=90&strip=all&crop=16.708701134931%2C0%2C66.582597730139%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Anker-Universal-Charger-Lifestyle-Image.jpg?quality=90&strip=all&crop=0.063051702395967%2C0%2C99.873896595208%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/xteink_x4_1.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/xteink_x4_1.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nintendo-Switch-2-Mario-Kart-World-Bundle-Box-Art.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400"
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/qobuz-player-redesign.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/qobuz-player-redesign.png?quality=90&strip=all&crop=0%2C6.289036318954%2C100%2C87.421927362092&w=1200",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/qobuz-player-redesign.png?quality=90&strip=all&crop=5.0833333333333%2C0%2C89.833333333333%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/JOHN_H_BLURPLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SUNDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SUNDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B7018.jpeg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B7018.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268654_Nothing_Ear_3A_JHiggins_0010.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268654_Nothing_Ear_3A_JHiggins_0010.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268732_Dell_XPS_13_2026_review_ADiBenedetto_0016.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258218_Sony_Bravia_8_II_TV_JHiggins_0015.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
    ],
    "videos": [],
    "keywords": [
-    "Black",
-    "Friday"
+    "Cyber",
+    "Monday"
    ],
    "searches": [
-    "black friday brawl stars",
-    "black friday",
-    "black friday ross",
-    "black friday trailer",
-    "black friday walmart",
-    "black friday dragon adventuresl"
+    "cyber monday",
+    "cyber monday orlando",
+    "cyber monday 2026",
+    "cyber monday bean",
+    "cyber monday 2025",
+    "cyber monday jane wickline"
    ]
+  },
+  {
+   "id": "aparapercorrertrilhade10kmnosalpessuicos",
+   "title": "Cão-robô usa IA para percorrer trilha de 10 km nos Alpes suíços",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/11/29/robotica/cao-robo-usa-ia-para-percorrer-trilha-de-10-km-nos-alpes-suicos/",
+   "published": "2026-11-29T21:02:08+00:00",
+   "summary": "Desenvolvido por pesquisadores da ETH Zurique e da Apple, o cão-robô usa GPT-4 e sensores para escolher rotas, mas ainda depende de internet O post Cão-robô usa IA para percorrer trilha de 10 km nos Alpes suíços apareceu primeiro em Olhar Digital .",
+   "score": 4.67,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://olhardigital.com.br/wp-content/uploads/2026/11/Super-human-senses-new-1024x610.jpg",
+   "text": "- Robótica\n\n# Cão-robô usa IA para percorrer trilha de 10 km nos Alpes suíços\n\nDesenvolvido por pesquisadores da ETH Zurique e da Apple, o cão-robô usa GPT-4 e sensores para escolher rotas, mas ainda depende de internet\n\n[](https://olhardigital.com.br/author/valdir-antonelli/)\n\nValdir Antonelli29/11/2026 18:02\n\nPrefira o OD no Google\n\n0 WhatsApp WhatsApp Instagram Facebook LinkedIn\n\nAs câmeras ajudam o ANYmal D a identificar cascalho, grama e água e avaliar quais superfícies são adequadas para caminhar. - Imagem: Science Robotics (2026). DOI: 10.1126/scirobotics.aee1549\n\nCompartilhe:\n\n[](whatsapp://send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Frobotica%2Fcao-robo-usa-ia-para-percorrer-trilha-de-10-km-nos-alpes-suicos%2F \"Compartilhar no Whatsapp\")[](https://api.whatsapp.com/send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Frobotica%2Fcao-robo-usa-ia-para-percorrer-trilha-de-10-km-nos-alpes-suicos%2F \"Compartilhar no Whatsapp Web\")[](https://www.instagram.com/olhardigital \"Olhar Digital no Instagram\")[](https://www.facebook.com/dialog/share?app_id=1882213598731962&display=popup&href=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Frobotica%2Fcao-robo-usa-ia-para-percorrer-trilha-de-10-km-nos-alpes-suicos%2F \"Compartilhar no Facebook\")[](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Frobotica%2Fcao-robo-usa-ia-para-percorrer-trilha-de-10-km-nos-alpes-suicos%2F&title=C%C3%A3o-rob%C3%B4+usa+IA+para+percorrer+trilha+de+10+km+nos+Alpes+su%C3%AD%C3%A7os%20-%20Olhar%20Digital&source=Olhar%20Digital \"Compartilhar no Linkedin\")[](https://t.me/share/url?url=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Frobotica%2Fcao-robo-usa-ia-para-percorrer-trilha-de-10-km-nos-alpes-suicos%2F&text=C%C3%A3o-rob%C3%B4+usa+IA+para+percorrer+trilha+de+10+km+nos+Alpes+su%C3%AD%C3%A7os%20-%20Olhar%20Digital&to= \"Compartilhar no Telegram\")[](mailto://?subject=Gostaria%20de%20compartilhar%20este%20link%20do%20Olhar%20Digital%20com%20voc%C3%AA&body=https://olhardigital.com.br/2026/11/29/robotica/cao-robo-usa-ia-para-percorrer-trilha-de-10-km-nos-alpes-suicos/ \"Compartilhar por email\")\n\nPrefira o OD no Google\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nUm cão-robô chamado ANYmal D percorreu uma trilha de 10,1 quilômetros nos Alpes suíços com pouca intervenção humana. O feito foi possível graças a um sistema de inteligência artificial desenvolvido por pesquisadores da ETH Zurich e da Apple, que permite à máquina avaliar o terreno e decidir por onde caminhar.\n\nContinua após a publicidade\n\nO experimento representa um avanço na autonomia de robôs quadrúpedes, que já conseguem atravessar terrenos difíceis, mas ainda enfrentam dificuldades para escolher caminhos sem orientação humana.\n\n_Além das câmeras, o robô utiliza sensores lidar e navegação por satélite para se orientar durante os percursos._ – Imagem: Divulgação Anybotics\n\n## Como funciona o sistema ROAM\n\nA tecnologia, chamada ROAM (Robust Open-world Autonomous Mobility), combina um modelo de visão e linguagem — uma versão do GPT-4 capaz de interpretar imagens e textos — com dois sistemas de controle. Um define o trajeto, enquanto o outro coordena os movimentos físicos do robô. Ambos foram treinados em simulações de computador por meio de aprendizado por reforço, método que permite aperfeiçoar decisões a partir de recompensas e penalidades.\n\nLeia também\n\n- \\\\\n**Samsung prepara estreia de seu primeiro robô humanoide em janeiro** \\\\\n\\\\\nRobótica3 min\n- \\\\\n**BYD anuncia a Whale, minivan elétrica com até 900 km de autonomia** \\\\\n\\\\\nVeículos e Tecnologia2 min\n- \\\\\n**Análise: Dell 14 é o notebook de 14 polegadas para quem quer trabalhar e estudar sem complicação** \\\\\n\\\\\nLounge Dell8 min\n\nO modelo de inteligência artificial analisa imagens captadas pelas câmeras e identifica características do ambiente, como cascalho, grama e água. A partir dessas informações, atribui pontuações que consideram o perigo, a segurança de cada superfície e sua adequação como caminho. As avaliações são combinadas com um mapa do terreno para orientar a rota e o posicionamento das patas.\n\nO sistema foi instalado em um ANYmal D equipado com câmeras, sensores lidar — que medem distâncias por meio de pulsos de laser — e navegação por satélite.\n\n## Testes alpinos e limites atuais\n\nOs pesquisadores realizaram experimentos em ambientes reais, incluindo duas trilhas nos Alpes suíços. Na primeira, nas proximidades de Zermatt, o robô percorreu 10,1 quilômetros, em um trajeto que começava a mais de 3 mil metros de altitude e incluía caminhos rochosos, encostas íngremes e a margem de um lago.\n\nDurante a caminhada, o equipamento operou autonomamente em 96,7% do tempo. Mesmo assim, foram necessárias duas intervenções humanas importantes para garantir sua segurança.\n\nNo segundo teste, o ANYmal D percorreu 2,38 quilômetros ao redor do lago Seealpsee. A autonomia chegou a 97,5% do tempo, mas os pesquisadores precisaram intervir em várias ocasiões. Entre elas, quando o robô se aproximou demais da margem do lago e quando encontrou uma barreira de acesso que não conseguiu atravessar. A máquina também identificou que deveria evitar áreas de pastagem particulares.\n\nEm outros experimentos, o equipamento reconheceu placas de obras em estradas e identificou um manequim deitado no caminho como uma pessoa, desviando do obstáculo.\n\nApesar dos resultados, o ROAM ainda tem limitações. O sistema depende de uma conexão com a internet para realizar as decisões de navegação mais complexas e precisa de uma rota previamente planejada para viagens de longa distância.\n\nNo estudo, os pesquisadores apontam que o principal gargalo da robótica quadrúpede não está na capacidade de movimentação das máquinas, mas em decidir para onde ir.\n\nValdir Antonelli\n\nValdir Antonelli é jornalista com especialização em marketing digital e consumo.\n\nVer todos os artigos →\n\n### Comentários (0)\n\nVer comentários\n\nVer todos os 0 comentários →\n\nComentários (0)\n\nCarregar maiscomentário(s)\n\nCancelar Enviar\n\nTags: cão-robô Inteligência Artificial Robótica\n\n**Gostou? Compartilhe!** Ajude mais pessoas a ficarem informadas.\n\nPrefira o OD no Google\n\n[](whatsapp://send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Frobotica%2Fcao-robo-usa-ia-para-percorrer-trilha-de-10-km-nos-alpes-suicos%2F \"Compartilhar no Whatsapp\")[](https://api.whatsapp.com/send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Frobotica%2Fcao-robo-usa-ia-para-percorrer-trilha-de-10-km-nos-alpes-suicos%2F \"Compartilhar no Whatsapp Web\")[](https://www.instagram.com/olhardigital \"Olhar Digital no Instagram\")[](https://www.facebook.com/dialog/share?app_id=1882213598731962&display=popup&href=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Frobotica%2Fcao-robo-usa-ia-para-percorrer-trilha-de-10-km-nos-alpes-suicos%2F \"Compartilhar no Facebook\")[](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Frobotica%2Fcao-robo-usa-ia-para-percorrer-trilha-de-10-km-nos-alpes-suicos%2F&title=C%C3%A3o-rob%C3%B4+usa+IA+para+percorrer+trilha+de+10+km+nos+Alpes+su%C3%AD%C3%A7os%20-%20Olhar%20Digital&source=Olhar%20Digital \"Compartilhar no Linkedin\")[](https://t.me/share/url?url=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Frobotica%2Fcao-robo-usa-ia-para-percorrer-trilha-de-10-km-nos-alpes-suicos%2F&text=C%C3%A3o-rob%C3%B4+usa+IA+para+percorrer+trilha+de+10+km+nos+Alpes+su%C3%AD%C3%A7os%20-%20Olhar%20Digital&to= \"Compartilhar no Telegram\")[](mailto://?subject=Gostaria%20de%20compartilhar%20este%20link%20do%20Olhar%20Digital%20com%20voc%C3%AA&body=https://olhardigital.com.br/2026/11/29/robotica/cao-robo-usa-ia-para-percorrer-trilha-de-10-km-nos-alpes-suicos/ \"Compartilhar por email\")\n\n## Notícias relacionadas\n\n\\\\\n\\\\\nRobóticaSamsung prepara estreia de seu primeiro robô humanoide em janeiroValdir Antonelli \\\\\n\\\\\nRobóticaPaíses não chegam a acordo na ONU sobre armas autônomasAna Luiza Figueiredo \\\\\n\\\\\nRobóticaRobô chinês de 4 metros tem capacidade para erguer 500 quilosValdir Antonelli \\\\\n\\\\\nRobóticaCães-robôs enfrentam mais de 3 mil degraus em competição na ChinaEnzo Monteiro",
+   "text_source": "firecrawl",
+   "images": [
+    "https://olhardigital.com.br/wp-content/uploads/2026/11/Super-human-senses-new-1024x610.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/11/anymal-d-1.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2025/07/valdir-antonelli-150x150.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/anymal-d-1.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/Super-human-senses-new-1024x610.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/11/fachada_samsung.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/11/byd-whale.webp",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/Dell_14-3-4-695x500.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/fachada_samsung-365x232.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/robos-assassinos-365x232.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/neo1-365x232.webp",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/IA-SALVA-TARTARUGAS-10-365x232.png"
+   ],
+   "videos": [],
+   "keywords": [
+    "IA",
+    "10",
+    "Alpes"
+   ],
+   "searches": []
+  },
+  {
+   "id": "echcombrappscomousaraversaobetadoandroid",
+   "title": "Como usar a versão Beta do Android",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/apps/como-usar-a-versao-beta-do-android/",
+   "published": "2026-11-29T19:30:02+00:00",
+   "summary": "Como usar a versão Beta do Android A versão Beta do Android traz acesso antecipado a novos recursos do sistema operacional e permite testar ferramentas antes do lançamento geral. No entanto, é necessário atender a alguns requisitos para participar do programa experimental. Existem dois caminhos diferentes para ter acesso ao sistema. O primeiro é pelo Beta padrão do Android, disponível apenas para ",
+   "score": 4.57,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/boUqKUtxLJkfJ7EAXE9Bn_mmPk8=/1200x675/smart/filters:format(webp):quality(85)/81fbed61-d7d1-4df4-a852-a5680d97464c.png",
+   "text": "Parceiro\n\nPublicidade\n\nConteúdo apoiado por\n\n[](https://www.kaspersky.com.br/premium?reseller=br_eg-mf_acq_ona_dis__onl_b2c_canaltech_ban_______&utm_content=banner%7Cgeneric&utm_source=canaltech&utm_medium=display&utm_term=youtube&utm_campaign=)\n\n* * *\n\nHome\n\nTutoriais\n\nTudo sobre Apps\n\n# Como usar a versão Beta do Android\n\nPor André Lourenti Magalhães • Editado por Jones Oliveira \\| 29/11/2026 às 16:30\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mail\n\nPrefira o CT no Google\n\nCT Link\n\n:quality(85)/81fbed61-d7d1-4df4-a852-a5680d97464c.png)André Magalhães/Canaltech\n\nA **versão Beta do Android** traz acesso antecipado a novos recursos do sistema operacional e permite testar ferramentas antes do lançamento geral. No entanto, é necessário atender a alguns requisitos para participar do programa experimental.\n\nContinua após a publicidade\n\nExistem dois caminhos diferentes para ter acesso ao sistema. O primeiro é pelo Beta padrão do Android, disponível **apenas para quem tem celulares da linha Google Pixel** (que não são vendidos no Brasil).\n\nAlém disso, **fabricantes de celulares podem liberar versões de testes** para seus respectivos modelos e interfaces, como é o caso da One UI, da Samsung. O **Canaltech** explica cada etapa:\n\n## Como instalar o Beta do Android no Google Pixel\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nCaso você tenha um celular da linha Google Pixel, é necessário fazer uma inscrição no site oficial do programa Beta do Android ( google.com/android/beta). A plataforma carrega os dispositivos compatíveis com a conta Google e permite baixar as versões experimentais.\n\nO programa também libera o download das versões **QPR** do sistema, liberadas a cada bimestre com pacotes de novos recursos.\n\nVale reforçar que uma versão Beta é experimental, portanto **está mais propensa a erros e bugs**. O objetivo é coletar dados de feedback durante o período para refinar o lançamento da plataforma estável.\n\n### Como instalar o Beta do Android em outros celulares\n\nO Beta chega primeiro à linha Pixel, mas as fabricantes que usam Android trabalham com ciclos próprios das versões experimentais.\n\nA Motorola liberou o programa Beta do Android 17 para alguns aparelhos no Brasil, por exemplo. A Samsung tem versões de testes da One UI, mas não libera o programa no Brasil.\n\n### Como usar o Beta de aplicativos\n\nContinua após a publicidade\n\nA versão de testes do Android ajuda a conhecer funções nativas do sistema antes do lançamento, mas também é possível participar de **programas experimentais em aplicativos específicos**.\n\nFerramentas como WhatsApp, Instagram, ChatGPT e TikTok possuem versões Beta na Play Store. Nesse caso, é necessário **acessar a página do aplicativo na loja e fazer a inscrição**, mas algumas vagas são limitadas.\n\nEntenda como deixar o Android mais rápido com dicas de limpeza e gerenciamento da memória.",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/boUqKUtxLJkfJ7EAXE9Bn_mmPk8=/1200x675/smart/filters:format(webp):quality(85)/81fbed61-d7d1-4df4-a852-a5680d97464c.png",
+    "https://t.ctcdn.com.br/FnVpzZ0gZiMg1_u-Eskkk_76vHo=/i990769.png",
+    "https://tl.ctcdn.com.br/QVaEWezwkvVvFf0E_mnASFIFblU=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Beta",
+    "Android"
+   ],
+   "searches": [
+    "beta android 17 motorola",
+    "beta android",
+    "beta android 17",
+    "android beta 2007",
+    "android beta 5",
+    "android beta ala mobile"
+   ]
+  },
+  {
+   "id": "loqueiamiadogoogleeameacamdeixarbuscador",
+   "title": "Escolas dos EUA bloqueiam IA do Google e ameaçam deixar buscador",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/11/29/inteligencia-artificial/escolas-dos-eua-bloqueiam-ia-do-google-e-ameacam-deixar-buscador/",
+   "published": "2026-11-29T17:55:33+00:00",
+   "summary": "Entenda o impasse entre distritos escolares dos EUA e o Google sobre o uso de inteligência artificial nas buscas e o risco de troca de buscador O post Escolas dos EUA bloqueiam IA do Google e ameaçam deixar buscador apareceu primeiro em Olhar Digital .",
+   "score": 4.47,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://olhardigital.com.br/wp-content/uploads/2026/11/ia-educacao-1024x666.jpg",
+   "text": "- Inteligência Artificial\n\n# Escolas dos EUA bloqueiam IA do Google e ameaçam deixar buscador\n\nEntenda o impasse entre distritos escolares dos EUA e o Google sobre o uso de inteligência artificial nas buscas e o risco de troca de buscador\n\n[](https://olhardigital.com.br/author/valdir-antonelli/)\n\nValdir Antonelli29/11/2026 14:55\n\nPrefira o OD no Google\n\n0 WhatsApp WhatsApp Instagram Facebook LinkedIn\n\nComo a IA está integrada à busca do Google, escolas que tentam restringir a tecnologia podem também perder acesso ao mecanismo de pesquisa. - Imagem: hafakot/Shutterstock\n\nCompartilhe:\n\n[](whatsapp://send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Finteligencia-artificial%2Fescolas-dos-eua-bloqueiam-ia-do-google-e-ameacam-deixar-buscador%2F \"Compartilhar no Whatsapp\")[](https://api.whatsapp.com/send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Finteligencia-artificial%2Fescolas-dos-eua-bloqueiam-ia-do-google-e-ameacam-deixar-buscador%2F \"Compartilhar no Whatsapp Web\")[](https://www.instagram.com/olhardigital \"Olhar Digital no Instagram\")[](https://www.facebook.com/dialog/share?app_id=1882213598731962&display=popup&href=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Finteligencia-artificial%2Fescolas-dos-eua-bloqueiam-ia-do-google-e-ameacam-deixar-buscador%2F \"Compartilhar no Facebook\")[](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Finteligencia-artificial%2Fescolas-dos-eua-bloqueiam-ia-do-google-e-ameacam-deixar-buscador%2F&title=Escolas+dos+EUA+bloqueiam+IA+do+Google+e+amea%C3%A7am+deixar+buscador%20-%20Olhar%20Digital&source=Olhar%20Digital \"Compartilhar no Linkedin\")[](https://t.me/share/url?url=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Finteligencia-artificial%2Fescolas-dos-eua-bloqueiam-ia-do-google-e-ameacam-deixar-buscador%2F&text=Escolas+dos+EUA+bloqueiam+IA+do+Google+e+amea%C3%A7am+deixar+buscador%20-%20Olhar%20Digital&to= \"Compartilhar no Telegram\")[](mailto://?subject=Gostaria%20de%20compartilhar%20este%20link%20do%20Olhar%20Digital%20com%20voc%C3%AA&body=https://olhardigital.com.br/2026/11/29/inteligencia-artificial/escolas-dos-eua-bloqueiam-ia-do-google-e-ameacam-deixar-buscador/ \"Compartilhar por email\")\n\nPrefira o OD no Google\n\nTudo sobre Google\n\nver mais\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nDistritos escolares dos Estados Unidos começaram a bloquear recursos de inteligência artificial do Google e avaliam abandonar produtos da empresa caso não recebam uma alternativa permanente sem IA, segundo a _Associated Press_.\n\nContinua após a publicidade\n\nEm Los Angeles, autoridades desativaram silenciosamente o AI Overview — ferramenta que gera resumos automáticos nas buscas — nos aparelhos fornecidos a cerca de 500 mil alunos, ampliando o conflito com a gigante de tecnologia.\n\n_O Google afirma que busca e inteligência artificial estão profundamente integradas, o que dificulta bloquear uma sem afetar a outra._ – Imagem: Sandwish Studio/Shutterstock\n\nA decisão ocorreu sem anúncio formal, após integrantes do grupo Schools Beyond Screens LA participarem de uma reunião do comitê de IA do conselho escolar em 13 de novembro. Na segunda-feira seguinte, o recurso havia desaparecido das telas dos dispositivos estudantis, segundo Bridie Lee, líder da organização.\n\nLeia também\n\n- \\\\\n**Erro no reconhecimento facial leva clientes a serem expulsos de lojas no Reino Unido** \\\\\n\\\\\nInteligência Artificial4 min\n- \\\\\n**Deepfakes sexuais com IA atingem escolas e têm meninas como principais vítimas** \\\\\n\\\\\nInteligência Artificial4 min\n- \\\\\n**Análise: Dell 14 é o notebook de 14 polegadas para quem quer trabalhar e estudar sem complicação** \\\\\n\\\\\nLounge Dell8 min\n\nO Distrito Escolar Unificado de Los Angeles (LAUSD) confirmou a suspensão temporária do AI Overview para garantir experiências “adequadas à idade e seguras”. A rede também afirmou que avalia continuamente suas proteções digitais, incluindo ferramentas de terceiros, mas não explicou como desativou o recurso nem por quanto tempo manterá o bloqueio.\n\nOutros sistemas de ensino, como o distrito de Fairfax County, na Virgínia, também desenvolveram extensões para remover os resumos de IA das pesquisas feitas por estudantes.\n\n## **Impasse entre buscas e inteligência artificial**\n\nO Google é um dos principais fornecedores de tecnologia para escolas americanas, com notebooks Chromebook e aplicativos como Google Docs e Classroom. A resistência cresceu diante da preocupação de que estudantes usem a IA para substituir o próprio raciocínio.\n\n- **Moratórias nas escolas:** em setembro, Nova York e Los Angeles anunciaram suspensões de um ano para o uso de IA generativa por alunos, após o Google ativar o Gemini no Google Classroom em agosto.\n- **Recuo parcial:** no início de novembro, a companhia anunciou que desativaria por padrão o Gemini e ferramentas de busca com IA para escolas de ensino básico nos meses seguintes. Administradores poderiam habilitar os recursos.\n- **Pressão interna:** centenas de funcionários assinaram uma petição pedindo que a empresa permita desligar recursos de IA sem comprometer o acesso à pesquisa tradicional.\n\nA questão é que, segundo Chris Phillips, vice-presidente de educação do Google, busca e IA estão profundamente integradas. Em entrevista ao _The New York Times_, ele afirmou que escolas que bloquearem a IA também poderão perder o acesso ao buscador, recebendo uma mensagem informando que o serviço não está disponível.\n\n_O Google anunciou uma configuração que desativa por padrão o Gemini e ferramentas de busca com IA nas escolas de ensino básico._ – Imagem: Hasbi Sahin/Shutterstock\n\n## **Alternativas e ameaça de ruptura**\n\nEm vez de oferecer uma versão do buscador sem IA, o Google anunciou um projeto-piloto chamado Guided Learning, que pretende conduzir estudantes passo a passo na resolução de problemas complexos, sem entregar respostas prontas. A ferramenta ainda não está disponível.\n\nA empresa também oferece o AI Overview, que resume informações de pesquisas gerais, e o AI Mode, modalidade de interação conversacional. Em Los Angeles, o AI Mode já havia sido desativado nos aparelhos dos alunos no início do ano letivo, embora siga liberado para educadores e funcionários.\n\nContinua após a publicidade\n\nDurante reunião do comitê escolar na semana passada, Jack Kelanik, diretor de informação do distrito, afirmou que a rede não está presa aos produtos do Google.\n\n> “Temos escolhas. Podemos mudar o mecanismo de busca padrão literalmente da noite para o dia.”\n\nA declaração reforça a possibilidade de o distrito substituir o buscador caso a empresa não ofereça uma alternativa que atenda às exigências das escolas.\n\nValdir Antonelli\n\nValdir Antonelli é jornalista com especialização em marketing digital e consumo.\n\nVer todos os artigos →\n\n### Comentários (0)\n\nVer comentários\n\nVer todos os 0 comentários →\n\nComentários (0)\n\nCarregar maiscomentário(s)\n\nCancelar Enviar\n\nTags: Educação Google Inteligência Artificial\n\n**Gostou? Compartilhe!** Ajude mais pessoas a ficarem informadas.\n\nPrefira o OD no Google\n\n[](whatsapp://send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Finteligencia-artificial%2Fescolas-dos-eua-bloqueiam-ia-do-google-e-ameacam-deixar-buscador%2F \"Compartilhar no Whatsapp\")[](https://api.whatsapp.com/send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Finteligencia-artificial%2Fescolas-dos-eua-bloqueiam-ia-do-google-e-ameacam-deixar-buscador%2F \"Compartilhar no Whatsapp Web\")[](https://www.instagram.com/olhardigital \"Olhar Digital no Instagram\")[](https://www.facebook.com/dialog/share?app_id=1882213598731962&display=popup&href=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Finteligencia-artificial%2Fescolas-dos-eua-bloqueiam-ia-do-google-e-ameacam-deixar-buscador%2F \"Compartilhar no Facebook\")[](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Finteligencia-artificial%2Fescolas-dos-eua-bloqueiam-ia-do-google-e-ameacam-deixar-buscador%2F&title=Escolas+dos+EUA+bloqueiam+IA+do+Google+e+amea%C3%A7am+deixar+buscador%20-%20Olhar%20Digital&source=Olhar%20Digital \"Compartilhar no Linkedin\")[](https://t.me/share/url?url=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Finteligencia-artificial%2Fescolas-dos-eua-bloqueiam-ia-do-google-e-ameacam-deixar-buscador%2F&text=Escolas+dos+EUA+bloqueiam+IA+do+Google+e+amea%C3%A7am+deixar+buscador%20-%20Olhar%20Digital&to= \"Compartilhar no Telegram\")[](mailto://?subject=Gostaria%20de%20compartilhar%20este%20link%20do%20Olhar%20Digital%20com%20voc%C3%AA&body=https://olhardigital.com.br/2026/11/29/inteligencia-artificial/escolas-dos-eua-bloqueiam-ia-do-google-e-ameacam-deixar-buscador/ \"Compartilhar por email\")\n\n## Notícias relacionadas\n\n\\\\\n\\\\\nInteligência ArtificialErro no reconhecimento facial leva clientes a serem expulsos de lojas no Reino UnidoValdir Antonelli \\\\\n\\\\\nInteligência ArtificialDeepfakes sexuais com IA atingem escolas e têm meninas como principais vítimasMarcelo Valladão \\\\\n\\\\\nInteligência ArtificialIA estaria próxima de quebrar criptografia e expor dados de bancos e governosAlessandro Di Lorenzo \\\\\n\\\\\nInteligência ArtificialPor que a IA ainda enfrenta obstáculos para avançar no mercado financeiroAna Luiza Figueiredo",
+   "text_source": "firecrawl",
+   "images": [
+    "https://olhardigital.com.br/wp-content/uploads/2026/11/ia-educacao-1024x666.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/11/google_modo_ia.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2025/07/valdir-antonelli-150x150.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/google_modo_ia-1920x1080.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/ia-educacao-1024x666.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/11/reconhecimento-facial.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/11/Deepfakes-sexuais-com-IA-1.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/Dell_14-3-4-695x500.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/10/gemini-1024x682.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/reconhecimento-facial-365x232.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/Deepfakes-sexuais-com-IA-1-365x232.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2025/11/criptografia-365x232.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "EUA",
+    "IA",
+    "Google"
+   ],
+   "searches": []
   },
   {
    "id": "27bateiphoneegalaxynoantutumastemumporem",
@@ -319,7 +428,7 @@
    "url": "https://canaltech.com.br/smartphone/motorola-signature-27-bate-iphone-e-galaxy-no-antutu-mas-tem-um-porem/",
    "published": "2026-11-29T16:30:00+00:00",
    "summary": "Motorola Signature 27 bate iPhone e Galaxy no AnTuTu, mas tem um porém Fazia tempo que eu não me sentia tão empolgado para testar um novo celular como fiquei com o Motorola Signature 27. Não que não tenha recebido smartphones bons — muito pelo contrário. Mas o que mais me animou com o novo topo de linha foi a ousadia de fugir do padrão e se destacar em meio a tantos aparelhos sem graça. Tanto no v",
-   "score": 4.95,
+   "score": 4.38,
    "why": [
     "Tema de alto interesse"
    ],
@@ -352,7 +461,7 @@
    "url": "https://canaltech.com.br/smartphone/celular-sem-atualizacao-fica-inutil-veja-o-que-continua-funcionando/",
    "published": "2026-11-29T14:30:06+00:00",
    "summary": "Celular sem atualização fica inútil? Veja o que continua funcionando Se você usa um celular lançado há muitos anos, é possível que já tenha se deparado com uma mensagem informando que não existem mais atualizações disponíveis para o aparelho . A partir daí, surge uma preocupação bastante comum: será que o dispositivo vai continuar abrindo aplicativos como WhatsApp, Instagram e apps bancários? Essa",
-   "score": 4.82,
+   "score": 4.26,
    "why": [
     "Tema de alto interesse"
    ],
@@ -368,14 +477,7 @@
    "keywords": [
     "Veja"
    ],
-   "searches": [
-    "veja",
-    "vejam so",
-    "vejam eu andei pelas vilas",
-    "veja como o tempo voa",
-    "veja o homem que sou",
-    "veja bem meu bem"
-   ]
+   "searches": []
   },
   {
    "id": "hsamsunggalaxybudscorepromocaoaliexpress",
@@ -384,7 +486,7 @@
    "url": "https://canaltech.com.br/fone-de-ouvido/fone-bluetooth-samsung-galaxy-buds-core-promocao-aliexpress/",
    "published": "2026-11-29T13:10:30+00:00",
    "summary": "AliExpress derruba preço do Galaxy Buds Core com ANC em 46% e dá parcelamento sem juros Os fones de ouvido Bluetooth Samsung Galaxy Buds Core entraram em oferta especial na loja oficial do Magalu no AliExpress. O modelo reúne cancelamento ativo de ruído (ANC) , integração com a Galaxy AI e boa autonomia em um corpo leve e compacto para uso diário. Se você quer bloquear o barulho do transporte públ",
-   "score": 4.74,
+   "score": 4.18,
    "why": [
     "Tema de alto interesse"
    ],
@@ -405,51 +507,13 @@
    "searches": []
   },
   {
-   "id": "treiadeseuprimeirorobohumanoideemjaneiro",
-   "title": "Samsung prepara estreia de seu primeiro robô humanoide em janeiro",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/11/29/robotica/samsung-prepara-estreia-de-seu-primeiro-robo-humanoide-em-janeiro/",
-   "published": "2026-11-29T13:13:12+00:00",
-   "summary": "Com foco na precisão das mãos para linhas de produção, a Samsung entra na disputa de robôs humanoides contra concorrentes como Tesla e Unitree O post Samsung prepara estreia de seu primeiro robô humanoide em janeiro apareceu primeiro em Olhar Digital .",
-   "score": 4.74,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://olhardigital.com.br/wp-content/uploads/2026/09/Gemini_Generated_Image_mktztbmktztbmktz-1024x572.jpg",
-   "text": "- Robótica\n\n# Samsung prepara estreia de seu primeiro robô humanoide em janeiro\n\nCom foco na precisão das mãos para linhas de produção, a Samsung entra na disputa de robôs humanoides contra concorrentes como Tesla e Unitree\n\n[](https://olhardigital.com.br/author/valdir-antonelli/)\n\nValdir Antonelli29/11/2026 10:13\n\nPrefira o OD no Google\n\n0 WhatsApp WhatsApp Instagram Facebook LinkedIn\n\nA Samsung investe em robótica para automatizar fábricas até 2030 e planeja desenvolver humanoides para tarefas domésticas e industriais. - Imagem: Robert Way/Shutterstock\n\nCompartilhe:\n\n[](whatsapp://send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Frobotica%2Fsamsung-prepara-estreia-de-seu-primeiro-robo-humanoide-em-janeiro%2F \"Compartilhar no Whatsapp\")[](https://api.whatsapp.com/send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Frobotica%2Fsamsung-prepara-estreia-de-seu-primeiro-robo-humanoide-em-janeiro%2F \"Compartilhar no Whatsapp Web\")[](https://www.instagram.com/olhardigital \"Olhar Digital no Instagram\")[](https://www.facebook.com/dialog/share?app_id=1882213598731962&display=popup&href=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Frobotica%2Fsamsung-prepara-estreia-de-seu-primeiro-robo-humanoide-em-janeiro%2F \"Compartilhar no Facebook\")[](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Frobotica%2Fsamsung-prepara-estreia-de-seu-primeiro-robo-humanoide-em-janeiro%2F&title=Samsung+prepara+estreia+de+seu+primeiro+rob%C3%B4+humanoide+em+janeiro%20-%20Olhar%20Digital&source=Olhar%20Digital \"Compartilhar no Linkedin\")[](https://t.me/share/url?url=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Frobotica%2Fsamsung-prepara-estreia-de-seu-primeiro-robo-humanoide-em-janeiro%2F&text=Samsung+prepara+estreia+de+seu+primeiro+rob%C3%B4+humanoide+em+janeiro%20-%20Olhar%20Digital&to= \"Compartilhar no Telegram\")[](mailto://?subject=Gostaria%20de%20compartilhar%20este%20link%20do%20Olhar%20Digital%20com%20voc%C3%AA&body=https://olhardigital.com.br/2026/11/29/robotica/samsung-prepara-estreia-de-seu-primeiro-robo-humanoide-em-janeiro/ \"Compartilhar por email\")\n\nPrefira o OD no Google\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nTudo sobre Samsung\n\nver mais\n\nA Samsung Electronics apresentou na semana passada o protótipo de seu primeiro robô humanoide ao conselho de administração. Segundo uma pessoa familiarizada com o assunto, a fabricante sul-coreana planeja revelar o modelo ao público em janeiro, durante a Consumer Electronics Show (CES), em Las Vegas, nos Estados Unidos.\n\nContinua após a publicidade\n\nA iniciativa coloca a fabricante de chips de memória e smartphones em um mercado cada vez mais disputado, que reúne empresas como a chinesa Unitree, a Tesla e a Boston Dynamics, da Hyundai Motor.\n\nSegundo a _Reuters_, a demonstração interna ocorreu na quinta-feira, no centro de pesquisa em robótica da Samsung em Seul, e contou com a presença do co-CEO TM Roh. Segundo a fonte, que pediu anonimato porque o protótipo ainda não foi apresentado oficialmente, o evento concentrou-se no controle do corpo inteiro e na capacidade de pegar e manipular objetos com braços e mãos.\n\nLeia também\n\n- \\\\\n**Análise: Dell 14 é o notebook de 14 polegadas para quem quer trabalhar e estudar sem complicação** \\\\\n\\\\\nLounge Dell8 min\n- \\\\\n**Países não chegam a acordo na ONU sobre armas autônomas** \\\\\n\\\\\nRobótica3 min\n- \\\\\n**Robô chinês de 4 metros tem capacidade para erguer 500 quilos** \\\\\n\\\\\nRobótica3 min\n\n_A Samsung quer incorporar robôs humanoides aos processos de fabricação de suas fábricas até 2030._ – Imagem criada por inteligência artificial: Gemini/Olhar Digital\n\n## **Precisão das mãos é um dos principais desafios**\n\nO desenvolvimento prioriza a destreza das mãos, um dos principais obstáculos para robôs humanoides que precisam agarrar, girar e reposicionar objetos com precisão para executar tarefas em fábricas.\n\nEm setembro, Kris Hauser, chefe do laboratório de robótica da unidade Robotics eXperience (RX) da Samsung, explicou o nível de exigência da indústria ao comentar a confiabilidade necessária para que essas máquinas sejam utilizadas em linhas de produção.\n\n“Você chega ao dono de uma fábrica e diz que seu robô tem uma taxa de sucesso de 99%, e ele ainda vai rir, porque precisa ser de 99,99% para que realmente coloque o robô na linha de produção. É um desafio extremamente exigente”, afirmou.\n\nAs ambições da Samsung, porém, não se limitam ao ambiente industrial. Na mesma ocasião, Hauser disse que os planos de longo prazo da companhia incluem robôs domésticos capazes de realizar tarefas de casa e ajudar pessoas idosas.\n\n_A fabricante sul-coreana entra em um mercado disputado por nomes como Tesla, Unitree e Boston Dynamics ao apostar em robôs humanoides._ – Imagem: Divulgação/Unitree\n\n## **Estrutura e planos de produção**\n\nA estreia prevista para janeiro ocorre após a criação, em julho, da divisão Robotics eXperience (RX), responsável por pesquisas e desenvolvimento, estratégia de longo prazo e comercialização de tecnologias robóticas. O setor responde diretamente ao co-CEO TM Roh.\n\nA expansão da Samsung no segmento envolve diferentes frentes:\n\n- **Automação industrial:** em março, a companhia anunciou que pretende transformar suas fábricas em instalações orientadas por inteligência artificial até 2030, incorporando robôs humanoides aos processos de fabricação.\n- **Produção na Coreia do Sul:** a empresa planeja construir uma linha de produção desses robôs em Gumi, cidade no sudeste do país que abriga suas fábricas de smartphones.\n- **Pesquisa internacional:** além das operações em Seul, a Samsung mantém atividades de pesquisa em robótica nos Estados Unidos, na China e no Japão.\n- **Investimentos e aquisições:** a companhia informou que considera essas iniciativas para acelerar o desenvolvimento e a comercialização de tecnologias robóticas. Em 2024, tornou-se a maior acionista da sul-coreana Rainbow Robotics.\n\nContinua após a publicidade\n\nA apresentação prevista para janeiro será a primeira exposição pública do protótipo. Até o momento, a Samsung não divulgou detalhes técnicos ou especificações do robô.\n\nValdir Antonelli\n\nValdir Antonelli é jornalista com especialização em marketing digital e consumo.\n\nVer todos os artigos →\n\n### Comentários (0)\n\nVer comentários\n\nVer todos os 0 comentários →\n\nComentários (0)\n\nCarregar maiscomentário(s)\n\nCancelar Enviar\n\nTags: automação industrial Inteligência Artificial robô humanoide Samsung\n\n**Gostou? Compartilhe!** Ajude mais pessoas a ficarem informadas.\n\nPrefira o OD no Google\n\n[](whatsapp://send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Frobotica%2Fsamsung-prepara-estreia-de-seu-primeiro-robo-humanoide-em-janeiro%2F \"Compartilhar no Whatsapp\")[](https://api.whatsapp.com/send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Frobotica%2Fsamsung-prepara-estreia-de-seu-primeiro-robo-humanoide-em-janeiro%2F \"Compartilhar no Whatsapp Web\")[](https://www.instagram.com/olhardigital \"Olhar Digital no Instagram\")[](https://www.facebook.com/dialog/share?app_id=1882213598731962&display=popup&href=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Frobotica%2Fsamsung-prepara-estreia-de-seu-primeiro-robo-humanoide-em-janeiro%2F \"Compartilhar no Facebook\")[](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Frobotica%2Fsamsung-prepara-estreia-de-seu-primeiro-robo-humanoide-em-janeiro%2F&title=Samsung+prepara+estreia+de+seu+primeiro+rob%C3%B4+humanoide+em+janeiro%20-%20Olhar%20Digital&source=Olhar%20Digital \"Compartilhar no Linkedin\")[](https://t.me/share/url?url=https%3A%2F%2Folhardigital.com.br%2F2026%2F11%2F29%2Frobotica%2Fsamsung-prepara-estreia-de-seu-primeiro-robo-humanoide-em-janeiro%2F&text=Samsung+prepara+estreia+de+seu+primeiro+rob%C3%B4+humanoide+em+janeiro%20-%20Olhar%20Digital&to= \"Compartilhar no Telegram\")[](mailto://?subject=Gostaria%20de%20compartilhar%20este%20link%20do%20Olhar%20Digital%20com%20voc%C3%AA&body=https://olhardigital.com.br/2026/11/29/robotica/samsung-prepara-estreia-de-seu-primeiro-robo-humanoide-em-janeiro/ \"Compartilhar por email\")\n\n## Notícias relacionadas\n\n\\\\\n\\\\\nRobóticaPaíses não chegam a acordo na ONU sobre armas autônomasAna Luiza Figueiredo \\\\\n\\\\\nRobóticaRobô chinês de 4 metros tem capacidade para erguer 500 quilosValdir Antonelli \\\\\n\\\\\nRobóticaCães-robôs enfrentam mais de 3 mil degraus em competição na ChinaEnzo Monteiro \\\\\n\\\\\nRobóticaRobô humanoide suspeito de assédio é apreendido na AlemanhaRodrigo Mozelli",
-   "text_source": "firecrawl",
-   "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2026/09/Gemini_Generated_Image_mktztbmktztbmktz-1024x572.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/11/fachada_samsung.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2025/07/valdir-antonelli-150x150.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/11/fachada_samsung-1920x1080.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/11/Dell_14-3-4-695x500.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/11/robos-assassinos.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/11/neo1.webp",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/09/Gemini_Generated_Image_mktztbmktztbmktz-1024x572.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/07/Robo-humanoide-G1-da-Unitree-1024x576.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/11/robos-assassinos-365x232.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/11/neo1-365x232.webp",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/11/IA-SALVA-TARTARUGAS-10-365x232.png"
-   ],
-   "videos": [],
-   "keywords": [
-    "Samsung",
-    "prepara",
-    "estreia"
-   ],
-   "searches": []
-  },
-  {
    "id": "uirumacaixinhadesomvocepodesesurpreender",
    "title": "Smartwatch pode substituir uma caixinha de som? Você pode se surpreender",
    "source": "Canaltech",
    "url": "https://canaltech.com.br/smartwatch/smartwatch-pode-substituir-uma-caixinha-de-som-voce-pode-se-surpreender/",
    "published": "2026-11-29T11:30:00+00:00",
    "summary": "Smartwatch pode substituir uma caixinha de som? Você pode se surpreender Usar um smartwatch como caixa de som pode parecer uma ideia estranha, mas alguns modelos conseguem entregar um resultado melhor do que o tamanho do aparelho sugere. Relógios como o Galaxy Watch Ultra , da Samsung, têm alto-falantes integrados capazes de reproduzir músicas e podcasts com volume suficiente para uma audição casu",
-   "score": 4.64,
+   "score": 4.07,
    "why": [
     "Tema de alto interesse"
    ],
@@ -474,7 +538,7 @@
    "url": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm",
    "published": "2026-11-29T11:26:47+00:00",
    "summary": "Scientists have predicted distinctive optical fingerprints that could reveal the identity and arrangement of tiny atomic defects hidden within a material. The breakthrough could help researchers engineer precisely controlled sources of quantum light, opening new possibilities for advanced communication and sensing technologies.",
-   "score": 4.63,
+   "score": 4.07,
    "why": [
     "Tema de alto interesse"
    ],
@@ -500,7 +564,7 @@
    "url": "https://canaltech.com.br/mercado/5-habilidades-que-voce-precisa-ter-para-alavancar-a-carreira-tech-em-2027/",
    "published": "2026-11-29T15:00:00+00:00",
    "summary": "5 habilidades que você precisa ter para alavancar a carreira tech em 2027 Durante muito tempo, construir uma carreira em tecnologia esteve fortemente associado ao domínio de ferramentas, linguagens e conhecimentos técnicos. Essas competências continuam fundamentais. Em um cenário no qual a própria forma de trabalhar está sendo redesenhada, porém, precisam ser combinadas com outras habilidades para",
-   "score": 4.25,
+   "score": 3.69,
    "why": [
     "Tema de alto interesse"
    ],
@@ -517,62 +581,6 @@
    "videos": [],
    "keywords": [
     "2027"
-   ],
-   "searches": []
-  },
-  {
-   "id": "mprarvaiofe16baratopixofertamercadolivre",
-   "title": "VAIO FE16 em promoção: preço do notebook com Ryzen 7 e tela IPS cai no Mercado Livre",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/notebook/comprar-vaio-fe16-barato-pix-oferta-mercado-livre/",
-   "published": "2026-11-29T14:20:51+00:00",
-   "summary": "VAIO FE16 em promoção: preço do notebook com Ryzen 7 e tela IPS cai no Mercado Livre O VAIO FE16 é uma opção equilibrada para quem busca um notebook ágil, com tela ampla de 16 polegadas e construção confiável para trabalhar e estudar no dia a dia. Se você precisa de mais espaço para trabalhar com planilhas e textos sem abrir mão de velocidade, comprar o VAIO FE16 com preço baixo resolve essa neces",
-   "score": 4.21,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/6XTNXpYZBbUQrooRQ1W3-AHun1U=/1200x675/smart/filters:format(webp):quality(85)/8efdfedf-57f3-4e66-9619-f958a7f563ce.png",
-   "text": "VAIO FE16 em promoção: preço do notebook com Ryzen 7 e tela IPS cai no Mercado Livre O VAIO FE16 é uma opção equilibrada para quem busca um notebook ágil, com tela ampla de 16 polegadas e construção confiável para trabalhar e estudar no dia a dia. Se você precisa de mais espaço para trabalhar com planilhas e textos sem abrir mão de velocidade, comprar o VAIO FE16 com preço baixo resolve essa necessidade de imediato. Equipado com processador AMD Ryzen 7 5825U, 8 GB de RAM e SSD de 512 GB , o aparelho entrega fôlego de sobra para multitarefas e aplicativos exigentes. No Mercado Livre , você encontra o VAIO FE16 em promoção por R$ 3.076,20 no Pix — uma economia de até R$ 322 em relação à faixa habitual de R$ 3.279 a R$ 3.399 praticada no varejo, válida por tempo limitado. 👉 Compre o VAIO FE16 barato por R$ 3.076,20 no Pix no Mercado Livre Como é o VAIO FE16 O grande destaque do VAIO FE16 está na tela IPS de 16 polegadas com resolução WUXGA (1920 x 1200 pixels) e proporção 16:10. Esse formato oferece mais área vertical para ler documentos e navegar na web sem precisar rolar tanto a página, além de contar com acabamento antirreflexo para trabalhar com conforto em locais iluminados. Por dentro, o chip AMD Ryzen 7 5825U de 8 núcleos trabalha junto com 8 GB de memória RAM DDR4 e um SSD NVMe de 512 GB . O sistema liga em poucos segundos, abre programas instantaneamente e ainda permite expandir a memória RAM no futuro graças ao slot livre interno. A experiência se completa com teclado ergonômico ABNT2 resistente a derramamento de líquidos , bloqueador físico na webcam HD, Wi-Fi 6 e um conjunto completo de portas — incluindo USB-C, HDMI e rede RJ-45 — que dispensa adaptadores na mochila. Vale a pena comprar o VAIO FE16? Quem já comprou o VAIO FE16 destaca a velocidade impressionante no uso diário, o funcionamento silencioso, o conforto do teclado para longas sessões de digitação e a possibilidade de rodar jogos leves sem engasgos. Para fazer uma compra consciente, vale notar alguns pontos relatados pelos donos do modelo: o teclado não possui retroiluminação, o som integrado e a autonomia da bateria são medianos para uso intenso longe da tomada e o aparelho sai de fábrica com sistema Linux . Ainda assim, para quem busca produtividade e já usa Linux — ou pretende instalar o Windows por conta própria —, comprar o VAIO FE16 com desconto por R$ 3.076,20 é uma oportunidade imperdível. 👉 Garanta o VAIO FE16 com preço baixo por R$ 3.076,20 no Pix no Mercado Livre Assistir ao vídeo",
-   "text_source": "rss",
-   "images": [
-    "https://tl.ctcdn.com.br/6XTNXpYZBbUQrooRQ1W3-AHun1U=/1200x675/smart/filters:format(webp):quality(85)/8efdfedf-57f3-4e66-9619-f958a7f563ce.png",
-    "https://i.ytimg.com/vi/E28FiZguBYE/hqdefault.jpg"
-   ],
-   "videos": [
-    "https://www.youtube.com/watch?v=E28FiZguBYE"
-   ],
-   "keywords": [
-    "FE16",
-    "Ryzen",
-    "7"
-   ],
-   "searches": []
-  },
-  {
-   "id": "booklenovoideapadslim3baratoofertamagalu",
-   "title": "Notebook Lenovo IdeaPad Slim 3 despenca 40% com cupom no Magalu",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/notebook/comprar-notebook-lenovo-ideapad-slim-3-barato-oferta-magalu/",
-   "published": "2026-11-29T13:48:09+00:00",
-   "summary": "Notebook Lenovo IdeaPad Slim 3 despenca 40% com cupom no Magalu O Lenovo IdeaPad Slim 3 (A5AMN8) é uma escolha prática e equilibrada para quem precisa de um notebook confiável para trabalhar, estudar e resolver tarefas cotidianas com agilidade. Se o seu computador atual trava com várias abas abertas ou demora minutos só para ligar, comprar o Lenovo IdeaPad Slim 3 com preço baixo resolve esse probl",
-   "score": 4.18,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/u-Kw3oksXaIndAnxEYlcq4rVaUg=/1200x675/smart/filters:format(webp):quality(85)/db29ca02-1c37-4dd6-a1c6-82fcdcfaffc2.png",
-   "text": "Notebook Lenovo IdeaPad Slim 3 despenca 40% com cupom no Magalu O Lenovo IdeaPad Slim 3 (A5AMN8) é uma escolha prática e equilibrada para quem precisa de um notebook confiável para trabalhar, estudar e resolver tarefas cotidianas com agilidade. Se o seu computador atual trava com várias abas abertas ou demora minutos só para ligar, comprar o Lenovo IdeaPad Slim 3 com preço baixo resolve esse problema de vez. A configuração com processador AMD Ryzen 5, 8 GB de RAM e SSD de 512 GB entrega fôlego de sobra para planilhas, videochamadas e navegação intensa. Na ressaca de Black Friday do Magalu , você encontra o Lenovo IdeaPad Slim 3 em promoção : o aparelho caiu de R$ 3.999,00 para R$ 2.419,00 no Pix com o cupom LENOVO300 — uma economia real de R$ 1.580 (quase 40% OFF) que pode acabar a qualquer momento. 👉 Compre o Lenovo IdeaPad Slim 3 barato por R$ 2.419 no Pix com o cupom LENOVO300 no Magalu Como é o Lenovo IdeaPad Slim 3 O primeiro grande destaque do notebook está no conjunto de desempenho formado pelo chip AMD Ryzen 5 7320U aliado a 8 GB de memória RAM LPDDR5 . Essa combinação garante fluidez para alternar entre navegador, documentos, aulas online e aplicativos de escritório sem engasgos irritantes. Outro ponto forte é o armazenamento SSD NVMe de 512 GB , que oferece o dobro do espaço encontrado em muitos modelos básicos da mesma faixa de preço. Além de guardar milhares de arquivos, fotos e programas com folga, o SSD faz o sistema iniciar em poucos segundos. A experiência de uso fica completa com a tela de 15,6 polegadas Full HD antirreflexo , que dá bastante área útil para dividir janelas lado a lado e cansa menos a vista em ambientes iluminados. O modelo ainda traz Wi-Fi 6 para conexões mais estáveis, pesa apenas 1,63 kg para caber fácil na mochila e inclui obturador físico na webcam para proteger sua privacidade. Vale a pena comprar o Lenovo IdeaPad Slim 3? Quem já comprou o Lenovo IdeaPad Slim 3 destaca justamente o excelente custo-benefício para rotinas de estudo e home office, elogiando a construção firme do chassi, a velocidade nas tarefas diárias e o conforto da tela grande. Para fazer uma compra consciente, observe alguns pontos importantes: a memória RAM de 8 GB é soldada na placa, o painel TN tem brilho modesto (250 nits) com bateria mediana para uso longe da tomada, e o equipamento sai de fábrica com sistema operacional Linux . Ele não foi projetado para jogos pesados ou edição profissional de vídeo, mas para produtividade diária e quem já usa Linux — ou pretende instalar o Windows por conta própria —, comprar o Lenovo IdeaPad Slim 3 com desconto por R$ 2.419,00 é uma oportunidade difícil de bater. 👉 Garanta o Lenovo IdeaPad Slim 3 com preço baixo no Magalu usando o cupom LENOVO300",
-   "text_source": "rss",
-   "images": [
-    "https://tl.ctcdn.com.br/u-Kw3oksXaIndAnxEYlcq4rVaUg=/1200x675/smart/filters:format(webp):quality(85)/db29ca02-1c37-4dd6-a1c6-82fcdcfaffc2.png",
-    "https://tl.ctcdn.com.br/7WzEOS0nNv0N882zGn7W-LeXXE8=/0x0/filters:format(webp):quality(85)/1f1bacbc-d017-4dc4-bff4-6b087e7a0378.png"
-   ],
-   "videos": [],
-   "keywords": [
-    "Lenovo",
-    "IdeaPad",
-    "Slim"
    ],
    "searches": []
   }
