@@ -1,51 +1,51 @@
 {
- "generated_at": "2026-12-04T08:43:07.819056+00:00",
+ "generated_at": "2026-12-04T17:34:25.598726+00:00",
  "trends": [
   {
-   "term": "rain",
+   "term": "pouso forçado",
    "traffic": 200
   },
   {
-   "term": "watch",
+   "term": "baía de guanabara",
    "traffic": 200
   },
   {
-   "term": "thunder",
+   "term": "galatasaray",
+   "traffic": 1000
+  },
+  {
+   "term": "rodovia presidente dutra",
+   "traffic": 500
+  },
+  {
+   "term": "acidente",
+   "traffic": 500
+  },
+  {
+   "term": "tribunal de justiça do estado do rio grande do sul",
    "traffic": 100
   },
   {
-   "term": "radio",
-   "traffic": 100
+   "term": "al-nassr x al quadisiya",
+   "traffic": 10000
   },
   {
-   "term": "robot",
-   "traffic": 100
+   "term": "pernambuco",
+   "traffic": 200
   },
   {
-   "term": "dog",
-   "traffic": 100
+   "term": "shakhtar donetsk",
+   "traffic": 500
   },
   {
-   "term": "star",
-   "traffic": 100
-  },
-  {
-   "term": "ticket",
-   "traffic": 100
-  },
-  {
-   "term": "tiger",
-   "traffic": 100
-  },
-  {
-   "term": "wind",
-   "traffic": 100
+   "term": "sony",
+   "traffic": 200
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 24,
-  "used_today": 8,
+  "used": 31,
+  "used_today": 15,
   "daily_allowance": 28
  },
  "sources": [
@@ -82,13 +82,13 @@
   {
    "name": "ScienceDaily",
    "feed": "https://www.sciencedaily.com/rss/top/technology.xml",
-   "count": 8,
+   "count": 4,
    "ok": true
   },
   {
    "name": "Popsci",
    "feed": "https://www.popsci.com/feed/",
-   "count": 15,
+   "count": 16,
    "ok": true
   },
   {
@@ -149,155 +149,73 @@
  "manual": [],
  "stories": [
   {
-   "id": "losaoestelarseexpandindoemdecadasdedados",
-   "title": "30 anos em 30 segundos: NASA mostra explosão estelar se expandindo em décadas de dados",
+   "id": "0canaisnatvporassinaturaem2027vejaalista",
+   "title": "SKY vai perder 10 canais na TV por assinatura em 2027; veja a lista",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/ciencia-e-espaco/30-anos-em-30-segundos-nasa-mostra-explosao-estelar-se-expandindo-em-decadas-de-dados/",
-   "published": "2026-12-03T18:30:00+00:00",
-   "summary": "30 anos em 30 segundos: NASA mostra explosão estelar se expandindo em décadas de dados Já aconteceu de você querer ver uma supernova, ou seja, a explosão de uma estrela? Bom, se você tivesse nascido por volta de 1500, poderia muito bem ter visto dois destes eventos; como estamos com alguns séculos de “atraso”, o que restou para observar hoje são os remanescentes das supernovas de Tycho e de Kepler",
-   "score": 10.11,
+   "url": "https://canaltech.com.br/telecom/sky-vai-perder-10-canais-na-tv-por-assinatura-em-2027-veja-a-lista/",
+   "published": "2026-12-04T14:43:45+00:00",
+   "summary": "SKY vai perder 10 canais na TV por assinatura em 2027; veja a lista Na última terça (1º), a SKY anunciou que vai retirar 10 canais da sua programação a partir de janeiro de 2027, afetando assinantes da TV por assinatura via satélite e do serviço de streaming SKY+, com emissoras de documentários, filmes, séries e esportes entre as afetadas. A empresa já começou a avisar os clientes sobre as alteraç",
+   "score": 8.97,
    "why": [
-    "Em alta no Google: radio",
-    "Tema de alto interesse"
+    "Em alta no Google: sony"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/Zr9x6iUlVACi7YKAY-SjXvB24wk=/1200x675/smart/filters:format(webp):quality(85)/8ff82dff-5692-4b08-afd9-48282fc9344e.png",
-   "text": "Parceiro\n\nPublicidade\n\nHome\n\nNotícias\n\nTudo sobre Ciência e Espaço\n\n# 30 anos em 30 segundos: NASA mostra explosão estelar se expandindo em décadas de dados\n\nPor Danielle Cassita \\| 03/12/2026 às 15:30\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mail\n\nPrefira o CT no Google\n\nCT Link\n\n:quality(85)/8ff82dff-5692-4b08-afd9-48282fc9344e.png)NASA/CXC/RIKEN & GSFC/T. Sato et al; DSS\n\nJá aconteceu de você querer ver uma supernova, ou seja, a explosão de uma estrela? Bom, se você tivesse nascido por volta de 1500, poderia muito bem ter visto dois destes eventos; como estamos com alguns séculos de “atraso”, o que restou para observar hoje são os **remanescentes das supernovas de Tycho e de Kepler, em 1572 e 1604**, respectivamente. A boa notícia é que ambos foram observados por telescópios nos últimos anos, e os **dados obtidos permitiram reconstituir a expansão da nuvem de detritos**.\n\nContinua após a publicidade\n\nNo caso, a supernova de Tycho — ou, se preferir, SN 1572 — é uma explosão estelar que foi muito bem acompanhada pelo telescópio Chandra, da NASA, por 30 anos, que capturou dados suficientes para **astrônomos criarem um vídeo espetacular da onda de choque se expandindo**.\n\nEm apenas 30 segundos, a animação mostra os dados representados em diferentes cores, que indicam os comprimentos de onda observados: as **ondas de rádio observadas pelo telescópio Karl G. Jansky Very Large Array estão em vermelho**, enquanto as observações na luz visível aparecem em verde.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Supernova de Tycho\n\nCom os novos dados, os astrônomos conseguiram estimar com maior precisão o tamanho e a distância até a supernova de Tycho: agora, eles acreditam que o **remanescente está a cerca de 9.200 anos-luz de nós**, com incerteza de 10%. Estimativas mais refinadas são importantes para os astrônomos conseguirem modelar melhor o evento — que, aliás, tem algumas características intrigantes.\n\nO que acontece é que os pesquisadores consideravam se tratar de uma supernova do tipo Ia, uma explosão estelar que costuma incluir uma anã branca (o núcleo exposto e contraído de uma estrela parecida com o Sol, mas que esgotou suas reservas de combustível nuclear) e uma estrela vizinha.\n\nAs anãs brancas não são massivas o suficiente para explodirem sozinhas em supernova, e precisam “roubar” matéria de algum objeto vizinho — só que, no caso da supernova de Tycho, as características não são aquelas esperadas de uma do tipo Ia. Por isso, os **pesquisadores suspeitam que o fenômeno pode ter sido o resultado da colisão entre duas anãs brancas**, bem como algum outro processo.\n\nO artigo que descreve as descobertas foi publicado na revista _The Astrophysical Journal_.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\ninscreva-se\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "image": "https://tl.ctcdn.com.br/aYppLV8YTrSrqdlPH2rEmeubfsk=/1200x675/smart/filters:format(webp):quality(85)/9eb8fc05-129f-4b95-9fcc-92ff2c92a98d.jpg",
+   "text": "Parceiro\n\nPublicidade\n\nHome\n\nNotícias\n\nTudo sobre Telecom\n\n# SKY vai perder 10 canais na TV por assinatura em 2027; veja a lista\n\nPor Nathan Vieira \\| 04/12/2026 às 11:43\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mail\n\nPrefira o CT no Google\n\nCT Mobile\n\n:quality(85)/9eb8fc05-129f-4b95-9fcc-92ff2c92a98d.jpg)Imagem gerada por IA/Gemini\n\nNa última terça (1º), a **SKY anunciou que vai retirar 10 canais** da sua programação a partir de janeiro de 2027, afetando assinantes da TV por assinatura via satélite e do serviço de streaming SKY+, com emissoras de documentários, filmes, séries e esportes entre as afetadas. A empresa já começou a avisar os clientes sobre as alterações.\n\nContinua após a publicidade\n\nSegundo a operadora, três canais serão encerrados no Brasil por decisão de suas próprias programadoras. Os outros sete deixarão a grade como parte de uma reorganização da oferta de conteúdo.\n\n- 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas\n\nO mercado de TV paga enfrenta a concorrência crescente das plataformas de streaming, e a SKY busca renovar sua programação. Por isso, promete negociar a chegada de novos canais.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## **Quais canais vão sair da programação da SKY?**\n\nAo todo, 10 canais deixarão de fazer parte da grade da SKY a partir de janeiro de 2027. A lista inclui emissoras conhecidas do público brasileiro, principalmente nos segmentos de documentários, entretenimento e filmes:\n\n- Discovery Theater;\n\n- Discovery World;\n\n- Discovery Science;\n\n- Sony Channel;\n\n- Sony Movies;\n\n- A&E;\n\n- AXN;\n\n- Golf Channel;\n\n- History;\n\n- History 2.\n\nA retirada também envolve os **assinantes da SKY+**, serviço de streaming da empresa.\n\nSegundo informações divulgadas pela operadora, Discovery Theater, Discovery World e Discovery Science serão descontinuados no Brasil por decisão das próprias programadoras. Os outros canais saem como parte de uma curadoria de conteúdo da SKY.\n\n## **SKY vai substituir os canais removidos?**\n\nAté o momento, a SKY não divulgou quais emissoras entrarão no lugar das que deixarão a grade. Em comunicado, a empresa afirmou que trabalha na incorporação de novas opções para fortalecer sua programação.\n\nContinua após a publicidade\n\nA operadora também declarou que mantém negociações com parceiros nacionais e internacionais para trazer novos conteúdos. Segundo a companhia, novidades devem ser anunciadas em breve.\n\nA SKY ainda foi questionada sobre a possibilidade de reduzir o preço das mensalidades após a retirada das emissoras. A resposta: não há previsão de mudanças nos valores contratados.\n\nDe acordo com a empresa, as mensalidades correspondem a um pacote completo de serviços e canais, e não à contratação individual de cada emissora.\n\nA companhia também afirmou que pretende reinvestir na grade para manter o valor percebido pelos assinantes. Não foram apresentados, porém, nomes de possíveis substitutos ou datas para a chegada das novidades.\n\nContinua após a publicidade\n\nPor enquanto, os assinantes terão de aguardar os próximos anúncios para descobrir quais conteúdos ocuparão o espaço deixado pelas emissoras. A **SKY** afirma que trabalha para renovar a programação, mas ainda não apresentou uma lista de novidades. Enquanto isso, a Claro confirma fim da TV via satélite: 1,2 milhão de assinantes terão que migrar.\n\n### Fonte\n\nMinha Operadora\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\ninscreva-se\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/Zr9x6iUlVACi7YKAY-SjXvB24wk=/1200x675/smart/filters:format(webp):quality(85)/8ff82dff-5692-4b08-afd9-48282fc9344e.png",
-    "https://tl.ctcdn.com.br/l6RB8DshQTLPH5vzX_-jEb90oeM=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/aYppLV8YTrSrqdlPH2rEmeubfsk=/1200x675/smart/filters:format(webp):quality(85)/9eb8fc05-129f-4b95-9fcc-92ff2c92a98d.jpg",
+    "https://tl.ctcdn.com.br/JPOVSTzWqCvQLAfgz2g-HMXd2_w=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "30",
-    "NASA"
+    "10",
+    "TV",
+    "2027"
    ],
-   "searches": [
-    "nasa 30 minute nap",
-    "nastar 30",
-    "nakshatra 30",
-    "nasarat 30",
-    "nasa 30 august",
-    "nazar episode 30"
-   ]
+   "searches": []
   },
   {
-   "id": "russianwarcasualtiesbothreachrecordhighs",
-   "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
-   "published": "2026-12-03T19:50:34+00:00",
-   "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
-   "score": 8.9,
+   "id": "sadoscomsuporteoficialeprecosmaisbaratos",
+   "title": "Sony inicia pré-venda de PS5 usados com suporte oficial e preços mais baratos",
+   "source": "TecMundo",
+   "url": "https://www.estadao.com.br/tecmundo/voxel/sony-inicia-pre-venda-de-ps5-usados-com-suporte-oficial-e-precos-mais-baratos/",
+   "published": "2026-12-04T14:20:00+00:00",
+   "summary": "",
+   "score": 8.95,
    "why": [
-    "Em alta no Google: robot",
-    "Tema de alto interesse"
+    "Em alta no Google: sony"
    ],
    "also_in": [],
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ukraine-robot-with-baby-1152x648.jpg",
-   "text": "Skip to content\n\nText\nsettings\n\nStory text\n\nSizeSmallStandardLargeWidth\n\\*StandardWideLinksStandardOrange\n\n\\\\* Subscribers only\n\nLearn more\n\nMinimize to nav\n\nUkraine’s efforts to deploy more battlefield robots instead of human soldiers succeeded in quadrupling monthly robotic missions in 2026—even as Russia’s ongoing invasion of Ukraine has bogged down amid record monthly casualties for Russian military forces.\n\nRobotic resupply and casualty evacuation missions carried out by Ukraine’s unmanned ground vehicles (UGVs) surged from just over 7,500 missions in January to more than 31,000 in October, according to Ukraine’s Ministry of Defense. Such ground robots can typically carry several hundred kilograms of payload, including supplies or wounded soldiers, but have also been weaponized to fire machine guns or to carry explosives as kamikaze units.\n\nMost of Ukraine’s robots are tasked with carrying out resupply runs and casualty evacuation missions near the frontlines, especially in areas where the presence of hostile drones makes it extremely dangerous for soldiers. Russia has also been deploying ground robots, but Ukraine has a special incentive to use robots whenever possible to reduce its own casualties and offset Russia’s military manpower advantage.\n\nUkraine’s Defense Procurement Agency had already contracted for more than 22,000 ground robots by July 2026—double the amount procured in all of 2025. That suggests the country could very well meet Ukrainian President Volodymyr Zelenskyy’s goal of supplying 50,000 ground robots to the military this year.\n\n## New war machine capabilities\n\nToward that end, the Ukrainian military collaborated with Ukrainian tech companies to make a new class of amphibious robots available in late 2026. Such amphibious capability is especially useful for robots when traversing Ukraine’s many rivers and streams—the first reported combat mission for an amphibious robot involved traveling more than 24 miles (40 kilometers) over both land and water to deliver ammunition and food.\n\nThis year also saw Ukraine send robots into battle by loading them onto drone boats to conduct amphibious assaults near the Black Sea. Ukrainian heavy bomber drones even airdropped explosive robots behind Russian lines to wreak havoc during Operation Vivaldi, a Ukrainian counteroffensive that liberated dozens of square miles of occupied Ukrainian territory.\n\nHowever, ground robots still face significant challenges in navigating battle-scarred landscapes and rough terrain, and they can still fall prey to enemy drone strikes. In a November 23 post, the Ministry of Defense described Ukraine’s drone strikes as having destroyed or disabled more than 4,000 Russian ground robots since the start of 2026. Ukraine does not disclose its own robot losses.\n\nThese battlefield robots have usually been remotely controlled by human operators. But Ukrainian military units also reported carrying out their first missions using robots equipped with AI kits this year, according to the Ukrainian news outlet Euromaidan. AI-driven robots can still navigate frontline areas whenever enemy jamming cuts off communications between the robot and human operator.\n\nAll robotic and drone strike missions claimed by Ukraine’s Ministry of Defense are recorded in Ukraine’s Delta combat system, a cloud-based battlefield management system for tracking friend and foe in real time using drone video feeds and other information sources.\n\nSuch missions also get verified by human specialists through the Brave1 Market, a platform that rewards Ukrainian military units with points for accomplishing combat missions. Those earned points can then be used to purchase more battlefield equipment such as drones and ground robots.\n\n## Blood-and-flesh casualties\n\nThat same system has allowed Ukraine to tally the soaring casualty count among the Russian soldiers being committed by Russian President Vladimir Putin to his invasion of Ukraine. Even as Ukraine and Russia exchange drone and missile strikes on infrastructure such as key bridges and data centers, Russian offensives have largely stalled as Russian forces are reduced to “achieving limited battlefield gains” while experiencing “dramatic losses,” according to the Institute for the Study of War.\n\nRussian forces have lost more than 40,000 soldiers killed or seriously wounded every month since July 2026, with Ukraine’s Ministry of Defense claiming more than 68,000 Russian casualties in November alone. That represents the highest monthly casualty rate of the war so far.\n\nAdditional evidence of Russia’s steep casualty figures comes from Belarusian hackers having obtained and leaked official Russian government data on Russian military losses. The independent Russian news publications Meduza and Mediazona analyzed the leaked database and estimated that more than 700,000 Russian soldiers had died in the war by the end of September 2026—which does not even include Russia’s latest monthly casualties.\n\nBy comparison, as many as 150,000 Ukrainian soldiers may have been killed since the start of Russia’s full-scale invasion in 2022, according to the Center for Strategic and International Studies. The think tank estimated that the Russia-Ukraine casualty ratio had risen to nearly eight Russian casualties for every one Ukrainian casualty in just the first half of 2026.\n\nAs 2026 nears its end, Russian military commanders are still committing small groups or even individual soldiers to costly infiltration missions within the Ukrainian drone kill zone, along with attempting mechanized assaults with armored vehicles when weather conditions may ground drones. Meanwhile, Ukraine appears set on continuing to expand its robotic and drone forces on the frontlines.\n\n[](https://arstechnica.com/author/jeremyhsu/)\n\nJeremy Hsu Tech Reporter\n\nJeremy Hsu Tech Reporter\n\nJeremy Hsu is a reporter exploring a wide range of topics across deep tech and AI. He has previously written for New Scientist, Scientific American, IEEE Spectrum, Wired, Undark Magazine and MIT Tech Review, among many other publications, about topics such as deepfakes, data centers, drones, battery tech, robotics, and GPS jamming. He also has a Master of Arts in Journalism from NYU, and a bachelor's degree from University of Pennsylvania in History and Sociology of Science, with a minor in English.\n\n4 Comments\n\nComments\n\nForum view\n\nLoading comments...\n\nPrev story\n\nNext story\n\n1. [](https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/)\n\n1. Amazon just broke its own record for the largest launch contract in history\n\n2. 2. Our 24 favorite Michael Caine performances\n\n3. 3. Here's what we know about China's recent test of a space weapon\n\n4. 4. Ford recalls 704,000 light trucks after two deaths from carbon monoxide\n\n5. 5. How new materials can beat copper for internal chip wiring\n\nCustomize\n\n- Dashboard\n- Edit Post\n\n- Howdy, Account\n\n  - AccountEdit Profile\n  - Log Out\n\n- Connecting…\n\nSign in dialog...",
+   "image": "https://www.estadao.com.br/resizer/v2/KJXMFSGU4NLS5NSB7K26NWZ7ZQ.jpg?quality=80&auth=c9f41064cd3d214516e338fb1f3cca95fe0425eba2913cd115befe985e7a6cb9&width=710",
+   "text": "Home Estadão\n\nTecMundo Jornal do Carro E-Investidor Pulsa Paladar Descubra Assine\n\nRádio EldoradoEm AltaOpinião - Colunas do dia_Novo_ \nEntrar\n\nTecMundo Jornal do Carro E-Investidor Pulsa Paladar Descubra Assine\n\nHoje TecMundo JC E-Investidor Pulsa Paladar Descubra Assine\n\nHome - Voxl\n\nPUBLICIDADE\n\nPor Valdecir Emboava\n\n04/12/2026 \\| 11h20\n\nNotícia de presente\n\nDesbloquear o PS5 dá BAN? Entenda os riscos do jailbreak Relapse\n\nO avanço do jailbreak no PS5 vem atingindo novos patamares nas últimas semanas, mas muitos jogadores têm medo de desbloquear o console e ser banido da PSN!. Crédito: Derek Keller\n\nCom os preços dos consoles cada vez mais altos, comprar um PS5 usado pode ser uma alternativa para quem deseja entrar na atual geração sem gastar tanto — principalmente para aqueles que querem jogar _GTA 6_. A Sony parece ter entendido essa demanda e abriu uma seção dedicada à venda de PS5 recondicionados na loja oficial PlayStation Direct.\n\nPUBLICIDADE\n\nA iniciativa faz parte do programa de Recondicionados Certificados da PlayStation Direct, disponível no site da empresa apenas no exterior. A plataforma oferece consoles e controles que foram devolvidos à fabricante por diferentes motivos, com preços mais baixos do que os produtos novos.\n\nCredibilidade que cabe no bolso:\n\nAcesso ilimitado com 95% OFF\n\nGaranta 95% OFF na sua assinatura antes que a oferta termine.\n\nASSINE O ESTADÃO\n\nCancele quando quiser\n\nApesar de ser uma opção interessante para quem pretende economizar, **ainda não há confirmação de que a venda de consoles recondicionados chegará ao Brasil**. A modalidade havia sido anunciada pela PlayStation em setembro de 2024, mas aparentemente só entrou em vigor este ano.\n\nPré-venda do PS5 usado não está disponível no Brasil, mas lá fora custa até US$ 100 mais barato. Foto: Divulgação\n\n### PS5 usado custa até US$ 100 mais barato\n\nA Sony começou a aceitar encomendas de versões recondicionadas do PlayStation 5 Slim nos Estados Unidos, incluindo os modelos digital e com leitor de discos. Os aparelhos têm previsão de lançamento para 18 de dezembro, com possibilidade de chegar a tempo das festas de fim de ano.\n\nO PS5 Slim Digital recondicionado custa US$ 499 (cerca de R$ 2,8 mil na cotação atual) e acompanha um controle vermelho. Já a versão com leitor de discos sai por US$ 549 (R$ 3,1 mil) e inclui um controle preto. Nos dois casos, o valor representa uma economia de US$ 100 (R$ 570) em comparação com a compra de um console novo.\n\nA fabricante também informa que os aparelhos contam com a mesma garantia de 12 meses oferecida aos produtos novos. Por outro lado, os consoles podem apresentar pequenas imperfeições estéticas e não acompanham os suportes verticais exibidos nas imagens da loja.\n\nAssine com o **MENOR**\\\\\n\\\\\n**PREÇO DO ANO**ASSINE AGORACancele quando quiser\n\nPor enquanto, a oferta está restrita à PlayStation Direct no exterior, e segue sem confirmação de disponibilidade no Brasil. Portanto, jogadores brasileiros interessados na iniciativa ainda precisam aguardar informações sobre uma possível chegada do programa ao mercado nacional.\n\nPUBLICIDADE\n\n### Como funciona a venda de consoles usados?\n\nO programa de Recondicionados Certificados da PlayStation Direct oferece produtos usados que foram devolvidos à Sony por diferentes razões. Foto: Divulgação\n\nO programa de Recondicionados Certificados da PlayStation Direct oferece produtos usados que foram devolvidos à Sony por diferentes razões. Isso inclui desde aparelhos que apresentaram algum defeito até consoles que foram devolvidos após a abertura da embalagem, por exemplo.\n\nSegundo a empresa, os produtos passam por um processo de limpeza, inspeção e testes antes de serem colocados novamente à venda. A Sony descreve os aparelhos como “amplamente limpos, testados e prontos para um novo lar” — além de garantir que eles possuem “qualidade PlayStation 100% garantida”.\n\nA fabricante também afirma que os consoles funcionam como novos e podem receber peças de reposição originais da PlayStation, quando necessário. Todos os produtos recondicionados certificados acompanham os acessórios, cabos e manuais necessários, além de serem enviados em embalagens próprias.\n\nE você, compraria um PS5 usado sabendo que ele passou por testes e conta com garantia oficial da Sony? Comente nas redes sociais do **VOXL** e conte o que acha da iniciativa!\n\nCompartilhar\n\nSiga nas redes\n\nSiga o Estadão no Google\n\nEncontrou algum erro? Entre em contato\n\nTudo Sobre\n\n- PlayStation\n- Sony\n\n0 Comentário\n\n36 debatedores online36 online\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nGostaria de dar sua opinião sobre este artigo?\n\n### Ofertas\n\n- \\\\\n\\\\\nPack de jogos LEGO DC vs Marvel\\\\\n\\\\\nR$ 54,00\\\\\n\\\\\nGamer · Green Man Gaming\n- \\\\\n\\\\\nMouse Gamer Alienware Pro sem fio\\\\\n\\\\\nPreço anterior ~~R$ 1.149,01~~ Preço R$ 899,00-22%\\\\\n\\\\\nGamer · Dell Technologies Brazil\n- \\\\\n\\\\\nJogo Frostpunk para PC\\\\\n\\\\\nR$ 13,35\\\\\n\\\\\nGamer · Hype Games\n- \\\\\n\\\\\nBundle Nintendo Switch 2 + EA Sports FC 27\\\\\n\\\\\nPreço anterior ~~R$ 4.699,90~~ Preço R$ 4.199,00-11%\\\\\n\\\\\nGamer · Amazon\n- \\\\\n\\\\\nSmart TV LG 48\" OLED evo AI 4K C648\\\\\n\\\\\nR$ 6.159,00\\\\\n\\\\\nSmart TVs · LG BR\\\\\n\\\\* 12% OFF no Pix + 10% extras com cupom LGESTADAO10\n- \\\\\n\\\\\nPlaca de Vídeo Biostar AMD Radeon RX 580 2048SP, 8GB\\\\\n\\\\\nR$ 941,16\\\\\n\\\\\nGamer · Terabyte\n- \\\\\n\\\\\n3 meses grátis de Amazon Music\\\\\n\\\\\nAssinatura · Amazon Music\\\\\n\\\\* Experimente por 90 dias o Amazon Music e confira os últimos lançamentos!\\\\\n\\\\\nGRÁTIS AQUI\n- \\\\\n\\\\\nJBL Quantum 400, Headset Gamer, Preto\\\\\n\\\\\nR$ 299,00\\\\\n\\\\\nGamer · Loja iPlace\n- \\\\\n\\\\\nMicrofone Gamer Condensador Fifine SuperFrame Edition\\\\\n\\\\\nR$ 111,75\\\\\n\\\\\nGamer · Terabyte\n- \\\\\n\\\\\nMonitor Gamer AOC Série B30 21.5'', 120hz\\\\\n\\\\\nR$ 364,80\\\\\n\\\\\nMonitores e projetores · Mercado Livre\n\n‹›\n\nLoading...Loading...\n\nLoading...Loading...\n\nLoading...Loading...\n\nLoading...Loading...\n\nMais lidas\n\n1.\\\\\n\\\\\nProjeto Orion: conheça o laboratório brasileiro que estudará microrganismos letais 2.\\\\\n\\\\\nClaro vai encerrar serviço de TV por assinatura via satélite no Brasil 3.\\\\\n\\\\\nHospital Albert Einstein investiga suposto vazamento de dados sensíveis de pacientes 4.\\\\\n\\\\\nDiscord pode retomar lives para maiores de 18 anos, determina Justiça 5.\\\\\n\\\\\nPornô gerado por IA: entenda os perigos por trás do DeepNude\n\nPUBLICIDADE\n\nPUBLICIDADE\n\nHoje\n\nEm Alta\n\nOpinião\n\nJogos _Novo_\n\nDescubra",
    "text_source": "firecrawl",
    "images": [
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ukraine-robot-with-baby-1152x648.jpg",
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ukraine-robot-with-baby-2560x1440.jpg",
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/04/linkedin-profile-picture-headshot-JPG.jpg",
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Gallery-NG3_VerticalNight2-500x500.jpg"
+    "https://www.estadao.com.br/resizer/v2/KJXMFSGU4NLS5NSB7K26NWZ7ZQ.jpg?quality=80&auth=c9f41064cd3d214516e338fb1f3cca95fe0425eba2913cd115befe985e7a6cb9&width=710",
+    "https://www.estadao.com.br/resizer/v2/KJXMFSGU4NLS5NSB7K26NWZ7ZQ.jpg?quality=80&auth=c9f41064cd3d214516e338fb1f3cca95fe0425eba2913cd115befe985e7a6cb9&width=1200&height=630&focal=490,458",
+    "https://www.estadao.com.br/resizer/v2/TPVLOMTIUJJRJMZOQBTMVWDAME.jpg?quality=80&auth=65660330bb7783dd22aa56b521d53672c771c8446d9731c0eccc25efcaf739d6&width=60&height=60&smart=true",
+    "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fd32dgtrnmhd45e.cloudfront.net%2F10-22-2026%2Ft_55d90c4f8efc4f30aee6cba0f7814858_name_Artes_de_lives.jpg?quality=80&auth=5f43f237c0cd778fcb588ddb4ace61d74f6695b2ef08aac2ed8003b950a92301&width=520&height=292&smart=true",
+    "https://assets.estadao.com.br/pw/img/selo-news-friday-ultima-chance-banner.png",
+    "https://www.estadao.com.br/resizer/v2/KJXMFSGU4NLS5NSB7K26NWZ7ZQ.jpg?quality=80&auth=c9f41064cd3d214516e338fb1f3cca95fe0425eba2913cd115befe985e7a6cb9&width=1200",
+    "https://assets.estadao.com.br/plataforma-vendas/pw-images/selo-news-friday-testeira.png",
+    "https://www.estadao.com.br/resizer/v2/PBKCNEQ5BVE6NLA4NRJLZ2DW3M.jpg?quality=80&auth=ba84e26737555c4bd6cc98dcf30b0266b4040d6d0013e9819d5a481420266a09&width=1200",
+    "https://e-afiliacao.estadao.com.br/storage/products/c868ee41dcb4800e6af8edf3d3cf3343a3ddc422916d3ffb3fde07c8b2eebbb0.jpg",
+    "https://e-afiliacao.estadao.com.br/storage/products/c726cf61a9a6559506f0223a81194a2b58d3d8c520f003b8aec26bc663bc6568.png",
+    "https://e-afiliacao.estadao.com.br/storage/products/a5f2ffd0868d397383081d799234284dc21e257da7740a0ca0fb45e8892a027a.webp",
+    "https://m.media-amazon.com/images/I/41yRUnIzngL._SL500_.jpg",
+    "https://e-afiliacao.estadao.com.br/storage/products/3d384b72b0d70d7b2a8c85bb335187b01146e1b6e859001e3e766dd941ffd4a4.jpg"
    ],
    "videos": [],
    "keywords": [
-    "Russian"
+    "PS5"
    ],
    "searches": [
-    "russian song",
-    "russian twist",
-    "russian roulette",
-    "russian fishing 4 mod menu pc",
-    "russia",
-    "russian songs"
-   ]
-  },
-  {
-   "id": "rdanovahilux2027econfirmaestreianobrasil",
-   "title": "Toyota revela primeiro teaser da nova Hilux 2027 e confirma estreia no Brasil",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/carros/toyota-revela-primeiro-teaser-da-nova-hilux-2027-e-confirma-estreia-no-brasil/",
-   "published": "2026-12-03T16:00:06+00:00",
-   "summary": "Toyota revela primeiro teaser da nova Hilux 2027 e confirma estreia no Brasil A nova geração da Hilux está a caminho da América do Sul. Em teaser divulgado nas redes sociais, a Toyota deu um gostinho do que esperar da nova picape enquanto prepara a apresentação final do modelo na Argentina , onde vai ser produzida. A apresentação no mercado brasileiro deve ocorrer nas próximas semanas. As entregas",
-   "score": 8.66,
-   "why": [
-    "3 sites cobrindo",
-    "Tema de alto interesse"
-   ],
-   "also_in": [
-    {
-     "source": "TecMundo",
-     "url": "https://www.estadao.com.br/tecmundo/produto-e-review/como-usar-o-meta-muse-no-brasil/"
-    },
-    {
-     "source": "TecMundo",
-     "url": "https://www.estadao.com.br/tecmundo/produto-e-review/smartphones-tem-pior-desempenho-no-brasil-em-14-anos-com-alta-no-preco-de-memorias/"
-    },
-    {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/forbes-life/forbes-motors/2026/12/a-receita-do-novo-ceo-da-bmw-brasil-para-manter-a-marca-no-topo-diante-do-avanco-chines/"
-    },
-    {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/forbes-tech/2026/12/meta-lanca-no-brasil-o-muse-agente-de-ia-que-executa-tarefas-pelo-usuario/"
-    }
-   ],
-   "image": "https://tl.ctcdn.com.br/qDoETkigUDm768q1wchMmsg5xXg=/1200x675/smart/filters:format(webp):quality(85)/c8299887-aaa7-4acf-b37d-4a503727c5c7.png",
-   "text": "Parceiro\n\nPublicidade\n\nHome\n\nNotícias\n\nTudo sobre Carros\n\n# Toyota revela primeiro teaser da nova Hilux 2027 e confirma estreia no Brasil\n\nPor Danielle Cassita \\| 03/12/2026 às 13:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mail\n\nPrefira o CT no Google\n\nCT Auto\n\n:quality(85)/c8299887-aaa7-4acf-b37d-4a503727c5c7.png)Toyota/Divulgação\n\nA nova geração da Hilux está a caminho da América do Sul. Em teaser divulgado nas redes sociais, a **Toyota deu um gostinho do que esperar da nova picape enquanto prepara a apresentação final do modelo na Argentina**, onde vai ser produzida. A apresentação no mercado brasileiro deve ocorrer nas próximas semanas.\n\nContinua após a publicidade\n\nAs **entregas nas concessionárias argentinas estão previstas para começar entre 12 e 17 de dezembro** e vão valer para quase toda a gama, exceto as configurações de topo. Visualmente, o esperado é que o utilitário siga com a reestilização apresentada na Tailândia, com as **evoluções focadas na carroceria, interior e no pacote de equipamentos**,\n\nA plataforma de 2015 e os 3,08 metros de entre-eixos continuam. Produzida na fábrica de Zárate, na Argentina, a **Hilux BEV chegará no verão de 2027 com vendas inicialmente restritas a frotistas corporativos**; o público geral vai ter acesso ao modelo mais adiante.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Como vai ser a nova Toyota Hilux\n\nNa estreia, a Hilux preserva o conhecido **motor 2.8 turbodiesel de 204 cv e cerca de 50 kgfm de torque**, acoplado ao câmbio automático de seis marchas. As principais novidades mecânicas chegam na sequência, com a **adoção de versões híbridas leves de 48 volts e da inédita configuração totalmente elétrica (BEV)**.\n\nEquipada com **dois motores elétricos, tração integral e bateria de 59,2 kWh, a variante oferece cerca de 240 km de autonomia** no ciclo WLTP e já passa por testes operacionais de mineração no Pará. Vale lembrar que, inicialmente, a picape deve ser produzida com vários componentes importados.\n\nConfira nossa matéria sobre um recall promovido recentemente pela Toyota devido a uma peça que pode se soltar da Hilux!\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\ninscreva-se\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/qDoETkigUDm768q1wchMmsg5xXg=/1200x675/smart/filters:format(webp):quality(85)/c8299887-aaa7-4acf-b37d-4a503727c5c7.png",
-    "https://tl.ctcdn.com.br/F9SiTAmJ-zEDyPCbWBKxMTuA3k0=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Hilux",
-    "2027",
-    "Brasil"
-   ],
-   "searches": [
-    "hilux 2027 brasil",
-    "toyota hilux 2027 brasil",
-    "hilux 2027 quando chega no brasil"
-   ]
-  },
-  {
-   "id": "toarockstarpagoupormusicanasradiosdegta6",
-   "title": "Vazamento revela quanto a Rockstar pagou por música nas rádios de GTA 6",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/games/vazamento-revela-quanto-a-rockstar-pagou-por-musica-nas-radios-de-gta-6/",
-   "published": "2026-12-03T23:20:00+00:00",
-   "summary": "Vazamento revela quanto a Rockstar pagou por música nas rádios de GTA 6 A Rockstar pode ter gasto até US$ 16 milhões com mais de 800 músicas pré-existentes para as rádios de GTA 6 . É o que diz Robert Levine, jornalista do The Ankler, que afirma ser este o maior projeto de licenciamento musical já feito . O jornalista, que acompanha a indústria há quase 20 anos, obteve acesso a uma tabela de preço",
-   "score": 8.42,
-   "why": [
-    "Em alta no Google: radio"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/6iFs8EdnoPvBXiFbFUaVyGiFDiE=/1200x675/smart/filters:format(webp):quality(85)/63e75796-2f60-4902-8c1a-9d0340ee06bc.jpg",
-   "text": "Parceiro\n\nPublicidade\n\nHome\n\nNotícias\n\nTudo sobre Games\n\n# Vazamento revela quanto a Rockstar pagou por música nas rádios de GTA 6\n\nPor Gabriel Cavalheiro \\| 03/12/2026 às 20:20\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mail\n\nPrefira o CT no Google\n\nCTUP\n\n:quality(85)/63e75796-2f60-4902-8c1a-9d0340ee06bc.jpg)Divulgação/Take-Two Interactive\n\n**A Rockstar pode ter gasto até US$ 16 milhões com mais de 800 músicas pré-existentes para as rádios de GTA 6**. É o que diz Robert Levine, jornalista do The Ankler, que afirma **ser este o maior projeto de licenciamento musical já feito**.\n\nContinua após a publicidade\n\nO jornalista, que acompanha a indústria há quase 20 anos, obteve acesso a uma tabela de preços de licenciamento musical da Rockstar e conversou com cerca de uma dúzia de executivos de edição e licenciamento de músicas.\n\nSegundo ele, a produtora de GTA 6 teria desembolsado **entre US$ 11 milhões e mais de US$ 16 milhões para licenciar as centenas de músicas** que estão divididas em mais de 20 estações de rádio dentro do jogo. Levine também destaca que o valor não inclui a trilha sonora original do jogo nem GTA 6 The Album.\n\nO documento que o jornalista acessou basicamente \"coloca um preço na carreira de um artista”. A conta de quanto a Rockstar pagou por cada música foi baseada **no álbum mais vendido da carreira do artista**. A produtora, então, dobra o valor e divide uma parte com o artista e outra com a gravadora.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nPor exemplo, se o álbum mais vendido do artista for ouro (500 mil cópias vendidas), **a Rockstar pagaria US$ 15 mil pelo licenciamento por faixa**. Esse valor chegaria a até US$ 40 mil no caso de artistas que possuam álbuns com mais de 10 milhões de unidades comercializadas (10x platina). Caso confirmado, o U2 pode ter levado para casa US$ 80 mil em licenciamento graças a The Joshua Tree (10x platina), já que GTA 6 possui duas faixas do grupo.\n\n> \"Com base na estrutura de valores que vi e em conversas com cerca de uma dúzia de executivos de edição e licenciamento musical, estimo que a Rockstar gastou entre US$ 11 milhões e US$ 16 milhões, e possivelmente mais, apenas para licenciar mais de 800 músicas lançadas anteriormente\", destacou Levine. Ainda conforme o jornalista, \"em cerca de duas décadas cobrindo a indústria da música, nunca vi nada parecido \\[é o maior projeto de licenciamento musical da história\\]\".\n\nContudo, nem toda banda topou o modelo de licenciamento da Rockstar. Esse é o caso do cofundador da banda Heaven 17, Martyn Ware, que **criticou publicamente a oferta de US$ 7.500 pela faixa \"Temptation\" feita pela produtora**.\n\n## **Licenciamento milionário não fez nem cócegas na Rockstar**\n\n**Apesar de Levine afirmar que o licenciamento musical de GTA 6 pode ser o maior de toda a história do entretenimento**, com US$ 16 milhões \"na praça\", é provável que a empresa nem tenha sentido o baque.\n\nIsso porque GTA 6 é o maior lançamento da história do PlayStation. Não só isso: **o jogo já vendeu 32,5 milhões de unidades somente em pré-vendas, o que representa uma receita de US$ 3,79 bilhões**. O que é uma dezena de milhão comparado ao lançamento mais lucrativo da história do entretenimento?\n\n### Fonte\n\nDestructoid IGN\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\ninscreva-se\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/6iFs8EdnoPvBXiFbFUaVyGiFDiE=/1200x675/smart/filters:format(webp):quality(85)/63e75796-2f60-4902-8c1a-9d0340ee06bc.jpg",
-    "https://tl.ctcdn.com.br/0DAG8jzoaBipLzldli7FHjVy5tA=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Rockstar",
-    "GTA",
-    "6"
-   ],
-   "searches": [
-    "rockstar gta 6",
-    "rockstar gta 6 trailer",
-    "rockstar gta 6 trailer 1",
-    "rockstar gta 6 netflix",
-    "rockstar gta 6 trailer 3",
-    "rockstar gta 6 trailer 2"
+    "ps5 co-op games",
+    "ps5",
+    "ps5 pro",
+    "ps5 pro vs ps5",
+    "ps5 portatil",
+    "ps5 slim"
    ]
   },
   {
@@ -307,14 +225,14 @@
    "url": "https://www.estadao.com.br/tecmundo/big-techs/colocou-a-seguranca-nacional-em-risco-congressistas-dos-eua-criticam-jensen-huang-em-sabatina/",
    "published": "2026-12-03T18:42:00+00:00",
    "summary": "",
-   "score": 8.12,
+   "score": 7.57,
    "why": [
     "3 sites cobrindo"
    ],
    "also_in": [
     {
      "source": "The Verge",
-     "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"
+     "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute"
     },
     {
      "source": "Techcrunch",
@@ -364,197 +282,281 @@
    "searches": []
   },
   {
-   "id": "combrentretenimentooqueesperardaccxp2026",
-   "title": "O que esperar da CCXP 2026",
+   "id": "eseexibiralertadetelacheiaentendaomotivo",
+   "title": "Google vai começar a barrar sites e exibir alerta de tela cheia; entenda o motivo",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/entretenimento/o-que-esperar-da-ccxp-2026/",
-   "published": "2026-12-03T18:31:00+00:00",
-   "summary": "O que esperar da CCXP 2026 A CCXP26 começa oficialmente nesta quinta-feira (3) com a promessa de ser uma das edições mais grandiosas do evento. Entre painéis com participações especiais de astros de Hollywood e ativações divertidas, o evento acontece até o dia 6 de dezembro na São Paulo Expo com muitas novidades . Para este ano, a organização retoma clássicos da CCXP, como o Artists' Valley e ativ",
-   "score": 8.11,
+   "url": "https://canaltech.com.br/internet-e-redes-sociais/google-vai-comecar-a-barrar-sites-e-exibir-alerta-de-tela-cheia-entenda-o-motivo/",
+   "published": "2026-12-04T15:57:01+00:00",
+   "summary": "Google vai começar a barrar sites e exibir alerta de tela cheia; entenda o motivo O Google Chrome começará a barrar o acesso a determinados sites a partir de 15 de março de 2027 . A mudança foi anunciada pela equipe de segurança do navegador na quinta-feira (3) e faz parte dos esforços da empresa para reforçar a proteção da internet diante dos avanços da computação quântica. O navegador deixará de",
+   "score": 4.9,
    "why": [
-    "Em alta no Google: thunder"
+    "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/6KdvSVK2fIYq2KUL_ZxdLXdIVh8=/1200x675/smart/filters:format(webp):quality(85)/7b6eeb9d-3bed-4c64-8eb5-ee1494d411f6.jpg",
-   "text": "Parceiro\n\nPublicidade\n\nHome\n\nArtigos\n\nTudo sobre Entretenimento\n\n# O que esperar da CCXP 2026\n\nPor Jaqueline Sousa • Editado por Jones Oliveira \\| 03/12/2026 às 15:31\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mail\n\nPrefira o CT no Google\n\nCT Link\n\n:quality(85)/7b6eeb9d-3bed-4c64-8eb5-ee1494d411f6.jpg)Reprodução/CCXP\n\nA CCXP26 começa oficialmente nesta quinta-feira (3) com a promessa de ser uma das edições mais grandiosas do evento. Entre painéis com participações especiais de astros de Hollywood e ativações divertidas, o evento acontece até o dia 6 de dezembro na São Paulo Expo com **muitas novidades**.\n\nContinua após a publicidade\n\nPara este ano, a organização retoma clássicos da CCXP, como o Artists' Valley e ativações de franquias de sucesso, ao longo de quatro dias de muitos convidados especiais, prévias exclusivas de lançamentos esperados pelos fãs e muita presença da cultura asiática para quem gosta de animes e mangás.\n\nMas com tantas novidades e coisas acontecendo ao mesmo tempo, fica até difícil saber **o que vale a pena prestar atenção** na CCXP 2026. Se você vai ao evento nos próximos dias e quer saber o que realmente esperar da edição deste ano, o **Canaltech** conta a seguir o que você precisa saber.\n\n## Marvel Day dá pontapé inicial no evento\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nPara começar o evento com chave de ouro, a CCXP26 inicia a quinta-feira (3) com o **Marvel Day**, um dia inteiro da programação dedicado apenas ao Marvel Studios. O foco é falar sobre **Vingadores: Doutor Destino**, que receberá um painel especial no Palco Thunder, às 19h.\n\nEntre os atores convidados estão Anthony Mackie, Simu Liu, Letitia Wright e Rebecca Romijn. Samuel L. Jackson também estará no evento e os fãs esperam que o painel conte com participações surpresas de outros astros.\n\n## O Senhor dos Anéis e outras atrações por dia\n\nDepois do Marvel Day, a sexta-feira (4) vai levar muita nostalgia para o evento com as celebrações de 25 anos de **O Senhor dos Anéis**. Os atores Elijah Wood, Dominic Monaghan, Billy Boyd e John Rhys-Davies estarão no evento para um painel especial da franquia, que deve mostrar novidades de **A Caçada de Gollum**, o novo filme da franquia.\n\nO segundo dia de evento também vai contar com a participação de Christopher Lloyd, o eterno Doc Brown de **De Volta Para o Futuro**, um momento especial para os fãs da franquia.\n\nJá no sábado, dia 5 de dezembro, será a vez do streaming brilhar. A programação vai trazer novidades do Prime Video, com participações de Jake Gyllenhaal para divulgar **Matador de Aluguel 2**, e Jensen Ackles e Aya Cash para a série **Vought: A Origem**, prequel de **The Boys**.\n\nContinua após a publicidade\n\nO sábado também vai marcar um encontro entre Sylvester Stallone e Samuel L. Jackson para falar sobre **Tulsa King** e o programa derivado **Frisco King**, ambos do Paramount+. A programação também vai marcar a estreia mundial do anime **Free Fire: Daybreak** com participação do DJ Alok.\n\nPor fim, no domingo, dia 6 de dezembro, o grande destaque é o painel da série **Harry Potter e a Pedra Filosofal**, que vai contar com a presença da showrunner Francesca Gardiner e dos atores Nick Frost (Hagrid) e Daniel Rigby (Válter Dursley). O último dia também vai trazer novidades de produções nacionais com o painel da TV Globo sobre **Avenida Brasil 2** e prévias da segunda temporada de **Tremembé**, do Prime Video.\n\n## Cenários imersivos e ativações variadas\n\nAlém da programação especial com convidados, a CCXP26 também vai impressionar o público com os **cenários imersivos e ativações variadas**. O maior destaque, literalmente, é o estande gigantesco de Harry Potter, que conta com uma experiência imersiva para os fãs que sempre sonharam em entrar dentro do Grande Salão de Hogwarts.\n\nContinua após a publicidade\n\nO pavilhão ainda tem experiências imersivas da Warner Bros. inspiradas em **Duna: Parte 3**, um escape room temático de **Resident Evil** no estande da Capcom e uma exposição comemorativa dos 40 anos da icônica HQ **Batman: O Cavaleiro das Trevas**.\n\nVale também passar pelo estande da Red Bull, que trouxe atividades interativas para quem gosta de F1, futebol e **Street Fighter**, e o da Paramount, que aproveitou o espaço para criar várias ativações para o público se divertir.\n\n## Maior presença de animes e produções asiáticas\n\nContinua após a publicidade\n\nOutro ponto de destaque da edição deste ano da CCXP é a maior presença de animes e produções asiáticas. A Crunchyroll, por exemplo, ocupa um espaço enorme do evento, ideal para quem gosta do streaming.\n\nNo campo dos megacenários, vale ainda destacar a ativação de **One Piece**, que trouxe balões gigantes de Luffy, um espaço que deve agradar os fãs da franquia. O evento também apostou em um estande de **Dan Da Dan** e outras atrações voltadas para a cultura asiática, consolidando o interesse do público por esses conteúdos.\n\n## Artists' Valley segue como um dos melhores espaços do evento\n\nContinua após a publicidade\n\nSe você gosta de quadrinhos e arte no geral, com certeza vai gostar de passar pelo Artists' Valley, espaço tradicional da CCXP que reúne quadrinistas e artistas independentes. Com mais de 450 expositores espalhados na área, quem andar pelas mesas vai encontrar uma variedade incrível de **produções artísticas** para todos os gostos.\n\nEntre autógrafos e prints exclusivos, o Artists' Valley é considerado o coração do evento, sendo ideal para quem quer apoiar o trabalho de artistas levando para casa pins, HQs, sketchbooks e muito mais.\n\nPara saber mais o que esperar do evento, confira também que a CCXP26 abre as portas com estande enorme de Harry Potter; veja principais destaques.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\ninscreva-se\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "image": "https://tl.ctcdn.com.br/B0h8i8hw0Rlgfya0-54BGPTG_7o=/1200x675/smart/filters:format(webp):quality(85)/a909272c-096c-4cda-a749-bc6616c9a20b.jpg",
+   "text": "Parceiro\n\nPublicidade\n\nHome\n\nNotícias\n\nTudo sobre Internet e Redes Sociais\n\n# Google vai começar a barrar sites e exibir alerta de tela cheia; entenda o motivo\n\nPor Marcelo Fischer \\| 04/12/2026 às 12:57\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mail\n\nPrefira o CT no Google\n\nCT Link\n\n:quality(85)/a909272c-096c-4cda-a749-bc6616c9a20b.jpg)Zulfugar Karimov/Unsplash\n\nO Google Chrome começará a barrar o acesso a determinados sites a partir de **15 de março de 2027**. A mudança foi anunciada pela equipe de segurança do navegador na quinta-feira (3) e faz parte dos esforços da empresa para reforçar a proteção da internet diante dos avanços da computação quântica.\n\nContinua após a publicidade\n\nO navegador deixará de confiar em certificados digitais vinculados a autoridades certificadoras que utilizam chaves criptográficas do tipo ECDSA P-256. Após o prazo estipulado pelo Google, quem tentar acessar páginas afetadas pela medida encontrará um alerta que ocupa toda a tela.\n\nUm levantamento do serviço de monitoramento de certificados digitais ctlogs.dev aponta que, dos 629,3 milhões de certificados TLS emitidos em novembro deste ano, 173,2 milhões foram assinados por autoridades que utilizam essas chaves. O número corresponde a **27,5% dos certificados emitidos no período**.\n\nIsso não significa, contudo, que a mesma proporção de sites será bloqueada pelo Chrome em março, uma vez que os responsáveis pelas páginas terão até lá para substituir os certificados.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Por que o Google vai bloquear esses sites?\n\nOs certificados digitais funcionam como uma espécie de documento de identidade dos sites. Eles permitem que navegadores como Chrome, Firefox e Safari verifiquem se o servidor com o qual o usuário está se comunicando pertence ao domínio acessado.\n\nO avanço da computação quântica ameaça comprometer alguns dos mecanismos criptográficos utilizados nessa verificação. Caso uma chave de uma autoridade certificadora seja comprometida, criminosos poderiam emitir certificados fraudulentos e se passar por sites legítimos.\n\nO anúncio do Google ocorreu um dia após a Agência de Segurança Nacional dos Estados Unidos (NSA) emitir um alerta para acelerar a adoção da **criptografia pós-quântica**, que utiliza algoritmos desenvolvidos para resistir a ataques de computadores quânticos.\n\nNa ocasião, a agência revelou que empresas de inteligência artificial compartilharam com o governo norte-americano descobertas que afetam a segurança de alguns sistemas criptográficos atualmente em uso.\n\nAmazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle também publicaram um comunicado conjunto em apoio à recomendação das autoridades dos EUA.\n\n## O que os sites precisam fazer para evitar o bloqueio?\n\nContinua após a publicidade\n\nSegundo o Google, todas as autoridades certificadoras que utilizam as chaves afetadas pela medida já foram notificadas. Os administradores dos sites devem entrar em contato com essas empresas ou com seus provedores de hospedagem para solicitar e instalar novos certificados antes do prazo.\n\nA própria Google Trust Services, autoridade certificadora da gigante de tecnologia, anunciou mudanças nos seus procedimentos de emissão de certificados.\n\nParalelamente, o Google trabalha para implementar no Chrome os **Merkle Tree Certificates (MTCs)**, um novo formato de certificado que permitirá a autenticação de sites com mecanismos resistentes a ataques quânticos.\n\nOs primeiros certificados desse tipo devem estar disponíveis no início de 2027, e os testes de compatibilidade já estão em andamento.\n\nContinua após a publicidade\n\nVeja também no Canaltech: O que ainda funciona para bloquear anúncios no Chrome?\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\ninscreva-se\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/6KdvSVK2fIYq2KUL_ZxdLXdIVh8=/1200x675/smart/filters:format(webp):quality(85)/7b6eeb9d-3bed-4c64-8eb5-ee1494d411f6.jpg",
-    "https://tl.ctcdn.com.br/v0eB9ehMmIuBdUC1-gYveW3HavQ=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/B0h8i8hw0Rlgfya0-54BGPTG_7o=/1200x675/smart/filters:format(webp):quality(85)/a909272c-096c-4cda-a749-bc6616c9a20b.jpg",
+    "https://tl.ctcdn.com.br/OwN0ymbUX7ack4IAXsB_p4WBtXA=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "CCXP",
-    "2026"
+    "Google",
+    "começar",
+    "a"
    ],
    "searches": [
-    "ccxp 2026",
-    "ccxp 2026 palco thunder",
-    "ccxp 2026 ao vivo",
-    "ccxp 2026 brasil",
-    "ccxp 2026 marvel",
-    "ccxp 2026 cosplay"
+    "google vai começar a brincadeira do morto vivo",
+    "como começar google ads"
    ]
   },
   {
-   "id": "aparececomtraileregameplayinovadoradevoo",
-   "title": "Jogo do Homem de Ferro reaparece com trailer e gameplay 'inovadora' de voo",
+   "id": "omsotaquebrasileiroeresposta3xmaisrapida",
+   "title": "Google lança Gemini 4 Live com sotaque brasileiro e resposta 3x mais rápida",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/games/jogo-do-homem-de-ferro-reaparece-com-trailer-e-gameplay-inovadora-de-voo/",
-   "published": "2026-12-03T16:47:24+00:00",
-   "summary": "Jogo do Homem de Ferro reaparece com trailer e gameplay 'inovadora' de voo A Electronic Arts lançou nesta quinta-feira (3) o primeiro trailer de Marvel's Iron Man, jogo do Homem de Ferro que chega para PC, PlayStation 5 e XBOX Series em 2027. Além disso, a EA anunciou um evento focado em gameplay que acontece em 20 de janeiro pelo YouTube e pelo Disney+ . Marvel's Iron Man foi anunciado inicialmen",
-   "score": 8.01,
+   "url": "https://canaltech.com.br/inteligencia-artificial/google-lanca-gemini-4-live-com-sotaque-brasileiro-e-resposta-3x-mais-rapida/",
+   "published": "2026-12-04T14:08:00+00:00",
+   "summary": "Google lança Gemini 4 Live com sotaque brasileiro e resposta 3x mais rápida O Google lançou os novos modelos Gemini 4 Live e Gemini 4 Live Translate , usados em conversas por voz com o assistente de IA. A nova geração está mais rápida para responder e evita aquele silêncio constrangedor antes de uma resposta. De acordo com a empresa, o Live Translate consegue manter a tradução em tempo real “cada ",
+   "score": 4.79,
    "why": [
-    "Em alta no Google: star"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/4peWQH43NVx3ZRePZeW9QfB4kKE=/1200x675/smart/filters:format(webp):quality(85)/b9ab126c-f300-45ac-88cb-5d9768076067.png",
-   "text": "Parceiro\n\nPublicidade\n\nHome\n\nNotícias\n\nTudo sobre Games\n\n# Jogo do Homem de Ferro reaparece com trailer e gameplay 'inovadora' de voo\n\nPor Gabriel Cavalheiro \\| 03/12/2026 às 13:47 • Atualizado 03/12/2026 às 14:09\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mail\n\nPrefira o CT no Google\n\nCTUP\n\n:quality(85)/b9ab126c-f300-45ac-88cb-5d9768076067.png)Divulgação/Electronic Arts, Disney\n\nA Electronic Arts lançou nesta quinta-feira (3) o primeiro trailer de Marvel's Iron Man, jogo do Homem de Ferro que chega para PC, PlayStation 5 e XBOX Series em 2027. Além disso, **a EA anunciou um evento focado em gameplay que acontece em 20 de janeiro pelo YouTube e pelo Disney+**.\n\nContinua após a publicidade\n\nMarvel's Iron Man foi anunciado inicialmente em setembro de 2022 pela EA e passou os últimos quatro anos desaparecido do mapa. O jogo de ação e aventura está em desenvolvimento pela Motive Studio (Dead Space Remake, Star Wars Battlefront II) em colaboração com a Marvel Games e promete \"uma história original totalmente nova\".\n\nO trailer de pouco mais de três minutos inclui trechos de jogabilidade enquanto Tony Stark voa pelos céus de Chicago. **Assista ao vídeo de Marvel's Iron Man abaixo**:\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nA Motive Studio permitirá que os jogadores customizem completamente o arsenal de armaduras \"que se adaptem a diferentes estilos de jogo e para enfrentar batalhas desafiadoras\", conforme escreveu a desenvolvedora em um comunicado. A progressão do jogo acontecerá por meio da exploração e do avanço na narrativa original, o que desbloqueia armas e habilidades especiais para o super-herói.\n\nUma das mecânicas que mais geraram curiosidade nos jogadores desde **o anúncio do jogo é o sistema de voo do Homem de Ferro**. A desenvolvedora promete \"controles inovadores de combate e voo em quatro quadrantes da Motive Studio\", alternando de forma fluida entre \"ataques aéreos, investidas pairando no ar, esquivas rápidas e combate corpo a corpo\".\n\n## **Homem de Ferro não tinha sido cancelado?**\n\nNos últimos meses, dois jogos baseados em Tony Stark vieram a público. Marvel's Iron Man, título desenvolvido pela Electronic Arts, é um deles. O outro era um jogo secreto do Homem de Ferro que vazou na web.\n\n**Trata-se do jogo cancelado do super-herói que estava em produção na Avalanche Studios**, desenvolvedora de Just Cause, Mad Max e Rage 2, mas que foi engavetado em 2010.\n\n## **Jogos da Marvel em baixa**\n\nNeste ano, tivemos dois grandes jogos baseados em propriedades intelectuais da Marvel que ficaram abaixo do esperado. O caso mais popular foi o de Marvel's Wolverine, cujas garras não estavam muito afiadas.\n\nContinua após a publicidade\n\nOutro título marcado por tropeços foi Marvel Tokon, que irritou jogadores do PC e afetou até quem joga no PS5. Curiosamente, o Homem de Ferro está presente neste último jogo.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\ninscreva-se\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/4peWQH43NVx3ZRePZeW9QfB4kKE=/1200x675/smart/filters:format(webp):quality(85)/b9ab126c-f300-45ac-88cb-5d9768076067.png",
-    "https://tl.ctcdn.com.br/uZE0ofaL8HBtk55lthhQ70Toa18=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Homem",
-    "Ferro"
-   ],
-   "searches": []
-  },
-  {
-   "id": "arevelajogodemundoabertoecomediapara2027",
-   "title": "Cocriador de GTA revela jogo de mundo aberto e comédia para 2027",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/games/cocriador-de-gta-revela-jogo-de-mundo-aberto-e-comedia-para-2027/",
-   "published": "2026-12-03T16:13:00+00:00",
-   "summary": "Cocriador de GTA revela jogo de mundo aberto e comédia para 2027 A Absurd Ventures, estúdio do cofundador da Rockstar Games, Dan Houser, anunciou nesta quarta-feira (2) que está trabalhando em um novo jogo de comédia em mundo aberto . Ainda sem título, o game está em desenvolvimento pela equipe da empresa em Marin, nos Estados Unidos, e receberá mais detalhes em 2027. O projeto será focado em narr",
-   "score": 7.97,
-   "why": [
-    "Em alta no Google: dog"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/PrpsJ-Veep5Gl2sUD3r4tPIU5Zs=/1200x675/smart/filters:format(webp):quality(85)/0574f9f7-9382-4f5f-8c8a-53a41f27be46.jpg",
-   "text": "Parceiro\n\nPublicidade\n\nHome\n\nNotícias\n\nTudo sobre Games\n\n# Cocriador de GTA revela jogo de mundo aberto e comédia para 2027\n\nPor Gabriel Cavalheiro \\| 03/12/2026 às 13:13\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mail\n\nPrefira o CT no Google\n\nCTUP\n\n:quality(85)/0574f9f7-9382-4f5f-8c8a-53a41f27be46.jpg)Rockstar/Reprodução\n\nA Absurd Ventures, estúdio do cofundador da Rockstar Games, Dan Houser, anunciou nesta quarta-feira (2) que está trabalhando em **um novo jogo de comédia em mundo aberto**. Ainda sem título, o game está em desenvolvimento pela equipe da empresa em Marin, nos Estados Unidos, e receberá mais detalhes em 2027.\n\nContinua após a publicidade\n\nO projeto será focado em narrativa e consiste em um jogo de ação e aventura que promete sátira em mundo aberto. Além de Houser, o título contará com a participação de Lazlow Jones, que trabalhou com o cofundador da Rockstar durante sua época na Take-Two Interactive, e de Michael Unsworth, **corroteirista de GTA 5 e de ambos os jogos de Red Dead Redemption**.\n\n**O novo jogo de mundo aberto será liderado pela equipe da Absurd Marin, chefiada** pelo diretor criativo do Dead Space original (2008) e de vários jogos da franquia Call of Duty, **Bret Robbins**. O time conta com veteranos da Sledgehammer, Telltale, Naughty Dog, Rocksteady e Creative Assembly.\n\n> \"É mais um jogo de mundo aberto; estamos construindo-o com a nossa equipe em Marin\", afirmou o ex-chefão da Rockstar em um vídeo publicado no X. \"Quer dizer, essa equipe se uniu de forma muito sólida, e o jogo realmente ganhou vida\", prosseguiu. \"Então, acho que estamos muito empolgados. É um jogo de comédia em mundo aberto, então vamos ver se conseguimos fazer isso funcionar bem, mas estou discretamente confiante de que eles estão fazendo um trabalho incrível.\"\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nHouser, que atuará como diretor criativo e roteirista principal do projeto, destaca que a história será sobre desajustados e abordará tipos diferentes de heróis.\n\n**A editora que cuidará do marketing e do lançamento do jogo será a sul-coreana Smilegate**, conhecida por Crossfire e pelo MMORPG Lost Ark. A empresa investe em outro jogo da Absurd Ventures desde 2024, descrito como um título de ação e aventura sci-fi em mundo aberto ambientado no universo criado por Houser, A Better Paradise.\n\n## **Nem todo mundo que saiu da Rockstar conquistou sucesso depois**\n\nAté o momento, a empreitada de Dan Houser parece estar dando certo. Embora a Absurd Ventures não tenha lançado nenhum jogo desde a sua fundação, em 2021, a empresa já publicou ficções em áudio, romances, histórias em quadrinhos e curtas de animação.\n\nApesar desse aparente sucesso, que só vai se provar com o lançamento dos games em produção, nem todo mundo que sai da Rockstar alcança o mesmo resultado. Basta ver MindsEye, jogo da Build a Rocket Boy, estúdio cofundado por Leslie Benzies (ex-presidente da Rockstar North) que enfrentou uma terceira onda de demissões e ficou à beira do fechamento após o fracasso monumental do título em 2025.\n\n### Fonte\n\nNotebook Check\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\ninscreva-se\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/PrpsJ-Veep5Gl2sUD3r4tPIU5Zs=/1200x675/smart/filters:format(webp):quality(85)/0574f9f7-9382-4f5f-8c8a-53a41f27be46.jpg",
-    "https://tl.ctcdn.com.br/lTBe_7b-kG87qLe0i9XHdeIsAvo=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "GTA",
-    "2027"
-   ],
-   "searches": []
-  },
-  {
-   "id": "ncedailycomreleases202611261130075004htm",
-   "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
-   "published": "2026-12-03T09:34:08+00:00",
-   "summary": "Astronomers hunting for exoplanets have discovered a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist. The system contains two dead stars and a red dwarf that somehow survived the dramatic transformation of its closest stellar companion. Its unexpected orbital arrangement challenges existing theories of stellar evolution.",
-   "score": 7.56,
-   "why": [
-    "Em alta no Google: star"
-   ],
-   "also_in": [],
-   "image": "",
-   "text": "Astronomers have discovered an extraordinary stellar system just 28 light-years from Earth that challenges our understanding of how stars live, die and interact as they evolve.\n\nGiven the name Welopōʻai, this unusual triple-star system was discovered by an international team of scientists led by the Trottier Institute for Research on Exoplanets (IREx) at Université de Montréal.\n\nThey detail their discovery in a study published in Astronomy & Astrophysics .\n\nThe system contains two white dwarfs, the extremely dense remnants of Sun-like stars that have exhausted their fuel, and a red dwarf, a star much dimmer than the Sun.\n\nThe scientists stumbled upon this remarkable configuration, unlike anything else known in the Sun’s neighborhood, while searching for planets around the red dwarf.\n\n“We were actually looking for planets,” explained IREx researcher Étienne Artigau, the study’s lead author. “Instead, we found something much more surprising.”\n\nThe discovery began with the SPectropolarimètre InfraROUge (SPIRou) instrument at the Canada-France-Hawaii Telescope on Maunakea, Hawaiʻi. SPIRou is designed to detect exoplanets by measuring the tiny changes in a star’s velocity caused by orbiting planets.\n\nBut one nearby red dwarf behaved differently: the scientists detected velocity variations of nearly 16 kilometers per second, more than a thousand times larger than expected. After several years of follow-up observations, the team established that the unseen companion had a mass greater than half that of the Sun.\n\n“The unusual combination of high mass and very low brightness left only one plausible explanation: it was the remnant of a dead star,” explained Charles-Antoine Parent, an undergraduate student at Université Laval and co-author of the study.\n\n\"The most likely explanation was a white dwarf, although a neutron star or even a black hole couldn't be ruled out.\"\n\nThe team turned to the Gemini North telescope, also on Maunakea.\n\nUsing high-resolution images from its ‘Alopeke instrument, they directly detected a faint companion: a white dwarf. A second, much more distant white dwarf was already known to be part of the system.\n\nA red dwarf and a white dwarf therefore orbit close to one another, while the second white dwarf orbits the pair. No comparable system is known within 100 light-years of Earth.\n\nWhite dwarfs are the final stage in the lives of most stars, including the Sun, but precise measurements of their masses remain rare. The team measured the mass of the newly identified white dwarf with an uncertainty of less than one per cent, providing a valuable test of models of stellar evolution and the physics of matter at extreme densities.\n\nBefore becoming a white dwarf, the companion was a star about 40 per cent more massive than the Sun. As it became a giant, it expanded to several hundred times its original size, and the red dwarf must have been orbiting close enough that a dramatic interaction was almost inevitable.\n\nIn many similar systems, the expanding star can engulf its companion or even cause the two stars to merge. Against all expectations, Welopōʻai’s red dwarf appears to have survived and remains in a surprisingly wide, stable orbit.\n\n“This system should not exist,” said UdeM professor Patrick Dufour, who specializes in white dwarfs and co-authored the study. “We have no clean explanation for how it got here. That is the question driving our next observations.”\n\nAmong the team’s next objectives is to better understand the gravitational interactions between the three stars and determine whether those interactions could help explain the system’s unusual evolutionary history.\n\n“Discoveries like this remind us that our own cosmic neighborhood still contains remarkable surprises,” says Étienne Artigau.\n\n“Even when we’re searching for planets, our Universe often has something completely unexpected waiting for us.”\n\nThe name Welopōʻai was arrived at through A Hua He Inoa (“To Call Forth a Name”), a program of the ‘Imiloa Astronomy Center of Hawaiʻi. Welopōʻai combines welo (an inherited or family trait) and pō‘ai (an orbit or circular path), evoking a “path of family traits.”\n\n“Welopōʻai, a peculiar triple system 8 pc from the Sun,” by Étienne Artigau et al., was published Nov. 19, 2026 in Astronomy & Astrophysics .\n\nThe project combines observations from SPIRou and the Gemini North telescope and brings together researchers from 10 countries: Canada, Spain, Burkina Faso, France, Switzerland, the United Kingdom, the United States, Chile, China and Portugal.\n\nMaterials provided by University of Montreal . Note: Content may be edited for style and length.\n\nStanford Scientists Discover a Material That Could Revolutionize Computer Chips\n\nNASA’s Largest Deep-Space Spacecraft Is About To Slingshot Past Earth\n\nScientists Uncover Recipe for One of the World’s Most Important Cancer Drugs\n\nScientists Are Uncovering the Hidden Origins of Rheumatoid Arthritis\n\nStay informed with ScienceDaily's free email newsletter, updated daily and weekly. Or view our many newsfeeds in your RSS reader:\n\nKeep up to date with the latest news from ScienceDaily via social networks:\n\nTell us what you think of ScienceDaily -- we welcome both positive and negative comments. Have any problems using the site? Questions?",
-   "text_source": "basic",
-   "images": [
-    "https://www.sciencedaily.com/images/1920/welopoai-triple-star-system.webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "28"
-   ],
-   "searches": []
-  },
-  {
-   "id": "reviewamdrevelanovoschipsryzen8000paraia",
-   "title": "AMD revela novos chips Ryzen 8000 para IA",
-   "source": "TecMundo",
-   "url": "https://www.estadao.com.br/tecmundo/produto-e-review/amd-revela-novos-chips-ryzen-8000-para-ia/",
-   "published": "2026-12-03T17:00:00+00:00",
-   "summary": "",
-   "score": 5.72,
-   "why": [
-    "2 sites cobrindo",
     "Tema de alto interesse"
    ],
-   "also_in": [
-    {
-     "source": "Ars Technica",
-     "url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/"
-    }
-   ],
-   "image": "https://www.estadao.com.br/resizer/v2/IGIB7NEK2JAALASGBLB6PMII4U.jpg?quality=80&auth=a84fa2ec0bb858b0a3e17bb2822e4a6ee6f8910ae565811c98ecf4e6a5a56317&width=710",
-   "text": "A AMD anunciou uma nova leva de processadores das famílias Ryzen 8000 e Ryzen PRO 8000 para desktops . O mais interessante desse lançamento é que os modelos operam com a arquitetura Zen 4, já bem antiga no mercado, diferentemente dos produtos mais recentes da companhia vermelha, que trabalham com o Zen 5. Ao todo, a companhia revelou 13 novos modelos para as linhas de uso convencional e corporativo. Como é de se esperar, os produtos da série PRO não são voltados necessariamente para o usuário doméstico, mas sim para quem trabalha com criação de conteúdo ou em ambientes empresariais. O grande destaque dessa chegada fica com o AMD Ryzen 7 8695G , equipado com oito núcleos e 16 threads, com uma frequência máxima de 5,0 GHz. Ele também conta com os gráficos integrados Radeon 780M, já conhecidos pelos usuários por estarem integrados em modelos mais antigos, como o Ryzen 7 8700G . Dentre os modelos do portfólio convencional, a AMD lançou sete modelos, além de uma versão PRO do 8695G. Confira abaixo: AMD Ryzen 7 8695G; AMD Ryzen 7 8695F; AMD Ryzen 5 8595G; AMD Ryzen 5 8495G; AMD Ryzen 5 8495GE; AMD Ryzen 5 8395F; AMD Ryzen 3 8295GE. Versões PRO da linha trazem tecnologias adicionais de segurança Foto: Internet/Reprodução Oportunidade : confira nossos cupons KaBuM! disponíveis e aproveite os descontos Novos modelos têm baixo TDP Outro ponto interessante está na presença de modelos com o sufixo GE, que operam com um TDP de apenas 35 W , enquanto as variantes convencionais trabalham com 65 W. Esses chips de menor consumo energético são particularmente interessantes para a montagem de computadores compactos. O comunicado também aponta que a empresa continua seus investimentos na execução de inteligência artificial diretamente no hardware com a tecnologia Ryzen AI. A ideia é que a NPU assuma parte das operações relacionadas à IA sem sobrecarregar necessariamente os núcleos convencionais do processador ou depender do processamento em nuvem. Por falar em lançamentos, a Asus começou a vender os primeiros PCs com o chip RTX Spark por até R$ 49 mil no Brasil . Siga o TecMundo no X, Instagram, Facebook e YouTube e assine a nossa newsletter para receber as principais notícias e análises diretamente no seu e-mail. Com informações de Wccftech",
-   "text_source": "rss",
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/0fqGhz-iV_SnIv-5H2DhHpNZdKg=/1200x675/smart/filters:format(webp):quality(85)/28865af5-183c-4792-88c9-9a57317f5712.png",
+   "text": "Parceiro\n\nPublicidade\n\nHome\n\nNotícias\n\nTudo sobre Inteligência Artificial\n\n# Google lança Gemini 4 Live com sotaque brasileiro e resposta 3x mais rápida\n\nPor André Lourenti Magalhães • Editado por Jones Oliveira \\| 04/12/2026 às 11:08\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mail\n\nPrefira o CT no Google\n\nCT Link\n\n:quality(85)/28865af5-183c-4792-88c9-9a57317f5712.png)Marcelo Salvatico/Canaltech\n\nO Google lançou os novos modelos **Gemini 4 Live** e **Gemini 4 Live Translate**, usados em conversas por voz com o assistente de IA. A nova geração está mais rápida para responder e evita aquele silêncio constrangedor antes de uma resposta.\n\nContinua após a publicidade\n\nDe acordo com a empresa, o Live Translate consegue manter a tradução em tempo real “cada vez mais perto do ritmo de uma conversa diária”. A latência inicial (tempo de resposta do intérprete) reduziu pela metade nos testes da empresa, enquanto o intervalo entre interações caiu de três para dois segundos.\n\nA busca com voz no Search Live também foi atualizada com os novos modelos e agora traz resultados em mais de um formato. Durante uma conversa com a IA, é possível acompanhar o vídeo em tempo real, respostas em textos e imagens (quando necessário).\n\nVale reforçar que as novas IAs podem ser usadas em diferentes serviços do Google, desde conversas pelo Gemini Live até o Google Tradutor.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Gemini amplia sotaques\n\nA atualização para os novos modelos também aumenta o acesso aos **novos sotaques regionais** incorporados pelo Google, incluindo opções em português. Em teste feito pelo Canaltech, o app do Gemini tem 11 opções de vozes diferentes no idioma, incluindo duas em português de Portugal.\n\nAs vozes desembarcaram no app em novembro deste ano, mas agora foram atualizadas para os novos parâmetros de latência e tradução da IA. Para descobrir as novas opções, basta acessar a seção “Voz” dentro das configurações do aplicativo do Gemini.\n\nSaiba como funciona o Gemini Live para conversas em áudio.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\ninscreva-se\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
    "images": [
-    "https://www.estadao.com.br/resizer/v2/IGIB7NEK2JAALASGBLB6PMII4U.jpg?quality=80&auth=a84fa2ec0bb858b0a3e17bb2822e4a6ee6f8910ae565811c98ecf4e6a5a56317&width=710"
+    "https://tl.ctcdn.com.br/0fqGhz-iV_SnIv-5H2DhHpNZdKg=/1200x675/smart/filters:format(webp):quality(85)/28865af5-183c-4792-88c9-9a57317f5712.png",
+    "https://tl.ctcdn.com.br/gAgQk-TnVOnZ6gkzX4TrkyqHCNU=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "Ryzen",
-    "8000",
+    "Gemini",
+    "4",
+    "Live"
+   ],
+   "searches": [
+    "gemini 4 live",
+    "gemini 4 argon live",
+    "gemini 4 carbon live",
+    "gemini 4 argon live test"
+   ]
+  },
+  {
+   "id": "denovoceoecomponentemaiscarodizvazamento",
+   "title": "iPhone 18 atrasa por causa de novo CEO e componente mais caro, diz vazamento",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/smartphone/iphone-18-atrasa-por-causa-de-novo-ceo-e-componente-mais-caro-diz-vazamento/",
+   "published": "2026-12-04T12:01:45+00:00",
+   "summary": "iPhone 18 atrasa por causa de novo CEO e componente mais caro, diz vazamento A produção do iPhone 18 pode sofrer novos atrasos por causa do aumento no preço das memórias e de decisões estratégicas do novo CEO da Apple , John Ternus. Segundo um vazamento publicado na rede social chinesa Weibo, os dois fatores afetaram o cronograma do celular básico mais do que a empresa esperava. O lançamento da pr",
+   "score": 4.65,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/ALwxdYDQDye4S7CXxsWM9_kR6tg=/1200x675/smart/filters:format(webp):quality(85)/a7245e49-ecd4-4c65-9ab2-d6b412abd456.jpg",
+   "text": "Parceiro\n\nPublicidade\n\nHome\n\nNotícias\n\nTudo sobre Smartphone\n\n# iPhone 18 atrasa por causa de novo CEO e componente mais caro, diz vazamento\n\nPor Nathan Vieira \\| 04/12/2026 às 09:01\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mail\n\nPrefira o CT no Google\n\nCT Mobile\n\n:quality(85)/a7245e49-ecd4-4c65-9ab2-d6b412abd456.jpg)Ivo Meneghel Jr./ Canaltech\n\nA produção do **iPhone 18** **pode sofrer novos atrasos** por causa do **aumento no preço** das memórias e de decisões estratégicas do **novo CEO da Apple**, John Ternus. Segundo um vazamento publicado na rede social chinesa Weibo, os dois fatores afetaram o cronograma do celular básico mais do que a empresa esperava.\n\nContinua após a publicidade\n\nO lançamento da próxima geração está previsto para março a junho de 2027, mas ainda não há confirmação oficial sobre possíveis mudanças na data.\n\n- 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas\n\nA informação foi divulgada pelo perfil Fixed Focus Digital, conhecido por antecipar rumores sobre produtos da Apple. Em uma publicação anterior, o leaker afirmou que a produção em massa do **iPhone 18** e do **iPhone 18e** havia sido adiada de outubro de 2026 para janeiro de 2027.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nAgora, uma nova publicação aponta que o encarecimento dos componentes de memória e decisões tomadas por Ternus contribuíram para o problema. O informante não explicou quais escolhas do executivo teriam interferido na fabricação.\n\n## **Produção do iPhone 18 enfrenta falta de informações**\n\nO vazamento também menciona uma situação incomum na cadeia de fornecedores da Apple, a falta de informações sobre o **desenvolvimento do iPhone 18**.\n\nDe acordo com Fixed Focus Digital, outras fontes do setor ainda não teriam encontrado evidências dos moldes de fabricação do modelo básico. Esses moldes ajudam a definir o formato e as dimensões do aparelho antes do início da produção em larga escala.\n\nSó que alguns modelos físicos de demonstração já apareceram em vazamentos e indicam que o **iPhone 18** deve manter um visual bastante parecido com o da geração anterior. Outros rumores indicam que o iPhone 18e pode mudar bastante de visual; veja o que esperar.\n\n## **iPhone 18 pode ganhar chip A20 e mais memória RAM**\n\nApesar dos possíveis atrasos, alguns rumores já apontam melhorias. Uma das principais novidades seria o **chip A20**, que deve equipar o aparelho. A expectativa é de uma nova geração de processadores da empresa.\n\nContinua após a publicidade\n\nOutra possível mudança envolve a memória RAM. O **iPhone 18 pode passar dos 8 GB** presentes no modelo anterior para 9 GB, o que representaria um pequeno aumento na capacidade disponível para manter aplicativos e tarefas em funcionamento.\n\nO aparelho também poderia receber o modem C2, desenvolvido pela própria Apple para cuidar da conexão com redes móveis.\n\nA bateria é outro componente que aparece nos rumores. Informações anteriores indicaram que o modelo poderia ganhar uma capacidade maior, embora ainda não existam números concretos sobre essa possível mudança.\n\n## **Preço do iPhone 18 também pode subir**\n\nContinua após a publicidade\n\nO **aumento nos custos de componentes** também pode afetar o preço final do celular. Rumores anteriores já apontavam para a possibilidade de um **reajuste na linha iPhone 18**, seguindo uma tendência de aumento observada em outros modelos da Apple.\n\nAinda não há estimativas de valores ou confirmação de que o encarecimento das memórias será repassado diretamente aos consumidores.\n\nUm relato anterior apontou que o iPhone pode ficar mais caro por causa da Samsung, que teria recusado um pedido da Apple para manter os preços de componentes que ajudam a estabilizar a energia nos circuitos dos celulares e são usados em grande quantidade.\n\n### Fonte\n\nMac Rumors\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\ninscreva-se\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/ALwxdYDQDye4S7CXxsWM9_kR6tg=/1200x675/smart/filters:format(webp):quality(85)/a7245e49-ecd4-4c65-9ab2-d6b412abd456.jpg",
+    "https://tl.ctcdn.com.br/kuU6Eb-43LjJacbnxrry2vK5tW8=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "18",
+    "CEO"
+   ],
+   "searches": [
+    "18 ceo",
+    "ceo 18 años",
+    "ceo 18 years old",
+    "ceo 18 year old girl",
+    "ceo 18 tahun",
+    "ceo 18 anyos na babae"
+   ]
+  },
+  {
+   "id": "sung50polegadascominteligenciaartificial",
+   "title": "TV da Samsung com inteligência artificial e camada de pontos quânticos promete imagens mais vivas",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/04/reviews/smart-tv-samsung-50-polegadas-com-inteligencia-artificial/",
+   "published": "2026-12-04T16:50:59+00:00",
+   "summary": "Apesar da tecnologia QLED e uma série de recursos modernos, ela é um modelo de entrada dentro da linha QLED da Samsung. Por isso, vale olhar com atenção para o que ela oferece e saber o que ficou de fora O post TV da Samsung com inteligência artificial e camada de pontos quânticos promete imagens mais vivas apareceu primeiro em Olhar Digital .",
+   "score": 4.35,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://img.odcdn.com.br/wp-content/uploads/2026/12/Produtos-e-Reviews-Samsung-QLED-Q7F-50-polegadas-1.jpg",
+   "text": "- Produtos e Reviews\n\n# TV da Samsung com inteligência artificial e camada de pontos quânticos promete imagens mais vivas\n\nApesar da tecnologia QLED e uma série de recursos modernos, ela é um modelo de entrada dentro da linha QLED da Samsung. Por isso, vale olhar com atenção para o que ela oferece e saber o que ficou de fora\n\n[](https://olhardigital.com.br/author/marcelo-valladao/)\n\nMarcelo Valladão04/12/2026 13:50\n\nPrefira o OD no Google\n\n0 WhatsApp WhatsApp Instagram Facebook LinkedIn\n\nDiferentemente de uma TV LED convencional, o modelo utiliza uma camada de pontos quânticos - Imagem: Divulgação/Samsung\n\nCompartilhe:\n\n[](whatsapp://send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F04%2Freviews%2Fsmart-tv-samsung-50-polegadas-com-inteligencia-artificial%2F \"Compartilhar no Whatsapp\")[](https://api.whatsapp.com/send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F04%2Freviews%2Fsmart-tv-samsung-50-polegadas-com-inteligencia-artificial%2F \"Compartilhar no Whatsapp Web\")[](https://www.instagram.com/olhardigital \"Olhar Digital no Instagram\")[](https://www.facebook.com/dialog/share?app_id=1882213598731962&display=popup&href=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F04%2Freviews%2Fsmart-tv-samsung-50-polegadas-com-inteligencia-artificial%2F \"Compartilhar no Facebook\")[](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F04%2Freviews%2Fsmart-tv-samsung-50-polegadas-com-inteligencia-artificial%2F&title=TV+da+Samsung+com+intelig%C3%AAncia+artificial+e+camada+de+pontos+qu%C3%A2nticos+promete+imagens+mais+vivas%20-%20Olhar%20Digital&source=Olhar%20Digital \"Compartilhar no Linkedin\")[](https://t.me/share/url?url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F04%2Freviews%2Fsmart-tv-samsung-50-polegadas-com-inteligencia-artificial%2F&text=TV+da+Samsung+com+intelig%C3%AAncia+artificial+e+camada+de+pontos+qu%C3%A2nticos+promete+imagens+mais+vivas%20-%20Olhar%20Digital&to= \"Compartilhar no Telegram\")[](mailto://?subject=Gostaria%20de%20compartilhar%20este%20link%20do%20Olhar%20Digital%20com%20voc%C3%AA&body=https://olhardigital.com.br/2026/12/04/reviews/smart-tv-samsung-50-polegadas-com-inteligencia-artificial/ \"Compartilhar por email\")\n\nPrefira o OD no Google\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nTudo sobre Samsung\n\nver mais\n\nA Samsung QLED Q7F de 50 polegadas chega como uma opção para quem procura uma Smart TV 4K de uma marca conhecida, com boa variedade de aplicativos e tecnologias para melhorar a experiência de assistir a filmes, séries, programas de TV e até jogar. O modelo faz parte da linha 2025 e traz como principais atrações o painel de Pontos Quânticos, o processador com inteligência artificial e a plataforma Tizen.\n\nContinua após a publicidade\n\nMas será que a presença da tecnologia QLED é suficiente para transformar a Q7F em uma boa escolha? A resposta depende bastante do perfil de uso e, principalmente, das expectativas de quem pretende comprar uma televisão nessa faixa de mercado.\n\nSamsung Vision AI TV 50\" QLED Ultra 4K Q7F 2025\n\nR$ 3.599,00R$ 2.999,00\n\nMercado Livre\n\nIr à loja\n\n## **Tela QLED: o destaque da televisão**\n\nTV Samsung QLED Q7F 50 polegadas tem como diferencial tecnologia que utiliza pontos quânticos no aprimoramento da imagem – Imagem: Divulgação/Samsung\n\nO principal argumento da Q7F está na tecnologia QLED. Diferentemente de uma TV LED convencional, o painel utiliza uma camada de Pontos Quânticos para reproduzir uma gama ampla de cores, com a proposta de entregar imagens mais vivas e tonalidades mais precisas.\n\nLeia também\n\n- \\\\\n**Logitech G anuncia novos mouses, teclado e headset da linha PRO no Brasil** \\\\\n\\\\\nGames e Consoles4 min\n- \\\\\n**Dell 14 é o notebook de 14 polegadas para quem quer trabalhar e estudar sem complicação** \\\\\n\\\\\nLounge Dell8 min\n- \\\\\n**A forma como medimos o segundo pode mudar; entenda o motivo** \\\\\n\\\\\nCiência e Espaço3 min\n\nNa prática, isso pode fazer diferença em filmes, animações, documentários e transmissões esportivas, especialmente em conteúdos produzidos em 4K. A Samsung também destaca a certificação Pantone, o recurso Color Booster Pro e a tecnologia Quantum HDR, que trabalha para melhorar a reprodução de cores e o contraste.\n\nA resolução é de 3.840 x 2.160 pixels, o conhecido 4K, e o processador Q4 AI faz o chamado upscaling: tenta melhorar conteúdos de resolução inferior para que aproveitem melhor a tela. É um recurso interessante para quem ainda assiste a canais de TV aberta, vídeos antigos ou conteúdos que não foram produzidos em 4K.\n\nÉ importante, porém, não confundir QLED com as tecnologias de imagem mais avançadas da própria Samsung. A Q7F não tem iluminação Mini LED nem escurecimento local avançado. Em cenas escuras, portanto, o contraste e a profundidade dos tons pretos não chegam ao nível de televisores mais sofisticados.\n\nOutro ponto é o brilho. Testes independentes da família Q7F 2025 apontam limitações na reprodução de conteúdos HDR, especialmente em ambientes muito iluminados. Isso significa que a tecnologia HDR está presente, mas não necessariamente proporciona aquele impacto visual de modelos mais caros.\n\n## **Inteligência artificial e sistema Tizen**\n\nA Q7F traz o processador Q4 AI e recursos da plataforma Vision AI. Além do aprimoramento de imagem, a inteligência artificial aparece em funções como o Color Booster Pro, que ajusta as cores de acordo com o conteúdo exibido.\n\nOutro recurso interessante é o Vision AI Companion, que permite interagir com a televisão por voz e fazer perguntas. A Bixby também está integrada, e a TV oferece compatibilidade com Alexa.\n\nRecurso de comandar a TV pela voz, fazer perguntas diretamente e integrar com a Alexa se mostram muito atrativos\n\nO sistema operacional é o Tizen, plataforma da Samsung que reúne aplicativos de streaming, serviços de música e outros recursos. Netflix, YouTube, Prime Video e demais serviços populares fazem parte da experiência das Smart TVs da marca.\n\nUm diferencial importante é a promessa de até sete anos de atualizações do sistema operacional One UI Tizen. Isso ajuda a prolongar a vida útil da televisão no que diz respeito à plataforma e aos recursos de software.\n\nContinua após a publicidade\n\nA TV também conta com Samsung TV Plus, serviço gratuito de canais pela internet, integração com SmartThings para controlar dispositivos conectados e Apple AirPlay para transmitir conteúdos de aparelhos compatíveis.\n\n## **E para assistir a esportes e jogar?**\n\nAqui encontramos algumas limitações importantes. A Samsung Q7F tem painel com frequência nativa de 60 Hz. Isso é suficiente para assistir a filmes, séries, novelas, programas e boa parte das transmissões esportivas, mas não é o ideal para quem procura uma experiência mais avançada em videogames.\n\nEmbora tenha Motion Xcelerator, modo automático de baixa latência (ALLM), Gaming Hub e algumas ferramentas de otimização para jogos, a televisão não oferece painel de 120 Hz, VRR ou HDMI 2.1. Na prática, isso significa que consoles como PlayStation 5 e Xbox Series X não poderão aproveitar os recursos de imagem em 4K a 120 quadros por segundo.\n\nContinua após a publicidade\n\nO Gaming Hub merece destaque: ele permite acessar serviços de jogos em nuvem, como Xbox Cloud Gaming e GeForce Now, sem precisar conectar um console tradicional, desde que o serviço esteja disponível e o usuário tenha a assinatura ou acesso necessário.\n\nPortanto, é uma TV que atende bem a quem joga ocasionalmente, mas não é a escolha mais indicada para jogadores exigentes.\n\n## **Som: suficiente para o dia a dia**\n\nNo áudio, a Q7F traz sistema de dois canais, com potência total de 20 W. É uma configuração comum nessa categoria e deve atender bem a ambientes pequenos e médios, especialmente para assistir à programação cotidiana.\n\nA Samsung inclui recursos como Som Adaptativo, Som em Movimento Virtual e Q-Symphony, tecnologia que permite combinar os alto-falantes da TV com uma soundbar compatível da marca.\n\nSom adaptativo muda conforme a cena exibida – Imagem: Divulgação/Samsung\n\nContinua após a publicidade\n\nApesar disso, quem gosta de assistir a filmes com efeitos sonoros mais envolventes, graves fortes e diálogos bem destacados provavelmente sentirá falta de um sistema de áudio mais robusto. Nesse caso, uma soundbar pode ser um complemento interessante.\n\nO design segue uma proposta discreta, com bordas finas e acabamento preto. A televisão pode ser instalada sobre um móvel ou fixada na parede, utilizando suporte compatível com o padrão VESA 200 x 200 mm.\n\nNa conectividade, são três entradas HDMI, uma USB-A, entrada de rede Ethernet, Wi-Fi 5 e Bluetooth 5.3. Uma das conexões HDMI oferece eARC, facilitando a ligação com soundbars e equipamentos de áudio compatíveis.\n\nÉ um conjunto suficiente para a maioria dos usuários, embora a presença de apenas uma entrada USB possa incomodar quem costuma conectar vários acessórios.\n\n## **Principais especificações**\n\n| Característica | Samsung Q7F 50″ |\n| --- | --- |\n| Modelo | QN50Q7FAAGXZD |\n| Tela | QLED |\n| Resolução | 4K (3.840 x 2.160) |\n| Frequência | 60 Hz |\n| Processador | Q4 AI |\n| HDR | Quantum HDR e HDR10+ |\n| Sistema | Tizen / One UI |\n| Áudio | 20 W, 2 canais |\n| HDMI | 3 entradas |\n| USB | 1 entrada USB-A |\n| Wi-Fi | Wi-Fi 5 |\n| Bluetooth | 5.3 |\n\nContinua após a publicidade\n\n_Especificações consultadas na página oficial da Samsung Brasil._\n\n## **Vale a pena comprar a Samsung QLED Q7F?**\n\nA Samsung Q7F de 50 polegadas é uma Smart TV com bons recursos de conectividade, sistema operacional completo e uma tela QLED que promete uma reprodução de cores mais ampla do que a encontrada em modelos LED básicos.\n\nSeu conjunto de inteligência artificial, o acesso a diferentes serviços de streaming, a integração com dispositivos inteligentes e a promessa de atualizações do Tizen por sete anos também são pontos positivos.\n\nPor outro lado, é preciso ter consciência de suas limitações. O painel de 60 Hz, a ausência de HDMI 2.1 e VRR e as restrições de brilho e contraste em conteúdos HDR mostram que estamos diante de uma QLED de entrada, não de uma televisão voltada a quem busca qualidade de imagem premium.\n\n**Nosso veredito:** a Q7F pode ser uma boa escolha para quem quer uma televisão 4K de 50 polegadas para o uso cotidiano, assistir a streaming, TV aberta e jogar ocasionalmente. Entretanto, se o objetivo é aproveitar ao máximo filmes em HDR, ter pretos mais profundos ou jogar em 120 Hz, vale pesquisar modelos superiores ou concorrentes com recursos mais avançados.\n\nO preço será decisivo nessa escolha: se aparecer com uma boa diferença em relação às QLED mais completas, pode fazer sentido. Se estiver próxima de modelos com painel de 120 Hz ou melhor desempenho em HDR, a compra merece ser reconsiderada.\n\nMarcelo Valladão\n\nMarcelo Valladão é redator(a) no Olhar Digital\n\nVer todos os artigos →\n\n### Comentários (0)\n\nVer comentários\n\nVer todos os 0 comentários →\n\nComentários (0)\n\nCarregar maiscomentário(s)\n\nCancelar Enviar\n\nTags: Inteligência Artificial Samsung\n\n**Gostou? Compartilhe!** Ajude mais pessoas a ficarem informadas.\n\nPrefira o OD no Google\n\n[](whatsapp://send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F04%2Freviews%2Fsmart-tv-samsung-50-polegadas-com-inteligencia-artificial%2F \"Compartilhar no Whatsapp\")[](https://api.whatsapp.com/send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F04%2Freviews%2Fsmart-tv-samsung-50-polegadas-com-inteligencia-artificial%2F \"Compartilhar no Whatsapp Web\")[](https://www.instagram.com/olhardigital \"Olhar Digital no Instagram\")[](https://www.facebook.com/dialog/share?app_id=1882213598731962&display=popup&href=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F04%2Freviews%2Fsmart-tv-samsung-50-polegadas-com-inteligencia-artificial%2F \"Compartilhar no Facebook\")[](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F04%2Freviews%2Fsmart-tv-samsung-50-polegadas-com-inteligencia-artificial%2F&title=TV+da+Samsung+com+intelig%C3%AAncia+artificial+e+camada+de+pontos+qu%C3%A2nticos+promete+imagens+mais+vivas%20-%20Olhar%20Digital&source=Olhar%20Digital \"Compartilhar no Linkedin\")[](https://t.me/share/url?url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F04%2Freviews%2Fsmart-tv-samsung-50-polegadas-com-inteligencia-artificial%2F&text=TV+da+Samsung+com+intelig%C3%AAncia+artificial+e+camada+de+pontos+qu%C3%A2nticos+promete+imagens+mais+vivas%20-%20Olhar%20Digital&to= \"Compartilhar no Telegram\")[](mailto://?subject=Gostaria%20de%20compartilhar%20este%20link%20do%20Olhar%20Digital%20com%20voc%C3%AA&body=https://olhardigital.com.br/2026/12/04/reviews/smart-tv-samsung-50-polegadas-com-inteligencia-artificial/ \"Compartilhar por email\")\n\n## Notícias relacionadas\n\n\\\\\n\\\\\nProdutos e ReviewsAlém de telas rachadas, iPhone Duo apresenta novos sinais de falhaRodrigo Mozelli \\\\\n\\\\\nProdutos e ReviewsJBL Tour Pro 3 vs. Sony WF-1000XM5: qual é o melhor fone Bluetooth premium?Marcelo Valladão \\\\\n\\\\\nProdutos e ReviewsFala invisível: fone lê movimento da língua até de lábios fechadosValdir Antonelli \\\\\n\\\\\nProdutos e ReviewsRobô aspirador compacto promete facilitar a limpeza da casa por baixo investimentoMarcelo Valladão\n\nOutros Reviews\n\n\\\\\n\\\\\nGames e ConsolesReview Diablo IV no Switch 2: o inferno cabe na mochila, mas exige Wi-Fi \\\\\n\\\\\nGames e ConsolesReview: Dog Man: Bark in Action é uma aventura divertida para toda a família \\\\\n\\\\\nGames e ConsolesMonster Hunter Wilds chega ao Nintendo Switch 2 com fôlego de sobra e ótima adaptação",
+   "text_source": "firecrawl",
+   "images": [
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/Produtos-e-Reviews-Samsung-QLED-Q7F-50-polegadas.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/Marcelo-Vallado-150x150.jpeg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Produtos-e-Reviews-Samsung-QLED-Q7F-50-polegadas-1920x1080.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Produtos-e-Reviews-Samsung-QLED-Q7F-50-polegadas-1.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Produtos-e-Reviews-Samsung-QLED-Q7F-50-polegadas-1-1024x576.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Logitech-G-Logitech-G-1.png",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/Dell_14-3-4-695x500.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/tempo-segundo.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Produtos-e-Reviews-Samsung-QLED-Q7F-50-polegadas-2-1024x576.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/iphone_duo-365x232.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Produtos-e-Reviews-comparativo-JBL-Tour-Pro-3-vs.-Sony-WF-1000XM5-365x232.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "Samsung"
+   ],
+   "searches": []
+  },
+  {
+   "id": "atadosignature27vejaoqueamarcasacrificou",
+   "title": "Motorola revela \"versão barata\" do Signature 27; veja o que a marca sacrificou",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/smartphone/motorola-revela-versao-barata-do-signature-27-veja-o-que-a-marca-sacrificou/",
+   "published": "2026-12-04T13:34:05+00:00",
+   "summary": "Motorola revela \"versão barata\" do Signature 27; veja o que a marca sacrificou A Motorola começou a vender uma versão mais acessível do Signature 27 , seu novo celular ultrapremium, mas a redução de preço veio acompanhada de mudanças importantes na ficha técnica. A fabricante diminuiu tanto o armazenamento quanto a capacidade da bateria , algo que pode pesar para quem esperava encontrar o mesmo ap",
+   "score": 4.15,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/I3e7hnozz_7qolhmste0WnYwFM8=/1200x675/smart/filters:format(webp):quality(85)/b38898f5-bec6-4057-826c-acf4300e541c.jpg",
+   "text": "Parceiro\n\nPublicidade\n\nHome\n\nNotícias\n\nTudo sobre Smartphone\n\n# Motorola revela \"versão barata\" do Signature 27; veja o que a marca sacrificou\n\nPor João Melo \\| 04/12/2026 às 10:34\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mail\n\nPrefira o CT no Google\n\nCT Mobile\n\n:quality(85)/b38898f5-bec6-4057-826c-acf4300e541c.jpg)Ivo Meneghel Jr/ Canaltech\n\nA Motorola começou a vender uma versão mais acessível do Signature 27, seu novo celular ultrapremium, mas a redução de preço veio acompanhada de mudanças importantes na ficha técnica. A fabricante diminuiu **tanto o armazenamento quanto a capacidade da bateria**, algo que pode pesar para quem esperava encontrar o mesmo aparelho por um valor menor.\n\nContinua após a publicidade\n\nO dispositivo com a nova configuração chegou à Alemanha no dia 3 de dezembro por **€ 1.699 (cerca de R$ 10.449 na cotação atual)**, enquanto a edição mais completa continua disponível por **€ 1.899 (aproximadamente R$ 11.679),** uma diferença de € 200.\n\n- 📱 Veja as melhores promoções de celulares no WhatsApp do CT Ofertas\n\nA nova edição combina 256 GB de armazenamento com uma bateria de 5.500 mAh. Já o modelo mais completo oferece 512 GB de espaço interno e uma célula de 7.000 mAh, o que representa uma **redução de aproximadamente 21,4% na capacidade energética**.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nO corte na bateria chama ainda mais atenção porque fabricantes costumam concentrar as mudanças de versões mais acessíveis no armazenamento,sem necessariamente reduzir a capacidade energética. No caso do Signature 27, entretanto, a Motorola decidiu oferecer uma **configuração com 1.500 mAh a menos**.\n\n## Motorola preserva câmeras e processador do Signature 27\n\nApesar dos cortes, a fabricante manteve boa parte do conjunto técnico que posiciona o Signature 27 entre os modelos mais avançados da marca. As duas versões contam com **12 GB de memória RAM**, processador Snapdragon 8 Elite Extreme Gen 6 e tela Tandem OLED de 6,78 polegadas.\n\nO conjunto fotográfico também permanece intacto, com **câmeras principal e ultrawide de 50 MP**, além de uma teleobjetiva periscópica de 200 MP com zoom óptico de 3x. O sistema, inclusive, colocou o celular em evidência em avaliações de fotografia, como em um teste do DXOMARK, onde o Signature 27 alcançou 173 pontos e ficou à frente do iPhone 18 Pro, que registrou 172 pontos.\n\nA promessa de sete grandes atualizações do Android também continua entre os benefícios das duas configurações. Por enquanto, a nova variante com bateria de 5.500 mAh foi anunciada e comercializada na Alemanha, sem confirmação de disponibilidade em outros mercados.\n\nE, se você se interessou pelo Signature 27, vale conferir o review do Canaltech do aparelho que bateu iPhone e Galaxy no AnTuTu.\n\n### Fonte\n\nGizmochina\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\ninscreva-se\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/I3e7hnozz_7qolhmste0WnYwFM8=/1200x675/smart/filters:format(webp):quality(85)/b38898f5-bec6-4057-826c-acf4300e541c.jpg",
+    "https://tl.ctcdn.com.br/C-jwUZAmgK2aRt7cad_TNy-_vh0=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Signature",
+    "27"
+   ],
+   "searches": []
+  },
+  {
+   "id": "plquepermiteregulacaodasbigtechsnobrasil",
+   "title": "Câmara aprova PL que permite regulação das Big Techs no Brasil",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/mercado/camara-aprova-pl-que-permite-regulacao-das-big-techs-no-brasil/",
+   "published": "2026-12-04T13:10:00+00:00",
+   "summary": "Câmara aprova PL que permite regulação das Big Techs no Brasil A Câmara dos Deputados aprovou o Projeto de Lei 4675/2025, que r egula a atuação econômica de Big Techs no Brasil , nesta quinta-feira (03). O projeto coloca travas para aumentar a fiscalização e preservar a livre concorrência nos mercados digitais. Apesar de ter foco nas Big Techs, o texto não engloba questões sobre conteúdo nas redes",
+   "score": 4.12,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/UCkEhVfwpbHZ5Fo9eGuSW0Vp_NU=/1200x675/smart/filters:format(webp):quality(85)/2c5cf9f3-5a15-42ee-9728-fa1de1fb3089.jpg",
+   "text": "Câmara aprova PL que permite regulação das Big Techs no Brasil A Câmara dos Deputados aprovou o Projeto de Lei 4675/2025, que r egula a atuação econômica de Big Techs no Brasil , nesta quinta-feira (03). O projeto coloca travas para aumentar a fiscalização e preservar a livre concorrência nos mercados digitais. Apesar de ter foco nas Big Techs, o texto não engloba questões sobre conteúdo nas redes sociais e moderação de perfis . São regras voltadas para estabelecer controle no mercado digital, dominado por grandes empresas de tecnologia, e evitar possíveis posições dominantes. A proposta foi enviada pelo gabinete do presidente Luís Inácio Lula da Silva em 2025 e tramitou na câmera desde março. O texto do relator Aliel Machado (PV-PR) foi aprovado com 311 votos a favor, 160 votos contra e duas abstenções, e agora depende de aprovação do Senado Federal para ser sancionado. O que muda na prática? O Projeto de Lei traz mudanças para aumentar a fiscalização sobre empresas dominantes nos mercados digitais, o que inclui sistemas operacionais, ecossistemas de softwares e até marketplaces . Aplicativos de serviços (como transporte ou hospedagem) também podem entrar no grupo, mas o processo vai depender de avaliação futura. A fiscalização será de responsabilidade do C onselho Administrativo de Defesa Econômica (Cade), que já atuou em algumas investigações sobre a dominância de Big Techs no mercado, como o caso da Apple que resultou na abertura do iOS para lojas de terceiros. O Cade ainda terá uma nova superintendência para monitorar de forma preventiva os mercados digitais. Algumas medidas da fiscalização seriam obrigações de transparência, portabilidade de dados e interoperabilidade, além de proibir empresas de favorecer serviços ou produtos próprios. O projeto é inspirado na Lei de Mercados Digitais da União Europeia, aplicada no bloco de países desde 2022. Quais empresas serão fiscalizadas? O critério principal para monitorar uma empresa é ter faturamento global de, no mínimo, R$ 50 bilhões ou faturamento no território nacional a partir de R$ 5 bilhões . Há, ainda, seis parâmetros adicionais para definir se uma Big Tech será monitorada: Atuar em múltiplos lados do mesmo mercado, como conectar consumidores, anunciantes e vendedores Poder de mercado associado a efeitos de rede, passando por diferentes produtos e serviços digitais Integração vertical ou atuação em mercados adjacentes Posição estratégica que gere dependência de terceiros para acessar dados, infraestrutura ou criar atividades empresariais Acesso, controla ou gerenciamento de uma quantidade significativa de dados relevantes Atuação em mercados digitais de contestabilidade limitada, seja por baixa concorrência ou por barreiras para entrada de novas alternativas A avaliação inicial é de que Big Techs como Google, Microsoft e Apple sejam contempladas pelas regras, enquanto marketplaces como Amazon e Mercado Livre também podem ser inclusas. Saiba mais sobre o papel do Cade em investigações de Big Techs .",
+   "text_source": "rss",
+   "images": [
+    "https://tl.ctcdn.com.br/UCkEhVfwpbHZ5Fo9eGuSW0Vp_NU=/1200x675/smart/filters:format(webp):quality(85)/2c5cf9f3-5a15-42ee-9728-fa1de1fb3089.jpg",
+    "https://tl.ctcdn.com.br/pdHfvMAs0f759yhJuLZRBzXrmJ0=/0x0/filters:format(webp):quality(85)/db8d3e73-a887-4a4f-af65-bd185e297b98.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "PL",
+    "Big",
+    "Techs"
+   ],
+   "searches": []
+  },
+  {
+   "id": "zacaocombuscaporvoziaeajustedecaligrafia",
+   "title": "Kindle Scribe ganha grande atualização com busca por voz, IA e ajuste de caligrafia",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/software/kindle-scribe-ganha-grande-atualizacao-com-busca-por-voz-ia-e-ajuste-de-caligrafia/",
+   "published": "2026-12-04T12:01:01+00:00",
+   "summary": "Kindle Scribe ganha grande atualização com busca por voz, IA e ajuste de caligrafia A Amazon anunciou, na quarta-feira (2), uma grande atualização para o Kindle Scribe. Os leitores digitais da marca ganharam novos recursos de inteligência artificial, busca por comandos de voz, refinamento automático de anotações manuscritas e melhorias na interface e na edição de documentos em PDF. A atualização é",
+   "score": 4.05,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/cOegKnQ9MhyaESabk-jwxZufpAY=/1200x675/smart/filters:format(webp):quality(85)/655d58d5-91a0-4dd8-a2aa-b3e3b3498c01.jpeg",
+   "text": "Kindle Scribe ganha grande atualização com busca por voz, IA e ajuste de caligrafia A Amazon anunciou, na quarta-feira (2), uma grande atualização para o Kindle Scribe. Os leitores digitais da marca ganharam novos recursos de inteligência artificial, busca por comandos de voz, refinamento automático de anotações manuscritas e melhorias na interface e na edição de documentos em PDF. A atualização é gratuita e está sendo distribuída para os aparelhos da linha Kindle Scribe de 2025, que chegou oficialmente ao Brasil em maio deste ano. Algumas das principais novidades, no entanto, ainda estão restritas a determinados países. Kindle Scribe ganha busca por voz e melhorias na escrita Um dos destaques da atualização é o Auto-refine , recurso que ajusta automaticamente a caligrafia do usuário enquanto ele escreve nos cadernos digitais do Kindle. A ferramenta oferece quatro opções de fontes para tornar as anotações mais legíveis. Até então, o refinamento da escrita precisava ser acionado manualmente. É possível desativar a funcionalidade a qualquer momento. Outra novidade é a busca por voz. Ao tocar no ícone de microfone, o usuário pode localizar informações armazenadas em suas anotações sem precisar digitar ou escrever termos de pesquisa. A integração com a inteligência artificial também permite fazer perguntas sobre o conteúdo dos cadernos. É possível, por exemplo, pedir um resumo dos principais pontos discutidos em uma reunião ou solicitar uma lista de tarefas registradas durante uma aula. Para o início de 2027, a Amazon promete disponibilizar um recurso de ditado que permitirá transformar a fala em texto diretamente nas páginas dos cadernos digitais . Nova interface e ferramentas para PDFs A atualização também introduz uma barra lateral que concentra os atalhos para a tela inicial, biblioteca, espaço de trabalho, loja Kindle, ferramenta de pesquisa e serviços de armazenamento em nuvem conectados ao dispositivo. A navegação passa a contar com gestos semelhantes aos utilizados em celulares. Ao deslizar o dedo de baixo para cima e segurar, o usuário pode visualizar os livros, cadernos e documentos abertos e alternar entre eles. Já as melhorias para arquivos em PDF incluem a possibilidade de ampliar o espaço nas margens das páginas, adicionar notas adesivas e ajustar automaticamente sublinhados, círculos e outras marcações feitas com a caneta. Quais modelos do Kindle recebem a atualização? O pacote de novidades contempla os três modelos da geração de 2025: Kindle Scribe; Kindle Scribe sem iluminação frontal; Kindle Scribe Colorsoft. As gerações de 2022 e 2024 também receberam a versão 5.20.3 do sistema, mas com um conjunto mais limitado de melhorias, que inclui mudanças na tela inicial e ajustes nas ferramentas de anotação em PDFs. Por enquanto, o refinamento automático de caligrafia está disponível somente nos Estados Unidos, enquanto a busca por voz foi liberada nos EUA e no Reino Unido. A Amazon ainda não informou quando os dois recursos chegarão ao Brasil. Veja também no Canaltech: Quando tem promoção de Kindle na Amazon? Veja quando comprar mais barato",
+   "text_source": "rss",
+   "images": [
+    "https://tl.ctcdn.com.br/cOegKnQ9MhyaESabk-jwxZufpAY=/1200x675/smart/filters:format(webp):quality(85)/655d58d5-91a0-4dd8-a2aa-b3e3b3498c01.jpeg",
+    "https://tl.ctcdn.com.br/woMaJywnk6XZZCnlI6vovYktDbY=/0x0/filters:format(webp):quality(85)/bb7f9a90-072c-4320-905d-5f669d8bdeb7.jpeg"
+   ],
+   "videos": [],
+   "keywords": [
+    "Scribe",
     "IA"
    ],
    "searches": []
   },
   {
-   "id": "rtedonegociodetvspararivalchinesadizsite",
-   "title": "LG vai vender parte do negócio de TVs para rival chinesa, diz site",
+   "id": "brgameslancamentosjogosnovosdezembro2026",
+   "title": "Rayman Legends Retold, Stage Tour e os lançamentos de jogos em dezembro de 2026",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/tv/lg-vai-vender-parte-do-negocio-de-tvs-para-rival-chinesa-diz-site/",
-   "published": "2026-12-03T17:48:46+00:00",
-   "summary": "LG vai vender parte do negócio de TVs para rival chinesa, diz site A LG Electronics estaria negociando uma reestruturação do seu negócio de TVs com a chinesa BOE , incluindo a possibilidade de transferir parte da produção de modelos de entrada e intermediários para a rival. A informação é do jornal sul-coreano Money Today. Segundo fontes do setor ouvidas pelo veículo, as conversas começaram há cer",
-   "score": 5.07,
-   "why": [
-    "2 sites cobrindo"
-   ],
-   "also_in": [
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/03/pro/lg-estaria-negociando-parte-de-sua-producao-de-tvs-com-rival-chinesa-empresa-nega/"
-    }
-   ],
-   "image": "https://tl.ctcdn.com.br/LW-kjYjNfiJuonJuyLTZVg6Z1w0=/1200x675/smart/filters:format(webp):quality(85)/8bd6da19-74b8-4862-a3dc-281b56955a47.jpg",
-   "text": "LG vai vender parte do negócio de TVs para rival chinesa, diz site A LG Electronics estaria negociando uma reestruturação do seu negócio de TVs com a chinesa BOE , incluindo a possibilidade de transferir parte da produção de modelos de entrada e intermediários para a rival. A informação é do jornal sul-coreano Money Today. Segundo fontes do setor ouvidas pelo veículo, as conversas começaram há cerca de três meses, passaram por uma etapa de análise financeira e agora avançam para a definição de detalhes práticos. Entre as possibilidades está a criação de uma joint venture, com discussões sobre participação acionária e divisão das operações. 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas A iniciativa tem como foco principalmente televisores LCD de menor lucratividade , segmento em que fabricantes chinesas ganharam competitividade. A LG também teria conversado com a Haier sobre alternativas para melhorar os resultados da divisão, mas as negociações com a BOE seriam as mais avançadas. Mesmo que a produção passe a ser realizada por uma parceira chinesa, a marca LG deve continuar estampada nos aparelhos . A empresa pretende aproveitar seu reconhecimento internacional e a estrutura comercial já consolidada em mercados como Estados Unidos e Europa. A estratégia permitiria reduzir despesas relacionadas à fabricação e aos estoques, além de aproveitar o ecossistema chinês de componentes e produção. O movimento segue uma tendência semelhante à da Sony, que avançou em uma parceria com a TCL para reorganizar seu negócio de televisores. No modelo discutido pelas japonesas, a TCL teria 51% da joint venture, enquanto a Sony manteria 49% de participação. LG quer investir em negócios mais lucrativos A reorganização também faz parte de uma estratégia mais ampla da LG Electronics para reduzir a exposição a áreas de baixa rentabilidade e concentrar recursos em segmentos considerados promissores . Entre as prioridades estão soluções automotivas, climatização (HVAC) e robótica , negócios nos quais a companhia pretende ampliar sua capacidade de investimento. A mudança representa uma transformação significativa para a LG, que atua no mercado de TVs desde 1966, quando ainda operava sob a marca GoldStar. A reestruturação também ganhou força após mudanças na liderança da empresa. Lee Sang-woo, executivo com experiência em gestão corporativa e reorganização de portfólio na holding LG Corp., assumiu recentemente o comando da área de Media Entertainment e da divisão de displays. Até o momento, a negociação com a BOE não foi anunciada oficialmente pela LG, e os detalhes finais de uma eventual parceria ainda não foram confirmados.",
-   "text_source": "rss",
-   "images": [
-    "https://tl.ctcdn.com.br/LW-kjYjNfiJuonJuyLTZVg6Z1w0=/1200x675/smart/filters:format(webp):quality(85)/8bd6da19-74b8-4862-a3dc-281b56955a47.jpg",
-    "https://tl.ctcdn.com.br/OrX8rfaXFvzC9LX01rnsktO7P1o=/0x0/filters:format(webp):quality(85)/038a74c2-f3a4-4b37-9694-2d1f165b9789.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "TVs"
-   ],
-   "searches": []
-  },
-  {
-   "id": "emnegociacoesdefusaomasaindanaotemacordo",
-   "title": "Tesla e SpaceX avançam em negociações de fusão, mas ainda não têm acordo",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/03/pro/tesla-e-spacex-avancam-em-negociacoes-de-fusao-mas-ainda-nao-tem-acordo/",
-   "published": "2026-12-03T23:44:40+00:00",
-   "summary": "Informação foi confirmada pela presidente do conselho de administração da fabricante de carros elétricos durante a reunião anual de acionistas da companhia O post Tesla e SpaceX avançam em negociações de fusão, mas ainda não têm acordo apareceu primeiro em Olhar Digital .",
-   "score": 4.44,
+   "url": "https://canaltech.com.br/games/lancamentos-jogos-novos-dezembro-2026/",
+   "published": "2026-12-04T12:00:06+00:00",
+   "summary": "Rayman Legends Retold, Stage Tour e os lançamentos de jogos em dezembro de 2026 O mês de dezembro chegou, GTA 6 foi lançado e agora todos podem descansar e economizar, certo? Não é bem assim: as próximas semanas também reservam grandes títulos nos consoles e PCs — assim como expansões muito esperadas pela comunidade. Um dos grandes destaques é Rayman Legends Retold , que leva uma das aventuras mai",
+   "score": 4.05,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://olhardigital.com.br/wp-content/uploads/2026/10/spacex-tesla-1024x768.jpg",
-   "text": "A Tesla e a SpaceX , duas das principais empresas comandadas por Elon Musk , avançaram nas conversas sobre uma possível fusão, mas ainda não chegaram a um acordo. A informação foi confirmada nesta quinta-feira (3) pela presidente do conselho de administração da fabricante de carros elétricos, Robyn Denholm, durante a reunião anual de acionistas da companhia. Denholm afirmou que lidera o comitê especial da Tesla responsável por avaliar a operação e negociar com representantes da SpaceX. Segundo ela, as conversas continuam com o apoio de assessores das duas empresas, mas ainda existem questões complexas a resolver. “Estamos avançando, mas ainda não chegamos a um acordo e não podemos garantir que chegaremos”, declarou a executiva aos acionistas. Uma eventual combinação das duas companhias poderia criar uma gigante empresarial avaliada em aproximadamente US$ 3,5 trilhões (cerca de R$ 21 trilhões). O negócio reuniria atividades que vão da fabricação de veículos elétricos e robótica à exploração espacial, conectividade por satélite e infraestrutura de inteligência artificial (IA). Apesar do interesse de Musk na operação, a fusão ainda depende de negociações, aprovação dos acionistas e análise de autoridades reguladoras. Fusão ainda enfrenta obstáculos A possibilidade de unir as duas empresas ganhou força depois que Musk confirmou, em outubro, que comitês especiais dos conselhos de administração da Tesla e da SpaceX estavam estudando a operação; O executivo já havia manifestado apoio à ideia de uma fusão envolvendo as companhias, mas também reconheceu que o negócio não é garantido; Um dos principais desafios será estabelecer uma relação de troca de ações que seja considerada justa pelos investidores. A proposta discutida envolve uma fusão integralmente realizada por meio de ações, o que significa que os acionistas receberiam participações na companhia resultante da operação; Musk possui aproximadamente um quinto das ações da Tesla e mantém o controle dos votos na SpaceX. Embora tenha afirmado que se afastou das negociações por causa de seus interesses nas duas empresas, a SpaceX informou que uma eventual operação dependerá de sua aprovação; Para a fusão avançar, também será necessário o voto favorável de mais da metade de todas as ações em circulação da Tesla. China e contratos militares podem complicar negócio Outro obstáculo envolve as diferentes áreas de atuação das companhias e suas relações com governos. A Tesla mantém grandes fábricas de veículos e baterias na China, um mercado fundamental para suas operações. Já a SpaceX possui contratos relevantes com o governo dos Estados Unidos, incluindo acordos relacionados à área de defesa. Possibilidade de unir as duas empresas ganhou força depois que Musk confirmou, em outubro, que comitês especiais dos conselhos de administração da Tesla e da SpaceX estavam estudando a operação – Imagem: Paulm1993/Shutterstock Essa combinação pode levantar questões de segurança nacional e exigir uma análise regulatória mais rigorosa. As autoridades estadunidenses terão de considerar, entre outros aspectos, como uma eventual integração afetaria informações, contratos e operações estratégicas da SpaceX, além da presença industrial da Tesla no território chinês. O processo também precisará considerar os interesses dos acionistas das duas companhias, especialmente diante da concentração de poder de Musk nos negócios. Leia mais: Fusão entre SpaceX e Tesla pode ser fechada até o fim deste ano Tesla cancela chip AI4.5 para carros autônomos após gargalo de memória, diz site SpaceX nega uso da Starlink pelo Irã contra forças dos EUA Acionistas reelegem Musk e aprovam remuneração A reunião desta quinta-feira também foi marcada por votações importantes para o futuro da Tesla. Os investidores aprovaram a reeleição de três integrantes do conselho de administração: Elon Musk, Robyn Denholm e JB Straubel, ex-diretor de tecnologia da fabricante e atual CEO da Redwood Materials. A permanência de Denholm é particularmente relevante porque ela lidera o comitê especial responsável pelas negociações com a SpaceX. Os acionistas também aprovaram, em caráter consultivo e sem efeito vinculante, o pacote de remuneração executiva de Musk referente a 2025. Apesar das expectativas de investidores por novidades sobre a fusão, Denholm afirmou que a operação não seria discutida em detalhes durante a reunião. A executiva também destacou que o comitê está concentrado no que considera melhor para os acionistas e para o sucesso de longo prazo da Tesla. Musk quer ampliar foco em robótica e transporte autônomo Durante o encontro, Musk também voltou a falar sobre a direção estratégica da Tesla. O executivo afirmou que a empresa precisa concentrar seus esforços em transporte autônomo e robótica, indicando uma mudança de prioridades em relação à fabricação tradicional de automóveis. A possível integração com a SpaceX poderia aproximar ainda mais essas iniciativas de projetos relacionados à IA, à infraestrutura espacial e à conectividade. Por enquanto, entretanto, as duas companhias continuam negociando separadamente. A própria presidente do conselho da Tesla ressaltou que não existe garantia de que as conversas resultarão em uma fusão. O post Tesla e SpaceX avançam em negociações de fusão, mas ainda não têm acordo apareceu primeiro em Olhar Digital .",
+   "image": "https://tl.ctcdn.com.br/B0t1SMHn4edvBMXqnFAkiDOla48=/1200x675/smart/filters:format(webp):quality(85)/5ce8159f-3729-4558-b8a1-c8ee7870834f.jpg",
+   "text": "Rayman Legends Retold, Stage Tour e os lançamentos de jogos em dezembro de 2026 O mês de dezembro chegou, GTA 6 foi lançado e agora todos podem descansar e economizar, certo? Não é bem assim: as próximas semanas também reservam grandes títulos nos consoles e PCs — assim como expansões muito esperadas pela comunidade. Um dos grandes destaques é Rayman Legends Retold , que leva uma das aventuras mais aclamadas do mascote para um mundo tridimensional. Além disso, temos o sucessor de Guitar Hero, Stage Tour , e o DLC gratuito Sea of Sorrow de Hollow Knight: Silksong. Não é um período tão movimentado quanto os últimos, até porque não teremos um Grand Theft Auto novo ou um remake do nível de The Legend of Zelda: Ocarina of Time . Porém, ainda assim vale a pena ficar de olho nos lançamentos que virão — principalmente quem deseja se divertir nas festas de fim de ano. Confira os principais destaques dos jogos lançados no mês de dezembro e o calendário completo do que virá aos PCs e consoles de mesa: 6. Yooka-Laylee and the Impossible Lair: Definitive Edition Uma das principais franquias de plataforma 3D retorna em 2026, com Yooka-Laylee and the Impossible Lair: Definitive Edition . O título é uma nova versão do game que chegou em 2019, com a promessa de uma imersão ainda maior. A edição atual conta com mudanças em relação ao original — como a presença da trilha sonora orquestrada, melhorias visuais, suporte a uma taxa de quadros de até 120 FPS e o DLC “Trowzer’s Tonic Panic Pack” (com mudanças no design dos protagonistas, sem a exigência de códigos). Uma das grandes vantagens é que quem comprou a versão original poderá fazer o upgrade de forma gratuita, em todas as plataformas. Na prática, você não terá de pagar novamente para curtir a experiência. O lançamento de Yooka-Laylee and the Impossible Lair: Definitive Edition será no dia 15 de dezembro de 2026 e ele chegará ao PS5, Nintendo Switch 2 e PCs. O jogo foi considerado “inviável” no XBOX e não há data ou previsão para uma versão na plataforma. 5. Professor Layton and the New World of Steam Após três anos de uma longa espera, a Level-5 finalmente trará os desafios e quebra-cabeças de Professor Layton and the New World of Steam . Com o protagonista e Luke na cidade de Steam Bison, será necessário resolver os enigmas em meio a fábricas e trens a vapor. Agora, a dificuldade exerce um papel ainda maior na trama — já que ela interfere em todo o desenvolvimento do distrito. Quanto mais problemas forem solucionados, mais o local cresce. Além disso, a aventura apresentará novos personagens à franquia, assim como preparará o terreno para o futuro. Apesar de ser uma aventura single-player, um dos grandes atrativos é chamar os amigos ou a família para resolverem as operações juntos. Logo, não é problemático contar com a ajuda dos demais para seguir adiante na trama. A Level-5 disponibilizará Professor Layton and the New World of Steam no dia 10 de dezembro de 2026 , no PS5, Switch, Nintendo Switch 2 e nos computadores. 4. Path of Exile 2 Se você é fã de ARPG , prepare-se: Path of Exile 2 terá o seu lançamento completo em breve e promete abalar todas as estruturas do que já foi construído no acesso antecipado. A primeira mudança é que, a partir de agora, ele se tornará free-to-play em todas as plataformas. A equipe da Grinding Gear Games também adicionará dois capítulos à trama (o que concluirá a história em seis atos), assim como duas classes: Duelist e Shadow, novas habilidades passivas para os personagens e muito conteúdo extra para quem deseja explorar o mapa — seja solo ou no multiplayer. Uma das vantagens que o jogo oferece é a presença de crossplay, cross-progression e a possibilidade de salas de até seis pessoas por partida. Isso significa que pode jogar com seus amigos, independentemente do console ou PC, além de migrar seus dados para outras plataformas no momento que preferir. A atualização 1.0 de Path of Exile 2 chegará no dia 11 de dezembro de 2026 no PlayStation 5, XBOX Series e computadores. Não há qualquer previsão de a experiência ser lançada também no Switch 2. 3. Hollow Knight: Silksong - Sea of Sorrow A espera por Hollow Knight: Silksong - Sea of Sorrow vai acabar em breve, com ainda mais inimigos e áreas exploráveis para Hornet se aventurar. A protagonista terá acesso a uma região náutica (com ilhas, fortalezas e cavernas submarinas) e novos equipamentos para combinar. Há duas grandes notícias com o DLC: a primeira é que você não vai esperar o bastante para vê-lo se tornar um novo game — como o que aconteceu com Silksong originalmente. A segunda é que a atualização será 100% gratuita para todos que compraram o título. A Team Cherry promete fechar a saga da protagonista com chave de ouro, com oponentes ainda mais ameaçadores e que vão testar os limites da sua habilidade (sem qualquer pudor). As novas áreas também trarão desafios acima do que os jogadores estão acostumados, então é melhor se preparar. A expansão Sea of Sorrow será disponibilizada no PS4, PS5, XBOX One, XBOX Series, Switch, Nintendo Switch 2 e computadores no dia 11 de dezembro de 2026 . 2. Stage Tour Sucessor do emblemático Guitar Hero (GH), Stage Tour promete trazer a mesma experiência musical que todos conheceram e amaram nos anos 2000 — claro, para toda uma nova geração de jogadores, além de para aqueles que ficaram na mão com a franquia antiga e com títulos como Rock Band. Para mandar ver com as dezenas de músicas e bandas presentes no lançamento, as pessoas que decidirem seguir com a mídia física também poderão comprar instrumentos como a guitarra, bateria e microfone para complementar o gameplay. Logo, é possível até formar uma banda para o título. A RedOctane Games é composta por desenvolvedores que trabalharam no GH antigamente, o que é um selo de qualidade no qual muitos fãs estão de olho. Afinal de contas, se apenas repetirem o sucesso que já fizeram, estará satisfatório para uma parcela da comunidade. Stage Tour será lançado no dia 10 de dezembro de 2026 , com versões para o PS5, XBOX Series, Nintendo Switch 2 e computadores. 1. Rayman Legends Retold O jogo Rayman Legends Retold não pretende ser apenas “mais um remake” no mercado, mas marcar um novo capítulo para o mascote da Ubisoft. Ainda que se mantenha como plataforma 2D, ele trará interações tridimensionais e novas possibilidades com a exploração geral dos mapas. Com dublagem em português do Brasil, os jogadores revisitarão a Clareira dos Sonhos para encarar fases e desafios inéditos, assim como poderão voltar ao King Chute Evo (com novos power-ups e regras personalizáveis) e contar com uma trilha sonora renovada para novos trechos musicais. A melhor parte é que o pacote já conta com Rayman Origins: Enhanced, uma versão remasterizada do título lançado em 2011. Na prática, são dois games pelo valor de um — com muita diversão, personagens extremamente carismáticos e ação do começo ao fim da sua jornada. O lançamento de Rayman Legends Retold será no dia 3 de dezembro de 2026 , para o PS5, XBOX Series, Switch 2 e PCs. Todos os lançamentos de jogos em dezembro Se pensa que estes são os únicos games que você terá de ficar de olho no último mês do ano, comete um grande engano. Também verá Attack on Titan 3 , a versão para Switch 2 de Xenoblade Chronicles 3 e Warhammer 40.000: Dawn of War IV . Veja o que mais chega nos próximos dias: 1 de dezembro Book Nook (PC) CaTHaRSiS: The last of atelier (PC) Hela: Of Mice and Magic (PS5, XBOX Series, Switch 2, PC) PixelHeroScramblePlus (Switch, PC) 2 de dezembro The Ascent Ultimate Edition (Switch 2) Blind Descent (PC) The Great Villainess: Strategy of Lily (PS5, Switch 2) Luma Island (PS5, XBOX Series) 3 de dezembro Aeterna Lucis (PS4, PS5, XBOX One, XBOX Series, Switch, PC) Apple Crumble (PC) Cronos: Lazarus (PS5, XBOX Series, Switch 2, PC) The Dark Queen of Mortholme (PS5, XBOX Series, Switch 2) Dinghai: The Ocean Pillar (PC) Dragon Quest Monsters: The Withered World (PS5, XBOX Series, Switch, Switch 2, PC) Dumpster Gang (PC) Edge of Memories (PS5, XBOX Series, PC) Eriksholm: The Stolen Dream (Switch 2) Fall Up (PS4, PS5, XBOX Series, Switch, Switch 2, PC) FreeStyle football 2 (PS5, XBOX Series, PC) HUNGER (PC) Million Depth (Switch) Rayman Legends Retold (PS5, XBOX Series, Switch 2, PC) SOMBRAS: negative frames (PS5, XBOX Series, Switch, PC) Thief: The Dark Project Remastered (PS4, PS5, XBOX Series, Switch, Switch 2, PC) THYSIASTERY (PS4, PS5, XBOX One, XBOX Series, Switch) Waltz and Jam (PS5, Switch 2, PC) Warhammer 40.000: Dawn of War IV (PC) Xenoblade Chronicles 3 - Nintendo Switch 2 Edition (Switch 2) Zero Hour (PS5, XBOX Series) 4 de dezembro Monster Hunter Wilds (Switch 2) Petit Planet (PC, Android, iOS) 7 de dezembro Coral Island (Switch 2) Mouse Work (Switch 2) Muri: WildWoods (PC) The Regreening (PC) 8 de dezembro Ancestors: The Humankind Odyssey (PS5, XBOX Series, Switch 2) Don’t Fret (PS5, XBOX Series, PC) Drunken Goddess Reflux (PC) Edenfall: Legacy of the First Wardens (PC) Elements Destiny (PS4, PS5, XBOX One, XBOX Series, PC) Guns of Eschaton (PS5, XBOX Series, PC) Replaced (Android) Something is Wrong with the Library (PC) 9 de dezembro A-Train 9 Prime Line (PC) Dispatch (iOS, Android) Riders Republic (Switch 2) Winter Whiskers (PC) Wish Upon a Llama (PS4, PS5, XBOX One, XBOX Series, Switch, PC) Wonderfall (PC) 10 de dezembro Aeruta (PS4, PS5, Switch) Angelian Trigger (PC) Attack on Titan 3 (PS5, XBOX Series, Switch 2, PC) Ninja Baseball League-Man: Bases Loaded (PS5, XBOX Series, Switch 2, PC) Picross S Climax (Switch, Switch 2) Professor Layton and the New World of Steam (PS5, Switch, Switch 2, PC) Ravenswatch - Nintendo Switch 2 Edition (Switch 2) Shikhondo: Blue Pieta (PS5, Switch, Switch 2) Sugar Lies (PC) Super Yanoman Collection (PS5, Switch, Switch 2, PC) Stage Tour (PS5, XBOX Series, Switch 2, PC) Tinker Islands (PC) 11 de dezembro Hollow Knight: Silksong - Sea of Sorrow (PS4, PS5, XBOX One, XBOX Series, Switch, Switch 2, PC) Path of Exile 2 (PS5, XBOX Series, PC) 14 de dezembro Dome Keeper (PS5, Switch) Silver Palace (PS5, PC, iOS, Android) Stardust: Wish of Witch (PS5, Switch 2) 15 de dezembro Commandos: Origins Deluxe Edition (Switch 2) Elements Destiny (Switch) The First Zombie (Switch, PC) Yooka-Laylee and the Impossible Lair: Definitive Edition (PS5, Switch 2, PC) 17 de dezembro Ao Oni: The Horror of Blueberry Onsen Plus (PS5) Ao Oni 2 (PS5) Dice Gambit (PS4, PS5) Sunsoft is Back! Retro Game Selection 2 (PS5, Switch, PC) Uta no Prince-sama: Shining Live (Switch) 24 de dezembro Dungeon Artifact (PS4, Switch) Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo",
    "text_source": "rss",
    "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2026/10/spacex-tesla-1024x768.jpg"
+    "https://tl.ctcdn.com.br/B0t1SMHn4edvBMXqnFAkiDOla48=/1200x675/smart/filters:format(webp):quality(85)/5ce8159f-3729-4558-b8a1-c8ee7870834f.jpg",
+    "https://i.ytimg.com/vi/bMUMhk3fP4g/hqdefault.jpg",
+    "https://i.ytimg.com/vi/rC88zya7Ozg/hqdefault.jpg",
+    "https://i.ytimg.com/vi/VR8mKvRgK9A/hqdefault.jpg",
+    "https://i.ytimg.com/vi/7hj4g173FhM/hqdefault.jpg",
+    "https://i.ytimg.com/vi/xU-qK6FyUoM/hqdefault.jpg",
+    "https://i.ytimg.com/vi/hXLrSLQVv9w/hqdefault.jpg",
+    "https://i.ytimg.com/vi/H1bPRyHqNws/hqdefault.jpg",
+    "https://i.ytimg.com/vi/E01bQpeFTjc/hqdefault.jpg",
+    "https://i.ytimg.com/vi/rTHHCHr01w0/hqdefault.jpg",
+    "https://i.ytimg.com/vi/2We0yruRPc8/hqdefault.jpg"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=bMUMhk3fP4g",
+    "https://www.youtube.com/watch?v=rC88zya7Ozg",
+    "https://www.youtube.com/watch?v=VR8mKvRgK9A",
+    "https://www.youtube.com/watch?v=7hj4g173FhM",
+    "https://www.youtube.com/watch?v=xU-qK6FyUoM",
+    "https://www.youtube.com/watch?v=hXLrSLQVv9w"
+   ],
+   "keywords": [
+    "Legends",
+    "Retold",
+    "Stage"
+   ],
+   "searches": []
+  },
+  {
+   "id": "rquaseomesmoqueoultravejaosprecosvazados",
+   "title": "Galaxy S27 Pro pode custar quase o mesmo que o Ultra; veja os preços vazados",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/smartphone/galaxy-s27-pro-pode-custar-quase-o-mesmo-que-o-ultra-veja-os-precos-vazados/",
+   "published": "2026-12-04T10:40:33+00:00",
+   "summary": "Galaxy S27 Pro pode custar quase o mesmo que o Ultra; veja os preços vazados A Samsung pode cobrar até R$ 9,7 mil pelo Galaxy S27 Ultra na Europa, segundo um novo vazamento de preços da próxima geração de celulares premium da marca. A lista também indica que o inédito Galaxy S27 Pro deve custar cerca de R$ 9,2 mil, ficando perigosamente próximo da versão Ultra. Os valores seriam referentes às conf",
+   "score": 3.97,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/mngD2zkOFm1j7Wta7hUJpLsyDWA=/1200x675/smart/filters:format(webp):quality(85)/db14b733-2030-4dfd-9ea6-6e6d87cd1961.jpeg",
+   "text": "Galaxy S27 Pro pode custar quase o mesmo que o Ultra; veja os preços vazados A Samsung pode cobrar até R$ 9,7 mil pelo Galaxy S27 Ultra na Europa, segundo um novo vazamento de preços da próxima geração de celulares premium da marca. A lista também indica que o inédito Galaxy S27 Pro deve custar cerca de R$ 9,2 mil, ficando perigosamente próximo da versão Ultra. Os valores seriam referentes às configurações com 256 GB de armazenamento e ainda não foram confirmados oficialmente. 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas As informações foram divulgadas pelo site grego Techmaniacs , que afirma ter acesso antecipado aos preços da família Galaxy S27 . O relatório também aponta que os quatro aparelhos devem ser apresentados em fevereiro de 2027, com início das vendas no fim do mesmo mês. Galaxy S27 pode custar a partir de R$ 6,8 mil Segundo o vazamento, o Galaxy S27 tradicional deve chegar ao mercado europeu por 1.149 euros, o equivalente a aproximadamente R$ 6.787 na conversão direta. Já o Galaxy S27+ pode custar 1.399 euros, cerca de R$ 8.268. Veja os preços estimados para as versões de 256 GB : Modelo Preço em euros Conversão em reais Galaxy S27 € 1.149 R$ 6.787 Galaxy S27+ € 1.399 R$ 8.268 Galaxy S27 Pro € 1.550 R$ 9.161 Galaxy S27 Ultra € 1.650 R$ 9.752 O relatório indica que os modelos S27 e S27+ devem manter valores próximos aos cobrados pelos respectivos Galaxy S26 após os reajustes de preço. Já as versões Pro e Ultra teriam uma diferença de apenas 100 euros (R$ 591) em configurações equivalentes. Essa proximidade pode deixar a escolha entre os dois modelos mais complicada, principalmente se as diferenças de recursos não forem tão grandes quanto a diferença de nome sugere. Galaxy S27 Pro deve ficar próximo do Ultra O Galaxy S27 Pro seria uma nova opção entre o S27+ e o S27 Ultra . Segundo as informações do Techmaniacs, o aparelho teria tela de 6,5 polegadas e o mesmo processador previsto para o Ultra: Snapdragon 8 Elite Extreme Gen 6. O conjunto de câmeras também seria avançado, com sensor principal de 200 MP e câmera ultrawide de 50 MP. A diferença estaria no zoom: em vez de uma câmera periscópica, o Pro teria uma lente com aproximação óptica de 3x e sensor de 50 MP. O Galaxy S27 Pro e S27 Ultra podem ganhar câmera frontal de 16 MP . O S27 Pro ainda poderia trazer bateria de 5.250 mAh e carregamento de 60 W. O Ultra, por sua vez, teria tela de 6,9 polegadas, bateria de 5.700 mAh e conjunto fotográfico com câmera principal de 200 MP e lente periscópica de 50 MP. Lançamento da linha Galaxy S27 pode acontecer em fevereiro O calendário também aparece no novo vazamento. A Samsung poderia apresentar os quatro celulares em fevereiro de 2027 e iniciar as vendas no fim do mesmo mês. A previsão contraria rumores anteriores de uma apresentação em janeiro. Ainda assim, fevereiro combina com o lançamento mais recente da marca: a linha Galaxy S26 foi anunciada em 25 de fevereiro de 2026. Rumores indicam que a Samsung já iniciou a produção do Galaxy S27 .",
+   "text_source": "rss",
+   "images": [
+    "https://tl.ctcdn.com.br/mngD2zkOFm1j7Wta7hUJpLsyDWA=/1200x675/smart/filters:format(webp):quality(85)/db14b733-2030-4dfd-9ea6-6e6d87cd1961.jpeg",
+    "https://tl.ctcdn.com.br/MebENV7wNByi-U5n5DT-vm-1cuo=/0x0/filters:format(webp):quality(85)/a367505e-8fee-4aad-ab64-50ef4fa3c6d7.jpg"
    ],
    "videos": [],
    "keywords": [
-    "SpaceX"
+    "S27",
+    "Pro",
+    "Ultra"
    ],
    "searches": []
   }
