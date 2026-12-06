@@ -1,51 +1,51 @@
 {
- "generated_at": "2026-12-05T17:37:35.181301+00:00",
+ "generated_at": "2026-12-06T01:58:52.840832+00:00",
  "trends": [
   {
-   "term": "grand theft auto",
-   "traffic": 1000
-  },
-  {
-   "term": "inter de milão",
-   "traffic": 1000
-  },
-  {
-   "term": "hecher sosa",
+   "term": "leandra leal",
    "traffic": 200
   },
   {
-   "term": "billie holiday",
-   "traffic": 100
-  },
-  {
-   "term": "andrés gómez",
-   "traffic": 100
-  },
-  {
-   "term": "ceará sporting club",
+   "term": "daniss jenkins",
    "traffic": 200
   },
   {
-   "term": "gabriel santos",
+   "term": "maju coutinho",
+   "traffic": 1000
+  },
+  {
+   "term": "fundação fernando henrique cardoso",
    "traffic": 100
   },
   {
-   "term": "classificações de aston villa x crystal palace",
+   "term": "atriz aline fanju",
+   "traffic": 500
+  },
+  {
+   "term": "millonarios",
+   "traffic": 100
+  },
+  {
+   "term": "pitty",
    "traffic": 5000
   },
   {
-   "term": "inter milan",
-   "traffic": 1000
+   "term": "mariana ximenes",
+   "traffic": 500
   },
   {
-   "term": "santa clara x porto",
-   "traffic": 1000
+   "term": "carnatal",
+   "traffic": 200
+  },
+  {
+   "term": "tom brady",
+   "traffic": 200
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 45,
-  "used_today": 7,
+  "used": 52,
+  "used_today": 14,
   "daily_allowance": 28
  },
  "sources": [
@@ -76,7 +76,7 @@
   {
    "name": "Ars Technica",
    "feed": "https://feeds.arstechnica.com/arstechnica/index",
-   "count": 20,
+   "count": 15,
    "ok": true
   },
   {
@@ -88,7 +88,7 @@
   {
    "name": "Popsci",
    "feed": "https://www.popsci.com/feed/",
-   "count": 14,
+   "count": 11,
    "ok": true
   },
   {
@@ -106,7 +106,7 @@
   {
    "name": "Techcrunch",
    "feed": "https://techcrunch.com/feed/",
-   "count": 20,
+   "count": 17,
    "ok": true
   },
   {
@@ -149,13 +149,60 @@
  "manual": [],
  "stories": [
   {
-   "id": "1050553trumpjensenhuangtestimonybaberuth",
-   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-   "published": "2026-12-04T18:45:03+00:00",
-   "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
-   "score": 8.27,
+   "id": "uasiasacharambrechasnaprotecaodainternet",
+   "title": "OpenAI e Anthropic admitem que suas IAs acharam brechas na proteção da internet",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/05/seguranca/openai-e-anthropic-admitem-que-suas-ias-acharam-brechas-na-protecao-da-internet/",
+   "published": "2026-12-05T19:00:25+00:00",
+   "summary": "IAs ainda não lançadas das empresas encontraram pontos fracos nas travas atuais da web; empresas anteciparam troca de suas proteções digitais O post OpenAI e Anthropic admitem que suas IAs acharam brechas na proteção da internet apareceu primeiro em Olhar Digital .",
+   "score": 9.26,
+   "why": [
+    "3 sites cobrindo",
+    "Tema de alto interesse"
+   ],
+   "also_in": [
+    {
+     "source": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    },
+    {
+     "source": "Techcrunch",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    }
+   ],
+   "image": "https://olhardigital.com.br/wp-content/uploads/2026/10/openai-x-anthropic-e1796497086287-1024x577.jpg",
+   "text": "- Segurança e Privacidade\n\n# OpenAI e Anthropic admitem que suas IAs acharam brechas na proteção da internet\n\nIAs ainda não lançadas das empresas encontraram pontos fracos nas travas atuais da web; empresas anteciparam troca de suas proteções digitais\n\n[](https://olhardigital.com.br/author/pedro-spadoni/)\n\nPedro Spadoni05/12/2026 16:00\n\nPrefira o OD no Google\n\n0 WhatsApp WhatsApp Instagram Facebook LinkedIn\n\nSam Altman e Dario Amodei, CEOs da OpenAI e Anthropic, respectivamente - Imagem: jamesonwu1972 / Below the Sky / Shutterstock\n\nCompartilhe:\n\n[](whatsapp://send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F05%2Fseguranca%2Fopenai-e-anthropic-admitem-que-suas-ias-acharam-brechas-na-protecao-da-internet%2F \"Compartilhar no Whatsapp\")[](https://api.whatsapp.com/send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F05%2Fseguranca%2Fopenai-e-anthropic-admitem-que-suas-ias-acharam-brechas-na-protecao-da-internet%2F \"Compartilhar no Whatsapp Web\")[](https://www.instagram.com/olhardigital \"Olhar Digital no Instagram\")[](https://www.facebook.com/dialog/share?app_id=1882213598731962&display=popup&href=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F05%2Fseguranca%2Fopenai-e-anthropic-admitem-que-suas-ias-acharam-brechas-na-protecao-da-internet%2F \"Compartilhar no Facebook\")[](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F05%2Fseguranca%2Fopenai-e-anthropic-admitem-que-suas-ias-acharam-brechas-na-protecao-da-internet%2F&title=OpenAI+e+Anthropic+admitem+que+suas+IAs+acharam+brechas+na+prote%C3%A7%C3%A3o+da+internet%20-%20Olhar%20Digital&source=Olhar%20Digital \"Compartilhar no Linkedin\")[](https://t.me/share/url?url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F05%2Fseguranca%2Fopenai-e-anthropic-admitem-que-suas-ias-acharam-brechas-na-protecao-da-internet%2F&text=OpenAI+e+Anthropic+admitem+que+suas+IAs+acharam+brechas+na+prote%C3%A7%C3%A3o+da+internet%20-%20Olhar%20Digital&to= \"Compartilhar no Telegram\")[](mailto://?subject=Gostaria%20de%20compartilhar%20este%20link%20do%20Olhar%20Digital%20com%20voc%C3%AA&body=https://olhardigital.com.br/2026/12/05/seguranca/openai-e-anthropic-admitem-que-suas-ias-acharam-brechas-na-protecao-da-internet/ \"Compartilhar por email\")\n\nPrefira o OD no Google\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nTudo sobre OpenAI\n\nver mais\n\nA Anthropic, desenvolvedora do Claude, e a OpenAI, criadora do ChatGPT, confirmaram neste sábado (05) que seus pesquisadores encontraram fraquezas em parte dos sistemas de criptografia que protegem a internet atualmente.\n\nContinua após a publicidade\n\nAs descobertas foram feitas de forma independente nos últimos meses, durante testes internos com modelos de inteligência artificial (IA) que ainda não foram lançados ao público.\n\nSegundo as duas empresas, as vulnerabilidades estão na base matemática das travas digitais atuais e sempre existiram, mas não representam uma ameaça imediata para a população.\n\nLeia também\n\n- \\\\\n**Google e Mozilla vão trocar escudo que protege senhas na internet** \\\\\n\\\\\nSegurança e Privacidade4 min\n- \\\\\n**Cuidado! Wi-Fi gratuito em hotéis e aeroportos pode esconder golpes** \\\\\n\\\\\nSegurança e Privacidade3 min\n- \\\\\n**Dell 14 é o notebook de 14 polegadas para quem quer trabalhar e estudar sem complicação** \\\\\n\\\\\nLounge Dell8 min\n\nA publicação conjunta do comunicado vem na esteira de um alerta emitido pelo governo dos Estados Unidos nesta semana. Alerta este que levou o Google e a Mozilla a anunciarem mudanças nos navegadores Chrome e Firefox, respectivamente.\n\n## Como as falhas foram tratadas e o que muda agora\n\nNa nota, a Anthropic e a OpenAI dizem ter relatado os problemas às autoridades norte-americanas.\n\nDesde então, os laboratórios trabalharam juntos ao governo para decidir o que poderia ser divulgado sem colocar usuários em risco.\n\nNa quarta-feira (02), a Agência de Segurança Nacional dos EUA (NSA, na sigla em inglês) recomendou a troca imediata das proteções atuais pela chamada criptografia pós-quântica.\n\nPesquisadores da OpenAI e da Anthropic encontraram fraquezas em sistemas de criptografia que protegem a internet – Imagem: Rokas Tenys/Shutterstock\n\nPara evitar que agentes mal-intencionados explorem essas brechas no futuro, as duas empresas decidiram antecipar a atualização de suas próprias infraestruturas.\n\nA migração dos sistemas da Anthropic e da OpenAI para os novos padrões de segurança, que levaria vários anos, foi adiantada para o primeiro semestre de 2027.\n\nAlém disso, ambas restringiram o acesso técnico às descobertas. E reforçaram bloqueios em suas IAs para impedir que os modelos sejam usados em ataques contra a rede.\n\nOs novos escudos pós-quânticos funcionam com fórmulas matemáticas diferentes, que não sofrem com as fraquezas identificadas pelos pesquisadores.\n\nNo comunicado, as companhias reforçaram que os novos padrões aprovados pelo governo dos EUA permanecem seguros. E que o caso não tem relação com estudos recentes da Anthropic sobre criptografia.\n\nPor fim, a Anthropic e a OpenAI defenderam a prática de testar a capacidade de seus modelos de quebrar códigos antes de colocá-los no mercado.\n\nDe acordo com o texto, encontrar falhas com antecedência dá tempo para que as empresas de tecnologia corrijam os sistemas antes que criminosos façam as mesmas descobertas.\n\n### Mudanças em navegadores\n\nNa quinta-feira (03), o Google informou que o Chrome vai exibir um aviso em tela cheia, a partir de 15 de março de 2027, sempre que alguém tentar abrir um site que ainda use certificados baseados no padrão antigo P-256.\n\nO Google e a Mozilla anunciaram que vão abandonar um padrão de segurança amplamente usado na internet – Imagem: Sharaf Maksumov e Gargantiopa – Shutterstock\n\nContinua após a publicidade\n\nNo mesmo dia, a Mozilla anunciou que está reconfigurando o Firefox para substituir essa tecnologia por alternativas mais fortes. Mas não definiu um prazo final.\n\nPara quem navega no dia a dia, nada precisa ser alterado manualmente. As atualizações serão aplicadas de forma automática pelas plataformas.\n\n( Saiba mais nesta matéria do **Olhar Digital**.)\n\nPedro Spadoni\n\nPedro Spadoni é jornalista formado pela Universidade Metodista de Piracicaba. Já escreveu para sites, revistas e jornal.\n\nVer todos os artigos →\n\n### Comentários (0)\n\nVer comentários\n\nVer todos os 0 comentários →\n\nComentários (0)\n\nCarregar maiscomentário(s)\n\nCancelar Enviar\n\nTags: anthropic cibersegurança criptografia Inteligência Artificial OpenAI\n\n**Gostou? Compartilhe!** Ajude mais pessoas a ficarem informadas.\n\nPrefira o OD no Google\n\n[](whatsapp://send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F05%2Fseguranca%2Fopenai-e-anthropic-admitem-que-suas-ias-acharam-brechas-na-protecao-da-internet%2F \"Compartilhar no Whatsapp\")[](https://api.whatsapp.com/send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F05%2Fseguranca%2Fopenai-e-anthropic-admitem-que-suas-ias-acharam-brechas-na-protecao-da-internet%2F \"Compartilhar no Whatsapp Web\")[](https://www.instagram.com/olhardigital \"Olhar Digital no Instagram\")[](https://www.facebook.com/dialog/share?app_id=1882213598731962&display=popup&href=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F05%2Fseguranca%2Fopenai-e-anthropic-admitem-que-suas-ias-acharam-brechas-na-protecao-da-internet%2F \"Compartilhar no Facebook\")[](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F05%2Fseguranca%2Fopenai-e-anthropic-admitem-que-suas-ias-acharam-brechas-na-protecao-da-internet%2F&title=OpenAI+e+Anthropic+admitem+que+suas+IAs+acharam+brechas+na+prote%C3%A7%C3%A3o+da+internet%20-%20Olhar%20Digital&source=Olhar%20Digital \"Compartilhar no Linkedin\")[](https://t.me/share/url?url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F05%2Fseguranca%2Fopenai-e-anthropic-admitem-que-suas-ias-acharam-brechas-na-protecao-da-internet%2F&text=OpenAI+e+Anthropic+admitem+que+suas+IAs+acharam+brechas+na+prote%C3%A7%C3%A3o+da+internet%20-%20Olhar%20Digital&to= \"Compartilhar no Telegram\")[](mailto://?subject=Gostaria%20de%20compartilhar%20este%20link%20do%20Olhar%20Digital%20com%20voc%C3%AA&body=https://olhardigital.com.br/2026/12/05/seguranca/openai-e-anthropic-admitem-que-suas-ias-acharam-brechas-na-protecao-da-internet/ \"Compartilhar por email\")\n\n## Notícias relacionadas\n\n\\\\\n\\\\\nSegurança e PrivacidadeGoogle e Mozilla vão trocar escudo que protege senhas na internetPedro Spadoni \\\\\n\\\\\nSegurança e PrivacidadeCuidado! Wi-Fi gratuito em hotéis e aeroportos pode esconder golpesAna Luiza Figueiredo \\\\\n\\\\\nSegurança e PrivacidadeO governo do Brasil está preparado para enfrentar ataques cibernéticos com IA?Flavia Correia \\\\\n\\\\\nSegurança e PrivacidadeMercado Livre desmente boato de vazamento de dados; entenda o casoValdir Antonelli",
+   "text_source": "firecrawl",
+   "images": [
+    "https://olhardigital.com.br/wp-content/uploads/2026/10/openai-x-anthropic-e1796497086287-1024x577.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/09/altman-amodei.png",
+    "https://img.odcdn.com.br/wp-content/uploads/2025/03/Pedro-Spadoni-2025-150x150.jpeg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/09/altman-amodei-1920x1080.png",
+    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/Destaque-Mozilla-Firefox-e-Google-Chrome-scaled.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/wifi-hotel.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/Dell_14-3-4-695x500.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/10/openai-x-anthropic-e1796497086287-1024x577.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Destaque-Mozilla-Firefox-e-Google-Chrome-1024x576.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Destaque-Mozilla-Firefox-e-Google-Chrome-365x232.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/wifi-hotel-365x232.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Ataque-Ciberntico-por-IA-365x232.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "Anthropic",
+    "IAs"
+   ],
+   "searches": []
+  },
+  {
+   "id": "jensenhuanglookeddumbduringsenatehearing",
+   "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+   "published": "2026-12-04T21:12:07+00:00",
+   "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+   "score": 7.9,
    "why": [
     "3 sites cobrindo",
     "Tema de alto interesse"
@@ -170,80 +217,133 @@
      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
     },
     {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
-    },
-    {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
-    },
-    {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/"
-    },
-    {
      "source": "Forbes",
      "url": "https://forbes.com.br/forbes-life/2026/12/jensen-huang-abandona-sua-iconica-jaqueta-de-couro-apos-escandalo/"
     }
    ],
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "text": "Skip to main content\n\nThe homepageThe VergeThe Verge logo.\n\nThe homepageThe VergeThe Verge logo.\n\nNotifications\n\nNotifications\n\nHamburger Navigation Button\n\nNavigation Drawer\n\nThe VergeThe Verge logo.\n\n- Login\n/\nSign Up\n\ncloseClose\n\nSearch\n\nLightSystemDark\n\nSubscribe\n\n- Facebook\n- Threads\n- Instagram\n- Youtube\n- RSS\n\nComments Drawer\n\nNotifications\n\nComments\n\nLoading comments\n\nGetting the conversation ready...\n\n- Policy\n\n- AI\n\n- Tech\n\n# Trump is flip-flopping on Jensen Huang — or is he?\n\nThe president said he and Nvidia’s CEO are on the same team.\n\nThe president said he and Nvidia’s CEO are on the same team.\n\nbyGaby Del Valle\n\nDec 4, 2026, 6:45 PM UTC\n\n- Link\n\n- Share\n- Gift\n\n_President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September._Photo: Getty Images\n\n[](https://www.theverge.com/authors/gaby-del-valle)\n\nGaby Del Valleis a policy reporter at The Verge covering surveillance, the Department of Homeland Security, and the tech-right.\n\nPresident Donald Trump is sticking by embattled Nvidia CEO Jensen Huang — for now. Friday morning, after Huang’s two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been “nothing criminal, certainly.”\n\nJust one day earlier, Trump told _The New York Times_ that “Republicans should do whatever they want to do to feel comfortable” while questioning Huang, prompting speculation that Trump was backing away from him. “I want the total truth to come out,” Trump said. “Whatever the truth may be, I want that to come out.”\n\nBut Trump isn’t writing Huang off yet. Somehow, Trump is satisfied with what he heard from Huang — even though his testimony repeatedly suggested that he either has no idea how his own company is being run, or that he was being less than forthcoming about its operations.\n\nTrump seems to understand that his own fate — and much of his fortune — is tied to Huang’s. Since returning to office, Trump has reportedly bought or sold Nvidia shares on at least 103 occasions, amounting to anywhere between $27 million and $97.5 million worth of transactions. (The Trump Organization, a company privately owned by the president that controls most of his investments, has repeatedly said Trump’s investments are handled by a third party.) Nvidia stock plummeted after Huang resigned in mid-November, then jumped so quickly after Huang’s reinstatement as CEO that trading on NASDAQ-100 futures was briefly paused. Trump, of course, knew the board would be welcoming Huang back — and intervened to make sure it happened.\n\nAnd Trump isn’t the only member of his family who’s actively invested in Nvidia’s future. Both Eric Trump and Donald Trump Jr. are officers at firms that have ties to Nvidia, according to _The New York Times_. And they have a lot more to lose than money: Some lawmakers have criticized the scale and volume of the Trump family’s financial transactions. US Rep. Jamie Raskin (D-MD) launched an investigation into 1789 Capital, a fund led by Donald Trump Jr., earlier this year.\n\nEven in a world in which the Trump family wasn’t invested in Nvidia’s financial health, Trump seems to believe that keeping Huang in place is a good short-term economic move, regardless of what the longer-term consequences may be. The recent midterm election results could be read as a rebuke of Trump’s economic policies, and it’s no secret that Huang’s words and actions are capable of swaying the market.\n\nSo Trump, who is famously mercurial and all too willing to drop people who stop being useful to him, seems to recognize that he still has something to gain from Huang. “I personally don’t want to lose Babe Ruth,” Trump said Friday. “I want Babe Ruth on my team.”\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Gaby Del Valle\n- AI\n\n- Nvidia\n\n- Policy\n\n- Politics\n\n- Tech\n\n## Most Popular\n\nMost Popular\n\n1. The Kindle is finally a great gadget\n\n2. Silicon Valley, is this your king?\n\n3. Sony is offering preorders for refurbished PS5s — this is where we’re at\n\n4. AI video can now reframe reality, making it harder than ever to tell what’s real\n\n5. Backbone’s PlayStation-friendly mobile controller now looks more like a DualShock\n\n## The Verge Daily\n\nA free daily digest of the news that matters most.\n\nEmail (required)\n\nSign Up\n\nBy providing your information, you agree to our Terms of Use and our Privacy Policy. We use vendors that may also process your information to help provide our services. This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.\n\nAdvertiser Content From\\\\\n\\\\\n\\\\\n\\\\\nThis is the title for the native ad\\\\\n\\\\\n\n## More in Policy\n\nJensen Huang’s testimony does not compute\n\nSilicon Valley, is this your king?\n\n9 big moments from Jensen Huang’s hearing\n\nCongress to Jensen: Seriously?\n\nOpenAI slapped with a human rights complaint over its climate pollution\n\nFlock is laying off 28 percent of its workers after ‘challenging’ year\n\nJensen Huang’s testimony does not compute\n\nDavid PierceDec 4\n\nSilicon Valley, is this your king?\n\nElizabeth LopattoDec 3\n\n9 big moments from Jensen Huang’s hearing\n\nEmma Roth and Stevie BonifieldDec 3\n\nCongress to Jensen: Seriously?\n\nLauren FeinerDec 3\n\nOpenAI slapped with a human rights complaint over its climate pollution\n\nJustine CalmaDec 3\n\nFlock is laying off 28 percent of its workers after ‘challenging’ year\n\nEmma RothDec 3\n\nAdvertiser Content From\\\\\n\\\\\n\\\\\n\\\\\nThis is the title for the native ad\n\n## Top Stories\n\nDec 4\n\nThe Kindle is finally a great gadget\n\nDec 4\n\nTesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks\n\nDec 4\n\nAI video can now reframe reality, making it harder than ever to tell what’s real\n\nDec 4\n\nValve’s canceled indie showcase has left some developers scrambling\n\nNotifications Drawer\n\nThe VergeThe Verge logo.\n\nSign in to see your notifications or create an account to join the conversation.\n\nSign in",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308082820-1024x648.jpg",
+   "text": "Skip to content\n\nText\nsettings\n\nStory text\n\nSizeSmallStandardLargeWidth\n\\*StandardWideLinksStandardOrange\n\n\\\\* Subscribers only\n\nLearn more\n\nMinimize to nav\n\nIt has not been the easiest week for Nvidia CEO Jensen Huang, whom senators accused of contradicting himself on the stand over a three-hour hearing before the Senate Banking, Housing, and Urban Affairs Committee yesterday.\n\nAs Huang defended his return as Nvidia’s CEO, he insisted that his leadership poses no risk to US national security despite emerging evidence of chip smuggling into China on his watch and US suspicions that he had an affair with a Chinese spy intent on funneling chips into China.\n\nSenators did not seem persuaded, repeatedly reminding Huang that he could be prosecuted for lying on the stand. Ars reviewed a lightly edited transcript from the hearing provided by Tech Policy Press and found that at least 10 times, Huang seemed to stumble when responding to senators’ most stinging questions.\n\n## 1\\. Huang stops denying chip smuggling\n\nThe most shocking moment in Huang’s testimony came in response to the very first question raised by the Senate committee’s chair, Tim Scott (R-S.C.).\n\nThe Nvidia chief had long maintained that his firm had found no evidence of chip diversion, even holding that line through the House hearings earlier this week. But when Scott asked Huang if he still did not “believe that Megaspeed” or “someone else” was “diverting chips to China”—despite recent reports finding Nvidia chips in China making it “apparent to most of us that it is true”—Huang changed his tune. He testified:\n\n> “Regretfully, I do believe that computers are being smuggled with our chips in it. The important thing is to realize that the supply chain is very complicated. We sell chips to computer companies who assemble chips from our company among other companies, which is then sold to data centers or clouds. That supply chain is complicated and vast. Along the path, there are sources of leakages. It is my understanding now that even though we can fully comply with export control laws, it is important for us to partner with the US government so that we can help the US government achieve your goals, which is ultimately protecting our national security across the entire supply chain of many companies that all have to comply with export control laws.”\n\n## 2\\. “No red flags” from Megaspeed\n\nAs Huang explained, Nvidia only investigated Megaspeed for potential diversion and placed the company on a no-sell list after finding suspicious unopened boxes during a Megaspeed site visit. Huang said that Megaspeed oddly did not want his investigators to check those boxes, and that sketchy interaction was all it took to stop selling to them.\n\n“It was my understanding that we sent people to their data centers, and in one particular case, they did not want us to investigate the boxes,” Huang said. “We don’t really know still why.”\n\nThroughout his testimony, Huang maintained that other than that one incident, “no red flags from our work with Megaspeed” were “ever raised to me.”\n\nAlarming senators, Huang confirmed that Nvidia’s investigation stopped there, and the company never probed if Megaspeed’s affiliates were potentially smuggling chips. Supposedly, Nvidia is only now learning about these bad actors affiliated with Megaspeed “in real time” from media reports, Huang claimed.\n\nHuang had no immediate answers for senators wondering how Nvidia planned to stop the smuggling.\n\nAmong lawmakers challenging Huang’s responses was Sen. Elizabeth Warren (D-Mass.), who accused Huang of lying to Nvidia investors, the American public, and potentially the US government.\n\nTo appease senators demanding that Nvidia do more to know the end destinations of chips deemed vital to US national security, Huang promised that “we have a large team of people studying it and we will get to the bottom of it and we will share what we learned with the US government.” He also confirmed that Nvidia is looking into reports of Blackwell chips smuggled into China.\n\nWarren warned Huang that if it turned out that he lied about what Nvidia knew and when, that would violate several export control, criminal fraud, and securities laws.\n\n“If it turns out that you have committed one or more crimes, including based on the testimony today, you should be prosecuted to the full extent of the law,” Warren said.\n\n## 3\\. A glaring Huang omission?\n\nEarly on in the hearing, Sen. Mark Warner (D-Va.) called out Huang for a curious omission in the Nvidia chief’s opening statement. Compared to Huang’s opening statement to the House committees, it seemed odd that Huang removed a claim that “Nvidia complied with all US export controls,” Warner said.\n\n“You left that out today,” Warner said. “Are you now willing to acknowledge that Nvidia had violated those laws?”\n\nHuang, however, insisted that the change in his statement was not meaningful. Responding “absolutely not,” he claimed that he only changed his statement because he was “given two opportunities to give opening statements” and “thought it was a good opportunity to add more content.”\n\nFor his part, Warner didn’t seem to buy the explanation but moved on.\n\n## 4\\. “Leakages” still happening\n\nHuang told Senators that the only instance that he knew where Nvidia chips were illegally diverted to China occurred when a partner’s employees diverted “some computer systems with our chips in it to China.” A senior Nvidia manager was reportedly tied to the scheme. Nvidia helped Taiwanese law enforcement indict those employees, Huang testified.\n\nSeemingly downplaying the incident, he insisted that the global computing supply chain is so “large and complex” that there can be “leakages”—particularly when Nvidia doesn’t know its customers’ customers.\n\n“Increasingly, we are vetting also our customers’ customers,” Huang said.\n\nNvidia is only now realizing the extent of the issue, he claimed, and working on solutions that admittedly still don’t solve the problem. Among those solutions, Nvidia is now requiring chip-tracking software called Fleet Intelligence and tightening policies to better know its customers’ customers, he said. Nvidia also expanded its own intelligence team, relying on “expert and long-term intelligence community veterans” to monitor global supply chains and tip off the US government when suspicious transactions occur.\n\n## 5\\. “Nearly impossible” to know end users\n\nTroubling some senators, including Warren, Huang testified that Nvidia was aware of one major Chinese customer when finalizing its controversial deal with Megaspeed. According to Huang, Nvidia was “delighted” to see that Megaspeed counted Alibaba as a customer, seemingly only considering the profitability of striking a deal with a company linked to a major AI player.\n\nWhen senators pointed out that Alibaba has a relationship with the Chinese military and that Megaspeed was essentially renting out Nvidia’s computing power to aid a US rival, Huang feigned ignorance. He claimed that Nvidia can only report instances when its chips may be supporting the Chinese military “if” the company learns about them.\n\nPushing back, Sen. Andy Kim (D-N.J.) asked Huang, “How would you learn about that?” Seemingly flustered, Huang admitted that’s another blind spot for Nvidia, since “they’re obviously not my customers” and that “the challenge of knowing your end users is a real problem for the world.”\n\n“It is nearly impossible for a chip company to understand the end users several layers down the supply chain,” Huang said.\n\nThis deflection only got him in hotter water with the senator, though, who pointed out that the Trump administration just passed a new rule to stop US firms from selling equipment to data centers renting computing power to China.\n\n“You’re saying it’s impossible?” Kim asked.\n\nHuang suggested that it would be “difficult” and that Nvidia would need to work with the government to tackle the problem together. He testified:\n\n> “Knowing the end users of an end user of an end user, it’s going to continue to be difficult. This new policy is a step in the right direction, but we’re going to need more than that. We’re going to need new technologies to monitor the location of the chips. We’re also going to need information systems. For example, just like the intelligence community shares with each other, we will have to partner with the US government to share information with you, you share information with us so that we can identify end users, many layers down the distribution channel that are potentially nefarious.”\n\n## 6\\. “We were not in love”\n\nJensen Huang testified that he met Alice Huang (no relation) in 2023, when Nvidia hosted a dinner event for new cloud customers in Southeast Asia.\n\nIt wasn’t unusual that Alice Huang, as the CEO of a newly launched startup, was at the dinner, Jensen Huang claimed in response to a question from Sen. Ruben Gallego (D-Ariz.). “Almost all of the executives there were with young companies at the time,” he said.\n\nJensen Huang testified that the affair started in late 2024 and ended in early 2026.\n\n“We were not in love,” he insisted when prodded.\n\nIt’s unclear if Nvidia security ever vetted Alice Huang at any point, the CEO said. Although US officials suspect she may have been feeding intelligence to the Chinese government, Chinese officials have denied this, and to this day, Jensen Huang seems to agree, maintaining that he does not believe Alice Huang is a spy.\n\n## 7\\. Huang ditched compromised devices\n\nReportedly, Alice Huang at times had unsupervised access to Jensen Huang’s phone and computer. Since the scandal erupted, the CEO confirmed that he is no longer using those devices, and at the hearing, he agreed to make the devices available for a forensic inspection by US investigators, if asked.\n\nNvidia’s chief continues to insist the relationship was purely personal. Even when Alice Huang left Megaspeed and was detained in Singapore, Jensen Huang said that “it did not raise a red flag” for Nvidia’s business relationship with her.\n\nInstead, he testified that Nvidia’s lawyer helped Alice Huang figure out if the US Commerce Department was involved in the detention, after she made a single call to Jensen Huang asking if he knew “anything about it.” He also helped her interview for a potential job at Nvidia, helping expand the China market. However, though she had “good ideas,” Huang said they decided not to hire her.\n\n“I did not believe she was a spy,” Huang said, although he admitted he should have been more careful. “It did not raise a red flag.”\n\n## 8\\. Nvidia preserving records “at the moment”\n\nSupposedly, Jensen Huang only started suspecting that Alice Huang might be suspicious when a New York Times report revealed she may have been working with the Chinese military. But the CEO took no steps to alert US officials of his affair, despite having a special national security clearance that may have required him to do so. Jensen Huang testified that his lawyers advised him that he did not need to disclose his ties to Alice Huang on his US government security clearance form.\n\n“You do realize you are under oath and we will fully try to prosecute on this?” Gallego asked. But Jensen Huang maintained that he never knew of Alice Huang’s alleged spying until the NYT reported on it.\n\nAccusing Nvidia’s chief of selling out the US, Gallego claimed that Nvidia did it apparently not for love or out of some allegiance to the Chinese Communist Party, but “just to keep that stock market high.”\n\nTo reassure senators, Jensen Huang confirmed that “at the moment,” Nvidia was preserving relevant records that several lawmakers demanded. Those records potentially include receipts, text messages, emails, Nvidia sales team correspondence, compliance reviews, partner approval records, and other financial records. Senators also suggested that Nvidia’s board may be subpoenaed to fill in more blanks on what Nvidia knew and when.\n\n“In a couple months, there’s going to be a big change of leadership that’s coming here with a lot more subpoena power,” Gallego said. “And I hope you really understand what you just said, that this whole time you did not know any inkling that Alice Huang was potentially compromised and no one had ever told you that.”\n\n## 9\\. Who’s telling the truth: Huang or Trump?\n\nSenators are concerned that Donald Trump intervened to get Huang reinstated because he stood to personally profit from the stock market’s reaction to Huang’s return.\n\nAccording to Huang, Trump called him twice after the scandal erupted but only expressed concern for his family and support for his reinstatement. More directly, Vice President J.D. Vance offered to provide Nvidia’s board with assurances that his return as the CEO “would not pose a national security risk and that the Justice Department felt that there’s no evidence” of Huang doing anything unlawful, Huang testified.\n\nWarren suggested these calls could be evidence of corruption. She asked Huang to explain how Trump can be confident that Nvidia was involved in no wrongdoing when Nvidia’s own internal probe has not concluded, and Huang himself testified that “we don’t know what we don’t know yet.”\n\n“Who’s telling the truth?” Warren asked. “You or Donald Trump?”\n\nBut Huang maintained that Trump has never brought up Nvidia stock in their talks and “not one time” mentioned his investments in Huang’s company. It just happened that Trump benefited when Huang was reinstated, Huang’s testimony suggested:\n\n> “I believe the president believes that I am good for Nvidia and Nvidia is good for the industry. I believe he’s proud of our company. He’s proud that Nvidia is an American company, that we’re a successful company. I believe he’s proud that Nvidia is leading the world in computing technology essentially.”\n\n## 10\\. Defending ballroom donation\n\nAsked if Trump “failed” Jensen Huang and the American public by not flagging concerns about Alice Huang sooner, Nvidia’s CEO declined to directly criticize the president.\n\n“I don’t know, sir,” Jensen Huang said. “However, I don’t believe she is a Chinese intelligence asset.”\n\nMany lawmakers asked him to explain his company’s financial contributions to the Trump administration. Among them was Sen. Raphael Warnock (D-Ga.), who asked Huang why Nvidia donated $25 million to build Trump’s ballroom.\n\nHuang denied making any payments specifically to influence Trump, instead claiming that Nvidia donated so much to improve the White House because “we believe it’s such a beautiful symbol” of the US.\n\n“It was our honor to help upgrade the White House for the American people,” Huang said.\n\nWarnock disagreed that this was Nvidia’s motive, saying: “The American people aren’t focused on that. They’re focused on their issues. Let me help you out. Donald Trump helps out his billionaire benefactors. That’s why he does it. He puts a thumb on the scale to enrich himself and people like him, to enrich his family and families like his. That’s what he does. Th",
    "text_source": "firecrawl",
    "images": [
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0%2C12.22929670334%2C100%2C75.541406593319&w=1200",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0%2C1.9053044689201%2C100%2C96.18939106216&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/author_profile_images/197374/GDV_headshot_2.0.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
-    "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/VRG_VST_120426_Site.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&strip=all&crop=0.03125%2C0%2C99.9375%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307444562.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS532_ALPRs_B.jpg?quality=90&strip=all&crop=0.95588235294118%2C0%2C98.088235294118%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/VRG_VST_120426_Site.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&strip=all&crop=16.6875%2C0%2C66.625%2C100&w=2400"
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308082820-1024x648.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2022/06/Ashley-Belanger-400x400.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-500x500.jpg"
    ],
    "videos": [],
    "keywords": [
     "Jensen",
-    "Huang"
+    "Huang",
+    "Senate"
    ],
    "searches": [
-    "jensen huang hearing",
-    "jensen huang",
-    "jensen huang interview",
-    "jensen huang meme",
-    "jensen huang bloomberg",
-    "jensen huang funny ai"
+    "jensen huang senate hearing",
+    "jensen huang senate",
+    "jensen huang china"
    ]
   },
   {
-   "id": "rocessodataketwoparaderrubarportspiratas",
-   "title": "GTA 6 para PC é confirmado em processo da Take-Two para derrubar ports piratas",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/games/gta-6-para-pc-e-confirmado-em-processo-da-take-two-para-derrubar-ports-piratas/",
-   "published": "2026-12-04T20:56:00+00:00",
-   "summary": "GTA 6 para PC é confirmado em processo da Take-Two para derrubar ports piratas A Take-Two Interactive e a Rockstar confirmaram em documentos recentes que GTA 6 chegará aos computadores . A existência da versão foi usada como justificativa para derrubar os ports piratas do título para Windows e macOS. No comunicado enviado para o GitHub, as companhias deixam claro que existe um projeto em desenvolv",
-   "score": 8.21,
+   "id": "mocaovejaumaselecaocomboasopcoesnaamazon",
+   "title": "Smartwatches em promoção: veja uma seleção com boas opções na Amazon",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/05/reviews/smartwatches-em-promocao-veja-uma-selecao-com-boas-opcoes-na-amazon/",
+   "published": "2026-12-05T18:32:56+00:00",
+   "summary": "Se você está de olho em um smartwatch novo, este é um bom momento para pesquisar. Reunimos três opções em promoção na Amazon que valem a atenção — entre elas, modelos da Samsung e da Redmi com telas generosas, monitoramento de saúde e design moderno. Dá uma olhada. Samsung Galaxy Fit3 — Grafite O Galaxy […] O post Smartwatches em promoção: veja uma seleção com boas opções na Amazon apareceu primei",
+   "score": 6.24,
    "why": [
-    "Em alta no Google: grand theft auto"
+    "2 sites cobrindo",
+    "Tema de alto interesse"
    ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/H9AmvAkvw0oZ2t5RtUW8UCbdT9g=/1200x675/smart/filters:format(webp):quality(85)/dcf7156c-31d3-4a75-aae5-671df7cb607b.jpg",
-   "text": "Parceiro\n\nPublicidade\n\nHome\n\nNotícias\n\nTudo sobre Games\n\n# GTA 6 para PC é confirmado em processo da Take-Two para derrubar ports piratas\n\nPor Diego Corumba \\| 04/12/2026 às 17:56\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mail\n\nPrefira o CT no Google\n\nCTUP\n\n:quality(85)/dcf7156c-31d3-4a75-aae5-671df7cb607b.jpg)Divulgação/Rockstar\n\nA **Take-Two Interactive** e a **Rockstar** confirmaram em documentos recentes que **GTA 6 chegará aos computadores**. A existência da versão foi usada como justificativa para derrubar os ports piratas do título para **Windows** e **macOS.**\n\nContinua após a publicidade\n\nNo comunicado enviado para o **GitHub,** as companhias deixam claro que existe um projeto em desenvolvimento para as plataformas — mesmo sem divulgar uma possível data. Confira:\n\n> “Além disso, third parties usam ativamente o GitHub para alocar e distribuir os procedimentos de seu trabalho para descompilar, traduzir e recompilar os códigos-fonte vazados e não autorizados do console, disponibilizando uma versão de PC de Grand Theft Auto VI antes do lançamento comercial pela Take-Two”, informam.\n\nHá algum tempo, o CEO da companhia, **Strauss Zelnick**, já havia afirmado que o estúdio mantinha o PC como uma de suas prioridades. Contudo, nenhuma informação sobre a sua chegada ou recursos foi divulgada. Alguns especulam que ela será lançada em 2027, mas ainda não há um comunicado oficial.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nÉ importante lembrar que, inicialmente, GTA 6 estreou apenas no PS5 e XBOX Series. Enquanto trabalham em uma versão para os computadores, nada foi dito sobre um port para o Nintendo Switch 2. Porém, como nem seu antecessor chegou às plataformas da Big N, dificilmente o novo título será visto no ecossistema.\n\n## O vazamento de Grand Theft Auto VI\n\nAinda que tentem conter o avanço dos inúmeros projetos para portar a experiência, o estrago já foi feito. Uma equipe chamada FitGirl já liberou o game para os PCs(com base na build de XBOX, recentemente vazada).\n\nPor meio disso, muitos fãs já tiveram acesso ao game da Rockstar, com um launcher para o Windows. Em contrapartida, o estúdio conseguiu derrubar mais de 7.800 arquivos do GitHub e segue atrás desses formatos alternativos para impedir que continuem a ser compartilhados.\n\nEntenda por que o avanço de ports de GTA 6 desacelera; com mudanças pontuais no sistema de acompanhamento que determina se o game está jogável ou não.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\ninscreva-se\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "also_in": [
+    {
+     "source": "Olhar Digital",
+     "url": "https://olhardigital.com.br/2026/12/05/reviews/hora-de-equipar-sua-mesa-os-melhores-tablets-em-promocao-na-amazon/"
+    },
+    {
+     "source": "Olhar Digital",
+     "url": "https://olhardigital.com.br/2026/12/05/reviews/hora-de-trocar-o-cabo-fones-bluetooth-em-promocao-na-amazon/"
+    },
+    {
+     "source": "Olhar Digital",
+     "url": "https://olhardigital.com.br/2026/12/05/reviews/sua-memoria-ram-esta-travando-tudo-veja-opcoes-ddr5-em-promocao-na-amazon-3/"
+    },
+    {
+     "source": "TecMundo",
+     "url": "https://www.estadao.com.br/tecmundo/guia-de-compras/15-eletroportateis-por-menos-de-r-100-na-amazon/"
+    }
+   ],
+   "image": "https://m.media-amazon.com/images/I/31+UUSyz9uL._SL500_.jpg",
+   "text": "# Smartwatches em promoção: veja uma seleção com boas opções na Amazon\n\nRedação Olhar Digital\n·\nAtualizado em 05/12/2026\n\nCompartilhe:\n\n[](whatsapp://send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F05%2Freviews%2Fsmartwatches-em-promocao-veja-uma-selecao-com-boas-opcoes-na-amazon%2F \"Compartilhar no Whatsapp\")[](https://api.whatsapp.com/send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F05%2Freviews%2Fsmartwatches-em-promocao-veja-uma-selecao-com-boas-opcoes-na-amazon%2F \"Compartilhar no Whatsapp Web\")[](https://www.instagram.com/olhardigital \"Olhar Digital no Instagram\")[](https://www.facebook.com/dialog/share?app_id=1882213598731962&display=popup&href=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F05%2Freviews%2Fsmartwatches-em-promocao-veja-uma-selecao-com-boas-opcoes-na-amazon%2F \"Compartilhar no Facebook\")[](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F05%2Freviews%2Fsmartwatches-em-promocao-veja-uma-selecao-com-boas-opcoes-na-amazon%2F&title=Smartwatches+em+promo%C3%A7%C3%A3o%3A+veja+uma+sele%C3%A7%C3%A3o+com+boas+op%C3%A7%C3%B5es+na+Amazon%20-%20Olhar%20Digital&source=Olhar%20Digital \"Compartilhar no Linkedin\")[](https://t.me/share/url?url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F05%2Freviews%2Fsmartwatches-em-promocao-veja-uma-selecao-com-boas-opcoes-na-amazon%2F&text=Smartwatches+em+promo%C3%A7%C3%A3o%3A+veja+uma+sele%C3%A7%C3%A3o+com+boas+op%C3%A7%C3%B5es+na+Amazon%20-%20Olhar%20Digital&to= \"Compartilhar no Telegram\")[](mailto://?subject=Gostaria%20de%20compartilhar%20este%20link%20do%20Olhar%20Digital%20com%20voc%C3%AA&body=https://olhardigital.com.br/2026/12/05/reviews/smartwatches-em-promocao-veja-uma-selecao-com-boas-opcoes-na-amazon/ \"Compartilhar por email\")\n\nPrefira o OD no Google\n\nSe você está de olho em um smartwatch novo, este é um bom momento para pesquisar. Reunimos três opções em promoção na Amazon que valem a atenção — entre elas, modelos da Samsung e da Redmi com telas generosas, monitoramento de saúde e design moderno. Dá uma olhada.\n\n### Samsung Galaxy Fit3 — Grafite\n\nO Galaxy Fit3 trouxe uma tela AMOLED de 1,6 polegadas em um corpo leve e resistente à água. Ele oferece monitoramento contínuo de frequência cardíaca, acompanhamento de sono, mais de 100 modos de treino e uma bateria com autonomia de até 13 dias. A versão grafite tem acabamento discreto e elegante, ideal para quem usa no dia a dia e na academia.\n\nVer na Amazon →\n\n### Samsung Galaxy Fit3 — Prata\n\nMesmo modelo do Galaxy Fit3, agora na cor prata — uma escolha mais clássica e versátil para combinar com diferentes estilos. Tela AMOLED de 1,6″, resistência à água 5ATM, sensores de saúde completos e suporte a notificações do smartphone. Para quem quer praticidade sem abrir mão de um visual cuidado no pulso.\n\nVer na Amazon →\n\n### Redmi Watch 5 Active\n\nO Redmi Watch 5 Active chegou como uma alternativa robusta e acessível dentro do ecossistema Xiaomi. Ele conta com tela grande, monitoramento de saúde completo — incluindo SpO2 e frequência cardíaca —, além de GPS integrado e bateria com longa duração. Uma boa pedida para quem pratica esportes e quer acompanhamento detalhado sem pagar caro.\n\nVer na Amazon →\n\nOfertas assim costumam ter estoque limitado e os preços podem mudar a qualquer momento. Se algum desses modelos chamou sua atenção, vale conferir o link agora e garantir o seu antes que a promoção acabe.\n\n_Aviso: este artigo contém um ou mais links gerados a partir de um programa de afiliados. O valor não muda para você e o Olhar Digital poderá receber uma comissão. Nenhuma empresa participou da escolha para os links e não existiu aprovação prévia deste conteúdo, que segue independente como sempre foi._\n\nTags: produtos\n\n## Veja também\n\n\\\\\n**GTA VI, Resident Evil Requiem e mais: os jogos de Xbox que estão em destaque agora** Guia de Compra \\\\\n**GTA VI, Spider-Man 2 e mais: selecionamos os melhores jogos PS5 em promoção agora** Guia de Compra \\\\\n**Hora de equipar sua mesa: os melhores tablets em promoção na Amazon** Guia de Compra",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/H9AmvAkvw0oZ2t5RtUW8UCbdT9g=/1200x675/smart/filters:format(webp):quality(85)/dcf7156c-31d3-4a75-aae5-671df7cb607b.jpg",
-    "https://tl.ctcdn.com.br/4TQcProEFNptP7mJQCuirFnF36c=/640x360/smart/filters:format(webp"
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/hero-smartwatch-4.jpg",
+    "https://m.media-amazon.com/images/I/31+UUSyz9uL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/21wJ3h0U1KL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/31ii-PcEDjL._SL500_.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/hero-jogos-xbox-4-300x158.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/hero-jogos-ps5-4-300x158.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/hero-tablets-4-300x158.jpg"
    ],
    "videos": [],
    "keywords": [
-    "6",
-    "PC",
-    "Take-Two"
+    "Amazon"
    ],
-   "searches": []
+   "searches": [
+    "amazon",
+    "amazonia",
+    "amazon flex",
+    "amazon prime",
+    "amazonas",
+    "amazon fba"
+   ]
+  },
+  {
+   "id": "wwwthevergecomtech1050940yosocialappback",
+   "title": "Yo, one of the most pointless apps ever, is back",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+   "published": "2026-12-05T20:55:57+00:00",
+   "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but […]",
+   "score": 5.68,
+   "why": [
+    "2 sites cobrindo"
+   ],
+   "also_in": [
+    {
+     "source": "Techcrunch",
+     "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
+    }
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "text": "Skip to main content\n\nThe homepageThe VergeThe Verge logo.\n\nSubscribe Sign In\n\nThe homepageThe VergeThe Verge logo.\n\nSubscribe\n\nNotifications\n\nNotifications\n\nHamburger Navigation Button\n\nNavigation Drawer\n\nThe VergeThe Verge logo.\n\n- Login\n/\nSign Up\n\ncloseClose\n\nSearch\n\nLightSystemDark\n\nSubscribe\n\n- Facebook\n- Threads\n- Instagram\n- Youtube\n- RSS\n\nComments Drawer\n\nNotifications\n\nComments\n\n- Tech\n\n- News\n\n- Apps\n\n# Yo, one of the most pointless apps ever, is back\n\nThe social app that let you say ‘yo’ to your friends, and nothing else, has returned.\n\nThe social app that let you say ‘yo’ to your friends, and nothing else, has returned.\n\nbyTerrence O'Brien\n\nDec 5, 2026, 3:55 PM EST\n\n- Link\n\n- Share\n- Gift\n\nComments99Comments (All New)\n\nScreenshot: Terrence O’Brien / The Verge\n\n[](https://www.theverge.com/authors/terrence-obrien)\n\nTerrence O'Brienis the Verge’s weekend editor. He’s covered the tech industry for over 18 years and knows a thing or two about synths.\n\nA decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a “yo” to a friend — literally just the word “yo” — and then they could send one back. That was it. It eventually added some actual features, but that wasn’t enough to save it, and after two years it was forced to shut down.\n\nAt the time, Yo was often derided as dumb and annoying, but in 2026, its minimal to the point of absurdity feature set feels appealingly quaint. Yo was a product of a more innocent time, when the internet in general seemed less like a mistake and could, at times, actually be fun.\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\nThe new version of Yo even adds some modern features like support for Apple Watch, CarPlay, and widgets. It’s also open-source and adds end-to-end encryption courtesy of the Signal Protocol. “Not even we can read your yos,” the app’s site says.\n\nYo is available on iOS and as a beta on Android.\n\n9 Comments\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Terrence O'Brien\n- Apps\n\n- News\n\n- Social Media\n\n- Tech\n\nSubscribe to The Vergeto continue reading.\n\n## Most Popular\n\nMost Popular\n\n1. The Kindle is finally a great gadget\n\n2. Chamberlain is giving itself a permanent license to your data and may use it to train AI\n\n3. Drugs aren’t good for everyone\n\n4. A great new app for saving almost anything\n\n5. AI video can now reframe reality, making it harder than ever to tell what’s real\n\n## The Verge Daily\n\nA free daily digest of the news that matters most.\n\nEmail (required)\n\nSign Up\n\nBy providing your information, you agree to our Terms of Use and our Privacy Policy. We use vendors that may also process your information to help provide our services. This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.\n\nAdvertiser Content From\\\\\n\\\\\n\\\\\n\\\\\nThis is the title for the native ad\\\\\n\\\\\n\n## More in Tech\n\nA great new app for saving almost anything\n\nChamberlain is giving itself a permanent license to your data and may use it to train AI\n\nTSMC breaks ground on fifth Arizona chipmaking plant\n\nDrugs aren’t good for everyone\n\nTrump is flip-flopping on Jensen Huang — or is he?\n\nSonos adds iPhone home screen widgets to its iOS app\n\nA great new app for saving almost anything\n\nDavid Pierce8:00 AM ESTCommentsComment Icon Bubble10\n\nChamberlain is giving itself a permanent license to your data and may use it to train AI\n\nSean HollisterDec 4CommentsComment Icon Bubble16\n\nTSMC breaks ground on fifth Arizona chipmaking plant\n\nEmma RothDec 4CommentsComment Icon Bubble8\n\nDrugs aren’t good for everyone\n\nElizabeth LopattoDec 4CommentsComment Icon Bubble38\n\nTrump is flip-flopping on Jensen Huang — or is he?\n\nGaby Del ValleDec 4CommentsComment Icon Bubble11\n\nSonos adds iPhone home screen widgets to its iOS app\n\nAndrew LiszewskiDec 4CommentsComment Icon Bubble2\n\nAdvertiser Content From\\\\\n\\\\\n\\\\\n\\\\\nThis is the title for the native ad\n\n## Top Stories\n\n10:00 AM EST\n\nHow to train your robot, with Odyssey CEO Oliver Cameron﻿Video\n\n8:00 AM EST\n\nSolitaire is having a moment\n\n11:00 AM EST\n\nTelepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google\n\n8:00 AM EST\n\nA great new app for saving almost anything\n\nDec 4\n\nAI video can now reframe reality, making it harder than ever to tell what’s real\n\nNotifications Drawer\n\nThe VergeThe Verge logo.\n\nSign in to see your notifications or create an account to join the conversation.\n\nSign in\n\n## Privacy Center\n\nWhen you visit our website, we store cookies on your browser to collect information. The information collected might relate to you, your preferences or your device, and is mostly used to make the site work as you expect it to and to provide a more personalized web experience. However, you can choose not to allow certain types of cookies, which may impact your experience of the site and the services we are able to offer. Click on the different category headings to find out more and change our default settings according to your preference. You cannot opt-out of our First Party Strictly Necessary Cookies as they are deployed in order to ensure the proper functioning of our website (such as prompting the cookie banner and remembering your settings, to log into your account, to redirect you when you log out, etc.). For more information about the First and Third Party Cookies used please follow this link.\n\nCookie Policy\nVendor List\n\nAllow All\n\n### Manage Consent Preferences\n\n#### Strictly Necessary Cookies\n\nEssential\n\nThese cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any personally identifiable information.\n\n- ##### Functional Cookies\n\nEssential\n\nThese cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.\n\nView Vendor Details\n\n#### Allow the Sale or Sharing/Targeted Advertising\n\nAllow the Sale or Sharing/Targeted Advertising\n\nAs a valued user, we are providing you the ability to opt-out from the sharing of your personal information to advertisers and social media companies at any time across business platform, services, businesses and devices. You can opt-out of the sharing of your personal information by using this toggle switch. For more information on your rights and options see our privacy notice.\n\n- ##### Performance Cookies\n\nSwitch Label\n\nThese cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site, and will not be able to monitor its performance.\n\n- ##### Social Media & Embedded Content\n\nSwitch Label\n\nContent embedded on our sites (e.g. social media posts, video clips, polls and games) originates from third party sources such as social media platforms, video sharing sites, or other third party websites. When this content loads on pages you visit, any cookies or similar tracking technologies set by the third party source in connection with that content may also load. Vox Media doesn't set these cookies and doesn't control them. These cookies may be capable of tracking your browser across sites and/or building a profile of your interests. Not allowing these cookies will impact what content you can see and engage with on our sites.\n\n- ##### Targeting Cookies\n\nSwitch Label\n\nThese cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly personal information, but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.\n\nView Vendor Details\n\nBack Button\n\n### Vendors List\n\nSearch Icon\n\nFilter Icon\n\nClear\n\n- checkbox labellabel\n\nApplyCancel\n\nConsentLeg.Interest\n\ncheckbox labellabel\n\ncheckbox labellabel\n\ncheckbox labellabel\n\nReject AllConfirm My Choices\n\n[](https://www.onetrust.com/products/cookie-consent/)\n\nContinue reading with a Verge subscriptionHoliday Sale: 50% off unlimited access to The Verge for a limited time.\n\nLET'S GO\n\nAlready a subscriber?Sign inBack to The Verge Homepage",
+   "text_source": "firecrawl",
+   "images": [
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&strip=all&crop=4.6537414965986%2C0%2C90.692517006803%2C100&w=1200",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&strip=all&crop=14.387755102041%2C0%2C71.224489795918%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/TERRENCE_BLURPLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
+    "https://www.theverge.com/tech/1050940/yo-social-app-back",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/installer-154.jpg?quality=90&strip=all&crop=7.7717391304348%2C0%2C84.45652173913%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0%2C16.666666666667%2C100%2C66.666666666667&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&strip=all&crop=0%2C0.5569306930693%2C100%2C98.886138613861&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/gettyimages-2200924488.jpg?quality=90&strip=all&crop=0%2C0.0040541636260514%2C100%2C99.991891672748&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0%2C1.9053044689201%2C100%2C96.18939106216&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/sonos.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/installer-154.jpg?quality=90&strip=all&crop=21.847826086957%2C0%2C56.304347826087%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
+   ],
+   "videos": [],
+   "keywords": [
+    "Yo",
+    "of",
+    "most"
+   ],
+   "searches": [
+    "yo mostrando mi mochila nueva",
+    "no mostrar mi rostro marcos barrientos",
+    "yo mostrando mi mochila",
+    "yo most",
+    "yo mostrando mis zapatos"
+   ]
   },
   {
    "id": "aoasmelhorescaixasbluetoothemofertaagora",
@@ -252,7 +352,7 @@
    "url": "https://olhardigital.com.br/2026/12/05/reviews/som-portatil-sem-complicacao-as-melhores-caixas-bluetooth-em-oferta-agora/",
    "published": "2026-12-05T16:52:56+00:00",
    "summary": "Se você está em busca de uma caixa de som Bluetooth portátil — seja para usar na praia, na academia ou em casa —, o momento é oportuno. Reunimos três opções em destaque na Amazon, com bom custo-benefício e características que atendem diferentes perfis de uso. Dá uma olhada. Caixa de Som Bluetooth Portátil 20W […] O post Som portátil sem complicação: as melhores caixas Bluetooth em oferta agora apa",
-   "score": 5.95,
+   "score": 5.43,
    "why": [
     "2 sites cobrindo"
    ],
@@ -288,67 +388,121 @@
    ]
   },
   {
-   "id": "carocabofonesbluetoothempromocaonaamazon",
-   "title": "Hora de trocar o cabo: fones Bluetooth em promoção na Amazon",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/05/reviews/hora-de-trocar-o-cabo-fones-bluetooth-em-promocao-na-amazon/",
-   "published": "2026-12-05T16:27:56+00:00",
-   "summary": "Se você ainda usa fone com fio ou quer renovar o seu par sem fio, a Amazon reúne agora uma seleção interessante de fones Bluetooth com boas especificações e preços competitivos. Separamos três opções para diferentes perfis de usuário — dê uma olhada e veja qual combina com o seu dia a dia. PHILIPS TWS […] O post Hora de trocar o cabo: fones Bluetooth em promoção na Amazon apareceu primeiro em Olha",
-   "score": 5.93,
+   "id": "ppsmotivosvaleapenaassinarspotifypremium",
+   "title": "Vale a pena assinar o Spotify Premium? Veja 6 motivos",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/apps/motivos-vale-a-pena-assinar-spotify-premium/",
+   "published": "2026-12-05T14:00:08+00:00",
+   "summary": "Vale a pena assinar o Spotify Premium? Veja 6 motivos O Spotify Premium é a solução oficial do streaming para reproduzir músicas e podcasts sem anúncios, mas os benefícios da assinatura vão além disso. O conjunto pode ser usado para garantir maior quantidade de áudio e liberar o acesso a audiolivros, por exemplo. Os recursos do Premium são aplicados em todas as plataformas compatíveis, então é pos",
+   "score": 5.25,
    "why": [
     "2 sites cobrindo"
    ],
    "also_in": [
     {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/05/reviews/sua-memoria-ram-esta-travando-tudo-veja-opcoes-ddr5-em-promocao-na-amazon-3/"
-    },
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/05/reviews/mais-velocidade-mais-espaco-ssds-em-promocao-na-amazon/"
-    },
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/05/reviews/hora-de-jogar-de-verdade-notebooks-gamer-em-promocao-na-amazon-2/"
-    },
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/05/reviews/hora-de-trocar-o-relogio-veja-uma-selecao-de-smartwatches-em-promocao-na-amazon-9/"
-    },
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/05/reviews/hora-de-economizar-iphones-apple-em-promocao-na-amazon-28/"
-    },
-    {
      "source": "TecMundo",
-     "url": "https://www.estadao.com.br/tecmundo/guia-de-compras/15-eletroportateis-por-menos-de-r-100-na-amazon/"
+     "url": "https://www.estadao.com.br/tecmundo/voxel/ps-plus-em-2026-planos-beneficios-e-qual-vale-a-pena/"
     }
    ],
-   "image": "https://m.media-amazon.com/images/I/31eeSqQHCvL._SL500_.jpg",
-   "text": "# Hora de trocar o cabo: fones Bluetooth em promoção na Amazon\n\nRedação Olhar Digital\n·\nAtualizado em 05/12/2026\n\nCompartilhe:\n\n[](whatsapp://send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F05%2Freviews%2Fhora-de-trocar-o-cabo-fones-bluetooth-em-promocao-na-amazon%2F \"Compartilhar no Whatsapp\")[](https://api.whatsapp.com/send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F05%2Freviews%2Fhora-de-trocar-o-cabo-fones-bluetooth-em-promocao-na-amazon%2F \"Compartilhar no Whatsapp Web\")[](https://www.instagram.com/olhardigital \"Olhar Digital no Instagram\")[](https://www.facebook.com/dialog/share?app_id=1882213598731962&display=popup&href=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F05%2Freviews%2Fhora-de-trocar-o-cabo-fones-bluetooth-em-promocao-na-amazon%2F \"Compartilhar no Facebook\")[](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F05%2Freviews%2Fhora-de-trocar-o-cabo-fones-bluetooth-em-promocao-na-amazon%2F&title=Hora+de+trocar+o+cabo%3A+fones+Bluetooth+em+promo%C3%A7%C3%A3o+na+Amazon%20-%20Olhar%20Digital&source=Olhar%20Digital \"Compartilhar no Linkedin\")[](https://t.me/share/url?url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F05%2Freviews%2Fhora-de-trocar-o-cabo-fones-bluetooth-em-promocao-na-amazon%2F&text=Hora+de+trocar+o+cabo%3A+fones+Bluetooth+em+promo%C3%A7%C3%A3o+na+Amazon%20-%20Olhar%20Digital&to= \"Compartilhar no Telegram\")[](mailto://?subject=Gostaria%20de%20compartilhar%20este%20link%20do%20Olhar%20Digital%20com%20voc%C3%AA&body=https://olhardigital.com.br/2026/12/05/reviews/hora-de-trocar-o-cabo-fones-bluetooth-em-promocao-na-amazon/ \"Compartilhar por email\")\n\nPrefira o OD no Google\n\nSe você ainda usa fone com fio ou quer renovar o seu par sem fio, a Amazon reúne agora uma seleção interessante de fones Bluetooth com boas especificações e preços competitivos. Separamos três opções para diferentes perfis de usuário — dê uma olhada e veja qual combina com o seu dia a dia.\n\n### PHILIPS TWS TAT1109BK — Até 24 horas de bateria\n\nO fone intra-auricular sem fio da Philips chama atenção pela autonomia: até 24 horas de reprodução combinando o estojo de carregamento com o uso dos earbuds. Conta com microfone integrado para chamadas, conexão Bluetooth estável e acabamento preto discreto. Uma escolha sólida para quem precisa de um fone confiável para o dia todo, seja no trabalho, nos treinos ou no transporte público.\n\nVer na Amazon →\n\n### Xiaomi Redmi Buds 6 Play — Leveza e praticidade do ecossistema Xiaomi\n\nOs Redmi Buds 6 Play chegaram trazendo o equilíbrio típico da linha Redmi: bom desempenho a um custo acessível. Com design leve e compacto, eles se encaixam bem no ouvido para uso prolongado. A conectividade Bluetooth garante pareamento rápido, e o estojo mantém os buds protegidos e carregados quando não estão em uso. Uma ótima pedida para quem já está no ecossistema Xiaomi ou quer entrar nele sem gastar muito.\n\nVer na Amazon →\n\n### Fone TWS com Visor Digital LED — Controle touch e estojo inteligente\n\nPara quem gosta de acompanhar a carga da bateria com facilidade, este modelo conta com visor digital LED no estojo de carregamento — um recurso prático que evita surpresas. Os controles touch nos earbuds permitem gerenciar músicas e chamadas sem tirar o celular do bolso, e o microfone integrado garante boa comunicação mesmo em ambientes mais movimentados. Uma opção completa para quem quer praticidade no pacote.\n\nVer na Amazon →\n\nOfertas assim costumam sumir rápido — os estoques são limitados e os preços podem mudar a qualquer momento. Se algum dos modelos chamou sua atenção, vale conferir o link agora mesmo antes que a condição mude. Aproveite!\n\n_Aviso: este artigo contém um ou mais links gerados a partir de um programa de afiliados. O valor não muda para você e o Olhar Digital poderá receber uma comissão. Nenhuma empresa participou da escolha para os links e não existiu aprovação prévia deste conteúdo, que segue independente como sempre foi._\n\nTags: produtos\n\n## Veja também\n\n\\\\\n**Sua memória RAM está travando tudo? Veja opções DDR5 em promoção na Amazon** Guia de Compra \\\\\n**Mais velocidade, mais espaço: SSDs em promoção na Amazon** Guia de Compra \\\\\n**Hora de jogar de verdade: notebooks gamer em promoção na Amazon** Guia de Compra",
+   "image": "https://tl.ctcdn.com.br/I3LsyyPPq0rpxP39aEDK5_nmSGg=/1200x675/smart/filters:format(webp):quality(85)/40cfbf81-b2a5-400e-bf3a-aa3a4055eec6.png",
+   "text": "Parceiro\n\nPublicidade\n\nHome\n\nListas\n\nTudo sobre Apps\n\n# Vale a pena assinar o Spotify Premium? Veja 6 motivos\n\nPor André Lourenti Magalhães • Editado por Jones Oliveira \\| 05/12/2026 às 11:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mail\n\nPrefira o CT no Google\n\nCT Link\n\n:quality(85)/40cfbf81-b2a5-400e-bf3a-aa3a4055eec6.png)Marcelo Fischer/Canaltech\n\nO **Spotify Premium** é a solução oficial do streaming para reproduzir músicas e podcasts sem anúncios, mas os benefícios da assinatura vão além disso. O conjunto pode ser usado para garantir maior quantidade de áudio e liberar o acesso a audiolivros, por exemplo.\n\nContinua após a publicidade\n\nOs recursos do Premium são aplicados em todas as plataformas compatíveis, então é possível acessar vantagens em computador, celular, TV e videogame, por exemplo. Caso você tenha dúvida entre assinar ou não, confira alguns motivos que jogam a favor do serviço pago.\n\n## 6 motivos para assinar Spotify Premium\n\nA lista tem:\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n1. Músicas e podcasts sem anúncios\n\n2. Maior qualidade de áudio\n\n3. Catálogo de audiolivros\n\n4. Mais controles de reprodução\n\n5. Experiência sem restrições\n\n6. Controle parental\n\n### 1\\. Músicas e podcasts sem anúncios\n\nA **reprodução sem anúncios** é uma das principais vantagens do Premium: o excesso de propagandas pode ser frustrante ao ouvir um álbum favorito ou um podcast, por exemplo. Vale lembrar que o recurso afeta os anúncios inseridos pelo próprio Spotify e não remove inserções comerciais faladas dentro de um episódio de podcast.\n\n### 2\\. Maior qualidade de áudio\n\nA assinatura Premium já garante qualidade de áudio melhor no reprodutor da web em comparação com a versão gratuita. Além disso, o plano dá acesso à categoria **Altíssima**, que reproduz em aproximadamente **320 kbit/s**(mais dados processados por segundo), enquanto a categoria Alta chega a apenas 160 kbit/s.\n\n### 3\\. Catálogo de audiolivros\n\nOs **audiolivros** chegaram ao Spotify no Brasil em 2026 e são exclusivos da assinatura paga do streaming. Cada perfil tem uma cota de **12 horas** para reprodução de livros por mês e o catálogo de obras inclui títulos brasileiros e em português.\n\nContinua após a publicidade\n\n### 4\\. Mais controles de reprodução\n\nA versão gratuita do Spotify tem alguns limites para escolher a **ordem de reprodução** das músicas. A assinatura remove essa restrição e ainda permite baixar conteúdos para reprodução offline em diferentes dispositivos.\n\n### 5\\. Experiência sem restrições\n\nContinua após a publicidade\n\nO Spotify também libera acesso irrestrito para diversos recursos da plataforma na versão Premium, como o **Jam**, usado para criar sessões conjuntas de reprodução com amigos. Além disso, só é possível **vincular o serviço a um dispositivo da Amazon com Alexa** na versão paga.\n\n### 6\\. Controle parental\n\nO **plano familiar** leva os benefícios do Premium para a ferramenta de controle parental. É possível monitorar o conteúdo exibido para jovens menores de idade e ainda manter vantagens como reprodução offline e modo sem anúncios.\n\n### Quais são os planos e valores do Spotify Premium?\n\nContinua após a publicidade\n\nO Spotify tem os seguintes planos:\n\n- **Individual:** R$ 23,90 por mês ou R$ 239 por ano\n\n- **Universitário:** R$ 12,90 por mês (mediante comprovação)\n\n- **Duo (duas contas):** R$ 31,90 por mês\n\n- **Família:** R$ 40,90 por mês\n\n### Vale a pena assinar o Spotify Premium?\n\nO **Spotify Premium é uma boa alternativa** para quem usa o streaming com frequência no dia a dia. As maiores vantagens são identificadas no app para celulares: além de remover os anúncios, permite baixar músicas e ainda tira restrições no controle da reprodução.\n\nContinua após a publicidade\n\nConfira algumas dicas para economizar na assinatura de streamings.",
    "text_source": "firecrawl",
    "images": [
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/hero-fones-bluetooth-4.jpg",
-    "https://m.media-amazon.com/images/I/31eeSqQHCvL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/31z-N-HUXXL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/41MQrUh5rqL._SL500_.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/hero-memorias-ram-4-300x158.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/hero-ssds-e-armazenamento-4-300x158.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/hero-notebooks-gamer-4-300x158.jpg"
+    "https://tl.ctcdn.com.br/I3LsyyPPq0rpxP39aEDK5_nmSGg=/1200x675/smart/filters:format(webp):quality(85)/40cfbf81-b2a5-400e-bf3a-aa3a4055eec6.png",
+    "https://tl.ctcdn.com.br/aCEq0BEuYMEkAyx3STeacwyMia4=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "Bluetooth",
-    "Amazon"
+    "Spotify",
+    "Premium",
+    "Veja"
    ],
-   "searches": [
-    "bluetooth amazon",
-    "bluetooth amazon fire stick",
-    "best amazon bluetooth headphones",
-    "amazon bluetooth speaker",
-    "amazon bluetooth receiver",
-    "amazon bluetooth speaker review"
-   ]
+   "searches": []
+  },
+  {
+   "id": "naltechcombrnotebookreviewpositivomaster",
+   "title": "Review Positivo Master | Potência com CPU Panther Lake e muita autonomia de bateria",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/notebook/review-positivo-master/",
+   "published": "2026-12-05T21:00:05+00:00",
+   "summary": "Review Positivo Master | Potência com CPU Panther Lake e muita autonomia de bateria Quando falamos de notebooks premium, não é difícil lembrarmos de modelos como ASUS Zenbook , Dell XPS , Lenovo Yoga ou até dos notebooks caros da Apple. E o que você pensa quando vê a marca Positivo ? Existe uma chance grande de você associá-la a produtos simples e mais baratos. E se eu te disser que esse é um pass",
+   "score": 4.69,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/GZ4W17v9biBTjSWxvBWYOpCnV00=/1200x675/smart/filters:format(webp):quality(85)/1c210ed8-40e1-4d6d-aa16-bb957cd1b5c5.jpg",
+   "text": "Parceiro\n\nPublicidade\n\nHome\n\nAnálise\n\nTudo sobre Notebook\n\n# Review Positivo Master \\| Potência com CPU Panther Lake e muita autonomia de bateria\n\nPor Raphael Giannotti • Editado por Jones Oliveira \\| 05/12/2026 às 18:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mail\n\nPrefira o CT no Google\n\nCTUP\n\n:quality(85)/1c210ed8-40e1-4d6d-aa16-bb957cd1b5c5.jpg)Raphael Giannotti/Canaltech\n\nQuando falamos de notebooks premium, não é difícil lembrarmos de modelos como ASUS Zenbook, Dell XPS, Lenovo Yoga ou até dos notebooks caros da Apple. E o que você pensa quando vê a marca **Positivo**? Existe uma chance grande de você associá-la a produtos simples e mais baratos. E se eu te disser que esse é um passado e não reflete mais o presente da empresa?\n\nContinua após a publicidade\n\nTenho usado o novo notebook **Positivo Master N8460**, equipado com **processador Intel Panther Lake**, já há um tempo e adianto que fiquei impressionado com o que vi, mais ainda por ser da marca brasileira. Temos aqui o que gosto de chamar de \" premium de entrada\".\n\n## Prós\n\n- Excelente autonomia de bateria\n- Bom conjunto de hardware\n- Ótima variedade de conexões\n- Construção rígida, embora seja plástico\n- Boa tela IPS\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Contras\n\n- Touchpad pequeno e básico\n- Sistema de refrigeração não dá conta de carga pesada\n- Alto-falantes simples com ausência de graves\n\n## Design e construção\n\nDiferente de notebooks premium, que oferecem construção condizente com a categoria, não é bem o que vemos no Positivo Master. **Todo feito em plástico**, embora rígido, o novo Positivo Master segue o mesmo corpo da geração passada. Ele conta com indicadores de LED para Wi-Fi, bateria e leitura do SSD e inscrições de \"Positivo\" com relevo ao lado do touchpad e na tampa.\n\nComo disse, apesar de ser todo em plástico, ele é firme. **A tela não treme ao digitar no teclado**, algo comum em notebooks baratos (e barato não é uma característica desse modelo). Ele conta com uma cavidade na parte frontal para a tampa ser aberta. Não é algo que dá para fazer com um dedo como nos notebooks da ASUS, mas já ajuda.\n\n/8168efc8-27de-417b-812e-09e65fb9ea84.jpg)\n\n/90fc33e4-d6f1-4384-ba6e-4702793e41ae.jpg)\n\n/ef9735e5-7803-42c2-8e08-f13ae3523f85.jpg)\n\n1 / 3\n\nDesign Notebook Positivo Master\n\nRaphael Giannotti/Canaltech\n\nEm geral, ele tem um visual simples, mas funciona. **Eu gostaria que fosse mais fino**, já que ele tem **1,79 cm de espessura**, um número um tanto elevado para um notebook com uma tela pequena.\n\n## Tela\n\nContinua após a publicidade\n\nO Positivo Master tem uma **tela de 14 polegadas com painel IPS**, com **brilho de 300 nits** (existe uma versão com 350 nits) e **contraste de 800:1**. Com a **resolução 1920x1200 (60 Hz)**, a densidade de pixels é boa e dá para trabalhar tranquilamente sem ver serrilhados em caracteres e ícones. A tela conta com uma **película antirreflexo**, algo que ajuda em locais bastante iluminados, já que o brilho máximo não dá conta desses ambientes.\n\nEm geral, esse notebook entrega uma boa experiência visual. Os ajustes da Positivo proporcionam **bom contraste, reprodução de cores** e bom ângulo de visão. Eu a comparei com telas OLED e o resultado é positivo (não espere contraste infinito e cores vivíssimas, claro).\n\n## Teclado e touchpad\n\nContinua após a publicidade\n\nUm quesito em que o Positivo Master entrega o básico. Como é de se esperar de uma marca brasileira, **o padrão do teclado é ABNT2 e ele é retroiluminado na cor branca** com dois níveis de brilho. Já o touchpad tem uma textura que não agrada, do tipo que segura um pouco o deslize do dedo. Além disso, os botões esquerdo e direito são enormes, um padrão que não vemos mais nesse segmento de notebooks mais caros.\n\n/54b0409d-c3f6-4e5f-99b6-9d854ee6cbcf.jpg)\n\n/a65bfae9-87f9-4b12-9abe-91ca017d60f2.jpg)\n\n1 / 2\n\nTeclado do Positivo Master\n\nRaphael Giannotti/Canaltech\n\n## Portas e conectividade\n\nA Positivo acertou nesse quesito. Notebooks premium mais caros do que o Master N8460 oferecem menos portas. Aqui, a empresa brasileira disponibiliza **2x USB-C** (Thunderbolt 4 com Power Delivery e DisplayPort 2.1), **2x USB-A 3.2** (Gen 2 e Gen 1), **HDMI 2.1**, porta **RJ45**, **conector de fone/microfone** e **leitor de cartão microSD**. Certamente é o suficiente para a maioria dos usuários. Em termos de conectividade sem fio, esse modelo oferece **Wi-Fi 7 e Bluetooth 6.0**, garantindo velocidade na internet e comunicação com periféricos.\n\nContinua após a publicidade\n\n/3286caed-5a6c-46b6-8807-e9b073e3f1a5.jpg)\n\n/54b7644f-ac89-488f-9e42-157232d1e971.jpg)\n\n1 / 2\n\nConexões do Positivo Master\n\nRaphael Giannotti/Canaltech\n\n### Especificações técnicas do Positivo Master N8460\n\n- Processador: Intel Core Ultra 5 325 (8 núcleos, cache de 12 MB, até 4.5 GHz)\n- GPU: Intel Graphics (integrada)\n- Memória RAM: 16 GB DDR5 5600 MT/s (expansível)\n- Armazenamento: SSD NVMe de 512 GB PCIe 4.0 (expansível)\n- Tela: 14 polegadas IPS, 1920 x 1300, proporção 16:10, 60 Hz, 300 nits de brilho\n- Sistema Operacional: Windows 11 Home\n- Câmera: Full HD com Windows Hello\n- Conectividade: Wi-Fi 7 e Bluetooth 6.0\n- Bateria: 65 WHr\n- Portas: 2x USB-C Thunderbolt 4 (suporte a vídeo e carregamento), 1x USB-A 3.2 geração 2, 1x USB-A 3.2 geração 1, 1x conector de áudio 3,5 mm, 1x HDMI 2.1, 1x RJ45, 1x leitor de cartão microSD\n- Dimensões (LxPxA): 31,8 cm x 22,4 cm x 1,79 cm\n- Peso: 1,45 kg\n\n## Bateria e temperatura\n\nContinua após a publicidade\n\nDois quesitos que vão em direções opostas, mas isso não é um problema e eu explico. Começando pelas temperaturas, o Positivo Master tem muita dificuldade em dissipar o calor gerado pelo **Intel Core Ultra 5 325, uma CPU eficiente de 8 núcleos** (4 P-Cores e 4 E-Cores), **chegando a 100 ℃** em testes pesados como o Cinebench. Mas como isso não reflete o uso real, fique tranquilo, já que **a temperatura não passará de 70 ℃, ficando na casa dos 40 ℃ quando ocioso**.\n\nJá em termos de autonomia de bateria, temos algo muito interessante. A combinação de um processador eficiente com uma **bateria de 64 Whr** é capaz de entregar **mais de 18 horas de autonomia** no teste do Procyon, que simula diferentes tarefas até drenar a bateria. Por isso, o notebook se posiciona no topo da nossa lista, ficando 5 horas acima do ASUS ProArt com RTX Spark, que é baseado em Arm (review em breve) e supostamente mais eficiente.\n\nContinua após a publicidade\n\n## Desempenho\n\nAqui vemos o que o conjunto Intel Core Ultra 5 325, mais 16 GB de memória RAM DDR5 5600 MT/s e um SSD PCIe 4.0 consegue entregar. Já adianto que **ele foi bem**, considerando as limitações em multitarefa por conta dos 8 núcleos e 16 GB.\n\n### Inteligência Artificial\n\nEm diferentes testes com inteligência artificial, posso dizer que o Positivo Master ficou no meio da nossa lista entre outros notebooks testados.\n\nContinua após a publicidade\n\n### Produtividade\n\nJá no quesito produtividade, considerando testes envolvendo a capacidade single-thread e multi-thread do processador em edição de foto e vídeo, além de aplicações de escritório, o Positivo Master fica entre os melhores, mesmo em meio a notebooks consideravelmente mais avançados.\n\nContinua após a publicidade\n\n## Concorrentes\n\nNa loja oficial da Positivo, encontramos o Master N8460 por **R$ 7.219,00 à vista**. Vale lembrar que dá para melhorar a configuração, dobrando a memória e o armazenamento, além de adicionar um Core Ultra 7 da série 300, o que encarece ainda mais o produto.\n\nNessa faixa de preço, temos o **Dell 16**, que oferece a mesma configuração de painel, embora em tela de 16 polegadas, além de teclado numérico, mas vem com um Ryzen 7 250 (CPU de 8 núcleos mais forte e iGPU melhor) e bateria consideravelmente menor (41 Whr). Ele está saindo por **cerca de R$ 6.500**.\n\nCompre o Dell 16\n\nContinua após a publicidade\n\nOutra possibilidade é o **ASUS Gaming V16** que, apesar de ser para jogos, por contar com uma RTX 5050, conta com uma aparência bem sóbria. Seu conjunto oferece ainda uma tela de 16 polegadas IPS Full HD+ (144 Hz), e também 16 GB de RAM e 512 GB de SSD. Sua CPU é de geração passada (Core Ultra 5 210H) para equilibrar o restante e conseguir custar **cerca de R$ 7.650**.\n\nCompre o ASUS Gaming V16\n\n## Vale a pena comprar o Positivo Master\n\nA linha Positivo Master é um passo da marca brasileira no caminho em busca de entregar produtos competitivos em um mercado tão amplo e dominado por nomes gigantes e tradicionais. Eu acredito que eles estejam no caminho certo, já que o novo modelo equipado com CPU Intel Panther Lake entrega um resultado sólido.\n\nVale ressaltar que esta série de notebooks da Positivo é **voltada para o segmento corporativo** e isso é algo que a marca brasileira faz questão de deixar claro. Porém isso não o impede de adquiri-lo por conta própria se achar que o conjunto vale o que custa, principalmente diante da grande oferta no mercado.",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/GZ4W17v9biBTjSWxvBWYOpCnV00=/1200x675/smart/filters:format(webp):quality(85)/1c210ed8-40e1-4d6d-aa16-bb957cd1b5c5.jpg",
+    "https://tl.ctcdn.com.br/w8wUIs9bM3ESTxWv1KLun7g21Rg=/640x360/smart/filters:format(webp",
+    "https://tl.ctcdn.com.br/13aNB6jRcLmB5mVBOavvi0k2-LQ=/1200x900/smart/filters:format(webp",
+    "https://tl.ctcdn.com.br/ckcStIiEEbOVEAkEchiQvaQnt20=/1200x1148/smart/filters:format(webp",
+    "https://tl.ctcdn.com.br/SgnK8ahOIU9Q3y-J9eIbQCuzfn4=/1200x900/smart/filters:format(webp",
+    "https://tl.ctcdn.com.br/l1qjYDoQL-HpzO185cSo9JFGthU=/1200x900/smart/filters:format(webp",
+    "https://tl.ctcdn.com.br/g5_dSJWYiUGKGYm7pafnBSHosG0=/1200x900/smart/filters:format(webp",
+    "https://tl.ctcdn.com.br/SoZXsJSiV6DFT3EH3EwbxqUU_0U=/1200x900/smart/filters:format(webp",
+    "https://tl.ctcdn.com.br/RU0uRPYrf9H6YIpTXSqh6_siCUg=/1200x900/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Positivo",
+    "Master",
+    "Potência"
+   ],
+   "searches": []
+  },
+  {
+   "id": "ficialcomotransformarfotoemvideousandoia",
+   "title": "Como transformar uma foto em vídeo usando IA?",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/inteligencia-artificial/como-transformar-foto-em-video-usando-ia/",
+   "published": "2026-12-05T19:30:00+00:00",
+   "summary": "Como transformar uma foto em vídeo usando IA? Uma foto estática pode ser transformada em vídeo animado com ajuda de inteligência artificial (IA). Algumas ferramentas conseguem manter a aparência física e, em alguns casos, até sincronizar os movimentos faciais com o áudio. Os vídeos podem ser usados em diferentes situações, desde um simples meme com uma música até a um recado importante feito de fo",
+   "score": 4.6,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/qUgRIeEQPuxQesqFVbM5kqBmSAY=/1200x675/smart/filters:format(webp):quality(85)/c7faf469-02ca-47c0-b586-2cf4f9f54895.png",
+   "text": "Parceiro\n\nPublicidade\n\nConteúdo apoiado por\n\n[](https://www.kaspersky.com.br/premium?reseller=br_eg-mf_acq_ona_dis__onl_b2c_canaltech_ban_______&utm_content=banner%7Cgeneric&utm_source=canaltech&utm_medium=display&utm_term=youtube&utm_campaign=)\n\n* * *\n\nHome\n\nTutoriais\n\nTudo sobre Inteligência Artificial\n\n# Como transformar uma foto em vídeo usando IA?\n\nPor André Lourenti Magalhães • Editado por Jones Oliveira \\| 05/12/2026 às 16:30\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mail\n\nPrefira o CT no Google\n\nCT Link\n\n:quality(85)/c7faf469-02ca-47c0-b586-2cf4f9f54895.png)Imagem gerada por IA/ChatGPT\n\nUma **foto estática pode** **ser transformada em vídeo animado** com ajuda de inteligência artificial (IA). Algumas ferramentas conseguem manter a aparência física e, em alguns casos, até sincronizar os movimentos faciais com o áudio.\n\nContinua após a publicidade\n\nOs vídeos podem ser usados em diferentes situações, desde um simples meme com uma música até a um recado importante feito de forma 100% digital pelo **avatar de IA**, ideal para quando a pessoa não tem tempo de gravar com uma câmera.\n\nA seguir, o **Canaltech** lista algumas ferramentas com demonstrações gratuitas\n\n## Como transformar foto em vídeo com IA\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nVárias plataformas oferecem o recurso, mas algumas gerações podem ficar restritas a planos pagos. Nesse caso, o passo a passo contempla três serviços populares: Adobe Firefly, Vibes e CapCut.\n\n### Pelo Adobe Firefly\n\nO **Firefly**, da Adobe, permite animar uma foto estática e usa diversos modelos de IA avançados do mercado. A versão gratuita usa a tecnologia Veo 3.1, do Google, enquanto as assinaturas pagas dão acesso a soluções de Runway e Kling.\n\nSiga estes passos para criar:\n\n1. Acesse o Firefly no computador ou no celular;\n\n2. Selecione “Vídeo”;\n\n3. Pressione “Primeiro quadro” e envie a foto a ser transformada em vídeo;\n\n4. Digite o prompt com as instruções e confira o resultado.\n\n### Pelo CapCut\n\nO popular editor **CapCut** tem um acervo variado de ferramentas com IA, incluindo uma opção para criar um avatar personalizado. O recurso permite adicionar o texto que será lido pelo personagem e tem algumas opções de tom de voz.\n\nVeja o passo a passo:\n\nContinua após a publicidade\n\n1. Abra o CapCut;\n\n2. Inicie um projeto;\n\n3. Navegue no menu até encontrar a opção “Avatar de IA”;\n\n4. Selecione “Criar com foto”;\n\n5. Envie a foto e insira o texto;\n\n6. Termine de editar o vídeo com o avatar.\n\n### Pelo Vibes\n\nO **Vibes** é um aplicativo para criar vídeos com os modelos de IA desenvolvidos pela Meta. As criações já são feitas no formato adaptado para Reels ou Stories e incluem uma opção para fazer _lip sync_ e cantar uma música.\n\n1. Abra o Vibes no celular;\n\n2. Selecione “Animar uma foto”;\n\n3. Envie uma imagem;\n\n4. Escolha uma música ou informe o prompt de sua preferência;\n\n5. Salve o resultado no celular ou compartilhe no Instagram.\n\nContinua após a publicidade\n\nOutra opção é usar as ferramentas de vídeo que trocam o personagem principal por outra pessoa.",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/qUgRIeEQPuxQesqFVbM5kqBmSAY=/1200x675/smart/filters:format(webp):quality(85)/c7faf469-02ca-47c0-b586-2cf4f9f54895.png",
+    "https://t.ctcdn.com.br/FnVpzZ0gZiMg1_u-Eskkk_76vHo=/i990769.png",
+    "https://tl.ctcdn.com.br/ElWrMRpFMkTCza4vx0F9inPgr7Y=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "IA"
+   ],
+   "searches": []
+  },
+  {
+   "id": "bermenosligacoesdegolpistasesmssuspeitos",
+   "title": "5 truques para receber menos ligações de golpistas e SMS suspeitos",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/telecom/5-truques-para-receber-menos-ligacoes-de-golpistas-e-sms-suspeitos/",
+   "published": "2026-12-05T18:30:00+00:00",
+   "summary": "5 truques para receber menos ligações de golpistas e SMS suspeitos Desde 2025, a Anatel apreendeu 11 antenas clandestinas capazes de interferir no sinal das operadoras e enviar até 100 mil SMS fraudulentos por dia. Mas como evitar esses golpes por telefone cada vez mais sofisticados? Desativar o acesso à rede 2G no Android , bloquear números desconhecidos e ativar filtros contra spam são algumas m",
+   "score": 4.53,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/MccjmJINncq__7lmzexk05OZ_Do=/1200x675/smart/filters:format(webp):quality(85)/b7c2f8f5-a078-4831-832a-96f0bbddb7ee.jpg",
+   "text": "5 truques para receber menos ligações de golpistas e SMS suspeitos Desde 2025, a Anatel apreendeu 11 antenas clandestinas capazes de interferir no sinal das operadoras e enviar até 100 mil SMS fraudulentos por dia. Mas como evitar esses golpes por telefone cada vez mais sofisticados? Desativar o acesso à rede 2G no Android , bloquear números desconhecidos e ativar filtros contra spam são algumas medidas que podem diminuir a exposição a ligações indesejadas e mensagens fraudulentas. Conhecidas como ERBs falsas (estações rádio-base falsas), essas antenas conseguem atrair celulares próximos para uma rede de telefonia paralela. 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas O alcance pode chegar a 2 quilômetros, permitindo que criminosos enviem mensagens sobre falsas compras, ofertas de crédito e supostos ganhos em apostas. O problema está relacionado principalmente ao 2G, uma tecnologia antiga que apresenta falhas de segurança exploradas pelos equipamentos clandestinos. Veja sete cuidados para reduzir o risco de cair nesses golpes. 1. Desative o acesso à rede 2G no Android Uma das medidas mais importantes é desativar a conexão 2G no celular , caso o aparelho ofereça essa opção. A recomendação foi apresentada pelo Google em um artigo sobre segurança do Android. A tecnologia 2G não tem os mesmos mecanismos de proteção das redes mais recentes por causa da ausência de autenticação mútua. Criminosos aproveitam essa brecha para fazer o aparelho se conectar a uma antena falsa e receber mensagens fraudulentas. A opção para desligar o 2G está disponível desde o Android 12, lançado em 2021. O caminho pode variar conforme a fabricante, mas geralmente fica nas configurações de rede móvel ou de chip. 2. Desconfie de SMS com links e ofertas inesperadas Mensagens que prometem dinheiro fácil, crédito aprovado ou prêmios inesperados merecem atenção. As antenas clandestinas identificadas pela Anatel são usadas justamente para disparar mensagens desse tipo, como falsas confirmações de compras, ofertas de empréstimos e supostas oportunidades de ganhar dinheiro em apostas. O cuidado deve ser redobrado quando o SMS apresenta um link para acessar uma página ou baixar um aplicativo. Para saber se uma promoção é real, veja 5 sinais práticos . 3. Ative os filtros contra spam e mensagens suspeitas O próprio Android oferece ferramentas para identificar e lidar com mensagens indesejadas. Uma dica é possível ativar a proteção contra spam e bloquear remetentes suspeitos. No Google Mensagens, por exemplo, você pode acessar as configurações e procurar a opção de proteção contra spam. Esses filtros ajudam a identificar mensagens suspeitas, mas não garantem que todos os golpes serão bloqueados. No iPhone, você também consegue filtrar mensagens de remetentes desconhecidos. Para ativar o recurso, abra ajustes, apps, mensagens e procure a opção de filtragem de remetentes desconhecidos. 4. Bloqueie números que insistem em fazer ligações suspeitas Chamadas frequentes de números desconhecidos também podem fazer parte de tentativas de golpe. Uma alternativa é bloquear individualmente os contatos que insistem em ligar. Tanto Android quanto iPhone oferecem recursos nativos para impedir que determinados números façam novas chamadas. Em alguns modelos, também existe a opção de silenciar ligações de números desconhecidos. V ale avaliar o nível de bloqueio mais adequado à rotina. 5. Denuncie interferências e atividades suspeitas A identificação de antenas falsas depende de denúncias e investigações técnicas. Segundo a Anatel, as operações clandestinas costumam ser descobertas após reclamações de interferências no sinal feitas pelas operadoras. Técnicos da agência recorrem a equipamentos específicos para localizar a origem dessas transmissões. Se perceber problemas incomuns na conexão móvel ou receber mensagens suspeitas em sequência, vale comunicar a operadora e registrar a ocorrência pelos canais oficiais. Vale lembrar que nenhuma dessas medidas elimina completamente o risco, mas dificultam diferentes etapas usadas pelos criminosos para alcançar possíveis vítimas. Recentemente, a Anatel mandou operadoras bloquearem SMS falso usado em golpes .",
+   "text_source": "rss",
+   "images": [
+    "https://tl.ctcdn.com.br/MccjmJINncq__7lmzexk05OZ_Do=/1200x675/smart/filters:format(webp):quality(85)/b7c2f8f5-a078-4831-832a-96f0bbddb7ee.jpg",
+    "https://tl.ctcdn.com.br/oMuD98SGsNGeXkkNrXpYsmGHUbc=/0x0/filters:format(webp):quality(85)/ae6405a4-6978-48cb-88e8-6a573ba1e966.png"
+   ],
+   "videos": [],
+   "keywords": [
+    "SMS"
+   ],
+   "searches": []
   },
   {
    "id": "smotorolaqiraaivsmotoaioquemudaiacelular",
@@ -357,7 +511,7 @@
    "url": "https://canaltech.com.br/apps/motorola-qira-ai-vs-moto-ai-o-que-muda-ia-celular/",
    "published": "2026-12-05T16:30:06+00:00",
    "summary": "Motorola Qira AI vs Moto AI: o que muda com a nova IA dos celulares Moto AI e Qira são duas soluções da Motorola para integrar recursos de IA nos celulares da empresa. Apesar de terem funções específicas, existem diferenças entre ambos os assistentes de inteligência artificial. O Moto AI foi lançado em 2025 pela empresa para concorrer com o Galaxy AI, da Samsung, e alguns recursos do Google Gemini",
-   "score": 4.93,
+   "score": 4.41,
    "why": [
     "Tema de alto interesse"
    ],
@@ -375,14 +529,7 @@
     "AI",
     "Moto"
    ],
-   "searches": [
-    "qira ai motorola",
-    "moto ai qiu",
-    "motorola qira ai use",
-    "motorola qira ai features",
-    "moto qira ai review",
-    "moto qira ai features"
-   ]
+   "searches": []
   },
   {
    "id": "omogeracaodequadrosmultiplicafpsnosjogos",
@@ -391,7 +538,7 @@
    "url": "https://canaltech.com.br/hardware/amd-fsr-vs-nvidia-dlss-como-geracao-de-quadros-multiplica-fps-nos-jogos/",
    "published": "2026-12-05T15:00:00+00:00",
    "summary": "AMD FSR vs NVIDIA DLSS: entenda como a geração de quadros multiplica o FPS nos jogos Nos últimos anos, a corrida por mais desempenho nos jogos de PC deixou de depender exclusivamente do poder bruto de rasterização das placas de vídeo para se apoiar cada vez mais em algoritmos avançados de software e inteligência artificial. Hoje, duas siglas dominam as configurações gráficas de qualquer lançamento",
-   "score": 4.84,
+   "score": 4.31,
    "why": [
     "Tema de alto interesse"
    ],
@@ -409,10 +556,7 @@
     "NVIDIA",
     "DLSS"
    ],
-   "searches": [
-    "amd fsr vs nvidia dlss",
-    "amd fsr vs nvidia dlss 5"
-   ]
+   "searches": []
   },
   {
    "id": "onectadoaumaantenafalsavejacomodescobrir",
@@ -421,7 +565,7 @@
    "url": "https://canaltech.com.br/telecom/seu-iphone-pode-estar-conectado-a-uma-antena-falsa-veja-como-descobrir/",
    "published": "2026-12-05T13:00:07+00:00",
    "summary": "Seu iPhone pode estar conectado a uma antena falsa? Veja como descobrir Nem sempre uma ameaça digital aparece na forma de uma mensagem suspeita, um aplicativo malicioso ou um link desconhecido, uma vez que até mesmo a conexão com a rede de telefonia pode esconder riscos . Atualmente, antenas falsas são capazes de imitar equipamentos de operadoras, e uma solução voltada para iPhones pode ajudar a e",
-   "score": 4.71,
+   "score": 4.19,
    "why": [
     "Tema de alto interesse"
    ],
@@ -435,159 +579,6 @@
    ],
    "videos": [],
    "keywords": [
-    "Veja"
-   ],
-   "searches": []
-  },
-  {
-   "id": "tisfimdesemanadiablo4mousepiforhireemais",
-   "title": "Diablo 4, MOUSE: P.I. for Hire e mais jogos grátis para o fim de semana",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/games/jogos-gratis-fim-de-semana-diablo-4-mouse-pi-for-hire-e-mais/",
-   "published": "2026-12-04T19:39:59+00:00",
-   "summary": "Diablo 4, MOUSE: P.I. for Hire e mais jogos grátis para o fim de semana Com a proximidade das festas de final de ano, os jogos grátis de fim de semana passam a ficar mais generosos e abrem espaço para grandes experiências. Seja no XBOX, seja nos PCs, não vai faltar oportunidade para aproveitar o que puder sem qualquer custo adicional. Um dos principais títulos disponíveis é Diablo IV , um dos maio",
-   "score": 4.63,
-   "why": [
-    "2 sites cobrindo"
-   ],
-   "also_in": [
-    {
-     "source": "TecMundo",
-     "url": "https://www.estadao.com.br/tecmundo/voxel/5-jogos-gratis-para-curtir-o-fim-de-semana-no-pc-consoles-e-mobile-05/"
-    },
-    {
-     "source": "TecMundo",
-     "url": "https://www.estadao.com.br/tecmundo/voxel/steam-recebe-5-jogos-gratis-nesta-semana-veja-lista-e-resgate-04/"
-    }
-   ],
-   "image": "https://tl.ctcdn.com.br/8JXWWHMm0m6Q9FIB82-15EEYz30=/1200x675/smart/filters:format(webp):quality(85)/12fa295a-2463-464f-a733-969a043c624c.jpg",
-   "text": "Parceiro\n\nPublicidade\n\nHome\n\nArtigos\n\nTudo sobre Games\n\n# Diablo 4, MOUSE: P.I. for Hire e mais jogos grátis para o fim de semana\n\nPor Diego Corumba • Editado por Jones Oliveira \\| 04/12/2026 às 16:39\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mail\n\nPrefira o CT no Google\n\nCTUP\n\n:quality(85)/12fa295a-2463-464f-a733-969a043c624c.jpg)Reprodução/Canaltech\n\nCom a proximidade das festas de final de ano, **os jogos grátis de fim de semana passam a ficar mais generosos** e abrem espaço para grandes experiências. Seja no XBOX, seja nos PCs, não vai faltar oportunidade para aproveitar o que puder sem qualquer custo adicional.\n\nContinua após a publicidade\n\nUm dos principais títulos disponíveis é **Diablo IV**, um dos maiores ARPGs desta geração. Até a próxima terça-feira (8), os jogadores poderão conferir o game por completo e todo o conteúdo da Temporada 16 — com muitas adições bem-vindas ao cenário cooperativo, trazendo itens e mecânicas inéditas.\n\nVale notar que há uma limitação de nível, com a possibilidade de subir personagens criados nesta etapa de testes até o lv.30 com qualquer classe (inclusive as apresentadas na expansão Lord of Hatred, Paladino e Bruxo). Na prática, caso atinja o teto, é recomendável tentar outras configurações.\n\nUm detalhe importante é que o jogo grátis está disponível no XBOX e não é exigida a assinatura do Game Pass. Basta fazer o download e curtir enquanto há tempo oferecido pela plataforma.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nNa aventura, você não vai encarar apenas a ameaça de Lilith. Com o mundo mergulhado no caos e o fanatismo de Inarius, além de uma figura misteriosa que tenta manipular os eventos a seu favor, o jogador terá de lidar com diversas reviravoltas e uma batalha sem precedentes.\n\nAlém de abrir os portões do Santuário em Diablo IV, você encontra outros títulos gratuitos durante os próximos dias. Entre esta sexta-feira (4) e domingo (6), ainda dá para testar muita coisa.\n\nConfira os melhores jogos grátis deste fim de semana.\n\n## 5\\. Treeworld: Sky Haven\n\nLançado recentemente no **Steam, Treeworld: Sky Haven** é um RPG idle e cozy, no qual você tem de equilibrar o seu time de heróis entre momentos de relaxamento e o avanço nas ilhas celestes — repletas de quebra-cabeças e ameaças.\n\nAinda que em acesso antecipado, o jogo pode ser resgatado de forma vitalícia. Quando completado, mesmo que mude para o formato pago, você ainda poderá curtir a experiência sem qualquer custo adicional. O que vale a pena, não é?\n\nContinua após a publicidade\n\n## 4\\. LEGO Star Wars: A Saga Skywalker\n\nUm dos maiores jogos LEGO de todos, **LEGO Star Wars: A Saga Skywalker** traz todos os filmes da franquia em um pacote só. O jogo grátis do fim de semana contempla não apenas os nove longas principais, como diversos outros para contar uma história única.\n\nCom o maior elenco de toda a linha, você pode passar pelos grandes eventos contra o Império com os personagens que fizeram história ou curtir os espaços abertos com os seus favoritos. Tudo, claro, com a garantia de ter muito humor e carisma. O título está disponível no catálogo da **Amazon Luna**.\n\nContinua após a publicidade\n\n## 3\\. House Flipper 2\n\nEm **House Flipper 2** você vai se deparar com os vários dilemas do mercado imobiliário. É possível relaxar enquanto reforma casas e ambientes, porém pode entrar na intensa disputa de compra e venda de residências (seja para revender e ter lucro ou pelo prazer de começar tudo do zero mais uma vez).\n\nLiberado no **XBOX,** o jogo grátis está garantido neste fim de semana apenas para quem é assinante do Game Pass. O intuito do estúdio e da Microsoft é permitir que mais usuários conheçam a experiência antes da adição do DLC Pets — que promete abalar todas as estruturas domésticas do título.\n\nContinua após a publicidade\n\n## 2\\. Fallout 76\n\nSe algo faltava para mergulhar no universo de **Fallout 76**, agora não há mais desculpas: grátis no **XBOX,** você pode explorar todo o ambiente inóspito e radioativo com seus amigos — ou, quem sabe, fazer novos inimigos também. O importante é que não é exigido o Game Pass.\n\nUm dos grandes destaques que vai te convencer a baixá-lo é a presença da atualização World of Pets, que impede que você prossiga a sua jornada em isolamento total. Agora, um bicho de estimação pode acompanhar seu personagem e trazer um pouco mais de cor ao mundo caótico da Bethesda.\n\nContinua após a publicidade\n\n## 1\\. MOUSE: P.I. For Hire\n\nIndicado ao prêmio de Melhor Direção de Arte no The Game Awards 2026, **MOUSE: P.I. For Hire** é a pedida certa se você deseja conhecer a sua ação desenfreada e estilo escrachado. Baseado nas animações antigas de Mickey Mouse, ele promete fazer muito humor com aquela época e com a própria Disney.\n\nNa trama, você controlará o investigador particular Jack Pepper e terá de escapar de tiros enquanto curte a trilha sonora — que é repleta de jazz. Por ser um jogo independente, charmoso e cheio de criatividade, é indispensável que vá atrás dele pelo serviço da **Amazon Luna**.\n\nContinua após a publicidade\n\n## Menção honrosa: Alerta da Epic Games\n\nAinda que **Strange Antiquities** seja oferecido para os fãs neste fim de semana, vale ficar alerta: a **Epic Games Store**, a partir da próxima quinta-feira (10), começará a distribuir sua generosa rodada de jogos grátis diários — que costuma seguir até a virada de ano, no caso, janeiro de 2027.\n\nAnote em sua agenda, pois se você não resgatar cada um no período de 24 horas, perderá a oportunidade. Como a plataforma não tem oferecido grandes títulos ao longo dos últimos meses, tudo indica que ela guarda as suas maiores surpresas para os próximos dias.\n\nContinua após a publicidade\n\n## Chuva de jogos grátis\n\nAinda que Diablo IV, Fallout 76 e House Flipper 2 tenham sido mencionados, vale notar que também é possível curtir **Descenders Next, Lynked: Banner of the Spark** e **Train Sim World 7: Standard Edition** (para assinantes do Game Pass); assim como **Rubber Bandits** e **We Were Here Forever** (para não-assinantes).\n\nO Amazon Luna tambémoferece **Warhammer 40.000: Space Marine 2**, **Dog Man: Bark in Action** e **Adventure Time: Pirates of the Enchiridion** aos seus assinantes. Para resgate, o catálogo inclui **Bloodshed** e **Warhammer 40.000: Space Marine - Master Crafted Edition**.\n\nJá no Steam, você encontra aventuras como **Abyss Floors**, **Operator, GridController** e **BOWLO** entre os jogos grátis para o fim de semana. Quem joga no PS5 também já pode resgatar o trio da PS Plus: **Tony Hawk’s Pro Skater 3+4**, **Dragon Ball Xenoverse 2** e **Amnesia: The Bunker**.\n\nContinua após a publicidade\n\nEnquanto isso, o Nintendo Switch 2 segue com poucas adições para o período. Você pode fazer o download da demo de **MY HERO ACADEMIA: All’s Justice** — um dos indicados ao prêmio de Melhor Jogo de Luta do The Game Awards 2026.\n\nAinda está preso em **GTA 6** e **The Legend of Zelda: Ocarina of Time** ou abriu espaço para conferir os jogos grátis que surgem aos montes? Compartilhe e nos conte o que vai aproveitar nos próximos dias e no fim do ano.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\ninscreva-se\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/8JXWWHMm0m6Q9FIB82-15EEYz30=/1200x675/smart/filters:format(webp):quality(85)/12fa295a-2463-464f-a733-969a043c624c.jpg",
-    "https://tl.ctcdn.com.br/6e_8fRNm9M0gEO-jfJUHakqoeOg=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "4",
-    "MOUSE",
-    "P"
-   ],
-   "searches": []
-  },
-  {
-   "id": "no7achadinhosquevaofacilitarmuitosuavida",
-   "title": "Vai viajar no fim de ano? 7 achadinhos que vão facilitar muito sua vida",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/produtos/vai-viajar-no-fim-de-ano-7-achadinhos-que-vao-facilitar-muito-sua-vida/",
-   "published": "2026-12-05T11:00:05+00:00",
-   "summary": "Vai viajar no fim de ano? 7 achadinhos que vão facilitar muito sua vida Montar a mala para uma viagem envolve escolher roupas, separar documentos e conferir se não falta nada importante antes de sair de casa. Mas alguns eletrônicos também podem fazer diferença durante os passeios, principalmente quando precisamos carregar dispositivos, proteger pertences ou lidar com imprevistos longe da hospedage",
-   "score": 4.59,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/WGzaEKnZxjx1BlLyxHuxJgwDUrw=/1200x675/smart/filters:format(webp):quality(85)/e95114dd-965a-4c80-8ae3-51760c111f2b.jpg",
-   "text": "Vai viajar no fim de ano? 7 achadinhos que vão facilitar muito sua vida Montar a mala para uma viagem envolve escolher roupas, separar documentos e conferir se não falta nada importante antes de sair de casa. Mas alguns eletrônicos também podem fazer diferença durante os passeios, principalmente quando precisamos carregar dispositivos, proteger pertences ou lidar com imprevistos longe da hospedagem . O próprio celular acaba concentrando várias funções durante esses períodos, desde consultar mapas e reservas até registrar fotografias e acessar passagens. Por isso, ficar sem bateria ou não encontrar uma tomada compatível pode atrapalhar bastante a programação. ✨ Acompanhe o Canaltech Ofertas no WhatsApp para saber das promoções Outros inconvenientes aparecem durante os deslocamentos, como descobrir que a mala ultrapassou o limite de peso permitido ou perceber que algum pertence foi esquecido em outro lugar. A boa notícia é que existem dispositivos compactos que ajudam a resolver parte desses problemas. O Canaltech reuniu sete produtos de tecnologia que podem deixar suas próximas férias mais práticas: Power bank; Carregador GaN; Adaptador universal de tomada; Rastreador Bluetooth; Balança digital portátil para bagagem; Ventilador portátil recarregável; Vaporizador portátil de roupas. 1. Power bank Ficar sem bateria no celular durante um passeio pode atrapalhar bastante a programação, principalmente quando o aparelho também é utilizado para consultar mapas, acessar reservas e registrar fotografias. Nesse cenário, o power bank funciona como uma bateria para recarregar dispositivos mesmo longe de uma tomada . O acessório é especialmente útil em viagens com roteiros movimentados, nos quais o viajante passa boa parte do dia explorando diferentes lugares. Além dos smartphones, esses acessórios também conseguem abastecer fones de ouvido, tablets e outros aparelhos compatíveis. Na hora de escolher um carregador portátil, vale observar a capacidade da bateria, geralmente indicada em miliampères-hora (mAh) , e a potência de saída, medida em watts (W) . Modelos de 10.000 ou 20.000 mAh podem atender a diferentes necessidades, mas vale ficar atento às regras de transporte de baterias portáteis de cada país e companhia aérea. No Brasil, as orientações atualizadas em 2026 permitem que cada passageiro leve até dois power banks de até 100 Wh cada , exclusivamente na bagagem de mão, enquanto equipamentos entre 100 Wh e 160 Wh dependem de autorização prévia da companhia e modelos acima desse limite são proibidos . Compre o power bank no Magalu Compre o power bank no Mercado Livre Compre o power bank na Amazon 2. Carregador GaN Levar um carregador para cada dispositivo pode ocupar um espaço desnecessário na bagagem, principalmente quando a viagem envolve smartphone, tablet, smartwatch e outros eletrônicos. Uma alternativa para simplificar essa organização é o carregador GaN , que contam com duas ou mais portas USB-C e USB-A. Essa variedade permite conectar diferentes aparelhos ao mesmo tempo, o que pode ser interessante em hospedagens com poucas tomadas disponíveis ou para quem prefere carregar vários dispositivos em um único lugar. A potência total oferecida é um dos principais pontos a observar antes da compra. Um carregador de 65 W, por exemplo, pode atender a smartphones e tablets compatíveis, mas a energia disponível para cada aparelho pode mudar quando mais de um dispositivo é conectado. Marcas como Baseus, Anker e Ugreen oferecem opções dessa categoria com diferentes configurações. O ideal é escolher um modelo compatível com os aparelhos que pretende levar, sem pagar por uma potência muito superior à necessária. Compre um carregador GaN no Magalu Compre um carregador GaN no Mercado Livre Compre um carregador GaN na Amazon 3. Adaptador universal de tomada Quem costuma viajar para fora do Brasil provavelmente já se deparou com padrões de tomadas diferentes daqueles utilizados por aqui. Para evitar problemas na hora de carregar os eletrônicos, o adaptador universal permite conectar plugues de diferentes formatos em tomadas compatíveis com o acessório. O dispositivo pode ser especialmente útil em destinos internacionais, já que países como Estados Unidos, Reino Unido e França utilizam padrões diferentes de conexão elétrica . Com um único adaptador, o viajante consegue utilizar seus carregadores em diferentes localidades, desde que o modelo seja compatível com o padrão encontrado no destino. Algumas versões também oferecem portas USB-A e USB-C , permitindo conectar smartphones e outros dispositivos diretamente ao adaptador. Assim, o acessório ajuda a reduzir a quantidade de fontes de alimentação que precisam ser transportadas. Um detalhe importante é que o adaptador universal não funciona como conversor de tensão elétrica . Antes de conectar qualquer aparelho, é necessário conferir a voltagem indicada na etiqueta ou na fonte de alimentação, já que modelos compatíveis apenas com 127 V ou 220 V podem exigir um conversor adequado quando utilizados em redes diferentes. Compre seu adaptador universal de tomada no Magalu Compre seu adaptador universal de tomada no Mercado Livre Compre seu adaptador universal de tomada na Amazon 4. Rastreador inteligente Perder uma mala ou esquecer uma mochila em algum lugar pode transformar uma viagem tranquila em uma situação bastante inconveniente. Para ajudar a localizar esses pertences, os rastreadores inteligentes são pequenos dispositivos que podem ser colocados dentro da bagagem ou presos a objetos pessoais. Esses acessórios utilizam Bluetooth e redes colaborativas de localização para ajudar o proprietário a encontrar um item. Quando dispositivos compatíveis passam próximos ao rastreador, eles podem contribuir para atualizar a posição exibida no aplicativo correspondente. Entre os modelos conhecidos estão o Apple AirTag , o Samsung Galaxy SmartTag e o Motorola Moto Tag . Apesar de terem a mesma finalidade, cada fabricante utiliza um ecossistema de localização diferente, o que exige atenção à compatibilidade com o celular utilizado: Apple AirTag: utiliza a rede Buscar, formada por dispositivos Apple próximos que ajudam a atualizar a localização do acessório. Seu gerenciamento exige um aparelho Apple compatível. Samsung Galaxy SmartTag: funciona com a rede Galaxy Find, integrada ao ecossistema SmartThings Find, e exige um smartphone Samsung Galaxy compatível. Motorola Moto Tag: utiliza a rede Localizador do Google, que aproveita aparelhos Android próximos para ajudar a encontrar objetos perdidos. Vale lembrar que esses produtos não funcionam como rastreadores GPS independentes e podem não atualizar a posição em tempo real quando não há dispositivos participantes da rede por perto. Compre seu rastreador inteligente no Magalu Compre seu rastreador inteligente no Mercado Livre Compre seu rastreador inteligente na Amazon 5. Balança digital portátil para bagagem Quem costuma viajar de avião sabe que o peso da mala pode ser uma preocupação durante a organização dos pertences. Uma balança digital portátil ajuda a conferir essa informação antes de sair de casa ou até mesmo na hora de reorganizar a bagagem para o retorno. O funcionamento costuma ser simples: basta prender a alça ou o gancho do acessório à mala e levantá-la para que o dispositivo apresente o peso em um pequeno visor. Como muitos modelos são compactos, eles podem ser guardados facilmente em um compartimento da própria bagagem. Na hora da compra, vale observar a capacidade máxima de pesagem , precisão da medição e a facilidade de leitura do visor. Alguns modelos também oferecem seleção entre diferentes unidades de medida, como quilogramas e libras. Compre uma balança digital portátil no Magalu Compre uma balança digital portátil no Mercado Livre Compre uma balança digital portátil na Amazon 6. Ventilador portátil recarregável Viagens durante o verão podem envolver passeios ao ar livre, filas e longos períodos de espera em ambientes quentes e sem climatização. Para enfrentar essas situações com um pouco mais de conforto, um ventilador portátil recarregável pode ser um acessório interessante para levar na mochila. Existem diferentes formatos disponíveis no mercado, incluindo modelos de mão, versões compactas de mesa e até mesmo opções que podem ser apoiadas no pescoço. A maioria utiliza baterias internas e pode ser recarregada por meio de uma conexão USB , dispensando o uso constante de pilhas descartáveis. Antes de escolher um aparelho, é interessante conferir a autonomia da bateria, quantidade de velocidades disponíveis o tamanho do dispositivo. O peso também merece atenção, principalmente para quem pretende carregá-lo durante caminhadas e passeios mais longos. Outro detalhe que pode fazer diferença é o tipo de conexão utilizada para recarga , visto que modelos com USB-C facilitam a integração com outros carregadores e cabos que o viajante já costuma levar na bagagem. Compre um ventilador portátil recarregável no Magalu Compre um ventilador portátil recarregável no Mercado Livre Compre um ventilador portátil recarregável na Amazon 7. Vaporizador de roupas portátil Depois de passar horas dentro de uma mala, algumas peças podem chegar ao destino com amassados e vincos. Para quem precisa manter camisas, vestidos e outras roupas bem apresentáveis durante as férias, um vaporizador portátil pode ser uma alternativa interessante. O aparelho utiliza vapor de água para ajudar a relaxar as fibras dos tecidos e reduzir marcas causadas pelas dobras . Diferentemente de um ferro convencional, muitos modelos dispensam uma superfície de apoio, permitindo realizar o processo diretamente com a peça pendurada. Na hora de escolher, vale conferir a capacidade do reservatório, o tempo necessário para aquecimento e o peso do equipamento. Como o acessório precisa ser transportado junto às outras bagagens, versões compactas podem ser mais convenientes para quem não tem muito espaço disponível. Também é importante conferir a tensão elétrica do modelo antes da compra, principalmente para quem pretende utilizá-lo em viagens internacionais. Compre um vaporizador de roupas portátil no Magalu Compre um vaporizador de roupas portátil no Mercado livre Compre um vaporizador de roupas portátil na Amazon E, caso sua viagem esteja marcada para o verão, vale conferir essas 7 dicas para cuidar do celular em locais com temperaturas mais altas.",
-   "text_source": "rss",
-   "images": [
-    "https://tl.ctcdn.com.br/WGzaEKnZxjx1BlLyxHuxJgwDUrw=/1200x675/smart/filters:format(webp):quality(85)/e95114dd-965a-4c80-8ae3-51760c111f2b.jpg",
-    "https://tl.ctcdn.com.br/eTiMLH955Z4Abzgz6I_aNfH_oDU=/0x0/filters:format(webp):quality(85)/daec1129-5342-4b47-9af9-541f322bc1e2.jpg",
-    "https://tl.ctcdn.com.br/9JazP5-JJTXpW4365xW4WfBWvLY=/0x0/filters:format(webp):quality(85)/5e32650b-f812-4828-982a-61e0a54a360f.jpeg",
-    "https://tl.ctcdn.com.br/HacKrFI-eptAjlnlaNnnce34Gbo=/0x0/filters:format(webp):quality(85)/047e84ee-dae3-4a58-aacb-6b1a0cd8d8a0.jpg",
-    "https://tl.ctcdn.com.br/oubpSmv9hfKtHmlg1HtVYTaw4lI=/0x0/filters:format(webp):quality(85)/4a731c99-7f2c-426d-a333-80aa376dd09e.jpg",
-    "https://tl.ctcdn.com.br/1Day_WmIxEz-3cpP5qyJBNOnj-A=/0x0/filters:format(webp):quality(85)/e4f81857-0a81-4746-b7c9-c4777198a292.jpg",
-    "https://tl.ctcdn.com.br/5ajcrtjOyz5nD4imdow1ngR3NJE=/0x0/filters:format(webp):quality(85)/8c8080d0-edb2-4de6-928e-073de895eee7.jpg",
-    "https://tl.ctcdn.com.br/N6D41dBKuBheLmI-hYI0xs9wuFQ=/0x0/filters:format(webp):quality(85)/e18d5543-31fc-44c2-9ae4-c177e149b157.png"
-   ],
-   "videos": [],
-   "keywords": [
-    "7"
-   ],
-   "searches": []
-  },
-  {
-   "id": "provocadisputaentrebilionariosamericanos",
-   "title": "Venda de Dados de IA À China Provoca Disputa entre Bilionários Americanos",
-   "source": "Forbes",
-   "url": "https://forbes.com.br/forbes-tech/2026/12/venda-de-dados-de-ia-a-china-provoca-disputa-entre-bilionarios-americanos/",
-   "published": "2026-12-05T08:05:00+00:00",
-   "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. Mercor, Micro1 e Scale AI estão no centro de um debate sobre o fornecimento de informações usadas para treinar modelos avançados de inteligência artificial O post Venda de Dados de IA À China Provoca Disputa entre Bilionários Americanos apareceu primeiro em Forbes Brasil .",
-   "score": 4.4,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "",
-   "text": "Forbes, a mais conceituada revista de negócios e economia do mundo. A startup de rotulagem de dados de inteligência artificial, Mercor, esteve no centro das atenções após a concorrente Micro1 publicar um relatório afirmando que laboratórios chineses estão comprando os mesmos dados de treinamento de fornecedores dos Estados Unidos. Embora o relatório não tenha identificado os fornecedores nominalmente, uma conta anônima na rede social X, alegando ser de um funcionário da Mercor, acusou a empresa de permitir que laboratórios chineses copiem diretamente a OpenAI e a Anthropic. Segundo a fonte, a técnica de cópia usada é conhecida como “destilação”, na qual um laboratório usa os resultados de um modelo treinado para construir outro agente. Embora a conta fosse anônima, o anúncio rapidamente chamou a atenção dos jovens bilionários da tecnologia que fizeram fortuna vendendo dados para laboratórios de IA. O CEO bilionário de 23 anos da Mercor, Brendan Foody, negou prontamente as alegações feitas na rede social X , afirmando que a empresa possui uma política rigorosa contra a destilação de dados. “As vendas para a China representam menos de 1% da nossa receita. Outros fornecedores de dados atendem o mercado chinês em uma escala muito maior”, escreveu Foody. A Mercor atingiu uma receita anualizada de US$ 3 bilhões no mês passado, o que coloca sua receita proveniente da China na casa das dezenas de milhões. Já Ali Ansari , CEO de 26 anos da Micro1 e com um patrimônio líquido de US$ 1,6 bilhão, rebateu as críticas em resposta a publicação do CEO da Mercor. “Estamos falando de dados proprietários dos Estados Unidos, juntamente com registros desenvolvidos em colaboração com laboratórios de ponta americanos, e vocês estão admitindo exportá-los para nações adversárias. Qual é a porcentagem da receita que vocês consideram aceitável?” Mais um jovem bilionário do setor de dados se manifestou na rede social. Alexandr Wang, atual Diretor de IA da Meta, cuja fortuna é estimada em US$ 3,2 bilhões, afirmou que a situação é “bastante preocupante”. Wang, de 29 anos, tornou-se o bilionário mais jovem do mundo a construir sua própria fortuna aos 24 anos, em 2021, vendendo dados para empresas como Meta e OpenAI treinarem os modelos. O CEO da Scale AI, Francis de Souza, acrescentou em meio aos posts: “A liderança americana nesse assunto é mais importante do que o lucro. É por isso que a Scale não vende dados para laboratórios chineses.” Os dados continuam sendo um ingrediente fundamental no treinamento de modelos avançados de IA, e se tornando cada vez mais escassos e difíceis de obter, depois que esgotaram toda a internet. Empresas como Micro1, Scale e Mercor recorreram à contratação de especialistas para fornecer feedback à inteligência artificial sobre suas respostas ou para criar novos dados para os modelos utilizarem. Essas informações são parte do segredo do sucesso dos modelos Claude e GPT mais recentes, e é por isso que é tão delicado vendê-los para concorrentes chineses, que historicamente ficaram atrás dos laboratórios americanos, mas recentemente os alcançaram. Os modelos chineses de peso livre, geralmente significativamente mais baratos e quase tão bons quanto os americanos, têm sido rapidamente adotados por grandes empresas dos Estados Unidos. Em agosto, a Forbes noticiou que fornecedores de dados sediados norte-americanos, incluindo Mercor, Surge AI e Afterquery, venderam centenas de milhões de dólares em conjuntos de dados de treinamento para os principais laboratórios de Pequim. Os seis maiores laboratórios de IA da China gastam cerca de US$ 500 milhões por ano com empresas americanas de rotulagem de dados. Alguns chegaram a ter listas de requisitos de dados, que variavam de finanças e segurança cibernética a “autoaperfeiçoamento recursivo”, ou seja, a capacidade do sistema ​​de treinar versões futuras de si mesma. O escrutínio sobre como laboratórios chineses obtiveram dados de alta qualidade para treinar modelos mais baratos surge em meio a uma crescente preocupação com o acesso da China à infraestrutura que torna a IA possível. Em uma audiência no Capitólio esta semana, o CEO da Nvidia, Jensen Huang, admitiu que a gigante dos chips desviou parte de seus componentes para a China. Ele tem sido alvo de críticas após ter um caso com Alice Huang, uma suposta espiã chinesa e executiva da Megaspeed, uma das maiores clientes da Nvidia na Ásia, que está sendo investigada por supostamente enviar chips para a China. Embora as exportações de chips para a China sejam fortemente regulamentadas pelo governo dos Estados Unidos, o comércio de conjuntos de dados entre as potências não possui as mesmas restrições. Em seu relatório, a Micro1 defendeu que o governo norte-americano impeça os fornecedores de venderem dados de alta qualidade para laboratórios chineses, a fim de “proteger a vantagem competitiva dos Estados Unidos em relação aos dados” e permitir que o país mantenha e amplie sua liderança sobre a China na corrida da IA. A empresa recomendou estender as leis de segurança de dados existentes para abranger os serviços de dados e exigir que os fornecedores americanos realizem verificações “Know Your Client” (Conheça Seu Cliente) em seus compradores. “Trata-se de destilação com custos de transação mais elevados”, escreveu Dean Ball, chefe de Futuros Estratégicos da OpenAI, no X, em resposta às acusações anônimas contra a Mercor. “Parece-me claro que o governo dos Estados Unidos deveria investigar isso, principalmente na medida em que isso esteja contribuindo para o avanço de capacidades relevantes para a segurança nacional.” Reportagem publicada originalmente em Forbes.com O post Venda de Dados de IA À China Provoca Disputa entre Bilionários Americanos apareceu primeiro em Forbes Brasil .",
-   "text_source": "rss",
-   "images": [],
-   "videos": [],
-   "keywords": [
-    "Dados",
-    "IA",
-    "À"
-   ],
-   "searches": []
-  },
-  {
-   "id": "duoappsthatputitsfoldablescreentogooduse",
-   "title": "8 more iPhone Duo apps that put its foldable screen to good use",
-   "source": "Techcrunch",
-   "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
-   "published": "2026-12-05T15:18:36+00:00",
-   "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
-   "score": 4.26,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "",
-   "text": "8 more iPhone Duo apps that put its foldable screen to good use Sarah Perez 7:18 AM PST · December 5, 2026 There are now 400,000 apps optimized for the iPhone Duo, according to this week’s announcement by Apple’s senior vice president of Worldwide Marketing, Greg Joswiak — a number that’s roughly double that of mid-November. And with the latest updates and new releases across the App Store, we’ve found even more hidden gems from indie developers who have embraced the iPhone’s latest form factor by building apps that take advantage of the Duo’s foldable nature.\n\nPreviously, TechCrunch featured an initial round-up of Duo-ready apps that cleverly showed off the foldable’s potential, including a Sony Walkman-inspired music player, Deck-Man ; a personal notebook you can write in with the Apple Pencil, TypeDraw ; a nostalgic way to interact with older technology, Tiny Computers ; a retro music app with a spinning record player, MD Vinyl ; a playful camera app, Pico Cam ; and the sandwich-making game, Toastie , among others.\n\nBut the list of apps we’re enjoying on the Duo continues to grow.\n\nAmong our new favorites, we’re recommending apps that turn the Duo into everything from a desk sign and a daily planner to a comic book and a pocket typewriter. Some of these are making the case for the foldable as a productivity device, while others are more of a reminder that using your foldable phone can just be fun.\n\nI mentioned this one in my one-month Duo review , but I’m going to give it another shout-out here. Actually Read is an e-book reader that serves multiple purposes. Largely, it’s designed to block distractions, encourage you to focus on reading in dedicated sessions, track the results of reading sessions, and organize your library. But for Duo owners, it offers a cheeky extra feature too: performative reading. With a tap of a button, you can display the book’s cover on the Duo’s outer screen while you read, allowing others to see what has you so engrossed. Inside the book, a little live viewfinder uses the camera to let you see if someone is watching you read, perhaps nodding their approval at your selection.\n\nThe makers of Callsign have built an app I’ve wanted every day I’ve worked from home. The free app, designed for the iPhone, with an optional companion for the Mac, displays a sign that lets people know whether you’re on a call, wrapping up, or free, based on integrations with your Google and Outlook calendars.\n\nYou don’t have to work from home to like this thing — anyone in a shared space could benefit, as it’s a quiet way of letting people know, kindly, “Don’t bother me right now, I’m busy!”\n\nThe app is ideal for Duo users because it can be used when the Duo is propped up like a tent on your desk. This turns your Duo into a sign where the phone’s outer display indicates your status to anyone facing it. The sign automatically changes as your meeting starts and again when it ends. With the $6.99 one-time Pro upgrade, you can also pick between other types of signs, including those with animations or a touch of humor (like “Sarah is buffering,” which could be a fun way of saying “not now”).\n\nThe companion app for Mac will also identify when you’ve joined a Zoom, Google Meet, or Teams call and then alerts your phone. The app’s privacy policy says it doesn’t collect any data, and your calendar info never leaves your phone, either.\n\nThere are plenty of daily planners for the iPhone Duo, but the thoughtfully designed app Finalist is the one that best fits how I live and work. The app , which also supports the standard iPhone, iPad, Mac, and Apple Watch, combines your tasks, calendar, notes, habits, and journal into one screen. (And somehow it doesn’t seem cluttered or disorganized in doing so!)\n\nFinalist is highly customizable and introduces clever ideas that make sense — like the ability to “pencil in” plans before you commit to them, display only items with a particular tag, keep track of your daily habits (like exercise, hydration, or reading), and more.\n\nThere’s also a personal journal that integrates with Apple Health and a Notes section where you can build checklists and jot down other ideas. Plus, Finalist uses Apple Intelligence to prioritize and flag the most important tasks. Another nice feature? There’s no shame about your unfinished tasks — they just roll forward on their own.\n\nOn the Duo, the app has been designed with a specific layout for every mode. When the Duo is open like a book, the agenda and timeline appear side by side. When the phone is opened in laptop mode, it’s a desk clock counting down to upcoming events on your agenda. It can also display your day at a glance when the Duo is propped up in tent mode.\n\nI’m not a huge comic book reader myself, but Glimshelf’s app has me rediscovering the medium. The app allows you to read comics, manga, and books hosted on your Komga, Kavita, and OPDS servers or in your own folders on either the iPhone or iPad. (Komga and Kavita are self-hosted software for organizing comics and e-books, while OPDS is an open standard for browsing digital book catalogs and accessing the books themselves.)\n\nOn the iPhone Duo, the app supports both open and closed modes. But it’s much better when open, as the comic spreads out so you can see two pages at once. There’s even a fold in the middle that looks like the comic book’s spine. As you flip through the comic, the pages curl as they turn, making the experience feel more like reading a physical comic book. When open, the app’s home screen also displays more of your library in a wider view. The app’s Pro upgrade is $9.99 per year or $24.99 for a lifetime unlock.\n\nYou don’t have to be an artist (and I’m definitely not!) to use this drawing app. With Idlelines , the idea is just to trace lines on the page as a soothing, relaxing activity. After you pick an image, it appears on the screen with soft blue guidelines you can trace over with a virtual pen, pencil, or charcoal tool with adjustable line thickness. As you do so, the app offers gentle haptics and quiet paper sounds, giving you the feel of a real drawing experience.\n\nBecause you can use the Apple Pencil with the Duo, this can either be just a fun way to relax, or you could use it to learn more about how artists create shapes and patterns as you develop your own artistic skills. The app also lets you import images of your own to trace, or those found on the web. The free version has content limits, but subscriptions are affordable at $4.99 per month or $19.99 per year.\n\nIt’s not actually efficient to write on a tiny typewriter on your Duo screen, but it sure is fun. With Post Club’s Duo app, you get a little typewriter where you can peck out a short note that you then decorate with photos or photo cutouts, stickers, postage stamps, and doodles. And yes, the notes can actually be used — they can be saved as photos or PDFs, and you can print them out on your color printer, then hand them out to friends and family.\n\nWhile there are a few “tiny typewriter” and “tiny computer” apps designed for the Duo already, Post Club offers a beautiful design and a number of features that elevate the experience. It offers a selection of greeting cards with the first line already typed (like “Happy Birthday”) and holiday cards, and it lets you pick between different typewriters. As you type, you can also set up the app so it looks like you’re typing in front of a garden window or by the sea, among other cozy places. The app is a $4.99 one-time download without ads or subscriptions.\n\nWriting myself little notes and reminders so I don’t forget important tasks is a part of my everyday life, and Triple Tack brings these to-dos right to the Duo’s outer screen. This app makes clever use of Apple’s Live Activities to actually place a real checklist on your Lock Screen, where you can tap to complete items. The app’s name refers to its focus on just three things; that limitation helps keep you focused, but it also makes the notepad fit better on the small Lock Screen.\n\nYou can pick your notepad color to match your phone theme, and use Triple Tack with the Duo open in its many positions, where it displays your notes on a little corkboard.\n\nWhile I think the app’s onboarding and introductory handholding go on for a bit too long, I’m glad I got through it because the end result was definitely worthwhile. Triple Tack is a one-time purchase of $5.99.\n\nThe new podcast player Tripod launched in November, offering a well-designed interface and new ideas about how to stay on top of new episodes of your favorite shows. In Tripod , podcast episodes arrive in an inbox, and you can pick which ones you want to add to your queue, snooze, or delete by tapping on the buttons next to each item. If there are shows where you listen to every episode, you can configure those to always go straight to your queue. This format makes sense to me, rather than having to build podcast playlists for a longer listening session.\n\nAs you play the show, you can tap through different tabs to see the episode’s chapters and transcript. Another neat feature lets you highlight a particular segment to create a shareable audio clip ready for social media. The app also creates its own automatic queues in addition to the main one, including one for your favorites, another for shorts, one for in-progress episodes, and others by genre. All this looks great on the Duo’s wide screen, too, where you have the ability to see the player and queue side-by-side.\n\nThe app is also reasonably priced at $2.99 per month or $19.99 per year.\n\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n\n2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nUS banks are sharing Social Security numbers with advertising giants Reddit and X Zack Whittaker\n\nSomeone made a website to help you find your Spotify Wrapped Audio Twin Sarah Perez\n\nNvidia CEO Jensen Huang’s hearing in a word: Yikes Rebecca Bellan\n\nAmazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’ Julie Bort\n\nColossal Biosciences unveils 2 new dire wolf cubs as part of its de-extinction project Dominic-Madori Davis\n\nOpenAI’s latest model cracked a historical mystery. That’s a warning for the future. Tim Fernholz\n\nRocket, an Indian rival to Lovable and Replit, is shutting down Jagmeet Singh\n\nX LinkedIn Facebook Instagram youTube Mastodon Threads Bluesky TechCrunch Staff Contact Us Advertise Site Map Terms of Service Privacy Policy RSS Terms of Use Code of Conduct Jensen Huang Nvidia Trump Crowdstrike Anthropic Tech Layoffs ChatGPT © 2026 TechCrunch Media LLC.",
-   "text_source": "basic",
-   "images": [
-    "https://techcrunch.com/wp-content/uploads/2026/12/iphone-duo-GettyImages-2303814147.jpg?w=1024",
-    "https://techcrunch.com/wp-content/uploads/2026/11/performative-iphone-duo.webp?w=680",
-    "https://techcrunch.com/wp-content/uploads/2026/12/callsign-app.jpg?w=680",
-    "https://techcrunch.com/wp-content/uploads/2026/12/duo-tent-daily-2.png?w=680",
-    "https://techcrunch.com/wp-content/uploads/2026/12/photo-2-1.jpg?w=680",
-    "https://techcrunch.com/wp-content/uploads/2026/12/glimshelf.jpg?w=680",
-    "https://techcrunch.com/wp-content/uploads/2026/12/idlelines.png?w=680",
-    "https://techcrunch.com/wp-content/uploads/2026/12/post-club-duo.webp?w=652",
-    "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-1.45.20-PM.jpg?w=680",
-    "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-1.44.53-PM.png?w=467",
-    "https://techcrunch.com/wp-content/uploads/2026/12/lEjfF_WQ.png?w=680",
-    "https://techcrunch.com/wp-content/uploads/2021/01/lwzxxnshgj71bonwbik3.jpg.jpg?w=150"
-   ],
-   "videos": [],
-   "keywords": [
-    "Duo"
-   ],
-   "searches": []
-  },
-  {
-   "id": "assichojevejaoprecocorrigidopelainflacao",
-   "title": "Quanto custaria um iPod Classic hoje? Veja o preço corrigido pela inflação",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/produtos/quanto-custaria-um-ipod-classic-hoje-veja-o-preco-corrigido-pela-inflacao/",
-   "published": "2026-12-05T14:30:00+00:00",
-   "summary": "Quanto custaria um iPod Classic hoje? Veja o preço corrigido pela inflação Antes dos serviços de streaming e da facilidade de criar playlists em poucos cliques, ter uma coleção musical inteira à disposição significava armazenar as faixas em um dispositivo próprio. Foi nesse contexto que o iPod Classic ganhou espaço, especialmente pela capacidade de guardar milhares de músicas em um aparelho compac",
-   "score": 4.2,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/wZpLybsUGqZFmRwMN3rKmwvKXnM=/1200x675/smart/filters:format(webp):quality(85)/947703c1-35d2-4c1e-aa57-31c571cec6c7.jpg",
-   "text": "Quanto custaria um iPod Classic hoje? Veja o preço corrigido pela inflação Antes dos serviços de streaming e da facilidade de criar playlists em poucos cliques, ter uma coleção musical inteira à disposição significava armazenar as faixas em um dispositivo próprio. Foi nesse contexto que o iPod Classic ganhou espaço, especialmente pela capacidade de guardar milhares de músicas em um aparelho compacto. Mas quanto será que custaria esse dispositivo da Apple atualmente, com preço corrigido pela inflação? Em setembro de 2007, a gigante de Cupertino apresentou a sexta geração do tocador, com versões de 80 GB e 160 GB . Na época, o modelo mais avançado prometia espaço para até 40 mil músicas ou 200 horas de vídeo , enquanto o acabamento metálico e a navegação pelo Cover Flow ajudavam a diferenciar o produto. 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas No Brasil, os preços de lançamento eram de R$ 1.099 para a versão de 80 GB e R$ 1.499 para a opção de 160 GB . Quase duas décadas depois, a correção desses valores pela inflação permite descobrir quanto seria necessário desembolsar hoje para comprar um aparelho com o mesmo preço de referência. Como era o iPod Classic lançado em 2007? Anunciado em 5 de setembro de 2007 , o iPod Classic chegou à sua 6ª geração com mudanças no acabamento e na interface. O dispositivo abandonou o visual das gerações anteriores e chegou às lojas com um corpo inteiramente metálico, construído com alumínio anodizado e aço inoxidável polido , disponível nas cores prata e preta. Outra novidade estava na navegação pela biblioteca musical. O aparelho recebeu uma versão otimizada do Cover Flow , recurso que permitia percorrer os álbuns por meio de suas capas, enquanto a integração com o iTunes facilitava a importação, organização e sincronização de músicas e outros conteúdos. Já a capacidade de armazenamento era um dos principais argumentos comerciais do produto, visto que a versão de 160 GB comportava até 40 mil músicas ou 200 horas de vídeo. A autonomia também variava conforme a versão escolhida. O modelo de 80 GB prometia até 30 horas de reprodução musical e cinco horas de vídeo , enquanto a configuração de 160 GB chegava a 40 horas de música e sete horas de reprodução de vídeos com uma única carga. Outro fato interessante é que, além de destacar a coleção de músicas, podcasts vídeos e audiobooks, naquela época a Apple também informou no lançamento a integração nativa do aparelho com alguns jogos tradicionais, como iQuiz, Vortex e Klondike . Quanto custaria o iPod Classic em 2026? Para atualizar os preços históricos, utilizamos o Índice Nacional de Preços ao Consumidor Amplo (IPCA) , indicador oficial da inflação brasileira calculado pelo Instituto Brasileiro de Geografia e Estatística (IBGE). A consulta foi feita pela Calculadora do Cidadão, ferramenta disponibilizada pelo Banco Central, considerando a i nflação acumulada até outubro de 2026 . Esse processo permitiu identificar quanto os valores cobrados em 2007 representam no poder de compra atual. O cálculo considera exclusivamente a desvalorização da moeda ao longo do período, sem incorporar mudanças nos custos de fabricação ou nas estratégias comerciais da Apple. No lançamento, a versão de 160 GB custava R$ 400 a mais que o modelo de 80 GB. Após a correção pela inflação, a comparação mostra que essa diferença equivale a R$ 1.146,66 em valores atuais. Confira quanto custaria cada versão após a correção: Versão do iPod Classic Preço de lançamento (2007) Valor corrigido (2026) iPod Classic 80 GB R$ 1.099 R$ 3.150,45 iPod Classic 160 GB R$ 1.499 R$ 4.297,11 O que daria para comprar pelo preço do iPod Classic hoje? Quase duas décadas depois do lançamento do iPod Classic, o catálogo da Apple reúne dispositivos com propostas bem diferentes daquelas oferecidas pelo antigo tocador de músicas . Com os valores corrigidos pela inflação, é possível considerar desde smartphones e tablets até acessórios voltados para áudio e monitoramento de atividades físicas. O curioso é perceber como a proposta de dispositivos da empresa liderada por John Ternus mudou ao longo dos anos. O espaço que antes era ocupado por um iPod hoje poderia ser preenchido por um iPhone, iPad ou até um Apple Watch , dispositivos que expandem a experiência para muito além da reprodução musical. Veja alguns aparelhos da Apple que poderiam ser comprados com valores próximos aos preços corrigidos do iPod Classic: iPhone 16e : com preço aproximado de R$ 3.300, apenas R$ 149,55 acima do valor corrigido da versão de 80 GB do iPod Classic. iPad 11: pode ser encontrado por cerca de R$ 3.500, aproximadamente R$ 350 a mais que o equivalente do modelo de 80 GB. Apple Watch Series 11 : smartwatch com recursos de monitoramento de saúde e atividades físicas, disponível por cerca de R$ 3.800. AirPods Pro 3: fones de ouvido sem fio com cancelamento ativo de ruído, encontrados por aproximadamente R$ 2.000, valor inferior ao equivalente das duas versões do iPod Classic. Além do iPod Classic, você também pode conferir quanto custaria um iPod Nano hoje, com preço corrigido pela inflação .",
-   "text_source": "rss",
-   "images": [
-    "https://tl.ctcdn.com.br/wZpLybsUGqZFmRwMN3rKmwvKXnM=/1200x675/smart/filters:format(webp):quality(85)/947703c1-35d2-4c1e-aa57-31c571cec6c7.jpg",
-    "https://tl.ctcdn.com.br/0Nf8zlfwITzlWUfSpxjhEcga7hY=/0x0/filters:format(webp):quality(85)/c941d17f-0333-4017-9b39-d58a8b5d568a.jpg",
-    "https://tl.ctcdn.com.br/8wIEUzwBbF5qNyO7hXGAQ7DBJHo=/0x0/filters:format(webp):quality(85)/d2c4b9e4-6825-4fcc-8fc6-c9d05590948d.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "Classic",
     "Veja"
    ],
    "searches": []
