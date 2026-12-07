@@ -1,51 +1,51 @@
 {
- "generated_at": "2026-12-06T17:34:48.542325+00:00",
+ "generated_at": "2026-12-07T02:11:04.113275+00:00",
  "trends": [
   {
-   "term": "tottenham",
-   "traffic": 2000
-  },
-  {
-   "term": "kylian mbappé",
-   "traffic": 1000
-  },
-  {
-   "term": "vinicius júnior",
-   "traffic": 500
-  },
-  {
-   "term": "mohammed kudus",
+   "term": "x men",
    "traffic": 200
   },
   {
-   "term": "juventus x",
-   "traffic": 200
-  },
-  {
-   "term": "horoya pyramids fc 06/12/2026",
+   "term": "anthony davis",
    "traffic": 100
   },
   {
-   "term": "emmanuel macron",
+   "term": "rosario central x boca juniors",
+   "traffic": 1000
+  },
+  {
+   "term": "nuggets x kings",
    "traffic": 500
   },
   {
-   "term": "laporte",
+   "term": "bbb",
    "traffic": 200
   },
   {
-   "term": "channing tatum",
-   "traffic": 200
+   "term": "shai gilgeous-alexander",
+   "traffic": 100
   },
   {
-   "term": "luca williams-barnett",
-   "traffic": 200
+   "term": "leandra leal",
+   "traffic": 100
+  },
+  {
+   "term": "pedro pascal",
+   "traffic": 2000
+  },
+  {
+   "term": "candidato",
+   "traffic": 5000
+  },
+  {
+   "term": "vingadores",
+   "traffic": 500
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 59,
-  "used_today": 7,
+  "used": 62,
+  "used_today": 10,
   "daily_allowance": 28
  },
  "sources": [
@@ -64,31 +64,31 @@
   {
    "name": "TecMundo",
    "feed": "https://rss.tecmundo.com.br/feed",
-   "count": 25,
+   "count": 24,
    "ok": true
   },
   {
    "name": "The Verge",
    "feed": "https://www.theverge.com/rss/index.xml",
-   "count": 10,
+   "count": 9,
    "ok": true
   },
   {
    "name": "Ars Technica",
    "feed": "https://feeds.arstechnica.com/arstechnica/index",
-   "count": 13,
+   "count": 4,
    "ok": true
   },
   {
    "name": "ScienceDaily",
    "feed": "https://www.sciencedaily.com/rss/top/technology.xml",
-   "count": 6,
+   "count": 4,
    "ok": true
   },
   {
    "name": "Popsci",
    "feed": "https://www.popsci.com/feed/",
-   "count": 8,
+   "count": 6,
    "ok": true
   },
   {
@@ -106,7 +106,7 @@
   {
    "name": "Techcrunch",
    "feed": "https://techcrunch.com/feed/",
-   "count": 16,
+   "count": 12,
    "ok": true
   },
   {
@@ -136,7 +136,7 @@
   {
    "name": "Spaceflightnow",
    "feed": "https://spaceflightnow.com/feed/",
-   "count": 2,
+   "count": 1,
    "ok": true
   },
   {
@@ -149,110 +149,66 @@
  "manual": [],
  "stories": [
   {
-   "id": "naoterprovasdecrimesdejensenhuangenvidia",
-   "title": "Justiça dos EUA diz não ter provas de crimes de Jensen Huang e Nvidia",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/06/pro/justica-dos-eua-diz-nao-ter-provas-de-crimes-de-jensen-huang-e-nvidia/",
-   "published": "2026-12-06T15:43:57+00:00",
-   "summary": "Procurador-geral Todd Blanche afirma que empresa colabora com autoridades, mas confirma que investigações sobre possíveis desvios de chips para a China continuam O post Justiça dos EUA diz não ter provas de crimes de Jensen Huang e Nvidia apareceu primeiro em Olhar Digital .",
-   "score": 9.58,
+   "id": "tenimentoquemeclairetempleimportanciamcu",
+   "title": "Quem é Claire Temple e por que o retorno de Rosario Dawson importa para o MCU",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/entretenimento/quem-e-claire-temple-importancia-mcu/",
+   "published": "2026-12-06T17:30:06+00:00",
+   "summary": "Quem é Claire Temple e por que o retorno de Rosario Dawson importa para o MCU Quando a série Demolidor (2015) estreou na Netflix, apresentou ao Universo Cinematográfico Marvel (MCU) a personagem Claire Temple . Vivida por Rosario Dawson (Ahsoka e Mansão Mal-Assombrada), ela esteve presente em diversas produções dentro do conjunto de seriados que envolvia os Defensores. Além de integrar as aventura",
+   "score": 10.21,
    "why": [
-    "3 sites cobrindo",
+    "Em alta no Google: vingadores",
     "Tema de alto interesse"
    ],
-   "also_in": [
-    {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
-    },
-    {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
-    },
-    {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/forbes-life/2026/12/jensen-huang-abandona-sua-iconica-jaqueta-de-couro-apos-escandalo/"
-    }
-   ],
-   "image": "https://olhardigital.com.br/wp-content/uploads/2026/11/Captura-de-Tela-2026-11-09-as-18.15.12-1-1024x795.png",
-   "text": "- Pro\n\n# Justiça dos EUA diz não ter provas de crimes de Jensen Huang e Nvidia\n\nProcurador-geral Todd Blanche afirma que empresa colabora com autoridades, mas confirma que investigações sobre possíveis desvios de chips para a China continuam\n\n[](https://olhardigital.com.br/author/rodrigo-mozelli/)\n\nRodrigo Mozelli06/12/2026 12:43, atualizada em 06/12/2026 12:46\n\nPrefira o OD no Google\n\n0 WhatsApp WhatsApp Instagram Facebook LinkedIn\n\nHuang reconheceu que alguns chips da Nvidia foram desviados para a China, mas disse não saber como e quantos foram enviados - Imagem: FotoField/Shutterstock\n\nCompartilhe:\n\n[](whatsapp://send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Fpro%2Fjustica-dos-eua-diz-nao-ter-provas-de-crimes-de-jensen-huang-e-nvidia%2F \"Compartilhar no Whatsapp\")[](https://api.whatsapp.com/send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Fpro%2Fjustica-dos-eua-diz-nao-ter-provas-de-crimes-de-jensen-huang-e-nvidia%2F \"Compartilhar no Whatsapp Web\")[](https://www.instagram.com/olhardigital \"Olhar Digital no Instagram\")[](https://www.facebook.com/dialog/share?app_id=1882213598731962&display=popup&href=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Fpro%2Fjustica-dos-eua-diz-nao-ter-provas-de-crimes-de-jensen-huang-e-nvidia%2F \"Compartilhar no Facebook\")[](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Fpro%2Fjustica-dos-eua-diz-nao-ter-provas-de-crimes-de-jensen-huang-e-nvidia%2F&title=Justi%C3%A7a+dos+EUA+diz+n%C3%A3o+ter+provas+de+crimes+de+Jensen+Huang+e+Nvidia%20-%20Olhar%20Digital&source=Olhar%20Digital \"Compartilhar no Linkedin\")[](https://t.me/share/url?url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Fpro%2Fjustica-dos-eua-diz-nao-ter-provas-de-crimes-de-jensen-huang-e-nvidia%2F&text=Justi%C3%A7a+dos+EUA+diz+n%C3%A3o+ter+provas+de+crimes+de+Jensen+Huang+e+Nvidia%20-%20Olhar%20Digital&to= \"Compartilhar no Telegram\")[](mailto://?subject=Gostaria%20de%20compartilhar%20este%20link%20do%20Olhar%20Digital%20com%20voc%C3%AA&body=https://olhardigital.com.br/2026/12/06/pro/justica-dos-eua-diz-nao-ter-provas-de-crimes-de-jensen-huang-e-nvidia/ \"Compartilhar por email\")\n\nPrefira o OD no Google\n\nTudo sobre Estados Unidos\n\nver mais\n\nO Departamento de Justiça dos Estados Unidos não tem evidências de que Jensen Huang, CEO da Nvidia, ou a própria companhia tenham cometido crimes. A afirmação foi feita neste domingo (6) pelo procurador-geral do país, Todd Blanche, durante entrevista ao programa _This Week_, da _ABC News_. Apesar da declaração favorável ao executivo, o representante do governo confirmou que diversas investigações sobre possíveis violações das regras de exportação de tecnologia continuam em andamento.\n\nContinua após a publicidade\n\nBlanche conversou com o apresentador George Stephanopoulos e foi questionado sobre as suspeitas de que chips avançados de inteligência artificial (IA) fabricados pela Nvidia estariam sendo contrabandeados para a China.\n\nO procurador-geral afirmou que as autoridades investigam diferentes empresas que podem estar violando as restrições comerciais dos Estados Unidos. Segundo ele, a Nvidia colabora com os procedimentos e não é alvo das apurações envolvendo possíveis desvios de componentes.\n\nLeia também\n\n- \\\\\n**Dell 14 é o notebook de 14 polegadas para quem quer trabalhar e estudar sem complicação** \\\\\n\\\\\nLounge Dell8 min\n- \\\\\n**Chefe da CIA cita lei chinesa ao comentar suspeitas no caso Nvidia** \\\\\n\\\\\nPro5 min\n- \\\\\n**IA no futebol: conheça a nova patrocinadora do Palmeiras** \\\\\n\\\\\nPro5 min\n\n“O Departamento de Justiça tem evidências de que um crime foi cometido pelo senhor Huang ou pela Nvidia? A resposta, como disse o presidente Trump, é absolutamente não. Não temos”, declarou Blanche.\n\nO representante do governo também classificou a fabricante de chips como uma “boa cidadã corporativa”, ressaltando que a companhia tem fornecido informações às autoridades e mantém mecanismos de conformidade para evitar que seus produtos sejam utilizados ilegalmente.\n\n## Investigações sobre desvio de chips continuam\n\n- Embora tenha afastado, com base nas evidências disponíveis, a possibilidade de crimes cometidos pela Nvidia ou por seu CEO, Blanche confirmou que as autoridades continuam investigando empresas suspeitas de participar de esquemas de contrabando de chips;\n- Durante a entrevista, ele citou a Megaspeed International, companhia de Singapura que está sob investigação por possíveis violações das leis estadunidenses de controle de exportações. Alice Huang, mulher com quem Jensen Huang teria mantido um relacionamento extraconjugal, trabalhou como executiva da empresa;\n- Segundo Blanche, as investigações envolvendo a Megaspeed não têm a Nvidia como alvo. A fabricante aparece nos procedimentos por ser responsável pela produção dos componentes que teriam sido desviados;\n- O procurador-geral também afirmou que autoridades estadunidenses já acusaram 17 pessoas nos últimos 18 meses por violações relacionadas ao comércio de tecnologia. Segundo ele, alguns envolvidos falsificaram documentos e fotografias para esconder o envio de servidores à China;\n- O problema, explicou, é que empresas intermediárias podem mentir sobre o destino dos equipamentos adquiridos. Por isso, fabricantes estadunidenses precisam manter sistemas robustos de verificação de clientes e conformidade com as regras de exportação.\n\n## Procurador-geral não entrevistou Jensen Huang\n\nOutro momento importante da entrevista ocorreu quando Stephanopoulos perguntou se Jensen Huang havia sido interrogado durante as investigações.\n\nBlanche confirmou que não entrevistou o executivo. Ele explicou que, como procurador-geral, não costuma conduzir pessoalmente entrevistas com testemunhas, especialmente em procedimentos dessa natureza.\n\nO apresentador também questionou se as autoridades verificaram se Huang deixou de informar contatos com Alice Huang, considerando possíveis exigências relacionadas à sua autorização de segurança para acessar informações confidenciais.\n\nAlice Huang e Jensen Huang (ao centro) em um bar em Taipei, em 2024 – Crédito Imagem publicada no perfil do LinkedIn da NetThunder\n\nBlanche evitou comentar detalhes do procedimento e afirmou que não poderia confirmar a existência de violações deliberadas. Também contestou a interpretação de que o caso necessariamente configuraria uma infração criminal.\n\nContinua após a publicidade\n\nStephanopoulos ainda perguntou sobre relatos de que Jensen Huang teria deixado Alice sozinha em um quarto de hotel com seu computador e outros dispositivos. O procurador-geral não confirmou os detalhes, mas reconheceu que o contato com uma pessoa considerada uma preocupação de segurança nacional merece atenção.\n\nEle ressaltou, porém, que considerar alguém uma preocupação de segurança não significa necessariamente classificá-lo como espião.\n\n**Leia mais:**\n\n- Nvidia admite falhas em controles financeiros e atrasa relatório trimestral\n- Congresso dos EUA convoca Jensen Huang para nova audiência sobre espionagem\n- Nvidia admite falhas de gestão e revela problemas em canal interno de denúncias\n\n## Trump teve participação no retorno de Huang à Nvidia\n\nA declaração de Blanche também ajuda a esclarecer os bastidores da volta de Jensen Huang ao comando da Nvidia.\n\nContinua após a publicidade\n\nO executivo deixou o cargo em 12 de novembro, em meio a uma crise envolvendo alegações sobre sua vida pessoal e possíveis riscos de segurança relacionados a Alice Huang. 11 dias depois, em 23 de novembro, ele foi reconduzido à liderança da companhia.\n\nO presidente Donald Trump afirmou anteriormente que o Departamento de Justiça havia realizado uma investigação e concluído que Huang não tinha cometido irregularidades. O republicano também assumiu participação nas conversas que levaram o conselho de administração da Nvidia a trazer o executivo de volta.\n\nNa entrevista deste domingo, Blanche concordou com a interpretação de Trump sobre a ausência de evidências criminais contra Huang. Entretanto, fez uma ressalva importante: as investigações relacionadas a outras empresas continuam abertas.\n\nSegundo o procurador-geral, a conclusão se baseia nas evidências disponíveis até o momento e pode mudar caso novas informações apareçam.\n\nContinua após a publicidade\n\nA Nvidia também já havia informado que recebeu intimações do Departamento de Justiça como parte das investigações sobre possíveis desvios de chips para a China. A empresa declarou que coopera com todas as solicitações das autoridades estadunidenses.\n\nPortanto, a declaração de Blanche representa um alívio para Jensen Huang e para a fabricante de chips, mas não significa que todas as suspeitas envolvendo o comércio de tecnologia com a China tenham sido encerradas.\n\nRodrigo Mozelli\n\nRodrigo Mozelli é jornalista formado pela Universidade Metodista de São Paulo (UMESP) e, atualmente, é redator do Olhar Digital.\n\nVer todos os artigos →\n\n### Comentários (0)\n\nVer comentários\n\nVer todos os 0 comentários →\n\nComentários (0)\n\nCarregar maiscomentário(s)\n\nCancelar Enviar\n\nTags: Estados Unidos Jensen Huang NVidia\n\n**Gostou? Compartilhe!** Ajude mais pessoas a ficarem informadas.\n\nPrefira o OD no Google\n\n[](whatsapp://send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Fpro%2Fjustica-dos-eua-diz-nao-ter-provas-de-crimes-de-jensen-huang-e-nvidia%2F \"Compartilhar no Whatsapp\")[](https://api.whatsapp.com/send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Fpro%2Fjustica-dos-eua-diz-nao-ter-provas-de-crimes-de-jensen-huang-e-nvidia%2F \"Compartilhar no Whatsapp Web\")[](https://www.instagram.com/olhardigital \"Olhar Digital no Instagram\")[](https://www.facebook.com/dialog/share?app_id=1882213598731962&display=popup&href=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Fpro%2Fjustica-dos-eua-diz-nao-ter-provas-de-crimes-de-jensen-huang-e-nvidia%2F \"Compartilhar no Facebook\")[](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Fpro%2Fjustica-dos-eua-diz-nao-ter-provas-de-crimes-de-jensen-huang-e-nvidia%2F&title=Justi%C3%A7a+dos+EUA+diz+n%C3%A3o+ter+provas+de+crimes+de+Jensen+Huang+e+Nvidia%20-%20Olhar%20Digital&source=Olhar%20Digital \"Compartilhar no Linkedin\")[](https://t.me/share/url?url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Fpro%2Fjustica-dos-eua-diz-nao-ter-provas-de-crimes-de-jensen-huang-e-nvidia%2F&text=Justi%C3%A7a+dos+EUA+diz+n%C3%A3o+ter+provas+de+crimes+de+Jensen+Huang+e+Nvidia%20-%20Olhar%20Digital&to= \"Compartilhar no Telegram\")[](mailto://?subject=Gostaria%20de%20compartilhar%20este%20link%20do%20Olhar%20Digital%20com%20voc%C3%AA&body=https://olhardigital.com.br/2026/12/06/pro/justica-dos-eua-diz-nao-ter-provas-de-crimes-de-jensen-huang-e-nvidia/ \"Compartilhar por email\")\n\n## Notícias relacionadas\n\n\\\\\n\\\\\nProIA no futebol: conheça a nova patrocinadora do PalmeirasRodrigo Mozelli \\\\\n\\\\\nProInvestidor da Anthropic alerta que IA pode extinguir a humanidadePedro Spadoni \\\\\n\\\\\nProTSMC anuncia mais R$ 569 bilhões para fabricar chips nos EUARodrigo Mozelli \\\\\n\\\\\nProNvidia admite falhas de gestão e revela problemas em canal interno de denúnciasRodrigo Mozelli",
-   "text_source": "firecrawl",
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/SbE8Q0I6n7rfhjevpT0UaL0aTgA=/1200x675/smart/filters:format(webp):quality(85)/88a7fb3f-3532-46ac-b15c-b8c4222fecd9.jpg",
+   "text": "Quem é Claire Temple e por que o retorno de Rosario Dawson importa para o MCU Quando a série Demolidor (2015) estreou na Netflix, apresentou ao Universo Cinematográfico Marvel (MCU) a personagem Claire Temple . Vivida por Rosario Dawson (Ahsoka e Mansão Mal-Assombrada), ela esteve presente em diversas produções dentro do conjunto de seriados que envolvia os Defensores. Além de integrar as aventuras de Matt Murdock (interpretado por Charlie Cox), a atriz aparecia em obras como Jessica Jones (2015), Luke Cage (2016) e Punho de Ferro (2017) — fora o próprio crossover de 2017. Dawson só não esteve no elenco de Justiceiro (2017) durante a sua trajetória pelo MCU. Porém, ela não lutava contra o crime ou tinha habilidades super-humanas. Seu único trabalho era curar os vigilantes de rua, principalmente por nenhum deles poder ir a um hospital público (sob risco de sofrer ataques ou ter a sua identidade vazada para os vilões urbanos). Claire Temple, ainda assim, tinha uma importância que ia além de suas atribuições iniciais . Nós do Canaltech vamos explicar como era a participação da personagem dentro das tramas das séries da Marvel e por que seu retorno importa em Homem-Aranha: Um Novo Dia . Confira: A Enfermeira Noturna Nas HQs, existia a personagem Linda Carter — que era chamada de Enfermeira Noturna . Seu papel era cuidar dos heróis de rua da Marvel Comics , o que permitia manter sua identidade secreta preservada e garantir sua segurança enquanto buscavam pela recuperação. Ela possuía uma clínica clandestina em Chinatown (Nova York) e contava com a ajuda de suas colegas de quarto, Christine Palmer e Georgia Jenkins. Se o primeiro nome não é estranho, nos cinemas ela é a cirurgiã interpretada por Rachel McAdams (Spotlight: Segredos Revelados e Socorro!) no MCU. Sim, caros leitores, é o amor da vida do Doutor Estranho (interpretado por Benedict Cumberbatch) nos cinemas e uma de suas maiores aliadas. Que mundo pequeno, não? Nos quadrinhos, ela ajudava Carter a cuidar dos vigilantes que apareciam após batalhas épicas e perigosas. Seu papel é importantíssimo nessa mídia, já que ela é quem cuida daqueles que tentam preservar a paz nas ruas. Inclusive, ela trabalhou ao lado do Doutor Estranho e até do Capitão América em momentos importantes, como ocorreu em Guerra Civil (2006). O que Claire Temple tem a ver com tudo isso? Para trazer a personagem de Rosario Dawson às telas, a Marvel Television assumiu que ela deveria ser um misto da personagem que já existe nas HQs com Linda Carter. Ou seja, duas por uma. Na prática, Carter nunca apareceu no MCU — já que o seu papel foi ocupado por outra figura. Além disso, cortaram todas as conexões com Christine Palmer, que já iniciou sua jornada nos cinemas como uma cirurgiã formada e sem seu vasto histórico. Nas HQs, Temple já esteve envolvida romanticamente com Bill Foster (o super-herói Golias) e com Luke Cage. Contudo, seu papel é bem similar ao de Linda Carter e ela assume os cuidados de heróis que precisam de uma ajuda extraoficial. Em algumas histórias, ela ajudou a cuidar do Homem-Aranha e do Capitão América (Sam Wilson). Porém, sua conexão amorosa com outros heróis sempre se sobressaiu nos quadrinhos e ela nunca ganhou a relevância que merecia ao longo dos anos. Ela só veio quando tudo isso foi misturado para o live-action, nas séries da Netflix. Nelas, Claire Temple assumiu o posto de Enfermeira Noturna e manteve a sua posição desde então — a qual “sumiu” quando a Disney retomou o conteúdo para si. Transição da Era Netflix para Disney+ Com uma grande relevância narrativa e presença marcante nas produções dos Defensores, a personagem de Rosario Dawson era garantia de que existia uma conexão entre todos os super-heróis urbanos. Ela estava para as séries como o agente Phil Coulson (interpretado por Clark Gregg) esteve para os filmes da Fase 1 do MCU. Todavia, a Netflix derrubou todas as produções por um desacordo com a Marvel Television e a Disney. Na prática, as sequências planejadas e progressos feitos foram engavetados por anos. Após a segunda temporada de Justiceiro, que estreou em 2019, nenhum deles tinha qualquer futuro. As coisas soavam pior para os fãs. O MCU ignorava a existência de personagens como o Demolidor e os Defensores. Imagine apresentar Claire Temple novamente! Se o engavetamento da plataforma de streaming pesava, o descaso da Disney tornava as coisas piores. O primeiro lampejo de esperança surgiu em Homem-Aranha: Sem Volta para Casa (2021), com uma “participação relâmpago” de Charlie Cox (A Teoria de Tudo e Stardust: O Mistério da Estrela) como Matt Murdock. A presença do ator fez muita gente sonhar que a Disney tiraria esses personagens da geladeira, finalmente. Ocorreu aos poucos, mas isso aconteceu. Em Gavião Arqueiro (2021), vimos o retorno de Vincent D’Onofrio (MIB: Homens de Preto e A Cela) como o Rei do Crime. O Demolidor ressurgiu em mais cenas de Mulher-Hulk (2022) e Eco (2023). Foi apenas em Demolidor: Renascido (2025) que se abriu uma porta para o retorno de Rosario Dawson ao MCU. Não foi revelado se houve algum problema, mas sua participação não ocorreu em nenhuma das duas temporadas da série. Agora, ela foi confirmada na segunda versão de Homem-Aranha: Um Novo Dia. A importância de Claire Temple Como o próprio conceito de universo compartilhado já sugere, são necessárias conexões entre as obras para tudo caminhar na mesma direção. Porém, incluir atores dos filmes pode ser uma tarefa cara e que nem sempre faz sentido — principalmente quando se migra para outra mídia, como os seriados. Ainda que a Marvel traga produções com suas grandes estrelas aqui e acolá, o “cenário urbano” das obras funciona de outro modo. Demolidor e Justiceiro funcionam bem juntos, mas se o cenário for expandido, quem poderá realizar esse laço entre as histórias? É justamente aí que Claire Temple pode se encaixar. Sua aparição no longa-metragem do Amigão da Vizinhança não é pontual. Ela indica que a Enfermeira Noturna continua a atuar, agora em uma clínica, e mantém sua iniciativa de ajudar super-heróis de rua em perigo — como foi o caso do próprio Peter Parker e de Frank Castle. Há diversas nuances dos longas-metragens de quadrinhos que atenuam momentos de ferimentos ou acidentes. Não se perde muito tempo com personagens em hospitais, assim como ocupam ainda menos a duração de filmes as repercussões disso (para o próprio herói ou para seus familiares e pessoas queridas). Em seriados, esse território pode ser explorado mais abertamente. Um episódio inteiro com o protagonista em um hospital, por exemplo, o que pode provocar a ele e aos seus aliados? Como ficam as ruas sem o seu salvador, mesmo que por um curto período de tempo? É mais imersivo nessa realidade. É aí que Claire Temple se encaixa, já que a facilidade de um membro destas equipes urbanas acabar gravemente ferido é bem maior — fora que a grande maioria deles não tem sequer dinheiro para pagar um hospital no nível dos Vingadores ou tem um plano de saúde adequado para as suas necessidades. Isso sem mencionar que a participação de Matt Murdock em Homem-Aranha: Sem Volta para Casa e da personagem interpretada por Rosario Dawson na segunda versão de Homem-Aranha: Um Novo Dia fortalece que todos coexistem (ainda que falte um crossover para mostrá-los juntos, em ação). Presença de Rosario Dawson Se as produções sobre os combatentes do crime precisam de uma cola, ela é Claire Temple. Não apenas pela sua importância narrativa, mas também pelo peso emocional que a atriz apresenta no papel — o que demonstra o quanto existem heróis sem máscaras, capas ou qualquer adorno colorido. Ainda que Rosario Dawson seja uma atriz fenomenal, o peso dos uniformes e dos contratos ainda torna mais complexa a tarefa de continuar a contar com Charlie Cox, Jon Bernthal (The Walking Dead e O Lobo de Wall Street), Krysten Ritter (Breaking Bad e Dexter: Ressurreição) e outros membros “caros” do MCU. Assim como a atuação é marcante, a personagem é uma pedra fundamental dentro das narrativas dos vigilantes. Além de todo o reforço narrativo, ela também conecta todos os elementos de uma forma natural — o que permite referências e até aparições especiais com base na sua participação. Assim como foi nas produções em torno dos Defensores, essa é a oportunidade ideal para trazer Claire Temple novamente para o centro do cenário urbano do MCU. E será que ela é a única que voltará a aparecer no MCU? Trailer final de Vingadores: Doutor Destino esconde pistas sobre retorno de Tobey Maguire .",
+   "text_source": "rss",
    "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2026/11/Captura-de-Tela-2026-11-09-as-18.15.12-1-1024x795.png",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/Jensen-Huang-Nvidia-1.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/03/mozelli-150x150.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Jensen-Huang-Nvidia-1-1920x1080.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2023/03/bandeira-estados-unidos.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/11/Dell_14-3-4-695x500.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/John_Ratcliffe.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/ia_palmeiras.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/11/Captura-de-Tela-2026-11-09-as-18.15.12-1-1024x795.png",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/ia_palmeiras-365x232.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Destaque-Alerta-sobre-IA-365x232.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/tsmc-1-365x232.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/nvidia__-365x232.jpg"
+    "https://tl.ctcdn.com.br/SbE8Q0I6n7rfhjevpT0UaL0aTgA=/1200x675/smart/filters:format(webp):quality(85)/88a7fb3f-3532-46ac-b15c-b8c4222fecd9.jpg",
+    "https://tl.ctcdn.com.br/CR8kHY9RE6p14TkYsE5MiCZ9vdw=/0x0/filters:format(webp):quality(85)/10f4b033-ec4b-416e-9bc0-8091af81b1bb.jpg",
+    "https://tl.ctcdn.com.br/VKdKMpxeRRGJc9sG4KKROuzeXwo=/0x0/filters:format(webp):quality(85)/1eedda19-67b5-4a43-bafd-9543a033bd47.jpg",
+    "https://tl.ctcdn.com.br/0n4BzUxUimhQZY36XVEJ5Fcg_nE=/0x0/filters:format(webp):quality(85)/2fd47f71-7401-4aca-8d54-10df118a45d8.jpg"
    ],
    "videos": [],
    "keywords": [
-    "EUA",
-    "Jensen",
-    "Huang"
+    "Claire",
+    "Temple",
+    "Rosario"
    ],
    "searches": []
   },
   {
-   "id": "melhoresnotebooksgamerempromocaonaamazon",
-   "title": "Hora de turbinar o setup: os melhores notebooks gamer em promoção na Amazon",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/06/reviews/hora-de-turbinar-o-setup-os-melhores-notebooks-gamer-em-promocao-na-amazon/",
-   "published": "2026-12-06T16:40:18+00:00",
-   "summary": "Se você está pensando em dar um salto de qualidade nos jogos ou finalmente trocar aquele notebook que já não dá conta das novidades, a hora é agora. Reunimos três ótimas opções de notebooks gamer em promoção na Amazon, com placas de vídeo NVIDIA GeForce RTX, telas de alta taxa de atualização e armazenamento SSD. […] O post Hora de turbinar o setup: os melhores notebooks gamer em promoção na Amazon",
-   "score": 6.64,
+   "id": "elhoresfilmessuspenseanos1980obrasprimas",
+   "title": "7 melhores filmes de suspense dos anos 1980 que são obras-primas",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/entretenimento/melhores-filmes-suspense-anos-1980-obras-primas/",
+   "published": "2026-12-05T23:00:04+00:00",
+   "summary": "7 melhores filmes de suspense dos anos 1980 que são obras-primas Luzes neon, ombreiras e cabelos volumosos são elementos que marcaram a década de 1980 , tanto no mundo real quanto nas salas de cinema. O período foi bastante prolífico para a sétima arte, especialmente quando falamos sobre o gênero de suspense . Trazendo uma abordagem mais estilizada e sensorialmente intensa, os anos 1980 foram resp",
+   "score": 8.85,
    "why": [
-    "2 sites cobrindo",
+    "Em alta no Google: candidato",
     "Tema de alto interesse"
    ],
-   "also_in": [
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/06/reviews/quer-largar-o-relogio-analogico-veja-uma-selecao-de-smartwatches-em-promocao-na-amazon/"
-    },
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/06/reviews/hora-de-economizar-iphones-apple-em-promocao-na-amazon-29/"
-    },
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/06/reviews/quer-renovar-a-sala-veja-uma-selecao-de-smart-tvs-4k-em-promocao-na-amazon-16/"
-    },
-    {
-     "source": "TecMundo",
-     "url": "https://www.estadao.com.br/tecmundo/guia-de-compras/15-eletroportateis-por-menos-de-r-100-na-amazon/"
-    }
-   ],
-   "image": "https://m.media-amazon.com/images/I/41pAxtXsTiL._SL500_.jpg",
-   "text": "# Hora de turbinar o setup: os melhores notebooks gamer em promoção na Amazon\n\nRedação Olhar Digital\n·\nAtualizado em 06/12/2026\n\nCompartilhe:\n\n[](whatsapp://send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Freviews%2Fhora-de-turbinar-o-setup-os-melhores-notebooks-gamer-em-promocao-na-amazon%2F \"Compartilhar no Whatsapp\")[](https://api.whatsapp.com/send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Freviews%2Fhora-de-turbinar-o-setup-os-melhores-notebooks-gamer-em-promocao-na-amazon%2F \"Compartilhar no Whatsapp Web\")[](https://www.instagram.com/olhardigital \"Olhar Digital no Instagram\")[](https://www.facebook.com/dialog/share?app_id=1882213598731962&display=popup&href=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Freviews%2Fhora-de-turbinar-o-setup-os-melhores-notebooks-gamer-em-promocao-na-amazon%2F \"Compartilhar no Facebook\")[](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Freviews%2Fhora-de-turbinar-o-setup-os-melhores-notebooks-gamer-em-promocao-na-amazon%2F&title=Hora+de+turbinar+o+setup%3A+os+melhores+notebooks+gamer+em+promo%C3%A7%C3%A3o+na+Amazon%20-%20Olhar%20Digital&source=Olhar%20Digital \"Compartilhar no Linkedin\")[](https://t.me/share/url?url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Freviews%2Fhora-de-turbinar-o-setup-os-melhores-notebooks-gamer-em-promocao-na-amazon%2F&text=Hora+de+turbinar+o+setup%3A+os+melhores+notebooks+gamer+em+promo%C3%A7%C3%A3o+na+Amazon%20-%20Olhar%20Digital&to= \"Compartilhar no Telegram\")[](mailto://?subject=Gostaria%20de%20compartilhar%20este%20link%20do%20Olhar%20Digital%20com%20voc%C3%AA&body=https://olhardigital.com.br/2026/12/06/reviews/hora-de-turbinar-o-setup-os-melhores-notebooks-gamer-em-promocao-na-amazon/ \"Compartilhar por email\")\n\nPrefira o OD no Google\n\nSe você está pensando em dar um salto de qualidade nos jogos ou finalmente trocar aquele notebook que já não dá conta das novidades, a hora é agora. Reunimos três ótimas opções de notebooks gamer em promoção na Amazon, com placas de vídeo NVIDIA GeForce RTX, telas de alta taxa de atualização e armazenamento SSD. Confira a seleção e clique para garantir o seu.\n\n### Notebook Gamer Lenovo LOQ IRX9 15.6″ 144Hz — Intel Core i5-13450HX, RTX 3050 6GB\n\nO Lenovo LOQ chega como uma entrada sólida no mundo gamer sem abrir mão de recursos relevantes. Equipado com o processador Intel Core i5-13450HX e a GeForce RTX 3050 com 6 GB de VRAM, ele dá conta de títulos modernos com boa desenvoltura. A tela de 15,6″ com 144Hz garante fluidez nas partidas, enquanto o SSD de 512 GB agiliza o carregamento dos jogos. Vem com Linux, o que pode ser um ponto de atenção para quem depende do Windows, mas também abre espaço para quem prefere personalizar o sistema.\n\nVer na Amazon →\n\n### Notebook Gamer ASUS TUF Gaming A15 — Ryzen 7, RTX 3050, 16GB RAM, Windows 11\n\nO ASUS TUF Gaming A15 é uma das escolhas mais equilibradas da categoria. Com processador AMD Ryzen 7, 16 GB de RAM e GeForce RTX 3050, ele entrega desempenho consistente tanto para jogos quanto para multitarefa. A tela IPS de 15,6″ com 144Hz reproduz imagens com boa qualidade de cor e fluidez. O acabamento Graphite Black reforça o visual robusto, característico da linha TUF. Vem com Windows 11 Home já instalado, o que facilita a vida de quem quer sair usando sem configurações extras.\n\nVer na Amazon →\n\n### Notebook Gamer Acer Nitro ANV16 — Intel Core 7 240H, RTX 5060 8GB GDDR7, Tela 16″ WUXGA\n\nO Acer Nitro ANV16 é o destaque da seleção para quem quer mais poder gráfico. Equipado com a GeForce RTX 5060 com 8 GB de memória GDDR7, ele representa um salto considerável em relação às gerações anteriores e suporta ray tracing e upscaling com DLSS de forma mais confortável. O processador Intel Core 7 240H complementa bem esse conjunto, e a tela de 16″ em resolução WUXGA amplia o campo de visão nos jogos. Com 8 GB de RAM e 512 GB de SSD, pode ser interessante expandir a memória futuramente para aproveitar todo o potencial da máquina.\n\nVer na Amazon →\n\nEssas ofertas podem sair do ar ou ter o estoque esgotado a qualquer momento, então vale não deixar para depois. Clique no produto que mais chamou a sua atenção e aproveite enquanto ainda está disponível na Amazon.\n\n_Aviso: este artigo contém um ou mais links gerados a partir de um programa de afiliados. O valor não muda para você e o Olhar Digital poderá receber uma comissão. Nenhuma empresa participou da escolha para os links e não existiu aprovação prévia deste conteúdo, que segue independente como sempre foi._\n\nTags: produtos\n\n## Veja também\n\n\\\\\n**Quer largar o relógio analógico? Veja uma seleção de smartwatches em promoção na Amazon** Guia de Compra \\\\\n**Hora de economizar: iPhones Apple em promoção na Amazon** Guia de Compra \\\\\n**Galaxy A07 e A17 em promoção: smartphones Samsung que valem cada centavo** Guia de Compra",
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/LxKMvMGuNECOhscZpm38t85h6AA=/1200x675/smart/filters:format(webp):quality(85)/a67de0b5-2182-4f36-9872-bdb1f5b49782.png",
+   "text": "Publicidade\n\nHome\n\nListas\n\nTudo sobre Entretenimento\n\n# 7 melhores filmes de suspense dos anos 1980 que são obras-primas\n\nPor Jaqueline Sousa • Editado por Jones Oliveira \\| 05/12/2026 às 20:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mail\n\nPrefira o CT no Google\n\nCT Link\n\n:quality(85)/a67de0b5-2182-4f36-9872-bdb1f5b49782.png)Divulgação/Filmways Pictures/Paramount Pictures\n\nLuzes neon, ombreiras e cabelos volumosos são elementos que marcaram a **década de 1980**, tanto no mundo real quanto nas salas de cinema. O período foi bastante prolífico para a sétima arte, especialmente quando falamos sobre o gênero de **suspense**.\n\nContinua após a publicidade\n\nTrazendo uma abordagem mais estilizada e sensorialmente intensa, os anos 1980 foram responsáveis por clássicos imbatíveis do formato, apostando em reviravoltas chocantes e trilhas sonoras sintetizadas que deixavam o clima de suspense ainda mais pulsante e, muitas vezes, sufocante.\n\nEntre tantos lançamentos do período, muitos conseguiram o feito de se tornarem **grandes obras-primas do cinema**, sendo lembrados até os dias de hoje como clássicos indispensáveis para qualquer cinéfilo que queira mergulhar no gênero.\n\n## Melhores filmes de suspense dos anos 1980\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nSe você está começando a se aventurar pelo formato ou já gosta de assistir a um thriller hipnotizante e está em busca de mais sugestões, o **Canaltech** vai te ajudar nessa missão com os **7 melhores filmes de suspense dos anos 1980**. Veja a seguir quais são essas obras-primas.\n\n### 1\\. Um Tiro na Noite (1981)\n\nConsiderada uma das grandes obras-primas do diretor Brian De Palma, o filme **Um Tiro na Noite** pode muito bem entrar no seleto grupo dos thrillers perfeitos. Estrelado por John Travolta, o longa segue relevante até hoje graças à maneira como o cineasta desenvolveu o suspense da trama, juntamente com um excelente trabalho de som.\n\nNa trama, Jack Terry (Travolta) é um sonoplasta que, enquanto grava ruídos externos para um filme de baixo orçamento, registra inesperadamente um acidente de carro fatal envolvendo um candidato à presidência dos EUA. Atormentado pelo ocorrido, ele começa a investigar o caso, descobrindo pistas de um assassinato que o levam para uma conspiração mortal.\n\nOnde assistir Um Tiro na Noite: MGM+ (canal no Prime Video).\n\n### 2\\. Veludo Azul (1986)\n\nMais um suspense excelente dos anos 1980 é **Veludo Azul**, do inesquecível diretor David Lynch. Protagonizado por Kyle MacLachlan, Isabella Rossellini e Laura Dern, o longa traz o estilo clássico do diretor, que usa elementos que parecem vindos de um sonho para explorar a violência oculta em uma cidade aparentemente convencional.\n\nContinua após a publicidade\n\nNo filme, o jovem Jeffrey Beaumont (Kyle MacLachlan) vê sua rotina virar de cabeça para baixo quando encontra uma orelha humana decepada na cidade pacata onde vive. Intrigado, ele parte em uma investigação para entender o ocorrido, entrando em um submundo violento e sádico após se envolver com uma mulher misteriosa.\n\nOnde assistir Veludo Azul: Looke e MGM+ (canal no Prime Video).\n\n### 3\\. A Testemunha (1985)\n\nContinua após a publicidade\n\nPara quem gosta de suspenses policiais, o filme **A Testemunha** é a pedida ideal. Dirigido por Peter Weir, o longa é estrelado por Harrison Ford e assume uma abordagem mais tradicional do gênero para falar de corrupção, choque cultural e a dualidade entre pacifismo e violência.\n\nEm A Testemunha, Ford interpreta John Book, um detetive que faz o que pode para proteger um garoto aimish depois que ele presencia um assassinato brutal em uma estação de trem. À medida que investiga o caso, John descobre que o crime está ligado a uma conspiração interna da polícia, embarcando em uma jornada suja de mentiras e corrupção.\n\nOnde assistir A Testemunha: filme não está disponível para streaming no Brasil atualmente.\n\nContinua após a publicidade\n\n### 4\\. Atração Fatal (1987)\n\nUm dos trabalhos mais marcantes da carreira de Glenn Close, o filme **Atração Fatal** é um grande expoente dos thrillers eróticos que dominaram as décadas de 1980 e 1990 nos cinemas. Dirigido por Adrian Lyne, o longa ainda conta com Michael Douglas no elenco, apostando no suspense psicológico para explorar um caso extraconjugal que sai do controle.\n\nNa trama, o advogado casado Dan Gallagher (Douglas) vive um caso de final de semana com a executiva Alex Forrest (Close) enquanto a esposa, Beth (Anne Archer), está fora da cidade. Mas o que parecia ser algo passageiro logo vira um pesadelo quando a amante apresenta um comportamento obsessivo e violento depois que Dan tenta terminar o relacionamento.\n\nOnde assistir Atração Fatal: Oldflix.\n\nContinua após a publicidade\n\n### 5\\. Dublê de Corpo (1984)\n\n**Dublê de Corpo** é mais um clássico oitentista do diretor Brian De Palma que merece entrar na sua maratona de grandes obras-primas do suspense. Conhecido pela metalinguagem e pelas referências a clássicos de Alfred Hitchcock, o longa usa a estética neo-noir para explorar temáticas voltadas para identidade, manipulação e ilusão, usando o melhor dos anos 1980 para construir um suspense tenso e envolvente.\n\nNo filme, Jake Scully (Craig Wasson) é um ator que perdeu o papel em um filme por causa de constantes crises de claustrofobia. Sem rumo na vida, ele decide aceitar uma proposta para cuidar de uma mansão em Hollywood, de onde observa pela janela uma vizinha deslumbrante. Até que ele testemunha o que parece ser o assassinato dela, embarcando em uma investigação intensa para saber o que realmente aconteceu.\n\nContinua após a publicidade\n\nOnde assistir Dublê de Corpo: compra ou aluguel na Apple TV.\n\n### 6\\. Depois de Horas (1985)\n\nTodo mundo se lembra de **Taxi Driver** (1976) e **Os Bons Companheiros** (1990) quando Martin Scorsese é mencionado, fazendo com que o suspense **Depois de Horas** passe despercebido em meio a tantos clássicos do cineasta. Mas, para quem curte o gênero, o longa estrelado por Griffin Dunne é o play ideal.\n\nContinua após a publicidade\n\nCom um humor ácido e desdobramentos absurdos, Depois de Horas acompanha uma noite caótica e surreal na vida de Paul (Dunne), um funcionário de um escritório em Nova York que, após aceitar um encontro com uma mulher que conheceu em um café, fica preso em uma espiral de acontecimentos bizarros que o impedem de voltar para casa.\n\nOnde assistir Depois de Horas: HBO Max e Looke.\n\n### 7\\. Mississípi em Chamas (1988)\n\nContinua após a publicidade\n\nCom Willem Dafoe e Gene Hackman no elenco, o filme **Mississípi em Chamas** é um clássico do suspense que sai um pouco da vibração dos sintetizadores oitentistas, mas que deve agradar especialmente aqueles que gostam de histórias inspiradas em casos reais e tramas que exploram os bastidores de uma investigação criminal.\n\nDirigido por Alan Parker, o longa acompanha dois agentes do FBI que assumem um caso envolvendo o desaparecimento de três ativistas dos direitos civis no ano de 1964, em uma sociedade marcada pela segregação racial.\n\nOnde assistir Mississípi em Chamas: MGM+ (canal no Prime Video).\n\nContinua após a publicidade\n\n## Suspense no cinema\n\nCom direito a plot twists impactantes e aquela vibração contagiante dos sintetizadores, os filmes de suspense dos anos 1980 marcaram uma geração com elementos reconhecíveis para qualquer cinéfilo.\n\nSe você curte o gênero e quer continuar mergulhado nele, aproveite também para conhecer 10 filmes de suspense dos anos 1990 que são obras-primas.",
    "text_source": "firecrawl",
    "images": [
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/hero-notebooks-gamer-5.jpg",
-    "https://m.media-amazon.com/images/I/41pAxtXsTiL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/41vA9EpxNLL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/518A6sPPP-L._SL500_.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/hero-smartwatches-5-300x158.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/hero-iphones-apple-5-300x158.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/hero-smartphones-samsung-5-300x158.jpg"
+    "https://tl.ctcdn.com.br/LxKMvMGuNECOhscZpm38t85h6AA=/1200x675/smart/filters:format(webp):quality(85)/a67de0b5-2182-4f36-9872-bdb1f5b49782.png",
+    "https://tl.ctcdn.com.br/914JYGK5NY6jV-ifY_9eDrHaPpc=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "Amazon"
+    "1980"
    ],
    "searches": [
-    "amazon",
-    "amazon flex",
-    "amazon prime",
-    "amazonia",
-    "amazonas",
-    "amazon fba"
+    "1980 saturn incident",
+    "1980",
+    "1980sgamer",
+    "1980's music hits",
+    "1980 song",
+    "1980 music"
    ]
   },
   {
@@ -262,7 +218,7 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
    "published": "2026-12-06T16:21:15+00:00",
    "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
-   "score": 6.62,
+   "score": 6.09,
    "why": [
     "2 sites cobrindo",
     "Tema de alto interesse"
@@ -309,52 +265,49 @@
    ]
   },
   {
-   "id": "ebolconhecaanovapatrocinadoradopalmeiras",
-   "title": "IA no futebol: conheça a nova patrocinadora do Palmeiras",
+   "id": "aoconfiraopcoesparatodososperfisnaamazon",
+   "title": "Tablets em promoção: confira opções para todos os perfis na Amazon",
    "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/06/pro/ia-no-futebol-conheca-a-nova-patrocinadora-do-palmeiras/",
-   "published": "2026-12-06T14:30:25+00:00",
-   "summary": "CloudWalk será a nova patrocinadora máster do clube; marca de seu agente de IA, Pierre, ocupará o espaço central da camisa alviverde O post IA no futebol: conheça a nova patrocinadora do Palmeiras apareceu primeiro em Olhar Digital .",
-   "score": 6.51,
+   "url": "https://olhardigital.com.br/2026/12/06/reviews/tablets-em-promocao-confira-opcoes-para-todos-os-perfis-na-amazon/",
+   "published": "2026-12-06T18:45:18+00:00",
+   "summary": "Se você está pensando em trocar o tablet ou presentear alguém, este é um bom momento para pesquisar. Reunimos três opções em destaque na Amazon — entre tablets compactos, modelos mais robustos e até uma caneta stylus para quem quer tirar mais proveito da tela. Confira: O post Tablets em promoção: confira opções para todos os perfis na Amazon apareceu primeiro em Olhar Digital .",
+   "score": 5.54,
    "why": [
-    "2 sites cobrindo",
-    "Tema de alto interesse"
+    "2 sites cobrindo"
    ],
    "also_in": [
     {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/forbes-tech/2026/12/conheca-o-bilionario-de-26-anos-que-negocia-dados-no-ramo-da-ia/"
+     "source": "Olhar Digital",
+     "url": "https://olhardigital.com.br/2026/12/06/reviews/musica-em-qualquer-lugar-caixas-de-som-bluetooth-portateis-em-promocao-na-amazon/"
+    },
+    {
+     "source": "TecMundo",
+     "url": "https://www.estadao.com.br/tecmundo/guia-de-compras/15-eletroportateis-por-menos-de-r-100-na-amazon/"
     }
    ],
-   "image": "https://olhardigital.com.br/wp-content/uploads/2026/11/shutterstock_2743048891-2-1024x683.jpg",
-   "text": "- Pro\n\n# IA no futebol: conheça a nova patrocinadora do Palmeiras\n\nCloudWalk será a nova patrocinadora máster do clube; marca de seu agente de IA, Pierre, ocupará o espaço central da camisa alviverde\n\n[](https://olhardigital.com.br/author/rodrigo-mozelli/)\n\nRodrigo Mozelli06/12/2026 11:30, atualizada em 06/12/2026 11:32\n\nPrefira o OD no Google\n\n0 WhatsApp WhatsApp Instagram Facebook LinkedIn\n\nCloudWalk vai estampar a marca Pierre na camisa do clube paulista - Imagem: Divulgação/Palmeiras\n\nCompartilhe:\n\n[](whatsapp://send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Fpro%2Fia-no-futebol-conheca-a-nova-patrocinadora-do-palmeiras%2F \"Compartilhar no Whatsapp\")[](https://api.whatsapp.com/send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Fpro%2Fia-no-futebol-conheca-a-nova-patrocinadora-do-palmeiras%2F \"Compartilhar no Whatsapp Web\")[](https://www.instagram.com/olhardigital \"Olhar Digital no Instagram\")[](https://www.facebook.com/dialog/share?app_id=1882213598731962&display=popup&href=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Fpro%2Fia-no-futebol-conheca-a-nova-patrocinadora-do-palmeiras%2F \"Compartilhar no Facebook\")[](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Fpro%2Fia-no-futebol-conheca-a-nova-patrocinadora-do-palmeiras%2F&title=IA+no+futebol%3A+conhe%C3%A7a+a+nova+patrocinadora+do+Palmeiras%20-%20Olhar%20Digital&source=Olhar%20Digital \"Compartilhar no Linkedin\")[](https://t.me/share/url?url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Fpro%2Fia-no-futebol-conheca-a-nova-patrocinadora-do-palmeiras%2F&text=IA+no+futebol%3A+conhe%C3%A7a+a+nova+patrocinadora+do+Palmeiras%20-%20Olhar%20Digital&to= \"Compartilhar no Telegram\")[](mailto://?subject=Gostaria%20de%20compartilhar%20este%20link%20do%20Olhar%20Digital%20com%20voc%C3%AA&body=https://olhardigital.com.br/2026/12/06/pro/ia-no-futebol-conheca-a-nova-patrocinadora-do-palmeiras/ \"Compartilhar por email\")\n\nPrefira o OD no Google\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nO Palmeiras anunciou um acordo de patrocínio máster com a CloudWalk, empresa brasileira de tecnologia financeira que aposta em inteligência artificial (IA). A companhia, dona da InfinitePay e responsável pelo agente de IA Pierre, pagará R$ 100 milhões fixos por ano ao clube, em um contrato de três temporadas. O negócio representa R$ 300 milhões em valores fixos.\n\nContinua após a publicidade\n\nA parceria contempla as equipes profissionais masculina e feminina, além das categorias de base. A marca Pierre será estampada nos uniformes de jogo e aquecimento dos times profissionais, bem como nas peças das comissões técnicas. A estreia está prevista para este domingo (6), na final da Copa do Brasil contra o Grêmio, em Brasília (DF).\n\nO acordo também chama atenção por colocar um produto de IA em uma das propriedades publicitárias mais valiosas do futebol brasileiro. Em vez de divulgar apenas uma plataforma de pagamentos, a CloudWalk escolheu promover um agente capaz de executar tarefas financeiras e atividades cotidianas em nome dos usuários.\n\nLeia também\n\n- \\\\\n**Chefe da CIA cita lei chinesa ao comentar suspeitas no caso Nvidia** \\\\\n\\\\\nPro5 min\n- \\\\\n**Dell 14 é o notebook de 14 polegadas para quem quer trabalhar e estudar sem complicação** \\\\\n\\\\\nLounge Dell8 min\n- \\\\\n**Justiça dos EUA diz não ter provas de crimes de Jensen Huang e Nvidia** \\\\\n\\\\\nPro5 min\n\n## O que é o Pierre, agente de IA da CloudWalk?\n\n- O Pierre é um agente de IA desenvolvido para ajudar pessoas a administrar dinheiro e executar tarefas;\n- A ferramenta vai além de responder perguntas: recebe solicitações, pesquisa alternativas e pode realizar operações depois de obter as autorizações necessárias;\n- Um exemplo apresentado pela empresa é a busca por passagens aéreas. O usuário pode pedir ao agente que encontre a opção mais barata para determinada viagem. O sistema pesquisa, compara alternativas e faz a reserva. Os pagamentos, porém, dependem de aprovação explícita do usuário;\n- Para realizar compras, o Pierre utiliza cartões virtuais emitidos especificamente para cada operação, com limite correspondente ao valor da transação;\n- O aplicativo também oferece recursos de organização financeira. Por meio do Open Finance, sistema regulado pelo Banco Central (BC), pode conectar contas bancárias, cartões e investimentos de mais de 100 instituições financeiras;\n- Com acesso a essas informações, o agente consegue acompanhar despesas, identificar cobranças duplicadas e emitir alertas sobre possíveis problemas financeiros;\n- A ferramenta ainda reúne serviços, como cartão de crédito Black sem anuidade e com cashback, além de investimentos em CDB com liquidez diária, conforme a apresentação da CloudWalk.\n\n**Leia mais:**\n\n- Bill Gates alerta que IA pode facilitar ataques bioterroristas\n- IA teria ajudado hackers chineses a invadir sistemas da CIA e do FBI\n- Além dos modelos: o papel da soberania de dados na adoção da IA pelas empresas\n\n## IA ganhou computador para executar tarefas\n\nEm novembro de 2026, a CloudWalk apresentou o Pierre Computer, uma evolução que permite ao agente utilizar um computador próprio para navegar por sites e aplicativos.\n\nNa prática, o recurso amplia a capacidade de execução da IA. O usuário pode solicitar uma tarefa, deixar o aplicativo e permitir que o sistema trabalhe até encontrar uma solução.\n\nEntre as possibilidades estão pesquisar produtos, comparar preços, planejar viagens e concluir pedidos online. O agente também pode preencher cadastros, organizar informações e interagir com diferentes serviços digitais.\n\nEm entrevista à _Exame_, o fundador e CEO da CloudWalk, Luis Silva, explicou que a proposta é permitir que a IA navegue pela internet de maneira semelhante a uma pessoa.\n\nA tecnologia está cada vez mais presente no esporte – Imagem: janews/Shutterstock\n\nA ferramenta também pode se conectar a serviços, como Gmail, Google Agenda, Notion e Slack. Por padrão, o sistema solicita aprovação antes de concluir compras e pagamentos.\n\nSegundo informações divulgadas pela empresa à publicação, o Pierre já ultrapassou dois milhões de usuários e acumulava mais de 80 milhões de mensagens trocadas até novembro.\n\nO produto foi criado pelo engenheiro Lucas Porto e lançado em julho de 2025. Um mês depois, foi adquirido pela CloudWalk, que passou a utilizá-lo como parte de sua estratégia de expansão no mercado de IA.\n\n## Quem é a CloudWalk?\n\nA CloudWalk é uma empresa brasileira de tecnologia financeira fundada por Luis Silva. A companhia ficou conhecida principalmente pela InfinitePay, plataforma de pagamentos e serviços financeiros utilizada por empreendedores e pequenos negócios.\n\nContinua após a publicidade\n\nAlém da InfinitePay e do Pierre, a empresa também controla a JIM.com, marca voltada ao mercado estadunidense.\n\nA companhia afirma ter mais de dez milhões de usuários ativos no Brasil e nos Estados Unidos. Em 2025, registrou receita de R$ 5,44 bilhões e lucro líquido de R$ 602 milhões.\n\nA empresa também investe em infraestrutura própria para desenvolver e executar sistemas de inteligência artificial. Segundo a CloudWalk, sua estrutura inclui o maior cluster de GPUs Nvidia Blackwell da América Latina.\n\nEm maio de 2026, a companhia informou processar mais de 60 bilhões de tokens por dia em sua infraestrutura de IA. Na ocasião, afirmou que seus agentes atendiam mais de sete milhões de usuários ativos mensais nos dois países.\n\nA IA também já é utilizada em diferentes operações internas da companhia, incluindo análise de crédito, prevenção a fraudes, atendimento ao consumidor e integração de novos comerciantes.\n\nContinua após a publicidade\n\nEm novembro, a empresa afirmou ter elevado para 99% o nível de automação do atendimento ao cliente por meio de agentes de IA.\n\n## Quanto vale o patrocínio do Palmeiras?\n\nO contrato prevê R$ 100 milhões fixos por temporada, totalizando R$ 300 milhões ao longo de três anos.\n\nAlém dessa quantia, informações divulgadas pela imprensa indicam a possibilidade de bônus por desempenho esportivo. Segundo a _Exame_, as premiações podem acrescentar até R$ 20 milhões por ano ao acordo.\n\nNesse cenário, o valor potencial poderia chegar a R$ 120 milhões por temporada, ou R$ 360 milhões durante os três anos de parceria.\n\nA chegada da CloudWalk representa também uma oportunidade de associar a marca de seu agente de IA a um dos clubes de maior visibilidade do país. Para o Palmeiras, o acordo garante uma receita fixa expressiva e coloca uma empresa de tecnologia entre seus principais parceiros comerciais.\n\nRodrigo Mozelli\n\nRodrigo Mozelli é jornalista formado pela Universidade Metodista de São Paulo (UMESP) e, atualmente, é redator do Olhar Digital.\n\nVer todos os artigos →\n\n### Comentários (0)\n\nVer comentários\n\nVer todos os 0 comentários →\n\nComentários (0)\n\nCarregar maiscomentário(s)\n\nCancelar Enviar\n\nTags: Inteligência Artificial palmeiras\n\n**Gostou? Compartilhe!** Ajude mais pessoas a ficarem informadas.\n\nPrefira o OD no Google\n\n[](whatsapp://send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Fpro%2Fia-no-futebol-conheca-a-nova-patrocinadora-do-palmeiras%2F \"Compartilhar no Whatsapp\")[](https://api.whatsapp.com/send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Fpro%2Fia-no-futebol-conheca-a-nova-patrocinadora-do-palmeiras%2F \"Compartilhar no Whatsapp Web\")[](https://www.instagram.com/olhardigital \"Olhar Digital no Instagram\")[](https://www.facebook.com/dialog/share?app_id=1882213598731962&display=popup&href=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Fpro%2Fia-no-futebol-conheca-a-nova-patrocinadora-do-palmeiras%2F \"Compartilhar no Facebook\")[](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Fpro%2Fia-no-futebol-conheca-a-nova-patrocinadora-do-palmeiras%2F&title=IA+no+futebol%3A+conhe%C3%A7a+a+nova+patrocinadora+do+Palmeiras%20-%20Olhar%20Digital&source=Olhar%20Digital \"Compartilhar no Linkedin\")[](https://t.me/share/url?url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Fpro%2Fia-no-futebol-conheca-a-nova-patrocinadora-do-palmeiras%2F&text=IA+no+futebol%3A+conhe%C3%A7a+a+nova+patrocinadora+do+Palmeiras%20-%20Olhar%20Digital&to= \"Compartilhar no Telegram\")[](mailto://?subject=Gostaria%20de%20compartilhar%20este%20link%20do%20Olhar%20Digital%20com%20voc%C3%AA&body=https://olhardigital.com.br/2026/12/06/pro/ia-no-futebol-conheca-a-nova-patrocinadora-do-palmeiras/ \"Compartilhar por email\")\n\n## Notícias relacionadas\n\n\\\\\n\\\\\nProInvestidor da Anthropic alerta que IA pode extinguir a humanidadePedro Spadoni \\\\\n\\\\\nProTSMC anuncia mais R$ 569 bilhões para fabricar chips nos EUARodrigo Mozelli \\\\\n\\\\\nProNvidia admite falhas de gestão e revela problemas em canal interno de denúnciasRodrigo Mozelli \\\\\n\\\\\nProCongresso dos EUA convoca Jensen Huang para nova audiência sobre espionagemRodrigo Mozelli",
+   "image": "https://m.media-amazon.com/images/I/41eyV6gAYrL._SL500_.jpg",
+   "text": "# Tablets em promoção: confira opções para todos os perfis na Amazon\n\nRedação Olhar Digital\n·\nAtualizado em 06/12/2026\n\nCompartilhe:\n\n[](whatsapp://send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Freviews%2Ftablets-em-promocao-confira-opcoes-para-todos-os-perfis-na-amazon%2F \"Compartilhar no Whatsapp\")[](https://api.whatsapp.com/send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Freviews%2Ftablets-em-promocao-confira-opcoes-para-todos-os-perfis-na-amazon%2F \"Compartilhar no Whatsapp Web\")[](https://www.instagram.com/olhardigital \"Olhar Digital no Instagram\")[](https://www.facebook.com/dialog/share?app_id=1882213598731962&display=popup&href=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Freviews%2Ftablets-em-promocao-confira-opcoes-para-todos-os-perfis-na-amazon%2F \"Compartilhar no Facebook\")[](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Freviews%2Ftablets-em-promocao-confira-opcoes-para-todos-os-perfis-na-amazon%2F&title=Tablets+em+promo%C3%A7%C3%A3o%3A+confira+op%C3%A7%C3%B5es+para+todos+os+perfis+na+Amazon%20-%20Olhar%20Digital&source=Olhar%20Digital \"Compartilhar no Linkedin\")[](https://t.me/share/url?url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F06%2Freviews%2Ftablets-em-promocao-confira-opcoes-para-todos-os-perfis-na-amazon%2F&text=Tablets+em+promo%C3%A7%C3%A3o%3A+confira+op%C3%A7%C3%B5es+para+todos+os+perfis+na+Amazon%20-%20Olhar%20Digital&to= \"Compartilhar no Telegram\")[](mailto://?subject=Gostaria%20de%20compartilhar%20este%20link%20do%20Olhar%20Digital%20com%20voc%C3%AA&body=https://olhardigital.com.br/2026/12/06/reviews/tablets-em-promocao-confira-opcoes-para-todos-os-perfis-na-amazon/ \"Compartilhar por email\")\n\nPrefira o OD no Google\n\nSe você está pensando em trocar o tablet ou presentear alguém, este é um bom momento para pesquisar. Reunimos três opções em destaque na Amazon — entre tablets compactos, modelos mais robustos e até uma caneta stylus para quem quer tirar mais proveito da tela. Confira:\n\n### Tablet Samsung Galaxy Tab A11 — Tela 8,7″, 64GB, Android 15\n\nO Galaxy Tab A11 é uma opção compacta e funcional para quem busca um tablet do dia a dia. Com tela de 8,7 polegadas, 4GB de RAM e 64GB de armazenamento, ele roda Android 15 e conta com bateria de 5.100mAh — boa autonomia para uso prolongado. As câmeras traseira de 8MP e frontal de 5MP atendem bem para videochamadas e registros rápidos.\n\nVer na Amazon →\n\n### Caneta Stylus Universal — Ponta 0,9mm, Carregamento USB-C e Fixação Magnética\n\nCompatível com tablets iPad e Android, esta caneta stylus tem ponta fina de 0,9mm para maior precisão na escrita e no desenho. Carrega via USB-C e conta com indicador LED de bateria, além de fixação magnética para não perder facilidade no transporte. Vem com duas pontas e funciona bem tanto para anotações quanto para navegação.\n\nVer na Amazon →\n\n### Tablet VAIO TL10 — Tela 10,4″ 2K, 8GB RAM, 128GB, 4G e Teclado Incluso\n\nO VAIO TL10 trouxe uma proposta mais completa para quem quer produtividade no tablet. Com tela de 10,4 polegadas em resolução 2K, processador Octa-Core, 8GB de RAM e 128GB de armazenamento, ele roda Android 13 e suporta conexão 4G. A bateria de 7.000mAh garante boa duração, e o kit já inclui teclado de conexão inteligente — um diferencial importante para uso profissional ou escolar.\n\nVer na Amazon →\n\nOfertas assim costumam ter estoque limitado e os preços podem mudar a qualquer momento. Se algum desses produtos chamou atenção, vale conferir o link agora e garantir o seu antes que a condição mude.\n\n_Aviso: este artigo contém um ou mais links gerados a partir de um programa de afiliados. O valor não muda para você e o Olhar Digital poderá receber uma comissão. Nenhuma empresa participou da escolha para os links e não existiu aprovação prévia deste conteúdo, que segue independente como sempre foi._\n\nTags: produtos\n\n## Veja também\n\n\\\\\n**Música em qualquer lugar: caixas de som Bluetooth portáteis em promoção na Amazon** Guia de Compra \\\\\n**Fones Bluetooth com ótimo custo-benefício em oferta na Amazon agora** Guia de Compra \\\\\n**Memória RAM DDR5 em promoção: veja uma seleção de opções para turbinar seu PC ou notebook** Guia de Compra",
    "text_source": "firecrawl",
    "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2026/11/shutterstock_2743048891-2-1024x683.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/ia_palmeiras.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/03/mozelli-150x150.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/ia_palmeiras-1920x1080.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/John_Ratcliffe.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/11/Dell_14-3-4-695x500.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/Jensen-Huang-Nvidia-1.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/11/shutterstock_2743048891-2-1024x683.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Destaque-Alerta-sobre-IA-365x232.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/tsmc-1-365x232.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/nvidia__-365x232.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/jensen_huang-2-e1796425267491-365x232.jpg"
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/hero-tablets-5.jpg",
+    "https://m.media-amazon.com/images/I/41eyV6gAYrL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/31jxv7lp2oL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/41uh5MjNs6L._SL500_.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/hero-caixas-de-som-bluetooth-5-300x158.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/hero-fones-bluetooth-5-300x158.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/hero-memorias-ram-5-300x158.jpg"
    ],
    "videos": [],
    "keywords": [
-    "Palmeiras"
+    "Amazon"
    ],
    "searches": [
-    "palmeiras",
-    "palmeiras ao vivo",
-    "palmeiras x fluminense",
-    "palmeiras melhores momentos",
-    "palmeiras x vasco",
-    "palmeiras x corinthians"
+    "amazon",
+    "amazon prime",
+    "amazon flex",
+    "amazonia",
+    "amazonas",
+    "amazon fba"
    ]
   },
   {
@@ -364,7 +317,7 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
    "published": "2026-12-05T19:52:40+00:00",
    "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
-   "score": 5.34,
+   "score": 4.81,
    "why": [
     "2 sites cobrindo",
     "Tema de alto interesse"
@@ -413,7 +366,7 @@
    "url": "https://canaltech.com.br/inteligencia-artificial/como-transformar-roteiro-em-video-para-youtube-usando-ia/",
    "published": "2026-12-06T17:00:00+00:00",
    "summary": "Como transformar um roteiro em vídeo para o YouTube usando IA? Ferramentas de inteligência artificial (IA) como CapCut, Google Flow e Canva permitem produzir vídeos para o YouTube a partir de um roteiro. Com elas, é possível criar cenas, gerar narrações e utilizar apresentadores virtuais sem precisar investir em equipamentos de gravação. Algumas dessas plataformas oferecem acesso gratuito, embora ",
-   "score": 4.96,
+   "score": 4.43,
    "why": [
     "Tema de alto interesse"
    ],
@@ -445,13 +398,50 @@
    ]
   },
   {
+   "id": "upervisionaracriptografiadasempresasdeia",
+   "title": "OpenAI afirma que o governo dos EUA quer supervisionar a criptografia das empresas de IA",
+   "source": "TecMundo",
+   "url": "https://www.estadao.com.br/tecmundo/openai-afirma-que-o-governo-dos-eua-quer-supervisionar-a-criptografia-das-empresas-de-ia/",
+   "published": "2026-12-07T01:24:00+00:00",
+   "summary": "",
+   "score": 4.35,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://www.estadao.com.br/resizer/v2/ZJIEGHTD5RE4XFB45IYAKI56SI.jpg?quality=80&auth=733f14e71363ab1b40911ec0355a788b0351a176a2dfecf6cf5d9d4f1b57a9ad&width=710",
+   "text": "Home Estadão\n\nTecMundo Jornal do Carro E-Investidor Pulsa Paladar Descubra Assine\n\nRádio EldoradoEm AltaOpinião - Colunas do dia_Novo_ \nEntrar\n\nTecMundo Jornal do Carro E-Investidor Pulsa Paladar Descubra Assine\n\nHoje TecMundo JC E-Investidor Pulsa Paladar Descubra Assine\n\nHome - TecMundo\n\nPUBLICIDADE\n\nPor Redação AFP\n\n06/12/2026 \\| 22h24\n\nNotícia de presente\n\n'Inteligência artificial vai mudar a economia, mas adaptação pode levar a perda de empregos'\n\nPresidente do Conselho da Suzano compara a chegada da IA à invenção do automóvel, que tornou-se progressivamente mais seguro ao longo do tempo. Crédito: Edição: Júlia Pereira\n\nO diretor executivo da OpenAI, Sam Altman, afirmou que o governo dos Estados Unidos pretende supervisionar o trabalho que as empresas líderes do setor de inteligência artificial realizam na área de criptografia, de acordo com um podcast divulgado no domingo.\n\nNos últimos meses, empresas líderes em IA, como a OpenAI e a Anthropic, demonstraram que suas tecnologias são capazes de resolver problemas matemáticos complexos, o que levou a comunidade científica a alertar sobre o risco à segurança da criptografia de dados e das comunicações online.\n\nCredibilidade que cabe no bolso:\n\nAcesso ilimitado com 95% OFF\n\nGaranta 95% OFF na sua assinatura antes que a oferta termine.\n\nASSINE O ESTADÃO\n\nCancele quando quiser\n\nLogotipo e sinalização da OpenAI em um moderno prédio comercial de vidro Foto: Olexander Kharchenko/doomu - stock.adobe.com\n\nPUBLICIDADE\n\n“A criptografia é um desses temas que representam uma enorme questão de segurança nacional, e acredito que serão eles que definirão o rumo neste caso: eles estabelecerão o plano e as regras do jogo”, disse Altman no podcast “The a16z Show”.\n\n“Isso exigirá um novo nível de proximidade na colaboração entre o governo e as empresas”, afirmou Altman.\n\nPUBLICIDADE\n\n“Acredito que esse seja o tipo de decisão que o governo, com razão, decidiu que cabe a ele tomar”, afirmou o executivo à frente da empresa responsável pelo ChatGPT.\n\nA mudança em relação à aparente autorregulação do setor ocorre no momento em que reportagens da imprensa indicam que autoridades de inteligência dos Estados Unidos solicitaram a suspensão dos trabalhos de criptografia da IA enquanto se desenvolve um marco de cooperação com as empresas de tecnologia.\n\nAssine com o **MENOR**\\\\\n\\\\\n**PREÇO DO ANO**ASSINE AGORACancele quando quiser\n\n“Espero que muitos modelos ao redor do mundo se tornem muito bons em matemática e espero que os modelos que forem muito bons em matemática encontrem falhas graves nos sistemas criptográficos atuais”, disse Altman.\n\nOs especialistas prevêem que a IA será capaz de descobrir falhas na criptografia de curvas elípticas (ECC), usada para autenticar sites e proteger plataformas de mensagens.\n\nPUBLICIDADE\n\nCompartilhar\n\nSiga nas redes\n\nSiga o Estadão no Google\n\nEncontrou algum erro? Entre em contato\n\nTudo sobre\n\n- OpenAI\n- inteligência artificial\n- [Estados Unidos \\[América do Norte\\]](https://www.estadao.com.br/tudo-sobre/estados-unidos-america-do-norte/)\n\n0 Comentário\n\n18 debatedores online18 online\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nGostaria de dar sua opinião sobre este artigo?\n\n### Ofertas\n\n- \\\\\n\\\\\nCooktop de indução Philco PCT05IFP, 5 bocas\\\\\n\\\\\nR$ 2.399,90\\\\\n\\\\\nEletrodomésticos e Eletroportáteis · Philco\n- \\\\\n\\\\\nMáquina de lavar Philco PLR12A, 12Kg\\\\\n\\\\\nR$ 2.559,90\\\\\n\\\\\nEletrodomésticos e Eletroportáteis · Philco\n- \\\\\n\\\\\nGeladeira LG Duplex Inverter, 476L\\\\\n\\\\\nR$ 3.329,10\\\\\n\\\\\nEletrodomésticos e Eletroportáteis · Magazine Luiza\\\\\n\\\\* Aplique o cupom 150LG\n- \\\\\n\\\\\nBundle Nintendo Switch 2 + EA Sports FC 27\\\\\n\\\\\nR$ 4.549,90\\\\\n\\\\\nGamer · Amazon\n- \\\\\n\\\\\nSmart Speaker Echo Dot\\\\\n\\\\\nR$ 259,00 no PixPreço R$ 649,00\\\\\n\\\\\nCasa Inteligente · Amazon\\\\\n\\\\* Aplique o cupom PRIMEDOT5\n- \\\\\n\\\\\nFrigobar Philco PFGE01, 68L\\\\\n\\\\\nR$ 809,90\\\\\n\\\\\nEletrodomésticos e Eletroportáteis · Philco\n- \\\\\n\\\\\nAr-Condicionado LG Dual Inverter AI VOICE, 9.000 BTUs\\\\\n\\\\\nR$ 2.399,00\\\\\n\\\\\nEletrodomésticos e Eletroportáteis · Magazine Luiza\\\\\n\\\\* Aplique o cupom 100LG\n- \\\\\n\\\\\nSmartwatch Samsung Galaxy Watch8 LTE, 44mm\\\\\n\\\\\nPreço anterior ~~R$ 3.499,00~~ Preço R$ 1.813,50-48%\\\\\n\\\\\nAcessórios · Amazon\n- \\\\\n\\\\\nAspirador Robô Philco PAS29A\\\\\n\\\\\nR$ 649,90\\\\\n\\\\\nEletrodomésticos e Eletroportáteis · Philco\n- \\\\\n\\\\\nSmart TV LG 48\" OLED evo AI 4K C648\\\\\n\\\\\nR$ 6.159,00\\\\\n\\\\\nSmart TVs · LG BR\\\\\n\\\\* 12% OFF no Pix + 10% extras com cupom LGESTADAO10\n\n‹›\n\nLoading...Loading...\n\nLoading...Loading...\n\nLoading...Loading...\n\nLoading...Loading...\n\nVeja mais\n\nMais lidas\n\n1.\\\\\n\\\\\nPornô gerado por IA: entenda os perigos por trás do DeepNude 2.\\\\\n\\\\\nQue fim levou a Ricardo Eletro, gigante mineira do varejo que teve mais de mil lojas no país? 3.\\\\\n\\\\\nFunkos Pop! para presentear: Pokémon, One Piece, Crepúsculo e mais em promoção 4.\\\\\n\\\\\nProjeto Orion: conheça o laboratório brasileiro que estudará microrganismos letais 5.\\\\\n\\\\\nQual a melhor fechadura digital? Confira 8 modelos\n\nPUBLICIDADE\n\nHoje\n\nEm Alta\n\nOpinião\n\nJogos _Novo_\n\nDescubra",
+   "text_source": "firecrawl",
+   "images": [
+    "https://www.estadao.com.br/resizer/v2/ZJIEGHTD5RE4XFB45IYAKI56SI.jpg?quality=80&auth=733f14e71363ab1b40911ec0355a788b0351a176a2dfecf6cf5d9d4f1b57a9ad&width=710",
+    "https://www.estadao.com.br/resizer/v2/ZJIEGHTD5RE4XFB45IYAKI56SI.jpg?quality=80&auth=733f14e71363ab1b40911ec0355a788b0351a176a2dfecf6cf5d9d4f1b57a9ad&width=1200&height=630&smart=true",
+    "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fd32dgtrnmhd45e.cloudfront.net%2F11-28-2026%2Ft_22839f5802254ae0a6a0ddf7f2c7ed73_name_THUMBS_YOUTUBE__1_.jpg?quality=80&auth=fea76679dae8b43ad75ce94c3380ee80ccc9c573cb439d785d219c34c02eff4d&width=520&height=292&smart=true",
+    "https://assets.estadao.com.br/pw/img/selo-news-friday-ultima-chance-banner.png",
+    "https://www.estadao.com.br/resizer/v2/ZJIEGHTD5RE4XFB45IYAKI56SI.jpg?quality=80&auth=733f14e71363ab1b40911ec0355a788b0351a176a2dfecf6cf5d9d4f1b57a9ad&width=1200",
+    "https://assets.estadao.com.br/plataforma-vendas/pw-images/selo-news-friday-testeira.png",
+    "https://e-afiliacao.estadao.com.br/storage/products/37108d0bff0cb815b4539b22524aa55b63ec258ec9f4aea7a68caa0dd108f739.jpg",
+    "https://e-afiliacao.estadao.com.br/storage/products/e57db2c9ec9f44ea0d4658869535729b8870e9665cc35954872e66e0e8a12252.jpg",
+    "https://e-afiliacao.estadao.com.br/storage/products/20ba7f65ce88ea67e6dc90cdb869c02f02e562f16599a1a0b31b92623dbde5ef.png",
+    "https://m.media-amazon.com/images/I/41yRUnIzngL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/515WXCl5jJL._SL500_.jpg",
+    "https://e-afiliacao.estadao.com.br/storage/products/b829335cdf4bf936b33ecb2225ded137ffa10dfa48029561d256c042659f5dc6.jpg",
+    "https://e-afiliacao.estadao.com.br/storage/products/3fa4eef298f5771cb02e4c30e6ce810e9ad464b1cb2aff8e2a59624a811e5abf.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "EUA",
+    "IA"
+   ],
+   "searches": []
+  },
+  {
    "id": "significamsiglashxhsuelpcpusamdnotebooks",
    "title": "O que significam as siglas HX, HS, U e LP nas CPUs AMD para notebooks?",
    "source": "Canaltech",
    "url": "https://canaltech.com.br/hardware/o-que-significam-siglas-hx-hs-u-e-lp-cpus-amd-notebooks/",
    "published": "2026-12-06T15:00:00+00:00",
    "summary": "O que significam as siglas HX, HS, U e LP nas CPUs AMD para notebooks? Escolher um notebook exige olhar muito além da numeração principal da CPU, como AMD Ryzen 5 , Ryzen 7 ou Ryzen 9 , ou da geração do chip. Logo ao final do nome do modelo, o Time Vermelho, por exemplo, adiciona letras que definem o perfil térmico (TDP) e o foco de uso desse hardware . Na prática, dois notebooks com chips Ryzen 7",
-   "score": 4.84,
+   "score": 4.3,
    "why": [
     "Tema de alto interesse"
    ],
@@ -472,56 +462,13 @@
    "searches": []
   },
   {
-   "id": "wwwthevergecomtech1050940yosocialappback",
-   "title": "Yo, one of the most pointless apps ever, is back",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-   "published": "2026-12-05T20:55:57+00:00",
-   "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but […]",
-   "score": 4.71,
-   "why": [
-    "2 sites cobrindo"
-   ],
-   "also_in": [
-    {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
-    }
-   ],
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "text": "Skip to main content\n\nThe homepageThe VergeThe Verge logo.\n\nSubscribe Sign In\n\nThe homepageThe VergeThe Verge logo.\n\nSubscribe\n\nNotifications\n\nNotifications\n\nHamburger Navigation Button\n\nNavigation Drawer\n\nThe VergeThe Verge logo.\n\n- Login\n/\nSign Up\n\ncloseClose\n\nSearch\n\nLightSystemDark\n\nSubscribe\n\n- Facebook\n- Threads\n- Instagram\n- Youtube\n- RSS\n\nComments Drawer\n\nNotifications\n\nComments\n\n- Tech\n\n- News\n\n- Apps\n\n# Yo, one of the most pointless apps ever, is back\n\nThe social app that let you say ‘yo’ to your friends, and nothing else, has returned.\n\nThe social app that let you say ‘yo’ to your friends, and nothing else, has returned.\n\nbyTerrence O'Brien\n\nDec 5, 2026, 3:55 PM EST\n\n- Link\n\n- Share\n- Gift\n\nComments99Comments (All New)\n\nScreenshot: Terrence O’Brien / The Verge\n\n[](https://www.theverge.com/authors/terrence-obrien)\n\nTerrence O'Brienis the Verge’s weekend editor. He’s covered the tech industry for over 18 years and knows a thing or two about synths.\n\nA decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a “yo” to a friend — literally just the word “yo” — and then they could send one back. That was it. It eventually added some actual features, but that wasn’t enough to save it, and after two years it was forced to shut down.\n\nAt the time, Yo was often derided as dumb and annoying, but in 2026, its minimal to the point of absurdity feature set feels appealingly quaint. Yo was a product of a more innocent time, when the internet in general seemed less like a mistake and could, at times, actually be fun.\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\nThe new version of Yo even adds some modern features like support for Apple Watch, CarPlay, and widgets. It’s also open-source and adds end-to-end encryption courtesy of the Signal Protocol. “Not even we can read your yos,” the app’s site says.\n\nYo is available on iOS and as a beta on Android.\n\n9 Comments\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Terrence O'Brien\n- Apps\n\n- News\n\n- Social Media\n\n- Tech\n\nSubscribe to The Vergeto continue reading.\n\n## Most Popular\n\nMost Popular\n\n1. The Kindle is finally a great gadget\n\n2. Chamberlain is giving itself a permanent license to your data and may use it to train AI\n\n3. Drugs aren’t good for everyone\n\n4. A great new app for saving almost anything\n\n5. AI video can now reframe reality, making it harder than ever to tell what’s real\n\n## The Verge Daily\n\nA free daily digest of the news that matters most.\n\nEmail (required)\n\nSign Up\n\nBy providing your information, you agree to our Terms of Use and our Privacy Policy. We use vendors that may also process your information to help provide our services. This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.\n\nAdvertiser Content From\\\\\n\\\\\n\\\\\n\\\\\nThis is the title for the native ad\\\\\n\\\\\n\n## More in Tech\n\nA great new app for saving almost anything\n\nChamberlain is giving itself a permanent license to your data and may use it to train AI\n\nTSMC breaks ground on fifth Arizona chipmaking plant\n\nDrugs aren’t good for everyone\n\nTrump is flip-flopping on Jensen Huang — or is he?\n\nSonos adds iPhone home screen widgets to its iOS app\n\nA great new app for saving almost anything\n\nDavid Pierce8:00 AM ESTCommentsComment Icon Bubble10\n\nChamberlain is giving itself a permanent license to your data and may use it to train AI\n\nSean HollisterDec 4CommentsComment Icon Bubble16\n\nTSMC breaks ground on fifth Arizona chipmaking plant\n\nEmma RothDec 4CommentsComment Icon Bubble8\n\nDrugs aren’t good for everyone\n\nElizabeth LopattoDec 4CommentsComment Icon Bubble38\n\nTrump is flip-flopping on Jensen Huang — or is he?\n\nGaby Del ValleDec 4CommentsComment Icon Bubble11\n\nSonos adds iPhone home screen widgets to its iOS app\n\nAndrew LiszewskiDec 4CommentsComment Icon Bubble2\n\nAdvertiser Content From\\\\\n\\\\\n\\\\\n\\\\\nThis is the title for the native ad\n\n## Top Stories\n\n10:00 AM EST\n\nHow to train your robot, with Odyssey CEO Oliver Cameron﻿Video\n\n8:00 AM EST\n\nSolitaire is having a moment\n\n11:00 AM EST\n\nTelepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google\n\n8:00 AM EST\n\nA great new app for saving almost anything\n\nDec 4\n\nAI video can now reframe reality, making it harder than ever to tell what’s real\n\nNotifications Drawer\n\nThe VergeThe Verge logo.\n\nSign in to see your notifications or create an account to join the conversation.\n\nSign in\n\n## Privacy Center\n\nWhen you visit our website, we store cookies on your browser to collect information. The information collected might relate to you, your preferences or your device, and is mostly used to make the site work as you expect it to and to provide a more personalized web experience. However, you can choose not to allow certain types of cookies, which may impact your experience of the site and the services we are able to offer. Click on the different category headings to find out more and change our default settings according to your preference. You cannot opt-out of our First Party Strictly Necessary Cookies as they are deployed in order to ensure the proper functioning of our website (such as prompting the cookie banner and remembering your settings, to log into your account, to redirect you when you log out, etc.). For more information about the First and Third Party Cookies used please follow this link.\n\nCookie Policy\nVendor List\n\nAllow All\n\n### Manage Consent Preferences\n\n#### Strictly Necessary Cookies\n\nEssential\n\nThese cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any personally identifiable information.\n\n- ##### Functional Cookies\n\nEssential\n\nThese cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.\n\nView Vendor Details\n\n#### Allow the Sale or Sharing/Targeted Advertising\n\nAllow the Sale or Sharing/Targeted Advertising\n\nAs a valued user, we are providing you the ability to opt-out from the sharing of your personal information to advertisers and social media companies at any time across business platform, services, businesses and devices. You can opt-out of the sharing of your personal information by using this toggle switch. For more information on your rights and options see our privacy notice.\n\n- ##### Performance Cookies\n\nSwitch Label\n\nThese cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site, and will not be able to monitor its performance.\n\n- ##### Social Media & Embedded Content\n\nSwitch Label\n\nContent embedded on our sites (e.g. social media posts, video clips, polls and games) originates from third party sources such as social media platforms, video sharing sites, or other third party websites. When this content loads on pages you visit, any cookies or similar tracking technologies set by the third party source in connection with that content may also load. Vox Media doesn't set these cookies and doesn't control them. These cookies may be capable of tracking your browser across sites and/or building a profile of your interests. Not allowing these cookies will impact what content you can see and engage with on our sites.\n\n- ##### Targeting Cookies\n\nSwitch Label\n\nThese cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly personal information, but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.\n\nView Vendor Details\n\nBack Button\n\n### Vendors List\n\nSearch Icon\n\nFilter Icon\n\nClear\n\n- checkbox labellabel\n\nApplyCancel\n\nConsentLeg.Interest\n\ncheckbox labellabel\n\ncheckbox labellabel\n\ncheckbox labellabel\n\nReject AllConfirm My Choices\n\n[](https://www.onetrust.com/products/cookie-consent/)\n\nContinue reading with a Verge subscriptionHoliday Sale: 50% off unlimited access to The Verge for a limited time.\n\nLET'S GO\n\nAlready a subscriber?Sign inBack to The Verge Homepage",
-   "text_source": "firecrawl",
-   "images": [
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&strip=all&crop=4.6537414965986%2C0%2C90.692517006803%2C100&w=1200",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&strip=all&crop=14.387755102041%2C0%2C71.224489795918%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/TERRENCE_BLURPLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
-    "https://www.theverge.com/tech/1050940/yo-social-app-back",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/installer-154.jpg?quality=90&strip=all&crop=7.7717391304348%2C0%2C84.45652173913%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0%2C16.666666666667%2C100%2C66.666666666667&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&strip=all&crop=0%2C0.5569306930693%2C100%2C98.886138613861&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/gettyimages-2200924488.jpg?quality=90&strip=all&crop=0%2C0.0040541636260514%2C100%2C99.991891672748&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0%2C1.9053044689201%2C100%2C96.18939106216&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/sonos.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/installer-154.jpg?quality=90&strip=all&crop=21.847826086957%2C0%2C56.304347826087%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
-   ],
-   "videos": [],
-   "keywords": [
-    "Yo",
-    "of",
-    "most"
-   ],
-   "searches": []
-  },
-  {
    "id": "rinteligenciaartificialoqueeclaudedesign",
    "title": "O que é o Claude Design? Entenda o que a ferramenta pode fazer",
    "source": "Canaltech",
    "url": "https://canaltech.com.br/inteligencia-artificial/o-que-e-claude-design/",
    "published": "2026-12-06T10:30:00+00:00",
    "summary": "O que é o Claude Design? Entenda o que a ferramenta pode fazer O Claude Design é uma ferramenta para criar artes, elementos gráficos e outros ativos visuais dentro da IA da Anthropic. Prompts simples podem ser transformados em arquivos prontos e editáveis sem a necessidade de usar um aplicativo externo para isso. O recurso é totalmente integrado ao Claude , então pode considerar informações como r",
-   "score": 4.56,
+   "score": 4.02,
    "why": [
     "Tema de alto interesse"
    ],
@@ -543,84 +490,93 @@
    "searches": []
   },
   {
-   "id": "tenimentoquemeclairetempleimportanciamcu",
-   "title": "Quem é Claire Temple e por que o retorno de Rosario Dawson importa para o MCU",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/entretenimento/quem-e-claire-temple-importancia-mcu/",
-   "published": "2026-12-06T17:30:06+00:00",
-   "summary": "Quem é Claire Temple e por que o retorno de Rosario Dawson importa para o MCU Quando a série Demolidor (2015) estreou na Netflix, apresentou ao Universo Cinematográfico Marvel (MCU) a personagem Claire Temple . Vivida por Rosario Dawson (Ahsoka e Mansão Mal-Assombrada), ela esteve presente em diversas produções dentro do conjunto de seriados que envolvia os Defensores. Além de integrar as aventura",
-   "score": 4.4,
+   "id": "chnopulsovejaasmelhoresopcoesempromocao4",
+   "title": "Hora de colocar um smartwatch no pulso: veja as melhores opções em promoção",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/06/reviews/hora-de-colocar-um-smartwatch-no-pulso-veja-as-melhores-opcoes-em-promocao-4/",
+   "published": "2026-12-06T20:00:18+00:00",
+   "summary": "Se você está pensando em modernizar o pulso ou presentear alguém especial, este é um bom momento para dar uma olhada nas ofertas de smartwatch disponíveis na Amazon. Reunimos três opções que valem atenção — de modelos compactos e estilosos da Samsung a um relógio robusto com bateria de longa duração. Confira: Samsung Galaxy Fit3 […] O post Hora de colocar um smartwatch no pulso: veja as melhores o",
+   "score": 4.01,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/SbE8Q0I6n7rfhjevpT0UaL0aTgA=/1200x675/smart/filters:format(webp):quality(85)/88a7fb3f-3532-46ac-b15c-b8c4222fecd9.jpg",
-   "text": "Quem é Claire Temple e por que o retorno de Rosario Dawson importa para o MCU Quando a série Demolidor (2015) estreou na Netflix, apresentou ao Universo Cinematográfico Marvel (MCU) a personagem Claire Temple . Vivida por Rosario Dawson (Ahsoka e Mansão Mal-Assombrada), ela esteve presente em diversas produções dentro do conjunto de seriados que envolvia os Defensores. Além de integrar as aventuras de Matt Murdock (interpretado por Charlie Cox), a atriz aparecia em obras como Jessica Jones (2015), Luke Cage (2016) e Punho de Ferro (2017) — fora o próprio crossover de 2017. Dawson só não esteve no elenco de Justiceiro (2017) durante a sua trajetória pelo MCU. Porém, ela não lutava contra o crime ou tinha habilidades super-humanas. Seu único trabalho era curar os vigilantes de rua, principalmente por nenhum deles poder ir a um hospital público (sob risco de sofrer ataques ou ter a sua identidade vazada para os vilões urbanos). Claire Temple, ainda assim, tinha uma importância que ia além de suas atribuições iniciais . Nós do Canaltech vamos explicar como era a participação da personagem dentro das tramas das séries da Marvel e por que seu retorno importa em Homem-Aranha: Um Novo Dia . Confira: A Enfermeira Noturna Nas HQs, existia a personagem Linda Carter — que era chamada de Enfermeira Noturna . Seu papel era cuidar dos heróis de rua da Marvel Comics , o que permitia manter sua identidade secreta preservada e garantir sua segurança enquanto buscavam pela recuperação. Ela possuía uma clínica clandestina em Chinatown (Nova York) e contava com a ajuda de suas colegas de quarto, Christine Palmer e Georgia Jenkins. Se o primeiro nome não é estranho, nos cinemas ela é a cirurgiã interpretada por Rachel McAdams (Spotlight: Segredos Revelados e Socorro!) no MCU. Sim, caros leitores, é o amor da vida do Doutor Estranho (interpretado por Benedict Cumberbatch) nos cinemas e uma de suas maiores aliadas. Que mundo pequeno, não? Nos quadrinhos, ela ajudava Carter a cuidar dos vigilantes que apareciam após batalhas épicas e perigosas. Seu papel é importantíssimo nessa mídia, já que ela é quem cuida daqueles que tentam preservar a paz nas ruas. Inclusive, ela trabalhou ao lado do Doutor Estranho e até do Capitão América em momentos importantes, como ocorreu em Guerra Civil (2006). O que Claire Temple tem a ver com tudo isso? Para trazer a personagem de Rosario Dawson às telas, a Marvel Television assumiu que ela deveria ser um misto da personagem que já existe nas HQs com Linda Carter. Ou seja, duas por uma. Na prática, Carter nunca apareceu no MCU — já que o seu papel foi ocupado por outra figura. Além disso, cortaram todas as conexões com Christine Palmer, que já iniciou sua jornada nos cinemas como uma cirurgiã formada e sem seu vasto histórico. Nas HQs, Temple já esteve envolvida romanticamente com Bill Foster (o super-herói Golias) e com Luke Cage. Contudo, seu papel é bem similar ao de Linda Carter e ela assume os cuidados de heróis que precisam de uma ajuda extraoficial. Em algumas histórias, ela ajudou a cuidar do Homem-Aranha e do Capitão América (Sam Wilson). Porém, sua conexão amorosa com outros heróis sempre se sobressaiu nos quadrinhos e ela nunca ganhou a relevância que merecia ao longo dos anos. Ela só veio quando tudo isso foi misturado para o live-action, nas séries da Netflix. Nelas, Claire Temple assumiu o posto de Enfermeira Noturna e manteve a sua posição desde então — a qual “sumiu” quando a Disney retomou o conteúdo para si. Transição da Era Netflix para Disney+ Com uma grande relevância narrativa e presença marcante nas produções dos Defensores, a personagem de Rosario Dawson era garantia de que existia uma conexão entre todos os super-heróis urbanos. Ela estava para as séries como o agente Phil Coulson (interpretado por Clark Gregg) esteve para os filmes da Fase 1 do MCU. Todavia, a Netflix derrubou todas as produções por um desacordo com a Marvel Television e a Disney. Na prática, as sequências planejadas e progressos feitos foram engavetados por anos. Após a segunda temporada de Justiceiro, que estreou em 2019, nenhum deles tinha qualquer futuro. As coisas soavam pior para os fãs. O MCU ignorava a existência de personagens como o Demolidor e os Defensores. Imagine apresentar Claire Temple novamente! Se o engavetamento da plataforma de streaming pesava, o descaso da Disney tornava as coisas piores. O primeiro lampejo de esperança surgiu em Homem-Aranha: Sem Volta para Casa (2021), com uma “participação relâmpago” de Charlie Cox (A Teoria de Tudo e Stardust: O Mistério da Estrela) como Matt Murdock. A presença do ator fez muita gente sonhar que a Disney tiraria esses personagens da geladeira, finalmente. Ocorreu aos poucos, mas isso aconteceu. Em Gavião Arqueiro (2021), vimos o retorno de Vincent D’Onofrio (MIB: Homens de Preto e A Cela) como o Rei do Crime. O Demolidor ressurgiu em mais cenas de Mulher-Hulk (2022) e Eco (2023). Foi apenas em Demolidor: Renascido (2025) que se abriu uma porta para o retorno de Rosario Dawson ao MCU. Não foi revelado se houve algum problema, mas sua participação não ocorreu em nenhuma das duas temporadas da série. Agora, ela foi confirmada na segunda versão de Homem-Aranha: Um Novo Dia. A importância de Claire Temple Como o próprio conceito de universo compartilhado já sugere, são necessárias conexões entre as obras para tudo caminhar na mesma direção. Porém, incluir atores dos filmes pode ser uma tarefa cara e que nem sempre faz sentido — principalmente quando se migra para outra mídia, como os seriados. Ainda que a Marvel traga produções com suas grandes estrelas aqui e acolá, o “cenário urbano” das obras funciona de outro modo. Demolidor e Justiceiro funcionam bem juntos, mas se o cenário for expandido, quem poderá realizar esse laço entre as histórias? É justamente aí que Claire Temple pode se encaixar. Sua aparição no longa-metragem do Amigão da Vizinhança não é pontual. Ela indica que a Enfermeira Noturna continua a atuar, agora em uma clínica, e mantém sua iniciativa de ajudar super-heróis de rua em perigo — como foi o caso do próprio Peter Parker e de Frank Castle. Há diversas nuances dos longas-metragens de quadrinhos que atenuam momentos de ferimentos ou acidentes. Não se perde muito tempo com personagens em hospitais, assim como ocupam ainda menos a duração de filmes as repercussões disso (para o próprio herói ou para seus familiares e pessoas queridas). Em seriados, esse território pode ser explorado mais abertamente. Um episódio inteiro com o protagonista em um hospital, por exemplo, o que pode provocar a ele e aos seus aliados? Como ficam as ruas sem o seu salvador, mesmo que por um curto período de tempo? É mais imersivo nessa realidade. É aí que Claire Temple se encaixa, já que a facilidade de um membro destas equipes urbanas acabar gravemente ferido é bem maior — fora que a grande maioria deles não tem sequer dinheiro para pagar um hospital no nível dos Vingadores ou tem um plano de saúde adequado para as suas necessidades. Isso sem mencionar que a participação de Matt Murdock em Homem-Aranha: Sem Volta para Casa e da personagem interpretada por Rosario Dawson na segunda versão de Homem-Aranha: Um Novo Dia fortalece que todos coexistem (ainda que falte um crossover para mostrá-los juntos, em ação). Presença de Rosario Dawson Se as produções sobre os combatentes do crime precisam de uma cola, ela é Claire Temple. Não apenas pela sua importância narrativa, mas também pelo peso emocional que a atriz apresenta no papel — o que demonstra o quanto existem heróis sem máscaras, capas ou qualquer adorno colorido. Ainda que Rosario Dawson seja uma atriz fenomenal, o peso dos uniformes e dos contratos ainda torna mais complexa a tarefa de continuar a contar com Charlie Cox, Jon Bernthal (The Walking Dead e O Lobo de Wall Street), Krysten Ritter (Breaking Bad e Dexter: Ressurreição) e outros membros “caros” do MCU. Assim como a atuação é marcante, a personagem é uma pedra fundamental dentro das narrativas dos vigilantes. Além de todo o reforço narrativo, ela também conecta todos os elementos de uma forma natural — o que permite referências e até aparições especiais com base na sua participação. Assim como foi nas produções em torno dos Defensores, essa é a oportunidade ideal para trazer Claire Temple novamente para o centro do cenário urbano do MCU. E será que ela é a única que voltará a aparecer no MCU? Trailer final de Vingadores: Doutor Destino esconde pistas sobre retorno de Tobey Maguire .",
+   "image": "https://m.media-amazon.com/images/I/31+UUSyz9uL._SL500_.jpg",
+   "text": "Se você está pensando em modernizar o pulso ou presentear alguém especial, este é um bom momento para dar uma olhada nas ofertas de smartwatch disponíveis na Amazon. Reunimos três opções que valem atenção — de modelos compactos e estilosos da Samsung a um relógio robusto com bateria de longa duração. Confira: Samsung Galaxy Fit3 — Grafite O Galaxy Fit3 trouxe uma tela AMOLED de 1,6 polegadas em um design leve e elegante. Ele monitora atividades físicas, sono e frequência cardíaca, e ainda oferece resistência à água — tudo isso com até 13 dias de bateria. Uma escolha prática para quem quer praticidade no dia a dia sem abrir mão do estilo. Ver na Amazon → Samsung Galaxy Fit3 — Prata A versão Prata do Galaxy Fit3 é a mesma excelente opção com um visual ainda mais clean e versátil. Com tela AMOLED de 1,6″, monitoramento de saúde completo e autonomia de bateria estendida, ele se encaixa bem tanto no treino quanto no ambiente de trabalho. Para quem prefere um tom mais claro e moderno no pulso. Ver na Amazon → Smartwatch Militar 1,85″ com 60 Dias de Bateria — Prata Para quem precisa de resistência e autonomia acima da média, este smartwatch de estilo militar entrega até 60 dias de uso com uma só carga, graças à bateria de 1400 mAh. A tela de 1,85″ exibe mais de 200 mostradores personalizáveis, e o relógio ainda conta com lanterna LED integrada, resistência à água 5ATM, mais de 120 modos esportivos e chamadas via Bluetooth. Compatível com Android e iOS. Ver na Amazon → As ofertas na Amazon costumam mudar rapidamente, e os estoques nem sempre acompanham a demanda. Se algum desses modelos chamou sua atenção, vale acessar o link agora mesmo para garantir a disponibilidade e as condições atuais. Um bom smartwatch faz diferença no dia a dia — e encontrar o certo pelo melhor custo-benefício é ainda melhor. Aviso: este artigo contém um ou mais links gerados a partir de um programa de afiliados. O valor não muda para você e o Olhar Digital poderá receber uma comissão. Nenhuma empresa participou da escolha para os links e não existiu aprovação prévia deste conteúdo, que segue independente como sempre foi. O post Hora de colocar um smartwatch no pulso: veja as melhores opções em promoção apareceu primeiro em Olhar Digital .",
    "text_source": "rss",
    "images": [
-    "https://tl.ctcdn.com.br/SbE8Q0I6n7rfhjevpT0UaL0aTgA=/1200x675/smart/filters:format(webp):quality(85)/88a7fb3f-3532-46ac-b15c-b8c4222fecd9.jpg",
-    "https://tl.ctcdn.com.br/CR8kHY9RE6p14TkYsE5MiCZ9vdw=/0x0/filters:format(webp):quality(85)/10f4b033-ec4b-416e-9bc0-8091af81b1bb.jpg",
-    "https://tl.ctcdn.com.br/VKdKMpxeRRGJc9sG4KKROuzeXwo=/0x0/filters:format(webp):quality(85)/1eedda19-67b5-4a43-bafd-9543a033bd47.jpg",
-    "https://tl.ctcdn.com.br/0n4BzUxUimhQZY36XVEJ5Fcg_nE=/0x0/filters:format(webp):quality(85)/2fd47f71-7401-4aca-8d54-10df118a45d8.jpg"
+    "https://m.media-amazon.com/images/I/31+UUSyz9uL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/21wJ3h0U1KL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/51epvJ+zXIL._SL500_.jpg"
    ],
    "videos": [],
    "keywords": [
-    "Claire",
-    "Temple",
-    "Rosario"
+    "Hora",
+    "colocar",
+    "um"
    ],
    "searches": []
   },
   {
-   "id": "otestamosabateriaedescobrimosseuslimites",
-   "title": "Galaxy S26 FE aguenta o dia todo? Testamos a bateria e descobrimos seus limites",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/smartphone/galaxy-s26-fe-aguenta-o-dia-todo-testamos-a-bateria-e-descobrimos-seus-limites/",
-   "published": "2026-12-06T16:30:00+00:00",
-   "summary": "Galaxy S26 FE aguenta o dia todo? Testamos a bateria e descobrimos seus limites A autonomia é um dos pontos que mais pesam na escolha de um smartphone, especialmente no segmento intermediário premium. No Galaxy S26 FE, a Samsung mantém uma bateria de capacidade relativamente convencional para a categoria, apostando também na eficiência do processador e nas otimizações de software para prolongar o ",
-   "score": 4.33,
+   "id": "lintelligence1051081appleaiagentappstore",
+   "title": "Apple could build an App Store for AI agents",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "published": "2026-12-06T19:11:59+00:00",
+   "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
+   "score": 3.96,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/6PmWUaztPPTBStAvtgc6Q4mCsDk=/1200x675/smart/filters:format(webp):quality(85)/5977f532-7126-4191-aba7-646910b3d7db.jpg",
-   "text": "Galaxy S26 FE aguenta o dia todo? Testamos a bateria e descobrimos seus limites A autonomia é um dos pontos que mais pesam na escolha de um smartphone, especialmente no segmento intermediário premium. No Galaxy S26 FE, a Samsung mantém uma bateria de capacidade relativamente convencional para a categoria, apostando também na eficiência do processador e nas otimizações de software para prolongar o tempo longe da tomada. Para entender como isso se traduz na prática, submetemos o aparelho ao nosso teste padronizado de reprodução de vídeos. O procedimento ajuda a comparar o consumo energético em uma situação controlada e permite avaliar se o modelo consegue entregar uma autonomia competitiva. 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas Galaxy S26 FE se sai bem, mas não se destaca Em nosso teste, o Galaxy S26 FE consumiu 26% da bateria após quatro horas consecutivas de reprodução de vídeos em 4K pelo YouTube, com brilho máximo. O resultado indica que o aparelho pode chegar a aproximadamente 15 horas de reprodução contínua nas mesmas condições, caso o consumo permaneça constante. Essa projeção não representa a autonomia esperada em qualquer rotina. O teste concentra-se em streaming e tela ligada, enquanto jogos, câmera, GPS e conexão móvel podem elevar significativamente o gasto energético. Em outra avaliação de streaming, realizada durante três horas com brilho ajustado para 50%, o aparelho perdeu 19% de carga. A estimativa nesse cenário se aproxima de 1 7 horas de reprodução . A diferença mostra como luminosidade e condições de uso interferem diretamente no resultado. Bateria de 4.900 mAh consegue entregar um dia de uso? O Galaxy S26 FE utiliza uma bateria de 4.900 mAh, capacidade que não representa um avanço expressivo em relação à geração anterior . Ainda assim, o conjunto consegue oferecer autonomia satisfatória para quem alterna entre mensagens, redes sociais, navegação, vídeos e tarefas cotidianas. Em uso misto, o aparelho consegue atravessar um dia inteiro de atividades, incluindo aproximadamente uma hora de jogos e YouTube. Em uma rotina menos exigente, também é possível chegar ao fim do dia com alguma carga restante. Já em navegação por Wi-Fi, a autonomia registrada ficou na faixa de 15 horas e meia. O número é respeitável, mas não coloca o celular entre os líderes do segmento. Em situações de uso intenso, especialmente com jogos e benchmarks, a bateria pode exigir uma recarga antes do encerramento do dia. Carregamento de 45 W ajuda, mas não impressiona O Galaxy S26 FE oferece carregamento com fio de até 45 W e suporte sem fio de 15 W. Em avaliações práticas, uma recarga completa leva aproximadamente 80 minutos, mas quem prioriza os 80% consegue concluir bem antes. A potência é suficiente para recuperar boa parte da carga durante uma pausa, mas existem outros modelos que oferecem baterias bem maiores com capacidade elevada. O Galaxy S26 FE entrega autonomia adequada para uso moderado, mas não se destaca como um celular voltado à resistência extrema. Nosso teste de vídeo mostrou consumo considerável diante de uma sessão prolongada, enquanto avaliações independentes indicam que ele consegue completar um dia típico sem grandes dificuldades. A bateria atende à maioria dos usuários, mas quem prioriza longas sessões de jogos ou vários dias longe da tomada pode encontrar opções mais interessantes. O S26 FE funciona melhor como um aparelho equilibrado do que como referência em autonomia.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "text": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling an app with its own AI agent that Siri could hook into. This would let Apple update its model for the AI age without fully abandoning the App Store model that has been so successful for it. But Gurman suggests that might not be enough to help the company catch up, calling it a \"legacy approach to software.\" … Read the full story at The Verge.",
    "text_source": "rss",
    "images": [
-    "https://tl.ctcdn.com.br/6PmWUaztPPTBStAvtgc6Q4mCsDk=/1200x675/smart/filters:format(webp):quality(85)/5977f532-7126-4191-aba7-646910b3d7db.jpg",
-    "https://tl.ctcdn.com.br/t9qma7WGWz_-ZEMKfKpI5ftjBDY=/0x0/filters:format(webp):quality(85)/15113cc3-1eb7-4b69-bf44-7b00c1c162ef.jpg"
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
    ],
    "videos": [],
    "keywords": [
-    "S26",
-    "FE",
-    "Testamos"
+    "App",
+    "Store",
+    "AI"
    ],
    "searches": []
   },
   {
-   "id": "ncedailycomreleases202611261130075038htm",
-   "title": "Two quantum clues could crack the mystery of high-temperature superconductivity",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
-   "published": "2026-12-06T06:39:56+00:00",
-   "summary": "Chinese scientists have uncovered two critical clues that could help solve the decades-old mystery of high-temperature superconductivity. Studying nickel-based materials, researchers discovered a distinctive superconducting energy gap and evidence of interactions that may explain how electrons pair together.",
-   "score": 3.72,
+   "id": "lasignature27impressionammashaumproblema",
+   "title": "Câmeras do Motorola Signature 27 impressionam, mas há um problema",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/smartphone/cameras-do-motorola-signature-27-impressionam-mas-ha-um-problema/",
+   "published": "2026-12-06T18:30:00+00:00",
+   "summary": "Câmeras do Motorola Signature 27 impressionam, mas há um problema O Motorola Signature 27 chegou ao mercado com um dos melhores conjuntos de câmeras do mundo e, durante meus testes, ficou claro que a marca merece esse reconhecimento. O celular entrega fotografias excelentes, mas ainda precisa de alguns ajustes no processamento de imagens para aproveitar todo o potencial dos seus sensores. O topo d",
+   "score": 3.92,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "",
-   "text": "Chinese researchers have made significant progress toward solving one of the most challenging problems in condensed matter physics: understanding how high-temperature ( T C) superconductivity works. Their findings shed new light on the unusual quantum behavior of a recently discovered family of nickel-based superconductors.\n\nBy examining the electronic structure of Ruddlesden-Popper bilayer nickelate superconducting thin films, the researchers observed a nodeless superconducting gap for the first time and identified evidence of electron-boson coupling. These discoveries provide important clues to two fundamental aspects of high-temperature superconductivity in nickelates: \"superconducting gap symmetry\" and the \"superconducting pairing mechanism.\"\n\nThe research was led by Professor Junfeng He of the University of Science and Technology of China (USTC) of the Chinese Academy of Sciences, in collaboration with teams led by Professors Qikun Xue and Zhuoyu Chen of the Southern University of Science and Technology (SUSTech). The findings were published in the journal Science .\n\nSince its discovery in 1911, superconductivity has attracted considerable scientific interest because of its extraordinary electromagnetic properties, including the ability to conduct electricity without resistance. Over the past century, researchers have discovered several families of high-temperature superconductors, including materials based on copper and iron. Yet the underlying mechanism that enables superconductivity at relatively high temperatures remains poorly understood.\n\nThe recent discovery of nickel-based high-temperature superconductors (nickelates) has opened a promising new avenue for investigating this mystery.\n\nDetermining the \"superconducting gap symmetry\" is considered a critical step toward understanding how high-temperature superconductors operate. One particularly important question is whether the superconducting energy gap contains \"nodes\" (points where the superconducting gap is zero) in momentum space. The presence or absence of these points can help reveal the fundamental symmetry of the superconducting state.\n\nTo investigate this behavior, the team examined Ruddlesden-Popper bilayer nickelate superconducting thin films using angle-resolved photoemission spectroscopy (ARPES), a technique that allows scientists to probe the electronic properties of materials. The measurements revealed no nodes anywhere in the momentum space examined, a finding consistent with s-wave (s±) superconducting gap symmetry.\n\nAnother central mystery of high-temperature superconductivity is how \"electron pairs\" form. These pairs play a fundamental role in allowing superconductors to carry electrical current without resistance.\n\nOne possible explanation involves \"electron-boson coupling,\" in which interactions between electrons and collective excitations within a material may help electrons pair together.\n\nThe researchers identified a distinct bend, known as a dispersion kink, in the electronic energy spectrum at approximately 70 meV below the Fermi level. This feature serves as a \"fingerprint\" of electron-boson coupling, offering valuable evidence that could help explain how electrons form pairs in nickelate superconductors.\n\nThe breakthrough also required the development of a new technique for handling delicate superconducting materials. The SUSTech researchers led the production of the thin films, while the USTC team was responsible for measuring their electronic structure.\n\nOne major obstacle was preventing the samples from losing oxygen during transportation. To overcome this problem, the researchers developed a method that combined liquid nitrogen cooling with rapid cooling and transfer under ultrahigh vacuum conditions.\n\nThe technique allowed the team to successfully transport the superconducting samples from Shenzhen to Hefei while preserving their properties, making the experimental measurements possible.\n\nMaterials provided by University of Science and Technology of China . Note: Content may be edited for style and length.\n\nPowerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico\n\nScientists Discover How To Unlock the Heart’s Dormant Healing Potential\n\nScientists Solve a 40-Year Mystery About Viruses Living in the Human Gut\n\nTiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions\n\nStay informed with ScienceDaily's free email newsletter, updated daily and weekly. Or view our many newsfeeds in your RSS reader:\n\nKeep up to date with the latest news from ScienceDaily via social networks:\n\nTell us what you think of ScienceDaily -- we welcome both positive and negative comments. Have any problems using the site? Questions?",
-   "text_source": "basic",
+   "image": "https://tl.ctcdn.com.br/GZ9GFwmY2zVPzMnvYi32zGTpp_I=/1200x675/smart/filters:format(webp):quality(85)/fed67e8b-ca99-4eec-aa63-75459f6457ca.jpg",
+   "text": "Câmeras do Motorola Signature 27 impressionam, mas há um problema O Motorola Signature 27 chegou ao mercado com um dos melhores conjuntos de câmeras do mundo e, durante meus testes, ficou claro que a marca merece esse reconhecimento. O celular entrega fotografias excelentes, mas ainda precisa de alguns ajustes no processamento de imagens para aproveitar todo o potencial dos seus sensores. O topo de linha conquistou a segunda posição no ranking global de câmeras do DXOMARK , com 173 pontos, atrás apenas do Huawei Pura 80 Ultra, com 175 pontos. O iPhone 18 Pro , por sua vez, marcou 172 pontos. Mas, na prática, o que faz as câmeras do Motorola Signature 27 serem tão boas? Nesse texto, conto o que achei do topo de linha após algumas semanas de uso. Câmeras principal e ultrawide entregam qualidade semelhante Uma das coisas que mais me agradaram no Motorola Signature 27 foi a pouca diferença de qualidade entre as fotografias das câmeras principal e ultrawide. Ambas têm sensores de 50 MP e entregam um excelente nível de definição. Isso dá muita versatilidade ao conjunto fotográfico. Dá para alternar entre as duas câmeras para registrar uma paisagem, por exemplo, sem uma perda significativa na qualidade da imagem. A diferença mais perceptível está na reprodução de cores, já que a ultrawide tem uma saturação ligeiramente mais intensa que a principal. A câmera ultrawide ainda oferece um campo de visão de 122° e funciona como uma lente macro, com capacidade para fotografar objetos a apenas 2,5 cm de distância. Excelente HDR, mas cores um pouco exageradas O alcance dinâmico é um dos pontos fortes do Motorola Signature 27. Em fotografias com muita diferença de iluminação entre partes do cenário, o celular consegue equilibrar muito bem as áreas claras e escuras. É possível visualizar com precisão os detalhes nas regiões de sombra sem que as partes mais iluminadas da imagem fiquem estouradas. Parte disso se deve à tecnologia LOFIC, presente no sensor Sony LYTIA L910 da câmera principal. Ela amplia a capacidade do componente de lidar com diferentes intensidades de luz em uma mesma cena. Já a reprodução de cores é um aspecto que ainda merece um pouco mais de atenção da Motorola. Em algumas fotografias, percebi que determinados tons ficam mais saturados do que deveriam, principalmente o azul e o vermelho. O resultado é visualmente agradável em muitos casos, mas foge um pouco da proposta da marca de entregar fotografias com cores mais próximas da realidade. Zoom é um dos maiores destaques do Signature 27 A câmera periscópica é, para mim, o grande diferencial do conjunto fotográfico do Motorola Signature 27. O que mais me impressionou foi a capacidade de preservar os detalhes das imagens mesmo com níveis mais altos de aproximação. O sensor de 200 MP oferece zoom óptico de 3x, mas consegui excelentes resultados com ampliações entre 6x e 30x. Mesmo com um zoom de 10x, por exemplo, as fotografias mantêm bastante nitidez e definição. A alta resolução do sensor permite que o aparelho faça recortes da imagem para alcançar níveis maiores de aproximação sem depender exclusivamente do zoom óptico. O celular ainda conta com o Super Zoom Pro, que permite uma aproximação de até 100x. É importante destacar, porém, que o recurso utiliza inteligência artificial generativa para aprimorar as imagens em níveis de zoom entre 20x e 100x. O problema da câmera de 200 MP Apesar de ter uma das melhores câmeras periscópicas que já testei, o Motorola Signature 27 me decepcionou justamente no modo que deveria extrair o máximo de definição desse sensor: o de 200 MP. O mais curioso é que, antes de o celular concluir o pós-processamento, a fotografia apresenta um nível de detalhes excelente. Após esse processo, porém, a imagem fica borrada e perde bastante nitidez. Ou seja, o hardware parece perfeitamente capaz de entregar fotografias de alta resolução com qualidade, mas o software acaba por prejudicar o resultado. Em teoria, é algo que a Motorola pode corrigir com uma atualização de sistema. Até lá, porém, prefiro usar a câmera periscópica no modo convencional de fotografia, que entrega resultados muito melhores. Selfies e modo retrato também impressionam A câmera frontal de 50 MP do Motorola Signature 27 entrega fotografias com bastante definição e consegue registrar com precisão os detalhes e as texturas da pele. O modo retrato, por sua vez, é excelente tanto nas selfies quanto nas fotografias com as câmeras traseiras. O celular consegue fazer um recorte muito preciso da pessoa fotografada, e a qualidade do desfoque de fundo também me agradou bastante. Além disso, o modo retrato permite escolher diferentes distâncias focais e ajustar a intensidade do desfoque, o que dá mais liberdade para compor as fotografias. Microfone é uma grata surpresa para gravação de vídeos O Motorola Signature 27 permite gravar vídeos em resolução de até 8K e oferece suporte para gravações em 4K com Dolby Vision a 60 fps nas três câmeras traseiras. A frontal também permite filmar em 4K. Durante meus testes, o celular apresentou uma excelente estabilidade de imagem, com um nível de definição dentro do que espero de um smartphone dessa categoria. Mas o que mais me surpreendeu nas gravações foi a qualidade da captação de áudio. O celular consegue reduzir muito bem os ruídos do ambiente e dar bastante destaque à voz de quem está próximo ao aparelho. Isso é um ótimo diferencial para quem utiliza o smartphone para produzir conteúdo e nem sempre tem um microfone externo à disposição. Motorola Signature 27 tem uma das melhores câmeras do mundo? Sim. Mesmo sem levar em consideração o resultado do DXOMARK , o Motorola Signature 27 tem um dos melhores conjuntos de câmeras que já testei e, na minha avaliação, é superior ao Galaxy S26 Ultra . O que mais me agrada é a versatilidade do aparelho. Não é um celular que depende exclusivamente da qualidade da câmera principal para se destacar. A ultrawide, a periscópica e até mesmo a câmera de selfies entregam excelentes resultados. Ainda há espaço para melhorias na reprodução de cores e, principalmente, no pós-processamento das fotografias de 200 MP. Mas são problemas pontuais que não tiram o mérito da Motorola. A marca conseguiu desenvolver um conjunto fotográfico que disputa de igual para igual com os melhores celulares do mercado e que tem potencial para ficar ainda melhor. Compre o Motorola Signature 27 no Magalu Compre o Motorola Signature 27 no Mercado Livre Compre o Motorola Signature 27 na Amazon Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech Motorola Signature 27 - Teste de câmeras — Bruno Bertonzin/Canaltech",
+   "text_source": "rss",
    "images": [
-    "https://www.sciencedaily.com/images/1920/nodeless-superconducting-gap-and-electron-boson-coupling.webp"
+    "https://tl.ctcdn.com.br/GZ9GFwmY2zVPzMnvYi32zGTpp_I=/1200x675/smart/filters:format(webp):quality(85)/fed67e8b-ca99-4eec-aa63-75459f6457ca.jpg",
+    "https://tl.ctcdn.com.br/Wyx-TtYrqcVh9J6OT36YecdsnbM=/0x0/filters:format(webp):quality(85)/3929237f-ece5-452d-a8e8-9b2eefbb3f11.jpg",
+    "https://tl.ctcdn.com.br/J096WKJRcJNiS5EY-kKzm8Y8xow=/0x0/filters:format(webp):quality(85)/96c44001-a3e6-44e6-a65f-e3efb9f956ad.jpg",
+    "https://tl.ctcdn.com.br/MuCVDLda8HvYuieQthAzJmwFgz8=/0x0/filters:format(webp):quality(85)/8e4c4439-1e5a-434d-b810-cfa3bb7a4f01.jpg",
+    "https://tl.ctcdn.com.br/-hAjpDyvXgC1mbq5nHpN_Fxbx54=/900x1200/smart/filters:format(webp)/ea4767d6-259a-4871-b7e8-f719023b2195.jpg",
+    "https://tl.ctcdn.com.br/M3EE-4B83668I_rzSTadpm1NJeA=/900x1200/smart/filters:format(webp)/19aa8cd6-831e-413f-9c0d-84a8cdf5248b.jpg",
+    "https://tl.ctcdn.com.br/y-hfbba70H8sEGULS-y3in0j9Xs=/900x1200/smart/filters:format(webp)/44c6e226-ebf7-41d3-8477-bd1b86ea202f.jpg",
+    "https://tl.ctcdn.com.br/IaVbne74xGH6PjW-Evn_DC8duZY=/900x1200/smart/filters:format(webp)/026bec6e-ccbb-4942-a2a5-cf1aa582f65a.jpg",
+    "https://tl.ctcdn.com.br/CuERDqb_86NGVe-pEosuYVPSwg4=/900x1200/smart/filters:format(webp)/1a1717a2-c173-4d7c-b69d-5800c3c8ba5d.jpg",
+    "https://tl.ctcdn.com.br/pQ5BOFy2Ao5yBNpgTc3d3Z0T64c=/900x1200/smart/filters:format(webp)/c77d94c5-49de-4cb6-9dee-9fa9c1335a89.jpg",
+    "https://tl.ctcdn.com.br/Zqe1gWFCTDvHSApWLXok9wSlM-I=/900x1200/smart/filters:format(webp)/eea252ba-4807-455b-a0f0-ca1968336a8a.jpg",
+    "https://tl.ctcdn.com.br/sp4255iTyiYi43imreIztsdgaOs=/900x1200/smart/filters:format(webp)/073fe572-8ffd-4ac0-a4b5-83198518e8c0.jpg"
    ],
    "videos": [],
    "keywords": [
-    "quantum",
-    "clues",
-    "crack"
+    "Motorola",
+    "Signature",
+    "27"
    ],
    "searches": []
   }
