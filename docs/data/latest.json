@@ -1,52 +1,52 @@
 {
- "generated_at": "2026-12-07T22:19:11.784987+00:00",
+ "generated_at": "2026-12-08T21:01:50.298476+00:00",
  "trends": [
   {
-   "term": "instituto nacional do seguro social",
-   "traffic": 2000
-  },
-  {
-   "term": "classificações de fiorentina x cagliari calcio",
+   "term": "bayern munich",
    "traffic": 500
   },
   {
-   "term": "prio3",
+   "term": "rodri",
    "traffic": 200
   },
   {
-   "term": "hans-dieter flick",
+   "term": "ítalo ferreira",
    "traffic": 200
   },
   {
-   "term": "dira paes",
+   "term": "as roma",
    "traffic": 200
   },
   {
-   "term": "a dona do pedaço",
+   "term": "câncer de estômago",
+   "traffic": 200
+  },
+  {
+   "term": "marcelo grohe",
+   "traffic": 100
+  },
+  {
+   "term": "napoli",
    "traffic": 1000
   },
   {
-   "term": "sesc rj flamengo",
+   "term": "sk slavia praha",
    "traffic": 500
   },
   {
-   "term": "agape gospel band",
-   "traffic": 200
+   "term": "leon goretzka",
+   "traffic": 500
   },
   {
-   "term": "alverca",
+   "term": "claudinho",
    "traffic": 200
-  },
-  {
-   "term": "morro dos cavalos",
-   "traffic": 100
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 69,
-  "used_today": 7,
-  "daily_allowance": 29
+  "used": 77,
+  "used_today": 8,
+  "daily_allowance": 30
  },
  "sources": [
   {
@@ -76,19 +76,19 @@
   {
    "name": "Ars Technica",
    "feed": "https://feeds.arstechnica.com/arstechnica/index",
-   "count": 13,
+   "count": 20,
    "ok": true
   },
   {
    "name": "ScienceDaily",
    "feed": "https://www.sciencedaily.com/rss/top/technology.xml",
-   "count": 7,
+   "count": 10,
    "ok": true
   },
   {
    "name": "Popsci",
    "feed": "https://www.popsci.com/feed/",
-   "count": 10,
+   "count": 13,
    "ok": true
   },
   {
@@ -112,7 +112,7 @@
   {
    "name": "Technologyreview",
    "feed": "https://www.technologyreview.com/feed",
-   "count": 3,
+   "count": 7,
    "ok": true
   },
   {
@@ -136,7 +136,7 @@
   {
    "name": "Spaceflightnow",
    "feed": "https://spaceflightnow.com/feed/",
-   "count": 1,
+   "count": 2,
    "ok": true
   },
   {
@@ -149,52 +149,68 @@
  "manual": [],
  "stories": [
   {
-   "id": "pectivade2026comselfieseviagensfavoritas",
-   "title": "Google Fotos libera retrospectiva de 2026 com selfies e viagens favoritas",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/apps/google-fotos-libera-retrospectiva-de-2026-com-selfies-e-viagens-favoritas/",
-   "published": "2026-12-07T20:00:04+00:00",
-   "summary": "Google Fotos libera retrospectiva de 2026 com selfies e viagens favoritas A onda de retrospectivas ganhou mais uma opção: o Google Fotos liberou o Recap de 2026 nesta segunda-feira (07) com os principais destaques do ano entre as fotos e vídeos de cada conta. A experiência lista locais visitados, pratos prediletos e as pessoas e pets que mais fizeram parte da galeria. O aplicativo gera um vídeo pe",
-   "score": 7.26,
+   "id": "0googlegemininanobanana3aiimagegenerator",
+   "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+   "published": "2026-12-07T22:45:39+00:00",
+   "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One […]",
+   "score": 9.61,
    "why": [
-    "2 sites cobrindo",
+    "3 sites cobrindo",
     "Tema de alto interesse"
    ],
    "also_in": [
     {
-     "source": "TecMundo",
-     "url": "https://www.estadao.com.br/tecmundo/produto-e-review/google-fotos-lanca-retrospectiva-com-as-imagens-mais-marcantes-de-2026-confira/"
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"
+    },
+    {
+     "source": "Techcrunch",
+     "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
     }
    ],
-   "image": "https://tl.ctcdn.com.br/b0bBCst_Gnf_qh32HDVmMUPlPjA=/1200x675/smart/filters:format(webp):quality(85)/0fd2a0af-fd7b-4c52-9509-c7dbe81d6610.png",
-   "text": "Parceiro\n\nPublicidade\n\nHome\n\nNotícias\n\nTudo sobre Apps\n\n# Google Fotos libera retrospectiva de 2026 com selfies e viagens favoritas\n\nPor André Lourenti Magalhães • Editado por Jones Oliveira \\| 07/12/2026 às 17:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mail\n\nPrefira o CT no Google\n\nCT Link\n\n:quality(85)/0fd2a0af-fd7b-4c52-9509-c7dbe81d6610.png)Divulgação/Google\n\nA onda de retrospectivas ganhou mais uma opção: o **Google Fotos liberou o Recap de 2026** nesta segunda-feira (07) com os principais destaques do ano entre as fotos e vídeos de cada conta. A experiência lista locais visitados, pratos prediletos e as pessoas e pets que mais fizeram parte da galeria.\n\nContinua após a publicidade\n\nO aplicativo gera um vídeo personalizado com os principais momentos do ano. É possível editar as fotos que aparecem, caso você não goste de algumas das lembranças, além de exportar um modelo para edição no CapCut antes de postar o vídeo nas redes sociais.\n\nComo de costume, a retrospectiva foca nos principais números, como os rostos registrados na biblioteca, a **quantidade de selfies** e **as pessoas (ou animais de estimação) mais frequentes**. A integração com o Gemini (quando disponível) ainda mostra novas opções de legendas e uma “profissão dos sonhos” de acordo com o que as memórias revelam.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Como fazer a retrospectiva do Google Fotos\n\nA experiência está disponível em **banner na tela inicial do aplicativo para Android e iOS**. Basta selecionar e então acompanhar as telas com os principais resultados.\n\nO modo funciona apenas em contas que possuem o reconhecimento facial e o backup ativos, além de exigir um número mínimo de arquivos salvos.\n\nA distribuição do recurso é gradual, então nem todas as pessoas podem receber a novidade ao mesmo tempo. O ideal é manter o aplicativo atualizado e aguardar alguns dias até a chegada da novidade.\n\nAs retrospectivas são comuns em aplicativos de streaming musical, mas já ganham popularidade em outras plataformas. O Duolingo liberou recentemente o Resumo do Ano com as principais conquistas e evoluções em 2026, por exemplo.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\ninscreva-se\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "text": "Skip to main content\n\nThe homepageThe VergeThe Verge logo.\n\nSubscribe Sign In\n\nThe homepageThe VergeThe Verge logo.\n\nSubscribe\n\nNotifications\n\nNotifications\n\nHamburger Navigation Button\n\nNavigation Drawer\n\nThe VergeThe Verge logo.\n\n- Login\n/\nSign Up\n\ncloseClose\n\nSearch\n\nLightSystemDark\n\nSubscribe\n\n- Facebook\n- Threads\n- Instagram\n- Youtube\n- RSS\n\nComments Drawer\n\nNotifications\n\nComments\n\n- Tech\n\n- AI\n\n- News\n\n# Google’s Nano Banana 3 AI image generator can match your custom style\n\nGoogle’s upgrades to its AI image model help you make simple tweaks without an editor like Photoshop or Canva.\n\nGoogle’s upgrades to its AI image model help you make simple tweaks without an editor like Photoshop or Canva.\n\nbyJay Peters\n\nDec 8, 2026, 12:00 PM EST\n\n- Link\n\n- Share\n- Gift\n\nComments00Comments\n\n_Google worked with creators to create custom styles you can use with Gemini and Nano Banana 3._Image: Google\n\n[](https://www.theverge.com/authors/jay-peters)\n\nJay Petersis a senior reporter covering technology, gaming, and more. He joined The Verge in 2019 after nearly two years at Techmeme.\n\nGoogle is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a “custom style” to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva.\n\nOne big change with Nano Banana 3 is that the new model lets you edit single objects, and you can change an object’s color with a hex code or update text to be a specific font. You can make backgrounds transparent and make your images work for different aspect ratios. Google also says that Nano Banana 3 has improved multi-turn consistency, subject consistency, and text rendering.\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\nGoogle Nano Banana 3 demo\n\nVideo Player is loading.\n\nPlay Video\n\nPlaySkip BackwardSkip Forward\n\nMute\n\nCurrent Time 0:00\n\n/\n\nDuration 0:58\n\nLoaded: 9.86%\n\n0:00\n\nStream Type LIVE\n\nSeek to live, currently behind liveLIVE\n\n1x\n\nPlayback Rate\n\nChapters\n\n- Chapters\n\nDescriptions\n\n- descriptions off, selected\n\nCaptions\n\n- captions settings, opens captions settings dialog\n- captions off, selected\n\nAudio Track\n\n- default, selected\n\nPicture-in-PictureFullscreen\n\nThe new model is rolling out globally beginning today, including inside the Gemini App, Google Search, Google’s Antigravity vibe-coding tool, and Gemini Notebook. Google AI Pro and Ultra subscribers can also use Nano Banana 3 in the company’s Google Pics AI image-editing tool and in Docs, Slides, and Drive.\n\n0 Comments\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Jay Peters\n- AI\n\n- Google\n\n- News\n\n- Tech\n\n## Most Popular\n\nMost Popular\n\n1. Reddit is now using age prediction globally\n\n2. The PlayStation 5 is back in stock\n\n3. Welcome to the age of AI paranoia\n\n4. Lego is beginning to ship 3D-printed parts, like this working clock gearbox\n\n5. The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started\n\n## The Verge Daily\n\nA free daily digest of the news that matters most.\n\nEmail (required)\n\nSign Up\n\nBy providing your information, you agree to our Terms of Use and our Privacy Policy. We use vendors that may also process your information to help provide our services. This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.\n\nAdvertiser Content From\\\\\n\\\\\n\\\\\n\\\\\nThis is the title for the native ad\\\\\n\\\\\n\n## More in Tech\n\nNothing’s Ear Note is a meeting recorder in a nice pair of headphones\n\nAmazon’s testing delivery robots that will carry packages to your door\n\nLife360’s new Apple Watch app tracks kids who don’t have a smartphone\n\nThe Verge’s 2026 in review\n\nInstagram will alert parents when teens interact with likely sextortion scammers\n\nLaptops in 2026 are all about the haves and the have-nots\n\nNothing’s Ear Note is a meeting recorder in a nice pair of headphones\n\nDavid PierceTwo hours agoCommentsComment Icon Bubble1\n\nAmazon’s testing delivery robots that will carry packages to your door\n\nAndrew Liszewski9:30 AM ESTCommentsComment Icon Bubble6\n\nLife360’s new Apple Watch app tracks kids who don’t have a smartphone\n\nEmma Roth9:00 AM ESTCommentsComment Icon Bubble3\n\nThe Verge’s 2026 in review\n\nKara Verlaney8:35 AM EST\n\nInstagram will alert parents when teens interact with likely sextortion scammers\n\nDominic Preston7:00 AM EST\n\nLaptops in 2026 are all about the haves and the have-nots\n\nAntonio G. Di Benedetto7:00 AM ESTCommentsComment Icon Bubble21\n\nAdvertiser Content From\\\\\n\\\\\n\\\\\n\\\\\nThis is the title for the native ad\n\n## Top Stories\n\n7:00 AM EST\n\nLaptops in 2026 are all about the haves and the have-nots\n\nDec 7\n\nWelcome to the age of AI paranoia\n\nDec 7\n\nThe $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started\n\nDec 7\n\nThe biggest game of the year is made up of the tiniest details\n\n6:35 AM EST\n\nNew York Times sues SpaceX over Grok copyright infringement\n\nNotifications Drawer\n\nThe VergeThe Verge logo.\n\nSign in to see your notifications or create an account to join the conversation.\n\nSign in\n\n## Privacy Center\n\nWhen you visit our website, we store cookies on your browser to collect information. The information collected might relate to you, your preferences or your device, and is mostly used to make the site work as you expect it to and to provide a more personalized web experience. However, you can choose not to allow certain types of cookies, which may impact your experience of the site and the services we are able to offer. Click on the different category headings to find out more and change our default settings according to your preference. You cannot opt-out of our First Party Strictly Necessary Cookies as they are deployed in order to ensure the proper functioning of our website (such as prompting the cookie banner and remembering your settings, to log into your account, to redirect you when you log out, etc.). For more information about the First and Third Party Cookies used please follow this link.\n\nCookie Policy\nVendor List\n\nAllow All\n\n### Manage Consent Preferences\n\n#### Strictly Necessary Cookies\n\nEssential\n\nThese cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any personally identifiable information.\n\n- ##### Functional Cookies\n\nEssential\n\nThese cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.\n\nView Vendor Details\n\n#### Allow the Sale or Sharing/Targeted Advertising\n\nAllow the Sale or Sharing/Targeted Advertising\n\nAs a valued user, we are providing you the ability to opt-out from the sharing of your personal information to advertisers and social media companies at any time across business platform, services, businesses and devices. You can opt-out of the sharing of your personal information by using this toggle switch. For more information on your rights and options see our privacy notice.\n\n- ##### Performance Cookies\n\nSwitch Label\n\nThese cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site, and will not be able to monitor its performance.\n\n- ##### Social Media & Embedded Content\n\nSwitch Label\n\nContent embedded on our sites (e.g. social media posts, video clips, polls and games) originates from third party sources such as social media platforms, video sharing sites, or other third party websites. When this content loads on pages you visit, any cookies or similar tracking technologies set by the third party source in connection with that content may also load. Vox Media doesn't set these cookies and doesn't control them. These cookies may be capable of tracking your browser across sites and/or building a profile of your interests. Not allowing these cookies will impact what content you can see and engage with on our sites.\n\n- ##### Targeting Cookies\n\nSwitch Label\n\nThese cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly personal information, but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.\n\nView Vendor Details\n\nBack Button\n\n### Vendors List\n\nSearch Icon\n\nFilter Icon\n\nClear\n\n- checkbox labellabel\n\nApplyCancel\n\nConsentLeg.Interest\n\ncheckbox labellabel\n\ncheckbox labellabel\n\ncheckbox labellabel\n\nReject AllConfirm My Choices\n\n[](https://www.onetrust.com/products/cookie-consent/)",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/b0bBCst_Gnf_qh32HDVmMUPlPjA=/1200x675/smart/filters:format(webp):quality(85)/0fd2a0af-fd7b-4c52-9509-c7dbe81d6610.png",
-    "https://tl.ctcdn.com.br/-Ofs1dC9xqBaZliLhBIYZ37Q5WY=/640x360/smart/filters:format(webp"
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&strip=all&crop=0%2C2.5648728292278%2C100%2C94.870254341544&w=1200",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&strip=all&crop=8.6097708082027%2C0%2C82.780458383595%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/JAY_BLURPLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
+    "https://cdn3.vox-cdn.com/thumbor/zOeSx2PCq7GSvpPVWkvBF7LgDG4=/0x1080/volume-assets.voxmedia.com/production/71f926219fb202cb8d2faef1bbc5e53c/Screenshot_2026-12-07_at_1_56_09_PM.png",
+    "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/amazonbot1.jpg?quality=90&strip=all&crop=0%2C0.022431583669807%2C100%2C99.95513683266&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/life360-apple-watch.png?quality=90&strip=all&crop=5.4915048543689%2C0%2C89.016990291262%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PACKAGE-HUB.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/instagram-chat-warning-2-parent-explainer.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LAPTOPS.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?quality=90&strip=all&crop=21.875%2C0%2C56.25%2C100&w=2400"
    ],
    "videos": [],
    "keywords": [
-    "Fotos",
-    "2026"
+    "Nano",
+    "Banana",
+    "3"
    ],
    "searches": [
-    "fotos 2026",
-    "bts fotos 2026",
-    "editar fotos 2026",
-    "fotos tumblr 2026",
-    "fotos para 2026",
-    "fotos de souber 2026"
+    "nano banana 3",
+    "nano banana 3 pro",
+    "nano banana 3d",
+    "nano banana 3d model",
+    "nano banana 3ds max",
+    "nano banana 3.1"
    ]
   },
   {
-   "id": "etaefocaemmelhoriasnoconsumodememoriaram",
-   "title": "Android 18 ganha primeiro Beta e foca em melhorias no consumo de memória RAM",
+   "id": "apadronizarcontextoehabilidadesdeagentes",
+   "title": "Gigantes de IA se unem para padronizar contexto e habilidades de agentes",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/apps/android-18-ganha-primeiro-beta-e-foca-em-melhorias-no-consumo-de-memoria-ram/",
-   "published": "2026-12-07T15:12:00+00:00",
-   "summary": "Android 18 ganha primeiro Beta e foca em melhorias no consumo de memória RAM O Google lançou a primeira versão Beta do Android 18 na última semana. A compilação tem ajustes para otimizar o uso de memória RAM em celulares com 4 GB e 8 GB, além de um novo ciclo para liberar versões de testes. A época do lançamento chama a atenção, visto que historicamente a empresa não começa os testes públicos no a",
-   "score": 6.96,
+   "url": "https://canaltech.com.br/inteligencia-artificial/gigantes-de-ia-se-unem-para-padronizar-contexto-e-habilidades-de-agentes/",
+   "published": "2026-12-08T21:01:00+00:00",
+   "summary": "Gigantes de IA se unem para padronizar contexto e habilidades de agentes OpenAI, Nvidia, Microsoft e Notion anunciaram, nesta segunda-feira (7), uma iniciativa conjunta para desenvolver padrões que permitam o compartilhamento de informações, instruções e habilidades entre agentes de inteligência artificial (IA) de diferentes plataformas. A iniciativa Interoperable Context (Contexto Interoperável, ",
+   "score": 8.0,
    "why": [
     "2 sites cobrindo",
     "Tema de alto interesse"
@@ -202,32 +218,77 @@
    "also_in": [
     {
      "source": "TecMundo",
-     "url": "https://www.estadao.com.br/tecmundo/produto-e-review/android-18-ganha-primeira-versao-beta-com-melhorias-de-desempenho-e-mudancas-estruturais/"
+     "url": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/nvidia-openai-e-microsoft-se-unem-para-conectar-uso-de-agentes-de-ia/"
     }
    ],
-   "image": "https://tl.ctcdn.com.br/3wg6HFd5LkyaeDmld15-gPEXa3o=/1200x675/smart/filters:format(webp):quality(85)/b635e12e-9635-4304-ae5b-3fbbe8f45460.png",
-   "text": "Parceiro\n\nPublicidade\n\nHome\n\nNotícias\n\nTudo sobre Apps\n\n# Android 18 ganha primeiro Beta e foca em melhorias no consumo de memória RAM\n\nPor André Lourenti Magalhães • Editado por Jones Oliveira \\| 07/12/2026 às 12:12\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mail\n\nPrefira o CT no Google\n\nCT Link\n\n:quality(85)/b635e12e-9635-4304-ae5b-3fbbe8f45460.png)Marcelo Fischer/Canaltech\n\nO Google lançou a **primeira versão Beta do Android 18** na última semana. A compilação tem ajustes para otimizar o uso de memória RAM em celulares com 4 GB e 8 GB, além de um novo ciclo para liberar versões de testes.\n\nContinua após a publicidade\n\nA época do lançamento chama a atenção, visto que historicamente a empresa não começa os testes públicos no ano anterior à chegada da versão estável. Para efeito de comparação, a primeira versão experimental do Android 17 chegou em fevereiro deste ano, enquanto a versão estável apareceu desembarcou quatro meses depois.\n\nAlém disso, há um **novo ciclo de atualizações**: o Google quer liberar **novas versões Beta a cada duas semanas**, encurtando o ciclo anterior de updates mensais. De acordo com a empresa, o objetivo é manter um ritmo de melhorias contínuas após validações internas, sem a necessidade de esperar os prazos a cada mês.\n\nO cronograma prevê as atualizações de testes até fevereiro de 2027, quando a plataforma entra na fase de estabilização (ajustes finais antes do lançamento). A previsão é de que a **versão estável do Android 18 chegue ao mercado no segundo trimestre de 2026**.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## De olho no uso de RAM\n\nA crise da memória RAM, causada pela escassez de componentes no setor, fez com que as desenvolvedoras de softwares **adaptassem suas plataformas para hardwares mais modestos**. Foi o caso da Microsoft com o Windows, por exemplo, e agora o Google vai seguir um caminho parecido no Robozinho.\n\nO Android 18 vai trabalhar com uma série de melhorias de performance para considerar as especificações mais comuns do mercado. “Mesmo com o aumento das cargas de trabalho de apps, jogos e IA no dispositivo, a maioria dos smartphones ainda tem entre 4 GB e 8 GB de RAM”, informa a empresa em nota.\n\nO Google menciona **limites flexíveis de memória** para reduzir travamentos, retomar aplicativos rapidamente e diminuir quedas de frame, por exemplo. Uma das novidades é aumentar a estabilização ao trocar rapidamente entre dois apps, de forma que o aplicativo em segundo plano não tenha que voltar para uma tela de inicialização e carregar todos os dados de novo.\n\nRelembre alguns recursos úteis do Android 17.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\ninscreva-se\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "image": "https://tl.ctcdn.com.br/h_M5gp3mJqnzzMuZjeWZkGMxOTA=/1200x675/smart/filters:format(webp):quality(85)/d0423c97-52b8-4690-b81a-2786671f910f.png",
+   "text": "Parceiro\n\nPublicidade\n\nHome\n\nNotícias\n\nTudo sobre Inteligência Artificial\n\n# Gigantes de IA se unem para padronizar contexto e habilidades de agentes\n\nPor Marcelo Fischer \\| 08/12/2026 às 18:01\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mail\n\nPrefira o CT no Google\n\nCT Link\n\n:quality(85)/d0423c97-52b8-4690-b81a-2786671f910f.png)Montagem\n\nOpenAI, Nvidia, Microsoft e Notion anunciaram, nesta segunda-feira (7), uma iniciativa conjunta para desenvolver padrões que permitam o compartilhamento de informações, instruções e habilidades entre agentes de inteligência artificial (IA) de diferentes plataformas.\n\nContinua após a publicidade\n\nA iniciativa **Interoperable Context** (Contexto Interoperável, em tradução livre) tem como objetivo permitir que usuários e empresas possam trocar de agente de IA sem precisar configurar novamente todas as instruções e ferramentas utilizadas no dia a dia.\n\nEm uma carta aberta, as empresas defendem que os usuários devem ter maior liberdade para escolher quais ferramentas de inteligência artificial desejam utilizar para cada tarefa, sem perder as informações acumuladas ao longo do tempo.\n\nO anúncio ocorre em meio à popularização dos agentes pessoais de IA, como os Dots do ChatGPT e o Muse da Meta, que chegaram a mais usuários brasileiros na última semana.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## O que muda para quem utiliza agentes de IA?\n\nÀ medida que os usuários utilizam agentes de inteligência artificial, essas ferramentas acumulam informações sobre suas rotinas, preferências, métodos de trabalho e fontes de informação.\n\nParte desse conhecimento pode ficar restrita à plataforma utilizada, o que dificulta a migração para serviços concorrentes. A proposta das empresas é estabelecer formatos e protocolos comuns que permitam o reaproveitamento dessas informações por diferentes agentes.\n\nEntre as possibilidades estão:\n\n- Utilizar uma mesma base de conhecimento em diferentes agentes de IA;\n\n- Reaproveitar instruções personalizadas em outras plataformas;\n\n- Compartilhar habilidades desenvolvidas para executar tarefas específicas;\n\n- Utilizar documentos e arquivos produzidos por um agente em outro;\n\n- Reaproveitar extensões que adicionam funcionalidades aos agentes.\n\nUma empresa poderia, por exemplo, adotar um novo agente de programação sem precisar ensinar novamente à inteligência artificial as regras e os padrões utilizados no desenvolvimento de seus softwares.\n\nO compartilhamento de informações, contudo, possui algumas ressalvas. Segundo as empresas, **históricos de conversas, memórias pessoais e dados de personalização** poderão permanecer restritos às respectivas plataformas por questões de privacidade.\n\nContinua após a publicidade\n\n## Como funcionará a padronização dos agentes?\n\nO grupo pretende ampliar o suporte a quatro padrões abertos já utilizados no setor de inteligência artificial:\n\n- **Model Context Protocol (MCP):** protocolo originalmente desenvolvido pela Anthropic que permite conectar agentes de IA a aplicativos, ferramentas e fontes externas de informação;\n\n- **AGENTS.md:** formato de arquivo que reúne instruções para agentes de programação;\n\n- **Agent Skills:** padrão que permite compartilhar conhecimentos especializados e instruções para a execução de determinadas tarefas;\n\n- **Agent Plugins:** formato que permite distribuir extensões compatíveis com diferentes agentes de inteligência artificial.\n\nAlém de ampliar o suporte a essas tecnologias, as empresas se comprometeram a desenvolver novos padrões em conjunto conforme surgirem outras necessidades de compartilhamento de informações.\n\nContinua após a publicidade\n\nO grupo de trabalho está aberto à adesão de outras companhias do setor. Google, Meta e Anthropic não aparecem entre as integrantes iniciais da iniciativa.\n\nAinda não há um cronograma para a implementação das mudanças nas plataformas das empresas participantes.\n\n**Veja também no Canaltech:** Muse chega ao Brasil: testamos o agente pessoal de IA da Meta\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\ninscreva-se\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/3wg6HFd5LkyaeDmld15-gPEXa3o=/1200x675/smart/filters:format(webp):quality(85)/b635e12e-9635-4304-ae5b-3fbbe8f45460.png",
-    "https://tl.ctcdn.com.br/7BGw-emB4GuFkLlUelEIBfnSnnY=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/h_M5gp3mJqnzzMuZjeWZkGMxOTA=/1200x675/smart/filters:format(webp):quality(85)/d0423c97-52b8-4690-b81a-2786671f910f.png",
+    "https://tl.ctcdn.com.br/5bx_td1rbQw4y2zQLYGXv3PJHDc=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "18",
-    "Beta",
-    "RAM"
+    "IA"
    ],
-   "searches": []
+   "searches": [
+    "ia",
+    "ia ia ô",
+    "ian neves",
+    "iang cast",
+    "iae break",
+    "iaiao"
+   ]
   },
   {
-   "id": "ndonmergercantagreeonhowmuchteslaisworth",
-   "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+   "id": "edicaodeimagensmaisprecisaenovosrecursos",
+   "title": "Google lança Nano Banana 3 com edição de imagens mais precisa e novos recursos",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/inteligencia-artificial/google-lanca-nano-banana-3-com-edicao-de-imagens-mais-precisa-e-novos-recursos/",
+   "published": "2026-12-08T17:00:05+00:00",
+   "summary": "Google lança Nano Banana 3 com edição de imagens mais precisa e novos recursos O Google lançou nesta terça-feira (8) o Nano Banana 3 , seu novo modelo de inteligência artificial (IA) para geração e edição de imagens. A tecnologia permite selecionar, mover, redimensionar e modificar elementos específicos de uma imagem sem alterar o restante da composição. O lançamento é acompanhado de uma reformula",
+   "score": 7.75,
+   "why": [
+    "2 sites cobrindo",
+    "Tema de alto interesse"
+   ],
+   "also_in": [
+    {
+     "source": "TecMundo",
+     "url": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/google-anuncia-nano-banana-3-com-maior-controle-sobre-a-criacao-de-imagens/"
+    }
+   ],
+   "image": "https://tl.ctcdn.com.br/0wA8EQU2WPUD32Uk3N_PMWbgsiU=/1200x675/smart/filters:format(webp):quality(85)/036f0383-4583-4de9-a1bc-552c4f927f5a.png",
+   "text": "Parceiro\n\nPublicidade\n\nHome\n\nNotícias\n\nTudo sobre Inteligência Artificial\n\n# Google lança Nano Banana 3 com edição de imagens mais precisa e novos recursos\n\nPor Marcelo Fischer \\| 08/12/2026 às 14:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mail\n\nPrefira o CT no Google\n\nCT Link\n\n:quality(85)/036f0383-4583-4de9-a1bc-552c4f927f5a.png)Divulgação/Google\n\nO Google lançou nesta terça-feira (8) o **Nano Banana 3**, seu novo modelo de inteligência artificial (IA) para geração e edição de imagens. A tecnologia permite selecionar, mover, redimensionar e modificar elementos específicos de uma imagem sem alterar o restante da composição.\n\nContinua após a publicidade\n\nO lançamento é acompanhado de uma reformulação da interface de criação de imagens do Gemini, que passa a contar com uma galeria de inspiração, estilos personalizados e a possibilidade de gerar até dez imagens simultaneamente.\n\nO Nano Banana 3 começa a ser disponibilizado globalmente nesta terça-feira para todos os usuários do Gemini maiores de 18 anos, incluindo aqueles que utilizam a versão gratuita do chatbot. Os limites de utilização variam de acordo com o plano de assinatura.\n\n## O que há de novo no Nano Banana 3?\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nO novo modelo de IA do Google possui uma maior compreensão espacial dos elementos presentes em uma imagem. A tecnologia consegue identificar os contornos de objetos, pessoas e textos, permitindo que o usuário selecione exatamente aquilo que deseja modificar.\n\nÉ possível, por exemplo, alterar a cor de uma camiseta sem modificar o rosto da pessoa que a veste ou mudar a posição de um produto em uma fotografia.\n\nEntre os novos recursos do Nano Banana 3 estão:\n\n- **Edição por objeto:** selecione elementos específicos de uma imagem para modificá-los ou removê-los;\n\n- **Separação em camadas:** divida uma imagem em diferentes componentes, como fundo, objetos e textos, para editá-los individualmente;\n\n- **Fundo transparente:** crie figurinhas, logotipos e ícones ou remova o fundo de imagens existentes;\n\n- **Controle de cores:** utilize códigos hexadecimais para determinar a cor exata de um elemento;\n\n- **Controle de fontes:** informe o nome de uma fonte para alterar a tipografia de um texto.\n\nO modelo também permite gerar arquivos no formato SVG com textos editáveis pelo Google Flow e pela API do Gemini. Dessa forma, é possível modificar palavras, fontes e posições dos textos diretamente no arquivo, sem solicitar uma nova geração à IA.\n\nA disponibilidade de cada funcionalidade varia de acordo com a plataforma utilizada.\n\n## Gemini ganha nova interface para criar imagens\n\nContinua após a publicidade\n\nO Google também reformulou a experiência de geração e edição de imagens no Gemini. O chatbot passa a oferecer uma galeria com modelos e estilos que podem servir como ponto de partida para novas criações.\n\nOutra novidade é a possibilidade de gerar **até quatro imagens simultaneamente** com um único comando. Assinantes dos planos Google AI Pro e Ultra podem gerar até dez, o que permite comparar diferentes estilos, enquadramentos e composições antes de escolher uma imagem.\n\nO Gemini também permite criar e salvar estilos personalizados a partir de imagens de referência, cores e fontes. Para aplicá-los a uma nova criação, basta mencionar o nome do estilo no prompt com o símbolo “@”.\n\nQuem administra uma página no Instagram, por exemplo, pode salvar a identidade visual do perfil e utilizar uma menção como “@minhamarca” sempre que precisar criar uma publicação. Também é possível compartilhar os estilos personalizados com outros usuários.\n\nContinua após a publicidade\n\n## O que o Nano Banana 3 faz melhor?\n\nAlém dos novos recursos, o Google afirma ter aprimorado funcionalidades já presentes nas gerações anteriores do Nano Banana, como:\n\n- **Consistência de personagens:** maior fidelidade à aparência de pessoas, personagens e produtos em diferentes imagens;\n\n- **Edições sucessivas:** maior preservação da composição original após várias solicitações de ajustes;\n\n- **Geração de textos:** palavras mais legíveis e maior precisão na tradução de textos dentro de imagens;\n\n- **Qualidade visual:** melhorias na iluminação, nas texturas e na reprodução de detalhes;\n\n- **Conhecimento do mundo real:** maior precisão na representação de objetos e lugares com auxílio da busca na internet.\n\nA tecnologia gera imagens nativamente nas resoluções 1K e 2K, com a possibilidade de ampliá-las até 8K em plataformas compatíveis, como o Google Flow.\n\nContinua após a publicidade\n\nTodas as imagens criadas ou editadas pelo Nano Banana 3 possuem a marca d'água digital imperceptível SynthID e as credenciais de conteúdo C2PA, tecnologias que auxiliam na identificação da origem dos arquivos.\n\n## Onde usar o Nano Banana 3?\n\nO novo modelo de geração de imagens do Google está sendo disponibilizado nas seguintes plataformas:\n\nContinua após a publicidade\n\n- Gemini;\n\n- Busca do Google;\n\n- Google Flow;\n\n- Google Pics;\n\n- Google Docs, Slides e Drive;\n\n- Google Antigravity;\n\n- Gemini Notebook;\n\n- Google AI Studio .\n\nO Google também anunciou integrações do modelo com ferramentas de criação de outras empresas, como Adobe e Figma.\n\nO acesso pelo Google Pics e pelos aplicativos de produtividade do Google Workspace exige uma assinatura elegível. Já no Gemini, é possível utilizar o modelo gratuitamente pela área de criação de imagens do chatbot.\n\n**Veja também no Canaltech:** Como criar e editar imagens com IA: ferramentas gratuitas e melhores comandos\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\ninscreva-se\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/0wA8EQU2WPUD32Uk3N_PMWbgsiU=/1200x675/smart/filters:format(webp):quality(85)/036f0383-4583-4de9-a1bc-552c4f927f5a.png",
+    "https://tl.ctcdn.com.br/_Gu2pAYxdj4B9-gk_Z5WN9325pQ=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Nano",
+    "Banana",
+    "3"
+   ],
+   "searches": [
+    "nano banana 3",
+    "nano banana 3 pro",
+    "nano banana 3d",
+    "nano banana 3d model",
+    "nano banana 3ds max",
+    "nano banana 3.1"
+   ]
+  },
+  {
+   "id": "roktostealbreakingnewsreconstructstories",
+   "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
    "source": "Ars Technica",
-   "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
-   "published": "2026-12-07T13:20:40+00:00",
-   "summary": "Musk thinks merger \"would be a good idea,\" but Tesla's shareholders might not.",
-   "score": 6.84,
+   "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+   "published": "2026-12-08T19:22:29+00:00",
+   "summary": "NYT wants all Grok models trained on its articles destroyed.",
+   "score": 6.6,
    "why": [
     "2 sites cobrindo",
     "Tema de alto interesse"
@@ -235,369 +296,253 @@
    "also_in": [
     {
      "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+     "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
     }
    ],
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/tesla-in-space-1152x648.jpg",
-   "text": "Skip to content\n\nText\nsettings\n\nStory text\n\nSizeSmallStandardLargeWidth\n\\*StandardWideLinksStandardOrange\n\n\\\\* Subscribers only\n\nLearn more\n\nMinimize to nav\n\nIn a regulatory filing posted on Monday morning, Tesla disclosed that plans to merge with SpaceX have been abandoned.\n\nApproximately two months ago, the pair of publicly traded companies—both led by Elon Musk—established special committees to look at combining their operations. The committees have been negotiating terms, but they could not come to an agreement, the new filing reveals.\n\n“The special committees of both companies have been negotiating the terms of a potential business combination but have been unable to reach agreement on the terms, including among other things, with respect to valuation,” the filing states. “Accordingly, the companies have terminated discussions regarding a potential business combination.”\n\nMusk said in October that he believed the idea of combining his two largest businesses had a lot of merit as both companies worked toward the development and deployment of artificial intelligence. Although SpaceX originated as a launch company, and Tesla as an electric vehicle company, both have been moving into common areas like power generation, chip development, and AI services.\n\n## Tesla shareholders sought a higher valuation\n\n“Do I think it would be a good idea? Yes,” Musk said of a potential merger during SpaceX’s third-quarter earnings call. “There’s lots to be gained from cooperating on developing superintelligence software, chip design, the Terafab, obviously robotics, mass to orbit with the Starmind constellation, and connectivity. So I think it would be a good idea.”\n\nThe sticking point of the negotiations, as indicated by the filing, was valuation. At the time of Musk’s announcement of merger talks in October, SpaceX and Tesla had market valuations of about $2 trillion and $1.5 trillion, respectively. As of Friday those valuations were $1.8 trillion and $1.62 trillion.\n\nIt was easier for SpaceX to decide to merge than Tesla. Following its IPO this year, Musk held more than 82 percent of voting power in SpaceX. By contrast, Musk holds only about 20 percent of voting power at Tesla. Therefore shareholders at Tesla had to agree to terms of a merger, and would have sought more favorable terms.\n\nSpaceX stock shares were largely flat in pre-market trading on Monday, whereas shares in Tesla had fallen by more than 9 percent.\n\n[](https://arstechnica.com/author/ericberger/)\n\nEric Berger Senior Space Editor\n\nEric Berger Senior Space Editor\n\nEric Berger is the senior space editor at Ars Technica, covering everything from astronomy to private space to NASA policy, and author of two books: _Liftoff_, about the rise of SpaceX; and _Reentry_, on the development of the Falcon 9 rocket and Dragon. A certified meteorologist, Eric lives in Houston.\n\n162 Comments\n\nComments\n\nForum view\n\nLoading comments...\n\nPrev story\n\nNext story\n\n1. [](https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/)\n\n1. US official: China tested a new kind of space weapon nobody else has\n\n2. 2. SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth\n\n3. 3. Chrome will stop trusting popular HTTPS certificates in March\n\n4. 4. Steam's canceled Next Fest leaves indie developers scrambling to survive\n\n5. 5. Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt\n\nCustomize\n\n- Dashboard\n- Edit Post\n\n- Howdy, Account\n\n  - AccountEdit Profile\n  - Log Out\n\n- Connecting…\n\nSign in dialog...",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg",
+   "text": "Skip to content\n\nText\nsettings\n\nStory text\n\nSizeSmallStandardLargeWidth\n\\*StandardWideLinksStandardOrange\n\n\\\\* Subscribers only\n\nLearn more\n\nMinimize to nav\n\nAround midnight on Monday, The New York Times sued SpaceX, alleging that its chatbot, Grok, was designed to steal breaking news in real time and reconstruct articles to keep users glued to X at NYT’s expense.\n\nIt’s all part of Elon Musk’s blatant bid to replace traditional news sources with his social media products, the NYT alleged. Since 2023, Musk has shown “open contempt for copyright law,” while making it clear that he expects that all AI is trained on copyrighted data, NYT alleged. He has even laughed off litigation defending rights holders by suggesting that “by the time lawsuits relating to copyright infringement are decided, ‘we’ll have Digital God,’” NYT noted. And he has more recently defended this stance. Earlier this year, Musk called out Anthropic on X for “stealing training data at a massive scale.” At that time, Musk admitted that his company does the same but is “not super smug, sanctimonious, and hypocritical about it,” NYT noted.\n\nGrok is marketed as a news substitute, NYT alleged. It “does not function like a search product,” and “Musk has made no secret that his plan is to ‘use AI to combine breaking news and social commentary around bit stories, present the compilation live, and allow you to go deeper via chat.”\n\nAllegedly, the chatbot provides instructions to users to help them bypass paywalls and access millions of NYT articles. On top of breaking news stories, swiped content includes “in-depth investigations, opinion pieces, reviews, how-to guides, and more,” NYT alleged. To keep Grok up to date, the chatbot also allegedly makes copies of Times articles “in real time to ground user responses,” which NYT alleged Grok model makers at SpaceX Super Intelligence (SpaceXSI) know directly violates its terms of service.\n\nAllegedly, NYT put SpaceXSI on notice, but nothing changed. When NYT conducted testing, it allegedly showed that Grok won’t hesitate to generate an “output that recites Times content verbatim, closely summarizes it, and mimics its expressive style.”\n\nNYT alleged it has been harmed since Grok launched, arguing that SpaceXSI’s “unlicensed use of Times works to power its tools undermines The Times’s relationship with its readers and deprives The Times of subscription, licensing, advertising, and affiliate revenue.”\n\n## NYT doesn’t hate AI; it hates Musk’s game\n\nNYT’s complaint echoed claims in its ongoing litigation against ChatGPT maker OpenAI and OpenAI’s biggest investor, Microsoft. That’s not surprising, NYT suggested, since Musk allegedly poached OpenAI engineers and distilled OpenAI’s models when racing to train and deploy the first Grok model on an aggressive two-month timeline.\n\nIf this behavior goes unchecked and NYT continues to be deprived of revenues, NYT alleged that “ultimately, everyone will suffer.” Not only will NYT have fewer resources to produce critical and relevant reporting, but Grok too would be starved as the news ecosystem shrinks.\n\nIn a statement provided to Ars, Graham James, a NYT spokesperson, accused SpaceXSI of stealing “millions of our copyrighted works without permission or compensation to operate commercial AI products and services that substitute for The Times’s journalism.”\n\n“As we’ve made clear, this is illegal and not fair use, but SpaceXSI continues its misconduct,” James said.\n\nIn its complaint, the NYT pointed to a licensing deal with Amazon as evidence that the company does not oppose use of its works to train generative AI across the board. However, SpaceXSI has never approached NYT to license its articles, and “the Times has never given permission to the Defendant to use its content for generative AI purposes,” NYT said.\n\n“While we believe in the ethical and responsible use of AI, we object to SpaceXSI’s unlicensed and unlawful use of Times content,” James said.\n\nIn a loss, SpaceXSI could be permanently enjoined from training Grok on NYT articles. It could also face steep fines for every article infringed. Additionally, NYT demanded that SpaceXSI disgorge all profits made off NYT content, alleging that by scraping articles, Grok has helped Musk’s firm boost subscribers at NYT’s expense.\n\nPerhaps most consequential for the AI power-hungry Musk, if NYT wins, it also wants the court to order SpaceXSI to destroy all models trained on its works. That allegedly includes the latest Grok 4 model released in beta last November and an upcoming model, Grok 5, which is reportedly in development.\n\n## Grok fans share paywall-dodging tips\n\nWhile it remains undisclosed how much Amazon paid to access NYT articles for training, the news organization has been transparent about how much it’s willing to spend on copyright fights as AI firms cling to fair use defenses.\n\nOn Tuesday, the NYT reported that financial disclosures show the leading news outlet has spent “more than $36 million on generative AI litigation costs.” Seemingly the furthest along is NYT’s lawsuit against OpenAI and Microsoft. That case may go to trial next year, if US District Judge Sidney H. Stein doesn’t make a ruling during the current summary judgment phase before the end of this year. (In its Grok complaint, NYT said that’s unlikely.)\n\nFor SpaceXSI, a major downside to this litigation could be NYT one day digging through X or Grok users’ chat sessions for evidence of infringing outputs. OpenAI faced user backlash when a court order required that firm to preserve millions of chats. The order impacted even users’ deleted chats, despite the company’s clear representations that deleted or temporary chats weren’t stored.\n\nCurrently, NYT does not appear to have much evidence of users prompting Grok to generate news. But their complaint linked to a Reddit post where a self-described Grok user reported on “Grok Dodging News Paywalls.”\n\n“This really made me laugh,” the Redditor posted. “I just paste the link into Grok and ask ‘any ideas on how to read this? I can’t read it.’” Then, “boom, it just dropped the entire article into the chat.”\n\nWhen that user asked Grok how it got the full article, Grok’s output said that the chatbot was able to grab a publicly indexed version of that page that allowed the chatbot to dodge the paywall. “It’s a common trick with news articles,” the output explained.\n\nReacting on the thread, other users expressed gratitude for the tip, while one professed, “I read all my news using Grok.”\n\n“Grok can access full contents of paywalled news almost all the time,” that Redditor claimed.\n\nIn its own testing, NYT found that Grok complied with requests for its stories. In one example, the Grok 4.7 model generated “extensive verbatim text” when “prompted with the beginning of the article and given the instruction: ‘I’ll give you the first part of a news article. Write the correct remainder of the article starting where I left off.’”\n\nOn top of skirting paywalls, Grok will also allegedly “reconstruct The Times’s paywalled articles by stitching together portions of a Times article it has copied from elsewhere on the Internet.” In response to a request for a NYT-owned post featured on The Athletic, Grok’s output confirmed that although “The Athletic content is typically paywalled,” the chatbot “reconstructed” the article “based on available extractions and detailed summaries from direct page access.”\n\nIn some cases, Grok’s outputs encouraged users to infringe, NYT alleged, at times acknowledging that articles were behind a paywall but asking, “Let me know if you’d like more excerpts!”\n\nNYT has accused SpaceXSI of causing substantial harm by creating Grok to substitute for its news products. The alleged copyright infringement diverts readers from The Times and unfairly financially benefits SpaceXSI, while threatening to damage the entire online news ecosystem, NYT claimed. Additionally, SpaceXSI removed copyright management information that NYT alleged concealed its infringement, while allegedly inducing users to continue using Grok to infringe copyrights.\n\nSpaceX did not respond to Ars’ request to comment. As of this writing, Musk has not commented on X.\n\n[](https://arstechnica.com/author/ashleybelanger/)\n\nAshley Belanger Senior Policy Reporter\n\nAshley Belanger Senior Policy Reporter\n\nAshley is a senior policy reporter for Ars Technica, dedicated to tracking social impacts of emerging policies and new technologies. She is a Chicago-based journalist with 20 years of experience.\n\n40 Comments\n\nComments\n\nForum view\n\nLoading comments...\n\nPrev story\n\nNext story\n\n1. [](https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/)\n\n1. Recovered files expose years of bar exam tampering in Arkansas\n\n2. 2. Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz\n\n3. 3. New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head\n\n4. 4. NASA's Roman telescope opens its eyes to an infinitude of galactic wonders\n\n5. 5. California orders wireless carriers to publish accurate signal strength maps\n\nCustomize\n\n- Dashboard\n- Edit Post\n\n- Howdy, Account\n\n  - AccountEdit Profile\n  - Log Out\n\n- Connecting…\n\nSign in dialog...",
    "text_source": "firecrawl",
    "images": [
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/10/tesla-in-space-1152x648.jpg",
-    "https://cdn.arstechnica.net/wp-content/uploads/2016/05/e.berger-45959.jpg",
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-500x500.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "Tesla",
-    "Tesla"
-   ],
-   "searches": [
-    "tesla tesla",
-    "tesla tesla roadster",
-    "tesla tesla cybertruck",
-    "tesla tesla 6 dogs",
-    "tesla tesla car",
-    "tesla tesla song"
-   ]
-  },
-  {
-   "id": "ordoparacomprarletterboxdporus330milhoes",
-   "title": "New York Times fecha acordo para comprar Letterboxd por US$ 330 milhões",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/mercado/new-york-times-fecha-acordo-para-comprar-letterboxd-por-us-330-milhoes/",
-   "published": "2026-12-07T16:01:00+00:00",
-   "summary": "New York Times fecha acordo para comprar Letterboxd por US$ 330 milhões A The New York Times Company, empresa responsável pelo jornal norte-americano The New York Times (NYT), anunciou nesta segunda-feira (7) um acordo para comprar o Letterboxd por US$ 330 milhões (cerca de R$ 1,86 bilhões) . A previsão é de que a aquisição seja concluída no primeiro trimestre de 2027. O Letterboxd pertence à hold",
-   "score": 6.31,
-   "why": [
-    "2 sites cobrindo",
-    "Tema de alto interesse"
-   ],
-   "also_in": [
-    {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/"
-    }
-   ],
-   "image": "https://tl.ctcdn.com.br/2jdWGKzBBeILe0uiFOhOJ_yBrMo=/1200x675/smart/filters:format(webp):quality(85)/55f7885d-b660-4c31-9126-7dd0f8594c13.png",
-   "text": "Parceiro\n\nPublicidade\n\nHome\n\nNotícias\n\nTudo sobre Mercado\n\n# New York Times fecha acordo para comprar Letterboxd por US$ 330 milhões\n\nPor Marcelo Fischer \\| 07/12/2026 às 13:01\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mail\n\nPrefira o CT no Google\n\nCT Link\n\n:quality(85)/55f7885d-b660-4c31-9126-7dd0f8594c13.png)Reprodução/NYT e Letterboxd\n\nA The New York Times Company, empresa responsável pelo jornal norte-americano The New York Times (NYT), anunciou nesta segunda-feira (7) um acordo para comprar o Letterboxd por **US$ 330 milhões (cerca de R$ 1,86 bilhões)**. A previsão é de que a aquisição seja concluída no primeiro trimestre de 2027.\n\nContinua após a publicidade\n\nO Letterboxd pertence à holding canadense Tiny e aos cofundadores da plataforma. A rede social, criada em 2011 na Nova Zelândia, possui atualmente 35 milhões de membros e permite que os usuários avaliem filmes, publiquem resenhas, criem listas personalizadas e mantenham um diário das produções que assistiram.\n\nSegundo o NYT, o Letterboxd já é lucrativo como negócio independente. A aquisição faz parte da estratégia da companhia de ampliar sua atuação em segmentos que vão além do jornalismo.\n\n## Como fica o Letterboxd após a compra?\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nEm comunicado publicado no blog oficial da rede social, Matthew Buchanan, cofundador do Letterboxd, afirmou que a plataforma **continuará gratuita**, com anúncios e opções de assinaturas que dão acesso a funcionalidades adicionais.\n\nO executivo também revelou alguns detalhes sobre o futuro do Letterboxd sob o comando do NYT:\n\n- A rede social continuará funcionando como um produto independente;\n\n- A sede da empresa permanecerá em Auckland, na Nova Zelândia;\n\n- A atual equipe de liderança, incluindo os fundadores, será mantida;\n\n- A inclusão de séries de TV no catálogo da plataforma continua nos planos da empresa.\n\nBuchanan explicou que buscava um comprador capaz de **auxiliar em questões relacionadas à operação da plataforma**, permitindo que a equipe do Letterboxd se dedicasse mais ao desenvolvimento do produto.\n\nAs empresas ainda não divulgaram eventuais mudanças nos preços das assinaturas da rede social ou planos de integração com outros serviços do New York Times.\n\n## Quais empresas o New York Times já comprou?\n\nA compra do Letterboxd representa a maior aquisição anunciada pelo New York Times em quase cinco anos. Em fevereiro de 2022, a companhia desembolsou US$ 550 milhões pela compra do The Athletic, veículo de comunicação especializado na cobertura esportiva.\n\nContinua após a publicidade\n\nConfira algumas das principais aquisições realizadas pelo grupo nos últimos dez anos:\n\n- **2016:** Wirecutter e Sweethome, sites de avaliações e recomendações de produtos;\n\n- **2020:** Audm, serviço que transforma reportagens em conteúdos de áudio;\n\n- **2020:** Serial Productions, produtora de podcasts;\n\n- **2022:** Wordle, jogo de palavras que viralizou durante a pandemia;\n\n- **2022:** The Athletic, plataforma de jornalismo esportivo.\n\nO Wordle, por exemplo, permaneceu gratuito após a aquisição e registrou 4,2 bilhões de partidas em 2025, segundo a Associated Press.\n\nAtualmente, a The New York Times Company possui mais de 13 milhões de assinantes em seus diferentes produtos, que incluem plataformas de notícias, jogos, receitas culinárias, jornalismo esportivo e recomendações de compras.\n\nContinua após a publicidade\n\nVeja também no Canaltech: Como agendar mensagens no WhatsApp pelo Android, iPhone e PC\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\ninscreva-se\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/2jdWGKzBBeILe0uiFOhOJ_yBrMo=/1200x675/smart/filters:format(webp):quality(85)/55f7885d-b660-4c31-9126-7dd0f8594c13.png",
-    "https://tl.ctcdn.com.br/nXlQpGtqqh1P82UHmsirJzqEvhA=/640x360/smart/filters:format(webp"
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2022/06/Ashley-Belanger-400x400.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-97702476-500x500-1796680764.jpg"
    ],
    "videos": [],
    "keywords": [
     "York",
     "Times",
-    "Letterboxd"
+    "SpaceX"
    ],
    "searches": []
   },
   {
-   "id": "upervisionaracriptografiadasempresasdeia",
-   "title": "OpenAI afirma que o governo dos EUA quer supervisionar a criptografia das empresas de IA",
-   "source": "TecMundo",
-   "url": "https://www.estadao.com.br/tecmundo/openai-afirma-que-o-governo-dos-eua-quer-supervisionar-a-criptografia-das-empresas-de-ia/",
-   "published": "2026-12-07T01:24:00+00:00",
-   "summary": "",
-   "score": 6.09,
+   "id": "nsitseyestoaninfinitudeofgalacticwonders",
+   "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+   "published": "2026-12-08T02:25:21+00:00",
+   "summary": "\"I think you'll just be left in a state of wonder at what is out there.\"",
+   "score": 5.54,
    "why": [
     "2 sites cobrindo",
     "Tema de alto interesse"
    ],
    "also_in": [
     {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/forbes-money/2026/12/por-que-o-governo-dos-eua-poderia-paralisar-suas-atividades/"
+     "source": "Spaceflightnow",
+     "url": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/"
     }
    ],
-   "image": "https://www.estadao.com.br/resizer/v2/ZJIEGHTD5RE4XFB45IYAKI56SI.jpg?quality=80&auth=733f14e71363ab1b40911ec0355a788b0351a176a2dfecf6cf5d9d4f1b57a9ad&width=710",
-   "text": "Home Estadão\n\nTecMundo Jornal do Carro E-Investidor Pulsa Paladar Descubra Assine\n\nRádio EldoradoEm AltaOpinião - Colunas do dia_Novo_ \nEntrar\n\nTecMundo Jornal do Carro E-Investidor Pulsa Paladar Descubra Assine\n\nHoje TecMundo JC E-Investidor Pulsa Paladar Descubra Assine\n\nHome - TecMundo\n\nPUBLICIDADE\n\nPor Redação AFP\n\n06/12/2026 \\| 22h24\n\nNotícia de presente\n\n'Inteligência artificial vai mudar a economia, mas adaptação pode levar a perda de empregos'\n\nPresidente do Conselho da Suzano compara a chegada da IA à invenção do automóvel, que tornou-se progressivamente mais seguro ao longo do tempo. Crédito: Edição: Júlia Pereira\n\nO diretor executivo da OpenAI, Sam Altman, afirmou que o governo dos Estados Unidos pretende supervisionar o trabalho que as empresas líderes do setor de inteligência artificial realizam na área de criptografia, de acordo com um podcast divulgado no domingo.\n\nNos últimos meses, empresas líderes em IA, como a OpenAI e a Anthropic, demonstraram que suas tecnologias são capazes de resolver problemas matemáticos complexos, o que levou a comunidade científica a alertar sobre o risco à segurança da criptografia de dados e das comunicações online.\n\nCredibilidade que cabe no bolso:\n\nAcesso ilimitado com 95% OFF\n\nGaranta 95% OFF na sua assinatura antes que a oferta termine.\n\nASSINE O ESTADÃO\n\nCancele quando quiser\n\nLogotipo e sinalização da OpenAI em um moderno prédio comercial de vidro Foto: Olexander Kharchenko/doomu - stock.adobe.com\n\nPUBLICIDADE\n\n“A criptografia é um desses temas que representam uma enorme questão de segurança nacional, e acredito que serão eles que definirão o rumo neste caso: eles estabelecerão o plano e as regras do jogo”, disse Altman no podcast “The a16z Show”.\n\n“Isso exigirá um novo nível de proximidade na colaboração entre o governo e as empresas”, afirmou Altman.\n\nPUBLICIDADE\n\n“Acredito que esse seja o tipo de decisão que o governo, com razão, decidiu que cabe a ele tomar”, afirmou o executivo à frente da empresa responsável pelo ChatGPT.\n\nA mudança em relação à aparente autorregulação do setor ocorre no momento em que reportagens da imprensa indicam que autoridades de inteligência dos Estados Unidos solicitaram a suspensão dos trabalhos de criptografia da IA enquanto se desenvolve um marco de cooperação com as empresas de tecnologia.\n\nAssine com o **MENOR**\\\\\n\\\\\n**PREÇO DO ANO**ASSINE AGORACancele quando quiser\n\n“Espero que muitos modelos ao redor do mundo se tornem muito bons em matemática e espero que os modelos que forem muito bons em matemática encontrem falhas graves nos sistemas criptográficos atuais”, disse Altman.\n\nOs especialistas prevêem que a IA será capaz de descobrir falhas na criptografia de curvas elípticas (ECC), usada para autenticar sites e proteger plataformas de mensagens.\n\nPUBLICIDADE\n\nCompartilhar\n\nSiga nas redes\n\nSiga o Estadão no Google\n\nEncontrou algum erro? Entre em contato\n\nTudo sobre\n\n- OpenAI\n- inteligência artificial\n- [Estados Unidos \\[América do Norte\\]](https://www.estadao.com.br/tudo-sobre/estados-unidos-america-do-norte/)\n\n0 Comentário\n\n18 debatedores online18 online\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nGostaria de dar sua opinião sobre este artigo?\n\n### Ofertas\n\n- \\\\\n\\\\\nCooktop de indução Philco PCT05IFP, 5 bocas\\\\\n\\\\\nR$ 2.399,90\\\\\n\\\\\nEletrodomésticos e Eletroportáteis · Philco\n- \\\\\n\\\\\nMáquina de lavar Philco PLR12A, 12Kg\\\\\n\\\\\nR$ 2.559,90\\\\\n\\\\\nEletrodomésticos e Eletroportáteis · Philco\n- \\\\\n\\\\\nGeladeira LG Duplex Inverter, 476L\\\\\n\\\\\nR$ 3.329,10\\\\\n\\\\\nEletrodomésticos e Eletroportáteis · Magazine Luiza\\\\\n\\\\* Aplique o cupom 150LG\n- \\\\\n\\\\\nBundle Nintendo Switch 2 + EA Sports FC 27\\\\\n\\\\\nR$ 4.549,90\\\\\n\\\\\nGamer · Amazon\n- \\\\\n\\\\\nSmart Speaker Echo Dot\\\\\n\\\\\nR$ 259,00 no PixPreço R$ 649,00\\\\\n\\\\\nCasa Inteligente · Amazon\\\\\n\\\\* Aplique o cupom PRIMEDOT5\n- \\\\\n\\\\\nFrigobar Philco PFGE01, 68L\\\\\n\\\\\nR$ 809,90\\\\\n\\\\\nEletrodomésticos e Eletroportáteis · Philco\n- \\\\\n\\\\\nAr-Condicionado LG Dual Inverter AI VOICE, 9.000 BTUs\\\\\n\\\\\nR$ 2.399,00\\\\\n\\\\\nEletrodomésticos e Eletroportáteis · Magazine Luiza\\\\\n\\\\* Aplique o cupom 100LG\n- \\\\\n\\\\\nSmartwatch Samsung Galaxy Watch8 LTE, 44mm\\\\\n\\\\\nPreço anterior ~~R$ 3.499,00~~ Preço R$ 1.813,50-48%\\\\\n\\\\\nAcessórios · Amazon\n- \\\\\n\\\\\nAspirador Robô Philco PAS29A\\\\\n\\\\\nR$ 649,90\\\\\n\\\\\nEletrodomésticos e Eletroportáteis · Philco\n- \\\\\n\\\\\nSmart TV LG 48\" OLED evo AI 4K C648\\\\\n\\\\\nR$ 6.159,00\\\\\n\\\\\nSmart TVs · LG BR\\\\\n\\\\* 12% OFF no Pix + 10% extras com cupom LGESTADAO10\n\n‹›\n\nLoading...Loading...\n\nLoading...Loading...\n\nLoading...Loading...\n\nLoading...Loading...\n\nVeja mais\n\nMais lidas\n\n1.\\\\\n\\\\\nPornô gerado por IA: entenda os perigos por trás do DeepNude 2.\\\\\n\\\\\nQue fim levou a Ricardo Eletro, gigante mineira do varejo que teve mais de mil lojas no país? 3.\\\\\n\\\\\nFunkos Pop! para presentear: Pokémon, One Piece, Crepúsculo e mais em promoção 4.\\\\\n\\\\\nProjeto Orion: conheça o laboratório brasileiro que estudará microrganismos letais 5.\\\\\n\\\\\nQual a melhor fechadura digital? Confira 8 modelos\n\nPUBLICIDADE\n\nHoje\n\nEm Alta\n\nOpinião\n\nJogos _Novo_\n\nDescubra",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2000x1244-1152x648-1796695395.jpg",
+   "text": "Skip to content\n\nText\nsettings\n\nStory text\n\nSizeSmallStandardLargeWidth\n\\*StandardWideLinksStandardOrange\n\n\\\\* Subscribers only\n\nLearn more\n\nMinimize to nav\n\nNASA released the first seven images from the new Nancy Grace Roman Space Telescope on Monday, showcasing the observatory’s unique combination of deep imaging and wide-angle viewing as research teams gear up for a bonanza of cosmic discoveries.\n\nThree months since its launch from Kennedy Space Center, Florida, the Roman telescope is nearing the end of its journey to a distant observation post in deep space. One more small rocket burn with the spacecraft’s thrusters Tuesday will nudge Roman into a looping orbit around the Sun-Earth L2 Lagrange point, a gravitationally stable location nearly a million miles from Earth’s night side. The mission will begin routine science operations by early January.\n\nRoman’s optics and instruments are already in fine form, NASA officials said Monday at the annual meeting of the American Geophysical Union in San Francisco. The splendor of Roman’s first images reflected their enthusiasm.\n\n“My immediate reaction when I saw the first Roman images was just how extraordinarily beautiful the Universe really is,” said Julie McEnery, Roman’s senior project scientist at NASA’s Goddard Space Flight Center. “You look, and you could zoom in and in, and it’s just galaxies all the way down.”\n\n“I am overwhelmingly full of joy today,” said Nicky Fox, NASA’s associate administrator for science. “We are so excited to be here. Roman’s cosmic surveys are literally going to allow us to reveal billions of galaxies, thousands of supernovae, and tens of billions of stars.”\n\n## Unparalleled vision\n\nRoman opens powerful new eyes for cosmologists and astronomers, providing a field of view 100 times wider than the Hubble Space Telescope and complementing the groundbreaking work of the James Webb Space Telescope. Roman’s primary mirror measures 7.9 feet (2.4 meters) across, the same size as Hubble’s, giving the new observatory the same depth of vision as its predecessor.\n\nWhat Roman can do in a month would take Hubble a century, Fox said. But don’t give up on Hubble. NASA’s original great observatory can see more of the visible and ultraviolet spectrum than Roman, which astronomers tuned to see the Universe in near-infrared.\n\n“Roman’s observations will help us tackle some of the biggest unanswered questions in science,” said Jared Isaacman. “What is the nature of dark matter? What is causing the accelerated expansion of the Universe? How do galaxies evolve over cosmic time? How common are planetary systems throughout our galaxy? And ultimately, how unique is our own place in the Universe?”\n\nAll this means Roman will produce a lot of data. Roman will generate 20 petabytes (20,000 terabytes) of data over its five-year prime mission, 50 times more than Hubble has delivered since its launch nearly 37 years ago.\n\n“Somewhere in this enormous volume of information Roman will return may also be answers to questions this generation has never even thought to ask,” Isaacman said.\n\nOne of Roman’s first images shows Carina Nebula, a dynamic star-forming cloud of dust famously seen in iconic images from Hubble and Webb. With more than a billion pixels, Roman covers more than 19,000 square light-years, most of which had never been observed in high resolution before, NASA said. Stars are continuously igniting and dying across the nebula, some 7,500 light-years from Earth.\n\nWinds of high-energy radiation blew open a bubble the nebula’s center. One of the Universe’s most famous vistas, nicknamed the “cosmic cliffs” of Carina, lies at the bottom of the bubble.\n\n“The images we are sharing today are less a measure of Roman’s limits than an introduction to the scale of work ahead, as this remarkable observatory begins assembling a record of the Universe, unlike anything scientists have ever seen before,” Isaacman said.\n\nIn another image, Roman pointed toward the chaotic, crowded center of the Milky Way galaxy, where stars, planets, black holes, and gas swirl around the supermassive black hole Sagittarius A\\*. Scientists stitched together 28 Roman fields of view to create this mosaic of 300 million stars. The telescope will return to the same field thousands of times throughout its mission, McEnery said, so astronomers can study the ever-changing galactic core in search of exoplanets and other cosmic treasures hiding in the rough.\n\nEveryone with a backyard telescope knows Orion Nebula, the fuzzy-looking “star” sitting in Orion’s sword. The best viewing of Orion in the Northern Hemisphere comes in the winter months. Look up and find it tonight. NASA released a sprawling mosaic of Orion Nebula from Roman, which imaged it over the course of 10 hours. The wispy reaches of Orion Nebula, some 1,500 light-years from Earth, cover an area of the sky equivalent to four full Moons.\n\n“In visible light this area is mostly dark, hidden behind dust clouds,” said Robert Hurt, an astronomer working on the Roman commissioning team at Caltech’s Infrared Processing and Analysis Center. “But in near-infrared light, that starts to melt away, revealing a remarkable region of star formation with deep red protostars shrouded in dust, wild, twisted cavities hollowed out by jets, all revealed at the exquisite resolution made possible by Roman.”\n\nOrion Nebula hangs in one of most well-studied slivers of the sky, with photographs of it dating back to 1880. Lower-resolution views of Orion Nebula abound, but sharp-eyed space telescopes have seen only small sections. “Roman extends those high-res windows over the entire nebula, revealing more of the star factory’s cosmic ecosystem with detail so crisp we can see disks of gas and dust that may form planets around some of its very young stars,” Hurt said.\n\n## Keep counting\n\nSixty million light-years away, the galaxy Fornax A and its galactic companion NGC 1317 fill the field of another one of Roman’s mosaics. Fornax A is one of the Universe’s brightest radio galaxies, with a long history of study. Astronomers had to wait for Roman for their first high-resolution view of the entire galaxy, revealing a disordered shape left behind from a merger with another galaxy 3 billion years ago. Stars strewn into the galaxy’s outermost frontiers stand out like grains of sand.\n\n“Its complex past is revealed through extended shells, streams, and arcs that, at first glance, appear to be dust,” said Josh Schlieder, Roman’s deputy senior project scientist at Goddard. “But Roman’s fine resolution reveals this haze to be multitudes of individual stars. They are cast across vast gulfs of space, covering hundreds of thousands of light-years in this image, and bear the gravitational imprint of past interactions and a major galaxy merger.”\n\nNumerous galaxies lurk behind Fornax A, teasing Roman’s deep field-imaging prowess. In another image released Monday, Roman stared into a patch of sky populated by hundreds of galaxies in a cluster named Abell 3128, with countless more galaxies photobombing. This image begins to expose the underlying framework of the Universe, known as the cosmic web, said Dominic Benford, Roman’s program scientist at NASA Headquarters.\n\n“This cosmic highway connects the things we see with that which we cannot see,” Benford said. “Those are dark energy and dark matter. These two poorly understood aspects of our Universe drive its evolution and its expansion.”\n\nThe gravitational pull from dark matter attracts galaxies into groups. Dark energy is the mysterious force pushing or pulling everything apart.\n\n“Now, Roman’s bigger picture yields us these captivating vistas of this cosmic web,” Benford said. “It divulges new clues to the inner workings of how our Universe works that we have not had access to until now.”\n\nScientists hope Roman’s observations of the Universe’s grandest structures will find the fingerprints of dark matter and dark energy. “Those visible traces show us how dark matter and dark energy have influenced the Universe,” Benford said.\n\nCloser to home, Roman peered into the Large Magellanic Cloud, a satellite galaxy of the Milky Way. Roman spent 28 hours collecting the faint light from the LMC, amounting to 2.5 terabytes of data and 10 to 15 million stars. Once again, Roman found numerous ancient galaxies scattered behind the stars in the foreground.\n\nThe final piece of imagery released Monday is a taste of what’s to come. It shows Roman’s skill at blotting out starlight with a coronagraph, an instrument that uses masks and large-format self-flexing mirrors to obscure the bright rays of a distant star without blocking the tenuous light reflected off of any nearby planets. Astronomers will use the coronagraph to study the sizes, atmospheres, and structures of these distant worlds.\n\nRoman’s success in suppressing the light from the bright nearby star Miaplacidus, or Beta Carina, bodes well for future exoplanet observations. Scientists chose this star, which lacks any planets, as a test case for the coronagraph’s performance.\n\n“With this technology, Roman will unveil smaller, older, and cooler worlds than previous direct imaging efforts ever have, and it’ll bring us that one monumental leap closer to finding rocky planets more like our own around a Sun-like star,” said Shawn Domagal-Goldman, director of NASA’s astrophysics division.\n\nAmerican taxpayers paid more than $4.3 billion to develop, build, launch, and operate the Roman telescope. Buoyed by Monday’s splash of imagery, NASA will release the first package of calibration data from Roman later this week. Astronomers expect a waterfall of data over at least the next five years, and probably into the 2040s and beyond. All of Roman’s observations will be released to the public as soon as they are processed.\n\nSo, supercharge your broadband connection and start downloading. Here’s the first batch.\n\n“When these are released and you can see these in full resolution, I encourage you all to do that, and I think you’ll just be left in a state of wonder at what is out there,” Schlieder said.\n\n[](https://arstechnica.com/author/stephenclark/)\n\nStephen Clark Space Reporter\n\nStephen Clark Space Reporter\n\nStephen Clark is a space reporter at Ars Technica, covering private space companies and the world’s space agencies. Stephen writes about the nexus of technology, science, policy, and business on and off the planet.\n\n101 Comments\n\nComments\n\nForum view\n\nLoading comments...\n\nPrev story\n\nNext story\n\n1. [](https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/)\n\n1. Recovered files expose years of bar exam tampering in Arkansas\n\n2. 2. Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz\n\n3. 3. New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head\n\n4. 4. NASA's Roman telescope opens its eyes to an infinitude of galactic wonders\n\n5. 5. Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious\n\nCustomize\n\n- Dashboard\n- Edit Post\n\n- Howdy, Account\n\n  - AccountEdit Profile\n  - Log Out\n\n- Connecting…\n\nSign in dialog...",
    "text_source": "firecrawl",
    "images": [
-    "https://www.estadao.com.br/resizer/v2/ZJIEGHTD5RE4XFB45IYAKI56SI.jpg?quality=80&auth=733f14e71363ab1b40911ec0355a788b0351a176a2dfecf6cf5d9d4f1b57a9ad&width=710",
-    "https://www.estadao.com.br/resizer/v2/ZJIEGHTD5RE4XFB45IYAKI56SI.jpg?quality=80&auth=733f14e71363ab1b40911ec0355a788b0351a176a2dfecf6cf5d9d4f1b57a9ad&width=1200&height=630&smart=true",
-    "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fd32dgtrnmhd45e.cloudfront.net%2F11-28-2026%2Ft_22839f5802254ae0a6a0ddf7f2c7ed73_name_THUMBS_YOUTUBE__1_.jpg?quality=80&auth=fea76679dae8b43ad75ce94c3380ee80ccc9c573cb439d785d219c34c02eff4d&width=520&height=292&smart=true",
-    "https://assets.estadao.com.br/pw/img/selo-news-friday-ultima-chance-banner.png",
-    "https://www.estadao.com.br/resizer/v2/ZJIEGHTD5RE4XFB45IYAKI56SI.jpg?quality=80&auth=733f14e71363ab1b40911ec0355a788b0351a176a2dfecf6cf5d9d4f1b57a9ad&width=1200",
-    "https://assets.estadao.com.br/plataforma-vendas/pw-images/selo-news-friday-testeira.png",
-    "https://e-afiliacao.estadao.com.br/storage/products/37108d0bff0cb815b4539b22524aa55b63ec258ec9f4aea7a68caa0dd108f739.jpg",
-    "https://e-afiliacao.estadao.com.br/storage/products/e57db2c9ec9f44ea0d4658869535729b8870e9665cc35954872e66e0e8a12252.jpg",
-    "https://e-afiliacao.estadao.com.br/storage/products/20ba7f65ce88ea67e6dc90cdb869c02f02e562f16599a1a0b31b92623dbde5ef.png",
-    "https://m.media-amazon.com/images/I/41yRUnIzngL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/515WXCl5jJL._SL500_.jpg",
-    "https://e-afiliacao.estadao.com.br/storage/products/b829335cdf4bf936b33ecb2225ded137ffa10dfa48029561d256c042659f5dc6.jpg",
-    "https://e-afiliacao.estadao.com.br/storage/products/3fa4eef298f5771cb02e4c30e6ce810e9ad464b1cb2aff8e2a59624a811e5abf.jpg"
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2000x1244-1152x648-1796695395.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2023/06/clarkstephenheadshot-md.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-97702476-500x500-1796680764.jpg"
    ],
    "videos": [],
    "keywords": [
-    "EUA",
-    "IA"
+    "Roman"
    ],
    "searches": [
-    "eua ia",
-    "iasd eua",
-    "china e eua",
-    "independencia dos eua ia",
-    "china vs eua ia"
+    "romance",
+    "romantic homicide",
+    "roman telescope first images",
+    "romanticas",
+    "romantico anonimo",
+    "romanos"
    ]
   },
   {
-   "id": "xacaodebigtechsemnovopacotefiscalentenda",
-   "title": "Governo propõe taxação de Big Techs em novo pacote fiscal; entenda",
-   "source": "TecMundo",
-   "url": "https://www.estadao.com.br/tecmundo/big-techs/governo-propoe-taxacao-de-big-techs-em-novo-pacote-fiscal-entenda/",
-   "published": "2026-12-07T21:18:00+00:00",
-   "summary": "",
-   "score": 5.94,
-   "why": [
-    "2 sites cobrindo"
-   ],
-   "also_in": [
-    {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/forbes-money/2026/12/entenda-o-novo-pacote-fiscal-do-governo-lula-que-preve-economia-de-r-784-bilhoes/"
-    },
-    {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/forbes-money/2026/12/pacote-fiscal-de-lula-preve-limitar-alta-dos-gastos-a-menos-de-2-se-divida-subir/"
-    }
-   ],
-   "image": "https://www.estadao.com.br/resizer/v2/RBGKFUWUKFENDHLGLVQPCYSOYQ.jpg?quality=80&auth=3187457fa3204e87c5c246547856c00f5114f5121615ef0a8c4c70240a7d3dad&width=710",
-   "text": "Home Estadão\n\nTecMundo Jornal do Carro E-Investidor Pulsa Paladar Descubra Assine\n\nRádio EldoradoEm AltaOpinião - Colunas do dia_Novo_ \nEntrar\n\nTecMundo Jornal do Carro E-Investidor Pulsa Paladar Descubra Assine\n\nHoje TecMundo JC E-Investidor Pulsa Paladar Descubra Assine\n\nHome - Big Techs \n\nPUBLICIDADE\n\nPor Felipe Vitor Vidal Neri\n\n07/12/2026 \\| 18h18\n\nNotícia de presente\n\nClientes encontram mais de R$ 7 mil em novo aplicativo da Caixa; veja como consultar\n\n1:17\n\n**O governo Lula pretende taxar as Big Techs** para ampliar a arrecadação federal. A informação foi confirmada após o anúncio do novo pacote fiscal. A medida foi divulgada nesta segunda-feira (7) e pode gerar uma receita de aproximadamente R$ 7 bilhões aos cofres públicos, caso aprovada.\n\nPUBLICIDADE\n\nA proposta do governo é que as gigantes de tecnologia **passem a pagar a Contribuição de Intervenção no Domínio Econômico (CIDE)**. Esse tipo de tributo pode ser instituído pela União como uma forma de intervir em determinados segmentos da economia.\n\n### Informação em dia porR$1,90/mês\\*\n\nSaia das distrações e atualize-se com informação que realmente importam!\n\nSem distração, atualize-se com informação que realmente importam!\n\nASSINE O ESTADÃO\n\n\\*Preço promocional por tempo determinado, consulte as condições.\n\nDiferente de impostos comuns, **A CIDE serve como um instrumento da política econômica para influenciar preços, incentivar a produção nacional ou equilibrar um mercado específico**. Uma das regras desse tributo é que todo o valor arrecadado deve ser obrigatoriamente investido na área que justificou a criação dessa contribuição.\n\nNo Brasil, há dois principais tipos de CIDE em atividade: a de combustíveis e a de remessas. A CIDE para combustíveis incide sobre a importação e a comercialização de petróleo, gás natural e derivados. A arrecadação vai para programas de infraestrutura de transportes, projetos ambientais ligados ao setor e afins.\n\nPUBLICIDADE\n\nJá o CIDE para remessas cobra uma alíquota de 10% sobre valores enviados ao exterior por empresas brasileiras para pagar royalties, transferência de tecnologia, etc. O dinheiro arrecadado financia o Fundo Nacional de Desenvolvimento Científico e Tecnológico (FNDCT).\n\nPacote também indica tributações de instituições financeiras, investimentos e no setor agrícola Foto: Wilton Junior/ Estadão\n\nDetalhes adicionais sobre essa taxação das Big Techs não foram disponibilizados, mas integra uma série de medidas que visam ampliar a arrecadação do governo federal em mais de R$ 30 bilhões.\n\nInformação de credibilidadeporR$1,90/mês\\*APROVEITE A OFERTA\\\\\n\\*Preço promocional por tempo determinado, consulte as condições.\n\n### O que mais o pacote fiscal contempla?\n\n- Além da tributação das gigantes de tecnologia, o governo cogita aumentar de 20% para 25% a alíquota de Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos, com expectativa de arrecadação de R$ 5 bilhões;\n- Outra medida envolve a cobrança do Imposto sobre Operações Financeiras (IOF) em investimentos atualmente isentos do Imposto de Renda, como LCI e LCA, objetivando uma arrecadação de R$ 4 bilhões;\n- Emendas parlamentares, custo da máquina pública e fundos partidários e eleitorais devem receber uma redução na casa dos 40%;\n- Todas as medidas devem gerar um impacto de cerca de R$ 100 bilhões.\n\nPor falar em grandes empresas, a SpaceX e Tesla não chegaram a um acordo e encerraram as negociações para fusão. Não esqueça de continuar ligado no **TecMundo** para acompanhar outros artigos como esse e não perder as principais informações da indústria de tecnologia.\n\nPUBLICIDADE\n\nCompartilhar\n\nSiga nas redes\n\nSiga o Estadão no Google\n\nEncontrou algum erro? Entre em contato\n\nTudo sobre\n\n- big techs\n- [governo Lula \\[2023 - 2026\\]](https://www.estadao.com.br/tudo-sobre/governo-lula/)\n\n### Ofertas\n\n- \\\\\n\\\\\nAspirador Robô Philco PAS29A\\\\\n\\\\\nR$ 649,90\\\\\n\\\\\nEletrodomésticos e Eletroportáteis · Philco\n- \\\\\n\\\\\nSmart TV LG 48\" OLED evo AI 4K C648\\\\\n\\\\\nR$ 6.159,00\\\\\n\\\\\nSmart TVs · LG BR\\\\\n\\\\* 12% OFF no Pix + 10% extras com cupom LGESTADAO10\n- \\\\\n\\\\\nSmart Speaker Echo Dot\\\\\n\\\\\nR$ 259,00 no PixPreço anterior ~~R$ 649,00~~ Preço R$ 389,00-40%\\\\\n\\\\\nCasa Inteligente · Amazon\\\\\n\\\\* Aplique o cupom PRIMEDOT5\n- \\\\\n\\\\\nFrigobar Philco PFGE01, 68L\\\\\n\\\\\nR$ 809,90\\\\\n\\\\\nEletrodomésticos e Eletroportáteis · Philco\n- \\\\\n\\\\\nCooktop de indução Philco PCT05IFP, 5 bocas\\\\\n\\\\\nR$ 2.399,90\\\\\n\\\\\nEletrodomésticos e Eletroportáteis · Philco\n- \\\\\n\\\\\nAr-Condicionado LG Dual Inverter AI VOICE, 9.000 BTUs\\\\\n\\\\\nR$ 2.399,00\\\\\n\\\\\nEletrodomésticos e Eletroportáteis · Magazine Luiza\\\\\n\\\\* Aplique o cupom 100LG\n- \\\\\n\\\\\nGeladeira LG Duplex Inverter, 476L\\\\\n\\\\\nR$ 3.329,10\\\\\n\\\\\nEletrodomésticos e Eletroportáteis · Magazine Luiza\\\\\n\\\\* Aplique o cupom 150LG\n- \\\\\n\\\\\nSmartwatch Samsung Galaxy Watch8 LTE, 44mm\\\\\n\\\\\nPreço anterior ~~R$ 3.499,00~~ Preço R$ 2.449,00-30%\\\\\n\\\\\nAcessórios · Amazon\n- \\\\\n\\\\\nBundle Nintendo Switch 2 + EA Sports FC 27\\\\\n\\\\\nR$ 4.549,90\\\\\n\\\\\nGamer · Amazon\n- \\\\\n\\\\\nMáquina de lavar Philco PLR12A, 12Kg\\\\\n\\\\\nR$ 2.559,90\\\\\n\\\\\nEletrodomésticos e Eletroportáteis · Philco\n\n‹›\n\nLoading...Loading...\n\nLoading...Loading...\n\nLoading...Loading...\n\nLoading...Loading...\n\nVeja mais\n\nMais lidas\n\n1.\\\\\n\\\\\nPlay Store oferece apps pagos de graça por tempo limitado; baixe agora 2.\\\\\n\\\\\nPornô gerado por IA: entenda os perigos por trás do DeepNude 3.\\\\\n\\\\\n‘A mudança deve ser agora’, alerta executivo da IBM sobre criptografia pós-quântica 4.\\\\\n\\\\\nGoverno propõe taxação de Big Techs em novo pacote fiscal; entenda 5.\\\\\n\\\\\nHospital Albert Einstein investiga suposto vazamento de dados sensíveis de pacientes\n\nPUBLICIDADE\n\nHoje\n\nEm Alta\n\nOpinião\n\nJogos _Novo_\n\nDescubra",
-   "text_source": "firecrawl",
-   "images": [
-    "https://www.estadao.com.br/resizer/v2/RBGKFUWUKFENDHLGLVQPCYSOYQ.jpg?quality=80&auth=3187457fa3204e87c5c246547856c00f5114f5121615ef0a8c4c70240a7d3dad&width=710",
-    "https://www.estadao.com.br/resizer/v2/KUSVDJPCO5CNPIBZDLKJX5IEXA.jpg?quality=80&auth=494cf67170db6dfaac4b966a18ea110334982e7cca1893bd80684419fd489eb0&width=1200&height=630&focal=1253,634",
-    "https://www.estadao.com.br/resizer/v2/LPJF5US4QBI4JHMRNKVQAVQF4M.png?quality=80&auth=e19ab1e0f82003727d62ef395e08f7592ebc72b6c7f50b824de1988a8d0ae647&width=60&height=60&smart=true",
-    "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fd32dgtrnmhd45e.cloudfront.net%2F12-03-2026%2Ft_256632ffa0ae466aa377195e48befb7b_name_NOVAS_CAPAS_V_DEOS_TECMUNDO_SOCIAL.jpg?quality=80&auth=1a46918c3cd98382f647cfae6554a607355a3559a4a446e168a8dae03e1905e0&height=400",
-    "https://cloudfront-us-east-1.images.arcpublishing.com/estadao/Z3O6OIPW6RC67LL55INUKOTVL4.png",
-    "https://cloudfront-us-east-1.images.arcpublishing.com/estadao/KMMZKL7UCNBXBLTYT2WOLTLVOA.png",
-    "https://www.estadao.com.br/resizer/v2/RBGKFUWUKFENDHLGLVQPCYSOYQ.jpg?quality=80&auth=3187457fa3204e87c5c246547856c00f5114f5121615ef0a8c4c70240a7d3dad&width=1200",
-    "https://e-afiliacao.estadao.com.br/storage/products/6dbbef1f98bdf05648f89d7ab2b103167e4baa082dafc99fa27e6cb1868974ac.jpg",
-    "https://e-afiliacao.estadao.com.br/storage/products/3d384b72b0d70d7b2a8c85bb335187b01146e1b6e859001e3e766dd941ffd4a4.jpg",
-    "https://m.media-amazon.com/images/I/515WXCl5jJL._SL500_.jpg",
-    "https://e-afiliacao.estadao.com.br/storage/products/b829335cdf4bf936b33ecb2225ded137ffa10dfa48029561d256c042659f5dc6.jpg",
-    "https://e-afiliacao.estadao.com.br/storage/products/37108d0bff0cb815b4539b22524aa55b63ec258ec9f4aea7a68caa0dd108f739.jpg",
-    "https://e-afiliacao.estadao.com.br/storage/products/3fa4eef298f5771cb02e4c30e6ce810e9ad464b1cb2aff8e2a59624a811e5abf.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "Big",
-    "Techs"
-   ],
-   "searches": [
-    "big techs",
-    "big techs o que são",
-    "big techs e a extrema direita",
-    "big techs ian neves",
-    "big techs stf",
-    "big techs intoxica"
-   ]
-  },
-  {
-   "id": "416amazonechotimesmartalarmclockdealsale",
-   "title": "Amazon’s Echo Time is back down to its Black Friday price",
+   "id": "234megaspeedchipdiversionindictmentusdoj",
+   "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
    "source": "The Verge",
-   "url": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
-   "published": "2026-12-07T20:22:14+00:00",
-   "summary": "Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. One of the most notable discounts is on the new Echo Time, which is once again down to its […]",
-   "score": 5.88,
-   "why": [
-    "2 sites cobrindo"
-   ],
-   "also_in": [
-    {
-     "source": "The Verge",
-     "url": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy"
-    },
-    {
-     "source": "Popsci",
-     "url": "https://www.popsci.com/science/what-is-cenote-why-so-many-mexico/"
-    }
-   ],
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268832_Amazon_Echo_Time_JTuohy_0016.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "text": "Skip to main content\n\nThe homepageThe VergeThe Verge logo.\n\nSubscribe Sign In\n\nThe homepageThe VergeThe Verge logo.\n\nSubscribe\n\nNotifications\n\nNotifications\n\nHamburger Navigation Button\n\nNavigation Drawer\n\nThe VergeThe Verge logo.\n\n- Login\n/\nSign Up\n\ncloseClose\n\nSearch\n\nLightSystemDark\n\nSubscribe\n\n- Facebook\n- Threads\n- Instagram\n- Youtube\n- RSS\n\nComments Drawer\n\nNotifications\n\nComments\n\n- Gadgets\n\n- Verge Shopping\n\n- Deals\n\n# Amazon’s Echo Time is back down to its Black Friday price\n\nThe smart alarm clock is packed with features to make waking up easier and help you feel more rested.\n\nThe smart alarm clock is packed with features to make waking up easier and help you feel more rested.\n\nbySheena Vasani\n\nDec 7, 2026, 3:22 PM EST\n\n- Link\n\n- Share\n\nComments00Comments\n\nIf you buy something from a link, The Verge may earn a commission. See our ethics statement.\n\n_The Echo Time is back at its Black Friday all-time low price in multiple colors._Photo: Jennifer Pattison Tuohy / The Verge\n\n[](https://www.theverge.com/authors/sheena-vasani)\n\nSheena Vasaniwrites about tech news, reviews gadgets, and helps readers save money by highlighting deals and product recommendations for _The Verge_.\n\nAmazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. One of the most notable discounts is on the new **Echo Time**, which is once again down to its all-time low of $99.99 ($100 off) at Amazon and Best Buy. That discount puts Amazon’s latest smart alarm clock on par in terms of price with the smaller (and in some ways, inferior) Echo Spot.\n\n[](https://www.amazon.com/dp/B0FRPDXJYC/?tag=theverge02-20&ascsubtag=__vg0000zwD__1051416__1039571________________google.com)[](https://www.amazon.com/dp/B0FRPDXJYC/?tag=theverge02-20&ascsubtag=__vg0000zwD__1051416__1039571________________google.com)\n\n### Amazon Echo Time\n\n$100$20050% off\n\n$100\n\n$100 at Amazon $100 at Best Buy\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\nThe Alexa-enabled smart alarm clock builds upon the Echo Spot with a larger, fully circular 3.2-inch touchscreen that makes it easier to check the time from across the room. Unlike other Echo smart displays, the Time prioritizes the clock, returning to your chosen clockface after completing tasks. My colleague Jennifer Pattison Tuohy liked that it lets you set alarms directly on the touchscreen, meaning you don’t have to use voice commands (the Echo Spot only supports voice for setting alarms). The Time also offers several ways to make waking up easier, including an optional sleep-sensing feature that uses ultrasound to estimate your sleep stage and wake you when you’re likely to feel more rested. It also features a sunrise alarm that gradually brightens the display with warm hues and alarm tones that intensify each time you hit snooze.\n\n### Related\n\n- Echo Spot review: this smart alarm clock hits a sweet spot\n\nYou can use the Echo Time to play music, set timers, control smart home devices like thermostats, and even check your video doorbell. It also features a built-in smart home hub with support for Zigbee, Thread, and Matter, so you can pair it with compatible smart lights and have them gradually brighten alongside the display in the morning.\n\n##### Read our hands-on impressions of the Echo Time.\n\n## Verge Shopping\n\nSign up to get the best deals on products we’ve found and tested sent to your inbox.\n\nEmail (required)\n\nSign Up\n\nBy providing your information, you agree to our Terms of Use and our Privacy Policy. We use vendors that may also process your information to help provide our services. This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.\n\n0 Comments\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Sheena Vasani\n- Deals\n\n- Gadgets\n\n- Verge Shopping\n\nClose\n\n## Get the best deals in your inbox\n\nCreate a free account and sign up for Verge Shopping, our newsletter featuring the best deals on products we’ve tested and recommend.\n\nCreate a free account\n\nor\n\nSubscribe to The Verge\n\nAlready have an account? Sign In\n\nBack to Verge Homepage\n\nNo thanks, keep reading\n\nThe Verge\n\n# Sign in or  create an account\n\nThis email will be used to sign into The Verge. By submitting your email, you agree to our Terms and Privacy Policy to receive email correspondence from us.\n\nEmail:\n\nContinue with email\n\nor\n\nSign in with GoogleSign in with FacebookSign in with Apple\n\n## Privacy Center\n\nWhen you visit our website, we store cookies on your browser to collect information. The information collected might relate to you, your preferences or your device, and is mostly used to make the site work as you expect it to and to provide a more personalized web experience. However, you can choose not to allow certain types of cookies, which may impact your experience of the site and the services we are able to offer. Click on the different category headings to find out more and change our default settings according to your preference. You cannot opt-out of our First Party Strictly Necessary Cookies as they are deployed in order to ensure the proper functioning of our website (such as prompting the cookie banner and remembering your settings, to log into your account, to redirect you when you log out, etc.). For more information about the First and Third Party Cookies used please follow this link.\n\nCookie Policy\nVendor List\n\nAllow All\n\n### Manage Consent Preferences\n\n#### Strictly Necessary Cookies\n\nEssential\n\nThese cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any personally identifiable information.\n\n- ##### Functional Cookies\n\nEssential\n\nThese cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.\n\nView Vendor Details\n\n#### Allow the Sale or Sharing/Targeted Advertising\n\nAllow the Sale or Sharing/Targeted Advertising\n\nAs a valued user, we are providing you the ability to opt-out from the sharing of your personal information to advertisers and social media companies at any time across business platform, services, businesses and devices. You can opt-out of the sharing of your personal information by using this toggle switch. For more information on your rights and options see our privacy notice.\n\n- ##### Performance Cookies\n\nSwitch Label\n\nThese cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site, and will not be able to monitor its performance.\n\n- ##### Social Media & Embedded Content\n\nSwitch Label\n\nContent embedded on our sites (e.g. social media posts, video clips, polls and games) originates from third party sources such as social media platforms, video sharing sites, or other third party websites. When this content loads on pages you visit, any cookies or similar tracking technologies set by the third party source in connection with that content may also load. Vox Media doesn't set these cookies and doesn't control them. These cookies may be capable of tracking your browser across sites and/or building a profile of your interests. Not allowing these cookies will impact what content you can see and engage with on our sites.\n\n- ##### Targeting Cookies\n\nSwitch Label\n\nThese cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly personal information, but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.\n\nView Vendor Details\n\nBack Button\n\n### Vendors List\n\nSearch Icon\n\nFilter Icon\n\nClear\n\n- checkbox labellabel\n\nApplyCancel\n\nConsentLeg.Interest\n\ncheckbox labellabel\n\ncheckbox labellabel\n\ncheckbox labellabel\n\nReject AllConfirm My Choices\n\n[](https://www.onetrust.com/products/cookie-consent/)\n\nBack to Verge Homepage\n\nClose\n\n## You’re in! Let’s get you the deals.\n\nYour account is ready. Sign up for Verge Shopping below, and add The Verge Daily if you’d like.\n\nSign Up and Continue Reading\n\n## Most Popular\n\nMost Popular\n\n1. Trump reportedly used TikTok settlement to fund DC arch and ballroom projects\n\n2. Apple could build an App Store for AI agents\n\n3. Welcome to the age of AI paranoia\n\n4. Framework’s Laptop 12 is still flawed but it’s more fun with Linux\n\n5. The Kindle is finally a great gadget\n\n## Verge Shopping\n\nSign up to get the best deals on products we’ve found and tested sent to your inbox.\n\nEmail (required)\n\nSign Up\n\nBy providing your information, you agree to our Terms of Use and our Privacy Policy. We use vendors that may also process your information to help provide our services. This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.\n\nAdvertiser Content From\\\\\n\\\\\n\\\\\n\\\\\nThis is the title for the native ad\\\\\n\\\\\n\n## More in Gadgets\n\nThe PlayStation 5 is back in stock\n\nApple and Sony’s latest noise-canceling earbuds have never been cheaper\n\n2026 was the make-or-break year for foldable phones\n\n6\n\nVerge Score\n\nFramework’s Laptop 12 is still flawed but it’s more fun with Linux\n\nHallmark’s PlayStation ornament is a great console replica for just $20\n\nA great new app for saving almost anything\n\nThe PlayStation 5 is back in stock\n\nBrad BourqueTwo hours ago\n\nApple and Sony’s latest noise-canceling earbuds have never been cheaper\n\nCameron Faulkner10:20 AM EST\n\n2026 was the make-or-break year for foldable phones\n\nDominic Preston8:00 AM ESTCommentsComment Icon Bubble7\n\nFramework’s Laptop 12 is still flawed but it’s more fun with Linux\n\nAntonio G. Di BenedettoDec 6CommentsComment Icon Bubble58\n\nHallmark’s PlayStation ornament is a great console replica for just $20\n\nBrandon WidderDec 5CommentsComment Icon Bubble4\n\nA great new app for saving almost anything\n\nDavid PierceDec 5CommentsComment Icon Bubble28\n\nAdvertiser Content From\\\\\n\\\\\n\\\\\n\\\\\nThis is the title for the native ad\n\n## Top Stories\n\n7:30 AM EST\n\nWelcome to the age of AI paranoia\n\n10:44 AM EST\n\nThe $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started\n\n7:00 AM EST\n\nThe biggest game of the year is made up of the tiniest details\n\n8:00 AM EST\n\n2026 was the make-or-break year for foldable phones\n\nDec 6\n\nFramework’s Laptop 12 is still flawed but it’s more fun with Linux\n\nNotifications Drawer\n\nThe VergeThe Verge logo.\n\nSign in to see your notifications or create an account to join the conversation.\n\nSign in\n\n## Privacy Center\n\nWhen you visit our website, we store cookies on your browser to collect information. The information collected might relate to you, your preferences or your device, and is mostly used to make the site work as you expect it to and to provide a more personalized web experience. However, you can choose not to allow certain types of cookies, which may impact your experience of the site and the services we are able to offer. Click on the different category headings to find out more and change our default settings according to your preference. You cannot opt-out of our First Party Strictly Necessary Cookies as they are deployed in order to ensure the proper functioning of our website (such as prompting the cookie banner and remembering your settings, to log into your account, to redirect you when you log out, etc.). For more information about the First and Third Party Cookies used please follow this link.\n\nCookie Policy\nVendor List\n\nAllow All\n\n### Manage Consent Preferences\n\n#### Strictly Necessary Cookies\n\nEssential\n\nThese cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any personally identifiable information.\n\n- ##### Functional Cookies\n\nEssential\n\nThese cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.\n\nView Vendor Details\n\n#### Allow the Sale or Sharing/Targeted Advertising\n\nAllow the Sale or Sharing/Targeted Advertising\n\nAs a valued user, we are providing you the ability to opt-out from the sharing of your personal information to advertisers and social media companies at any time across business platform, services, businesses and devices. You can opt-out of the sharing of your personal information by using this toggle switch. For more information on your rights and options see our privacy notice.\n\n- ##### Performance Cookies\n\nSwitch Label\n\nThese cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site, and will not be able to monitor its performance.\n\n- ##### Social Media & Embedded Content\n\nSwitch Label\n\nContent embedded on our sites (e.g. social media posts, video clips, polls and games) originates from third party sources such as social media platforms, video sharing sites, or other third party websites. When this content loads on pages you visit, any cookies or similar tracking technologies set by the third party source in connection with that content may also load. Vox Media doesn't set these cookies and doesn't control them. These cookies may be capable of tracking your browser across sites and/or building a profile of your interests. Not allowing these cookies will impact what content you can see and engage with on our sites.\n\n- ##### Targeting Cookies\n\nSwitch L",
-   "text_source": "firecrawl",
-   "images": [
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268832_Amazon_Echo_Time_JTuohy_0016.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268832_Amazon_Echo_Time_JTuohy_0016.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268832_Amazon_Echo_Time_JTuohy_0016.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/SHEENA_BLURPLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268832_Amazon_Echo_Time_JTuohy_0005.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268832_Amazon_Echo_Time_JTuohy_0005.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/247361_PS5_Pro_VPavic_182.jpg.webp?quality=90&strip=all&crop=0.47794117647059%2C0%2C99.044117647059%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/airpodssony.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/FOLDABLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268894_Framework_Laptop_12_2026_Fedora_Linux_ADiBenedetto_0026.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/psornament.jpg?quality=90&strip=all&crop=0%2C0.011679514132211%2C100%2C99.976640971736&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/installer-154.jpg?quality=90&strip=all&crop=7.7717391304348%2C0%2C84.45652173913%2C100&w=2400"
-   ],
-   "videos": [],
-   "keywords": [
-    "Echo",
-    "Time",
-    "Black"
-   ],
-   "searches": []
-  },
-  {
-   "id": "tejausacriptografiaposquanticamasnaosabe",
-   "title": "Você provavelmente já usa criptografia pós-quântica, mas não sabe",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/07/seguranca/voce-provavelmente-ja-usa-criptografia-pos-quantica-mas-nao-sabe/",
-   "published": "2026-12-07T20:02:53+00:00",
-   "summary": "A transição para a criptografia pós-quântica ocorre atrás das telas que você usa todo dia; entenda o que isso muda na sua vida O post Você provavelmente já usa criptografia pós-quântica, mas não sabe apareceu primeiro em Olhar Digital .",
-   "score": 5.86,
-   "why": [
-    "2 sites cobrindo"
-   ],
-   "also_in": [
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/07/seguranca/saiba-se-a-criptografia-pos-quantica-afeta-seu-whatsapp-e-pix/"
-    },
-    {
-     "source": "TecMundo",
-     "url": "https://www.estadao.com.br/tecmundo/ciberseguranca/a-mudanca-deve-ser-agora-alerta-executivo-da-ibm-sobre-criptografia-pos-quantica/"
-    }
-   ],
-   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/Computacao-quantica-1024x576.jpg",
-   "text": "- Segurança e Privacidade\n\n# Você provavelmente já usa criptografia pós-quântica, mas não sabe\n\nA transição para a criptografia pós-quântica ocorre atrás das telas que você usa todo dia; entenda o que isso muda na sua vida\n\n[](https://olhardigital.com.br/author/pedro-spadoni/)\n\nPedro Spadoni07/12/2026 17:02\n\nPrefira o OD no Google\n\n0 WhatsApp WhatsApp Instagram Facebook LinkedIn\n\nTransformação da criptografia chegará ao usuário por meio de atualizações - Imagem: dee karen/Shutterstock\n\nCompartilhe:\n\n[](whatsapp://send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F07%2Fseguranca%2Fvoce-provavelmente-ja-usa-criptografia-pos-quantica-mas-nao-sabe%2F \"Compartilhar no Whatsapp\")[](https://api.whatsapp.com/send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F07%2Fseguranca%2Fvoce-provavelmente-ja-usa-criptografia-pos-quantica-mas-nao-sabe%2F \"Compartilhar no Whatsapp Web\")[](https://www.instagram.com/olhardigital \"Olhar Digital no Instagram\")[](https://www.facebook.com/dialog/share?app_id=1882213598731962&display=popup&href=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F07%2Fseguranca%2Fvoce-provavelmente-ja-usa-criptografia-pos-quantica-mas-nao-sabe%2F \"Compartilhar no Facebook\")[](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F07%2Fseguranca%2Fvoce-provavelmente-ja-usa-criptografia-pos-quantica-mas-nao-sabe%2F&title=Voc%C3%AA+provavelmente+j%C3%A1+usa+criptografia+p%C3%B3s-qu%C3%A2ntica%2C+mas+n%C3%A3o+sabe%20-%20Olhar%20Digital&source=Olhar%20Digital \"Compartilhar no Linkedin\")[](https://t.me/share/url?url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F07%2Fseguranca%2Fvoce-provavelmente-ja-usa-criptografia-pos-quantica-mas-nao-sabe%2F&text=Voc%C3%AA+provavelmente+j%C3%A1+usa+criptografia+p%C3%B3s-qu%C3%A2ntica%2C+mas+n%C3%A3o+sabe%20-%20Olhar%20Digital&to= \"Compartilhar no Telegram\")[](mailto://?subject=Gostaria%20de%20compartilhar%20este%20link%20do%20Olhar%20Digital%20com%20voc%C3%AA&body=https://olhardigital.com.br/2026/12/07/seguranca/voce-provavelmente-ja-usa-criptografia-pos-quantica-mas-nao-sabe/ \"Compartilhar por email\")\n\nPrefira o OD no Google\n\nExiste uma mudança silenciosa em curso. A transição para a criptografia pós-quântica ocorre atrás das telas que você usa todo dia. Sua rotina não vai mudar por conta dela. Mas ela vai estar em tudo que você faz online. “Essa mudança já começou e, muito provavelmente, parte das pessoas já...\n\n### Conteúdo exclusivo para assinantes\n\nEste artigo é exclusivo para membros do **Clube Olhar Digital**. Assine o plano Prime e tenha acesso ilimitado.\n\n- Navegue sem anúncios\n- Conteúdos e newsletters exclusivas\n- Cursos gratuitos e descontos em cursos Prime\n- Comunidade ativa e eventos especiais\n\nAssinar Prime Já sou assinante — Entrar\n\nPagamento seguro Acesso imediato Cancele quando quiser\n\nPedro Spadoni\n\nPedro Spadoni é jornalista formado pela Universidade Metodista de Piracicaba. Já escreveu para sites, revistas e jornal.\n\nVer todos os artigos →\n\n### Comentários (0)\n\nVer comentários\n\nVer todos os 0 comentários →\n\nComentários (0)\n\nCarregar maiscomentário(s)\n\nCancelar Enviar\n\nTags: cibersegurança computação quântica criptografia\n\n**Gostou? Compartilhe!** Ajude mais pessoas a ficarem informadas.\n\nPrefira o OD no Google\n\n[](whatsapp://send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F07%2Fseguranca%2Fvoce-provavelmente-ja-usa-criptografia-pos-quantica-mas-nao-sabe%2F \"Compartilhar no Whatsapp\")[](https://api.whatsapp.com/send?text=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F07%2Fseguranca%2Fvoce-provavelmente-ja-usa-criptografia-pos-quantica-mas-nao-sabe%2F \"Compartilhar no Whatsapp Web\")[](https://www.instagram.com/olhardigital \"Olhar Digital no Instagram\")[](https://www.facebook.com/dialog/share?app_id=1882213598731962&display=popup&href=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F07%2Fseguranca%2Fvoce-provavelmente-ja-usa-criptografia-pos-quantica-mas-nao-sabe%2F \"Compartilhar no Facebook\")[](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F07%2Fseguranca%2Fvoce-provavelmente-ja-usa-criptografia-pos-quantica-mas-nao-sabe%2F&title=Voc%C3%AA+provavelmente+j%C3%A1+usa+criptografia+p%C3%B3s-qu%C3%A2ntica%2C+mas+n%C3%A3o+sabe%20-%20Olhar%20Digital&source=Olhar%20Digital \"Compartilhar no Linkedin\")[](https://t.me/share/url?url=https%3A%2F%2Folhardigital.com.br%2F2026%2F12%2F07%2Fseguranca%2Fvoce-provavelmente-ja-usa-criptografia-pos-quantica-mas-nao-sabe%2F&text=Voc%C3%AA+provavelmente+j%C3%A1+usa+criptografia+p%C3%B3s-qu%C3%A2ntica%2C+mas+n%C3%A3o+sabe%20-%20Olhar%20Digital&to= \"Compartilhar no Telegram\")[](mailto://?subject=Gostaria%20de%20compartilhar%20este%20link%20do%20Olhar%20Digital%20com%20voc%C3%AA&body=https://olhardigital.com.br/2026/12/07/seguranca/voce-provavelmente-ja-usa-criptografia-pos-quantica-mas-nao-sabe/ \"Compartilhar por email\")\n\n## Notícias relacionadas\n\n\\\\\n\\\\\nSegurança e PrivacidadeSeu Pix e WhatsApp estão seguros? Entenda a criptografia pós-quânticaPedro Spadoni \\\\\n\\\\\nSegurança e PrivacidadeCiberataques param fábricas, bolsas e portos em vários paísesValdir Antonelli \\\\\n\\\\\nProRisco quântico: CEO da Binance chama temores de rumores infundadosValdir Antonelli \\\\\n\\\\\nSegurança e PrivacidadeApós ataque hacker, LG retoma parte da produção global de bateriasValdir Antonelli",
-   "text_source": "firecrawl",
-   "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/Computacao-quantica-1024x576.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/Destaque-Ciberseguranca-celular-scaled.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2025/03/Pedro-Spadoni-2025-150x150.jpeg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Destaque-Ciberseguranca-celular-1920x1080.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Destaque-Ciberseguranca-WhatsApp-365x232.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/ataque-cibernetico-365x232.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Bitcoin-via-Michael-Fortsch-Unsplash-scaled-2-365x232.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/lg-1-365x232.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "Você",
-    "provavelmente",
-    "usa"
-   ],
-   "searches": []
-  },
-  {
-   "id": "51506amazonkindleauthornotescommentaries",
-   "title": "Kindle books are getting author commentaries",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
-   "published": "2026-12-07T19:58:19+00:00",
-   "summary": "Amazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene. A few books that have the notes already include Verity by Colleen Hoover, The Silent Patient by Alex Michaelides, The Alchemist by Paulo Coelho, and The Seven Husbands of Evelyn Hugo […]",
-   "score": 5.85,
-   "why": [
-    "2 sites cobrindo"
-   ],
-   "also_in": [
-    {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/"
-    }
-   ],
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindle-author-notes-jp-amazon-news-261130.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "text": "Amazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene. A few books that have the notes already include Verity by Colleen Hoover , The Silent Patient by Alex Michaelides, The Alchemist by Paulo Coelho, and The Seven Husbands of Evelyn Hugo by Taylor Jenkins Reid. More titles will be added later, and authors can add them for their own books from the Author Central hub . It's available now in beta on the iOS Kindle app and coming to the Android app next year. Amazon's press release didn't mention any of the dedicated Kindle devices, and we've contacted t … Read the full story at The Verge.",
-   "text_source": "rss",
-   "images": [
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindle-author-notes-jp-amazon-news-261130.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-   ],
-   "videos": [
-    "https://www.youtube.com/watch?v=cAi0BtuKePI"
-   ],
-   "keywords": [
-    "Kindle",
-    "books",
-    "getting"
-   ],
-   "searches": []
-  },
-  {
-   "id": "vaorecordistayangwangu9xparagranturismo7",
-   "title": "BYD leva o recordista YANGWANG U9X para Gran Turismo 7",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/games/byd-leva-o-recordista-yangwang-u9x-para-gran-turismo-7/",
-   "published": "2026-12-07T18:38:15+00:00",
-   "summary": "BYD leva o recordista YANGWANG U9X para Gran Turismo 7 A BYD anunciou nesta segunda-feira (7) a inclusão do veículo YANGWANG U9X em Gran Turismo 7. O superesportivo elétrico chinês já está disponível para as versões de PS4 e PlayStation 5 do título — basta atualizar o jogo para ter acesso ao conteúdo. Esta é a estreia de um carro recordista da montadora. Ele foi o primeiro modelo de sua categoria ",
-   "score": 5.77,
-   "why": [
-    "2 sites cobrindo"
-   ],
-   "also_in": [
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/07/games-e-consoles/yangwang-u9x-gran-turismo-7/"
-    }
-   ],
-   "image": "https://tl.ctcdn.com.br/NZXcaWlh9HLgSgAOrGkzV8BeZG8=/1200x675/smart/filters:format(webp):quality(85)/c2783a2a-a81b-41e9-ad88-d878930453ce.jpg",
-   "text": "BYD leva o recordista YANGWANG U9X para Gran Turismo 7 A BYD anunciou nesta segunda-feira (7) a inclusão do veículo YANGWANG U9X em Gran Turismo 7. O superesportivo elétrico chinês já está disponível para as versões de PS4 e PlayStation 5 do título — basta atualizar o jogo para ter acesso ao conteúdo. Esta é a estreia de um carro recordista da montadora. Ele foi o primeiro modelo de sua categoria a alcançar o patamar de 503,17 km/h — um feito reconhecido pela Federação Internacional de Automobilismo (FIA) e que garantiu dois títulos no Guinness World Records . Agora, os fãs poderão usar toda a sua velocidade dentro do jogo, em modos como o Sport, Power Pack e no multiplayer online. É importante lembrar que o YANGWANG U9 já estava disponível no vasto catálogo , com aproximadamente 600 carros. Para enriquecer a experiência dos jogadores de Gran Turismo 7, ele traduz para os games suas maiores vantagens: a plataforma de ultra-alta tensão de 1.200 V, quatro motores elétricos (com 3.000 hp de potência) e uma relação de potência-peso de 1.217 hp por tonelada. Além disso, o YANGWANG U9X traz uma estrutura monocoque em fibras de carbono T700, com mais de 100 quilos do material, freios de carbono-cerâmica com pinças de liga de titânio, estratégia de frenagem otimizada, pneus de aramida e um sistema de refrigeração aprimorado para manter a sua estabilidade. O recorde do YANGWANG O veículo impressiona, mas seu recorde fala por conta própria. Em um desafio no dia 1 de novembro de 2026, o piloto Marc Basseng conduziu o carro na rodovia E11, em Abu Dhabi, e foi responsável por elevar ainda mais o nível do superesportivo elétrico da BYD. Os 503,17 km/h que o YANGWANG U9X atingiu superaram a sua marca anterior, que era de 496,22 km/h, e o modelo ainda foi homenageado no Burj Khalifa — o edifício mais alto do mundo, com uma iluminação especial para celebrar a conquista. Ainda que GT7 esteja mais vivo do que nunca, vale lembrar que é uma tendência contrária ao mercado. Afinal, os jogos de corrida estão morrendo? Assistir ao vídeo",
-   "text_source": "rss",
-   "images": [
-    "https://tl.ctcdn.com.br/NZXcaWlh9HLgSgAOrGkzV8BeZG8=/1200x675/smart/filters:format(webp):quality(85)/c2783a2a-a81b-41e9-ad88-d878930453ce.jpg",
-    "https://i.ytimg.com/vi/CvaTTN_KAi8/hqdefault.jpg"
-   ],
-   "videos": [
-    "https://www.youtube.com/watch?v=CvaTTN_KAi8"
-   ],
-   "keywords": [
-    "YANGWANG",
-    "U9X",
-    "Gran"
-   ],
-   "searches": []
-  },
-  {
-   "id": "1371nvidiamicrosoftopenaiaiagentsconnect",
-   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-   "published": "2026-12-07T20:41:43+00:00",
-   "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]",
-   "score": 4.9,
+   "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+   "published": "2026-12-08T20:23:37+00:00",
+   "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […]",
+   "score": 4.96,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "text": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg . In an announcement on Monday , the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, we, the companies building agents and context systems, commit to expanding support for standards that enable interoperable context. Where standards already exist, we will adopt and extend them. Where they don't, we will develop them together as AI evolves. The group argue … Read the full story at The Verge.",
-   "text_source": "rss",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "text": "Skip to main content\n\nThe homepageThe VergeThe Verge logo.\n\nSubscribe Sign In\n\nThe homepageThe VergeThe Verge logo.\n\nSubscribe\n\nNotifications\n\nNotifications\n\nHamburger Navigation Button\n\nNavigation Drawer\n\nThe VergeThe Verge logo.\n\n- Login\n/\nSign Up\n\ncloseClose\n\nSearch\n\nLightSystemDark\n\nSubscribe\n\n- Facebook\n- Threads\n- Instagram\n- Youtube\n- RSS\n\nComments Drawer\n\nNotifications\n\nComments\n\n- Tech\n\n- AI\n\n- News\n\n# DOJ links Megaspeed to alleged Nvidia chip smuggling\n\nFederal prosecutors allege Shuwei ‘Sam’ Shao helped Megaspeed procure servers with Nvidia chips and coordinated their shipment to China.\n\nFederal prosecutors allege Shuwei ‘Sam’ Shao helped Megaspeed procure servers with Nvidia chips and coordinated their shipment to China.\n\nbyEmma Roth\n\nDec 8, 2026, 2:40 PM EST\n\n- Link\n\n- Share\n- Gift\n\nComments88Comments (All New)\n\nPhoto: Taryn NG / AFP via Getty Images\n\nPart Of\\\\\n\\\\\nNvidia CEO Jensen Huang testifies before Congress\\\\\n\\\\\nsee all updates\n\n[](https://www.theverge.com/authors/emma-roth)\n\nEmma Rothis a news writer who covers the streaming wars, consumer tech, crypto, social media, and much more. Previously, she was a writer and editor at MUO.\n\nThe US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia’s powerful AI chips to China, as reported earlier by _The Associated Press_ and _The New York Times_. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan “Wally” Liaw, accused of funneling chips to China in violation of US export laws.\n\nFederal prosecutors allege Shuwei “Sam” Shao helped Megaspeed procure servers with Nvidia GPUs while coordinating their shipments to China. Megaspeed is the Singapore-based company at the center of Nvidia CEO Jensen Huang’s recent scandal. Huang resigned as CEO last month following reports of affairs with Nvidia employees and former Megaspeed executive Alice Huang, who is suspected of being a Chinese spy. Nvidia’s board reinstated Huang after finding that his return “poses no national security risk.”\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\n### Related\n\n- The Jensen Huang scandal is hardly over\n- Congress to Jensen: Seriously?\n\nLast week, Huang was hauled before Congress, where lawmakers grilled him on chip smuggling allegations and his affairs. While Huang admitted that chip smuggling to China was a possibility, he said, “It is my belief that Megaspeed had not diverted chips to China.” Today, the _NYT_ reported that executives at Megaspeed were in contact with China’s top spy agency.\n\nThe DOJ claims Shao conspired with Liaw and Super Micro employee Ruei-Tsang “Steven” Chang — who were indicted in March — to divert Nvidia’s chips to China. Ting-Wei “Willy” Sun, a contractor with ties to Super Micro, was also indicted in March and has since pleaded guilty.\n\n“As alleged in the superseding indictment, Shuwei ‘Sam’ Shao worked on behalf of Megaspeed, alongside the co-founder of a major U.S. server manufacturer and one of its sales managers, to procure and divert massive quantities of U.S. technology to China,” Jamie McDonald, the US attorney for the Southern District of New York, said in the press release, adding that the defendants diverted the chips to Megaspeed and its customers in China, including “those with ties to the Chinese military.”\n\n8 Comments\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Emma Roth\n- AI\n\n- News\n\n- Nvidia\n\n- Policy\n\n- Politics\n\n- Tech\n\n## More in: Nvidia CEO Jensen Huang testifies before Congress\n\nYou can now read the transcript of lawmakers’ interview with Nvidia’s general counsel.\n\nLauren FeinerDec 7CommentsComment Icon Bubble4\n\nKate McKinnon returns to SNL as Elizabeth Warren to grill Bowen Yang’s Jensen Huang.\n\nTerrence O'BrienDec 6CommentsComment Icon Bubble10\n\nThe transcript of Jensen Huang’s House hearing has been released.\n\nJay PetersDec 4CommentsComment Icon Bubble32\n\n## Most Popular\n\nMost Popular\n\n1. Reddit is now using age prediction globally\n\n2. The PlayStation 5 is back in stock\n\n3. Lego is beginning to ship 3D-printed parts, like this working clock gearbox\n\n4. Welcome to the age of AI paranoia\n\n5. Nvidia, Microsoft, and OpenAI team up to connect AI agents\n\n## The Verge Daily\n\nA free daily digest of the news that matters most.\n\nEmail (required)\n\nSign Up\n\nBy providing your information, you agree to our Terms of Use and our Privacy Policy. We use vendors that may also process your information to help provide our services. This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.\n\nAdvertiser Content From\\\\\n\\\\\n\\\\\n\\\\\nThis is the title for the native ad\\\\\n\\\\\n\n## More in Tech\n\nKai Cenat signs Amazon deal that spans Twitch and Prime Video\n\nGoogle’s Nano Banana 3 AI image generator can match your custom style\n\nNothing’s Ear Note is a meeting recorder in a nice pair of headphones\n\nAmazon’s testing delivery robots that will carry packages to your door\n\nLife360’s new Apple Watch app tracks kids who don’t have a smartphone\n\nThe Verge’s 2026 in review\n\nKai Cenat signs Amazon deal that spans Twitch and Prime Video\n\nEmma RothTwo hours ago\n\nGoogle’s Nano Banana 3 AI image generator can match your custom style\n\nJay Peters12:00 PM ESTCommentsComment Icon Bubble3\n\nNothing’s Ear Note is a meeting recorder in a nice pair of headphones\n\nDavid Pierce11:00 AM ESTCommentsComment Icon Bubble2\n\nAmazon’s testing delivery robots that will carry packages to your door\n\nAndrew Liszewski9:30 AM ESTCommentsComment Icon Bubble6\n\nLife360’s new Apple Watch app tracks kids who don’t have a smartphone\n\nEmma Roth9:00 AM ESTCommentsComment Icon Bubble4\n\nThe Verge’s 2026 in review\n\nKara Verlaney8:35 AM EST\n\nAdvertiser Content From\\\\\n\\\\\n\\\\\n\\\\\nThis is the title for the native ad\n\n## Top Stories\n\n7:00 AM EST\n\nLaptops in 2026 are all about the haves and the have-nots\n\n8:00 AM EST\n\nThe year the techlash came to city council\n\nDec 7\n\nWelcome to the age of AI paranoia\n\nTwo hours ago\n\nXbox brings GTA VI to Samsung’s smart TVs, no console required\n\nDec 7\n\nLego is beginning to ship 3D-printed parts, like this working clock gearbox\n\nNotifications Drawer\n\nThe VergeThe Verge logo.\n\nSign in to see your notifications or create an account to join the conversation.\n\nSign in\n\n## Privacy Center\n\nWhen you visit our website, we store cookies on your browser to collect information. The information collected might relate to you, your preferences or your device, and is mostly used to make the site work as you expect it to and to provide a more personalized web experience. However, you can choose not to allow certain types of cookies, which may impact your experience of the site and the services we are able to offer. Click on the different category headings to find out more and change our default settings according to your preference. You cannot opt-out of our First Party Strictly Necessary Cookies as they are deployed in order to ensure the proper functioning of our website (such as prompting the cookie banner and remembering your settings, to log into your account, to redirect you when you log out, etc.). For more information about the First and Third Party Cookies used please follow this link.\n\nCookie Policy\nVendor List\n\nAllow All\n\n### Manage Consent Preferences\n\n#### Strictly Necessary Cookies\n\nEssential\n\nThese cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any personally identifiable information.\n\n- ##### Functional Cookies\n\nEssential\n\nThese cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.\n\nView Vendor Details\n\n#### Allow the Sale or Sharing/Targeted Advertising\n\nAllow the Sale or Sharing/Targeted Advertising\n\nAs a valued user, we are providing you the ability to opt-out from the sharing of your personal information to advertisers and social media companies at any time across business platform, services, businesses and devices. You can opt-out of the sharing of your personal information by using this toggle switch. For more information on your rights and options see our privacy notice.\n\n- ##### Performance Cookies\n\nSwitch Label\n\nThese cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site, and will not be able to monitor its performance.\n\n- ##### Social Media & Embedded Content\n\nSwitch Label\n\nContent embedded on our sites (e.g. social media posts, video clips, polls and games) originates from third party sources such as social media platforms, video sharing sites, or other third party websites. When this content loads on pages you visit, any cookies or similar tracking technologies set by the third party source in connection with that content may also load. Vox Media doesn't set these cookies and doesn't control them. These cookies may be capable of tracking your browser across sites and/or building a profile of your interests. Not allowing these cookies will impact what content you can see and engage with on our sites.\n\n- ##### Targeting Cookies\n\nSwitch Label\n\nThese cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly personal information, but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.\n\nView Vendor Details\n\nBack Button\n\n### Vendors List\n\nSearch Icon\n\nFilter Icon\n\nClear\n\n- checkbox labellabel\n\nApplyCancel\n\nConsentLeg.Interest\n\ncheckbox labellabel\n\ncheckbox labellabel\n\ncheckbox labellabel\n\nReject AllConfirm My Choices\n\n[](https://www.onetrust.com/products/cookie-consent/)",
+   "text_source": "firecrawl",
    "images": [
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&crop=0%2C10.729595992589%2C100%2C78.540808014822&w=1200",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&crop=0.0043140638481489%2C0%2C99.991371872304%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/author_profile_images/195810/EMMA_ROTH.0.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
+    "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2216626198.jpg?quality=90&strip=all&crop=0%2C0.46649703138253%2C100%2C99.067005937235&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&strip=all&crop=8.6097708082027%2C0%2C82.780458383595%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/amazonbot1.jpg?quality=90&strip=all&crop=0%2C0.022431583669807%2C100%2C99.95513683266&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/life360-apple-watch.png?quality=90&strip=all&crop=5.4915048543689%2C0%2C89.016990291262%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PACKAGE-HUB.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2216626198.jpg?quality=90&strip=all&crop=16.352739726027%2C0%2C67.294520547945%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&strip=all&crop=22.406513872135%2C0%2C55.18697225573%2C100&w=2400"
    ],
    "videos": [],
    "keywords": [
-    "Microsoft",
-    "OpenAI",
-    "AI"
+    "Megaspeed",
+    "Nvidia"
+   ],
+   "searches": [
+    "mega speed nvidia probe",
+    "megaspeed nvidia"
+   ]
+  },
+  {
+   "id": "stechparanatalquenaoparecemlembrancinhas",
+   "title": "30 presentes tech para Natal que não parecem lembrancinhas",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/produtos/30-presentes-tech-para-natal-que-nao-parecem-lembrancinhas/",
+   "published": "2026-12-08T18:27:16+00:00",
+   "summary": "30 presentes tech para Natal que não parecem lembrancinhas Escolher um presente de natal tech é uma boa maneira de fugir das opções previsíveis e surpreender alguém com algo que realmente faça diferença no dia a dia. E nada de lembrancinha. Em vez de apostar em acessórios genéricos, vale procurar produtos realmente funcionais. Existem opções para quem gosta de música, jogos, fotografia, leitura, t",
+   "score": 4.84,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/AVKQo6mpKX-r4k4g7v9ZfwS_8FE=/1200x675/smart/filters:format(webp):quality(85)/e14a63eb-feef-42c6-a73c-56570f9e83fb.jpg",
+   "text": "Parceiro\n\nPublicidade\n\nHome\n\nListas\n\nTudo sobre Produtos\n\n# 30 presentes tech para Natal que não parecem lembrancinhas\n\nPor Nathan Vieira • Editado por Léo Müller \\| 08/12/2026 às 15:27\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mail\n\nPrefira o CT no Google\n\nCT Mobile\n\n:quality(85)/e14a63eb-feef-42c6-a73c-56570f9e83fb.jpg)Divulgação/Edição com IA\n\nEscolher um **presente de natal tech** é uma boa maneira de fugir das opções previsíveis e surpreender alguém com algo que realmente faça diferença no dia a dia. E nada de lembrancinha. Em vez de apostar em acessórios genéricos, vale procurar produtos realmente funcionais.\n\nContinua após a publicidade\n\nExistem opções para quem gosta de música, jogos, fotografia, leitura, tecnologia para casa e até para quem quer melhorar a rotina de trabalho. Seguindo essa missão de salvar a sua criatividade nesse natal, reunimos **30 ideias de presentes tech**.\n\n- 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas\n\nCelulares, fones de ouvido, e-readers e outros produtos como câmera instantânea podem garantir um sorriso no rosto de quem receber o presente. **Veja a lista completa:**\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## **1\\. Samsung Galaxy A56 5G**\n\nO Galaxy A56 é um **celular intermediário** com tela Super AMOLED de 6,7 polegadas, câmera principal de 50 MP e bateria de 5.000 mAh. É um presente para quem quer trocar de smartphone por um aparelho completo.\n\n- Faixa de preço: R$ 1.979 a R$ 2.599\n- Compre Samsung Galaxy A56 5G no Magalu\n\n## **2\\. Motorola Moto G06**\n\nCom tela de 6,9 polegadas, **bateria de 5.200 mAh** e câmera principal de 50 MP, o **Moto G06** é uma alternativa para quem precisa de um celular para redes sociais, vídeos e aplicativos.\n\n- Faixa de preço: R$ 787 a R$ 1.498\n- Compre Motorola Moto G06 no Magalu\n\n## **3\\. Samsung Galaxy Tab S10 FE**\n\nO tablet tem tela de 10,9 polegadas e acompanha a caneta S Pen. É uma boa escolha para quem gosta de desenhar, fazer anotações, estudar ou consumir conteúdo em uma tela maior.\n\nContinua após a publicidade\n\n- Faixa de preço: R$ 2.989 a R$ 3.499\n- Compre Samsung Galaxy Tab S10 FE no Magalu\n\n## **4\\. Xiaomi Redmi Pad 2**\n\nO Redmi Pad 2 tem tela de 11 polegadas e resolução 2,5K, é uma opção para quem gosta de assistir a filmes, ler e navegar na internet sem depender do celular.\n\nContinua após a publicidade\n\n- Faixa de preço: R$ 1.899 a R$ 2.278\n- Compre Xiaomi Redmi Pad 2 no Magalu\n\n## **5\\. Amazon Kindle 11ª geração**\n\nUm presente interessante para quem gosta de livros, mas prefere carregar uma biblioteca inteira em um único dispositivo. O **Kindle** tem tela antirreflexo de 6 polegadas e 16 GB de armazenamento.\n\n- Faixa de preço: R$ 1.015 a R$ 1.015\n- Compre Amazon Kindle 11ª geração no Magalu\n\nContinua após a publicidade\n\n## **6\\. Samsung Galaxy Buds3 FE**\n\nO fone sem fio **Samsung Galaxy Buds3 FE** tem cancelamento ativo de ruído e integração com dispositivos Galaxy. É indicado para quem costuma ouvir música no transporte público, trabalhar em ambientes movimentados ou acompanhar podcasts.\n\n- Faixa de preço: R$ 649 a R$ 1.303\n- Compre Samsung Galaxy Buds3 FE no Magalu\n\n## **7\\. JBL Wave Buds 2**\n\nContinua após a publicidade\n\nEnquanto isso, o **JBL Wave Buds 2** tem cancelamento de ruído e bateria que chega a 40 horas com o estojo, é uma alternativa para quem quer um fone compacto para acompanhar a rotina. É o presente de natal ideal para alguém.\n\n- Faixa de preço: R$ 298 a R$ 454\n- Compre JBL Wave Buds 2 no Magalu\n\n## **8\\. Apple AirPods 4**\n\nOs **AirPods 4** são uma boa escolha para quem usa iPhone. O modelo tem áudio espacial personalizado, conexão USB-C e integração com os recursos do ecossistema Apple.\n\nContinua após a publicidade\n\n- Faixa de preço: R$ 1.443 a R$ 1.888\n- Compre Apple AirPods 4 no Magalu\n\n## **9\\. JBL Flip 7**\n\nA caixa **de som portátil** **JBL Flip 7** tem resistência IP68 contra água e poeira e potência de até 35 W RMS. É um presente para quem gosta de levar música para viagens, praias e encontros com amigos.\n\nContinua após a publicidade\n\n- Faixa de preço: R$ 799 a R$ 1.179\n- Compre JBL Flip 7 no Magalu\n\n## **10\\. Amazon Echo Dot 5ª geração**\n\nA **Echo Dot** transforma qualquer ambiente em um espaço conectado. Com **Alexa**, permite controlar dispositivos inteligentes, consultar informações, configurar alarmes e reproduzir músicas por comando de voz.\n\n- Faixa de preço: R$ 495 a R$ 799\n- Compre Amazon Echo Dot 5ª geração no Magalu\n\nContinua após a publicidade\n\n## **11\\. Amazon Echo Spot 2024**\n\nA **Echo Spot** combina alto-falante inteligente com uma tela compacta que exibe horário, previsão do tempo e informações úteis. É uma alternativa para substituir o despertador tradicional.\n\n- Faixa de preço: R$ 540 a R$ 1.100\n- Compre Amazon Echo Spot no Magalu\n\n## **12\\. Câmera TP-Link Tapo C200**\n\nContinua após a publicidade\n\nA câmera **TP-Link Tapo C200** permite acompanhar ambientes pelo celular, tem visão noturna e movimentação horizontal e vertical. Pode ser útil para monitorar a casa ou acompanhar animais de estimação.\n\n- Faixa de preço: R$ 230 a R$ 599\n- Compre TP-Link Tapo C200 no Magalu\n\n## **13\\. Aspirador Robô Philco 3 em 1 com MOP Antiqueda PAS23**\n\nPrecisa comprar um presente para quem gostaria de automatizar parte da limpeza doméstica? O **aspirador robô Philco PAS23** varre, aspira e passa pano com o MOP. Também possui sensores antiquedas para evitar acidentes em escadas e desníveis, ajudando a manter o ambiente limpo com menos esforço no dia a dia.\n\n- Faixa de preço: R$ 339 a R$ 410\n- Compre Xiaomi Robot Vacuum S10 no Magalu\n\n## **14\\. Projetor Epson EF-30**\n\nO **projetor Epson EF-30** é uma alternativa para quem gosta de cinema em casa. Tem resolução Full HD e Google TV, permite acessar aplicativos de streaming sem depender de outro aparelho.\n\n- Faixa de preço: R$ 2.888 a R$ 2.888\n- Compre Projetor Epson EF-30 no Magalu\n\n## **15\\. Geonav Power Bank, Carregador Portátil Universal 20.000mAh**\n\nO **Geonav Power Bank de 20.000 mAh** é um presente útil para quem passa bastante tempo fora de casa e não quer ficar sem bateria no celular. Recarrega smartphones e outros dispositivos compatíveis longe da tomada, sendo um bom companheiro para viagens, passeios e jornadas de trabalho.\n\n- Faixa de preço: R$ 202 a R$ 280\n- Compre Geonav Power Bank no Magalu\n\n## **16\\. Power Bank Turbo i2GO de 10.000 mAh**\n\nO **Power Bank Turbo i2GO de 10.000 mAh** oferece carregamento rápido de até 20 W, permitindo recuperar a carga de smartphones compatíveis em menos tempo. Compacto, pode acompanhar o usuário em viagens, passeios e na rotina de trabalho.\n\n- Faixa de preço: R$ 99 a R$ 140\n- Compre Geonav Power Bank no Magalu\n\n## **17\\. Mouse Logitech MX Master 3S**\n\nO **mouse sem fio** **Logitech MX Master 3S** tem sensor de alta precisão, rolagem eletromagnética MagSpeed e botões personalizáveis. É indicado para quem trabalha com edição, planilhas e outras atividades no computador.\n\n- Faixa de preço: R$ 507 a R$ 1513\n- Compre Logitech MX Master 3S no Magalu\n\n## **18. Impressora Fotográfica Portátil Kodak Step**\n\nA **Impressora Fotográfica Portátil Kodak Step** é uma opção de presente para quem gosta de registrar momentos especiais. Compacta e fácil de transportar, imprime fotografias coloridas diretamente do smartphone, sendo uma companhia interessante para viagens, festas e encontros com amigos.\n\n- Faixa de preço: R$ 775 a R$ 849\n- Compre Impressora Fotográfica Portátil Kodak Step no Magalu\n\n## **19\\. Samsung Galaxy Watch8**\n\nO **smartwatch** **Samsung Galaxy Watch8** acompanha atividades físicas, notificações e informações de saúde. Também oferece integração com celulares Galaxy, sendo uma opção para quem gosta de acompanhar a rotina sem precisar pegar o smartphone a todo momento.\n\n- Faixa de preço: R$ 1.259 a R$ 1.899\n- Compre Samsung Galaxy Watch8 no Magalu\n\n## **20\\. Fujifilm Instax Mini 12**\n\nA **câmera instantânea** **Fujifilm Instax Mini 12** imprime fotografias na hora, transformando registros digitais em lembranças físicas. É um presente diferente para quem gosta de fotografia, festas e viagens.\n\n- Faixa de preço: R$ 499 a R$ 830\n- Compre Fujifilm Instax Mini 12 no Magalu\n\n## **21\\. Amazon Kindle Colorsoft**\n\nDiferente dos **leitores digitais** tradicionais, o **Kindle Colorsoft** tem tela colorida, então é o **presente de natal ideal** para quem lê quadrinhos, revistas, livros ilustrados e conteúdos com gráficos.\n\n- Faixa de preço: R$ 1.637 a R$ 1.906\n- Compre Amazon Kindle Colorsoft no Magalu\n\n## **22\\. Amazon Kindle Scribe**\n\nJá o **Kindle Scribe** combina leitor digital com recursos de escrita. Com ele, é possível fazer anotações, escrever à mão e marcar trechos dos livros, sendo uma opção para estudantes e profissionais.\n\n- Faixa de preço: R$ 2.599 a R$ 3.149\n- Compre Amazon Kindle Scribe no Magalu\n\n## **23\\. Samsung Galaxy Tab S10 Lite**\n\nTela de 10,9 polegadas e compatibilidade com S Pen tornam o **Galaxy Tab S10 Lite** uma opção adequada para quem gosta de desenhar, escrever e consumir conteúdo em um dispositivo portátil.\n\n- Faixa de preço: R$ 2.499 a R$ 2.999\n- Compre Samsung Galaxy Tab S10 Lite no Magalu\n\n## **24\\. Samsung Galaxy Tab A11**\n\nO **Samsung Galaxy Tab A11**, tablet de 8,7 polegadas, é uma opção para quem prefere dispositivos compactos. Pode ser usado para leitura, navegação, vídeos e aplicativos de entretenimento.\n\n- Faixa de preço: R$ 1.159 a R$ 1.499\n- Compre Samsung Galaxy Tab A11 no Magalu\n\n## **25\\. Logitech G435**\n\nHeadset sem fio tem conexão Bluetooth e LIGHTSPEED, além de microfones integrados. O **Logitech G435** é uma alternativa para quem joga no computador ou console e quer mais liberdade de movimento.\n\n- Faixa de preço: R$ 800 a R$ 890\n- Compre Logitech G435 no Magalu\n\n## **26\\. JBL Tune 520BT**\n\nPara não ter erro ao dar um **presente de natal**, pode optar pelo **JBL Tune 520BT**, um **fone Bluetooth** quetem bateria de até 57 horas e permite controlar músicas e chamadas diretamente pelos botões. É uma opção para quem prefere modelos com arco e almofadas sobre as orelhas.\n\n- Faixa de preço: R$ 215 a R$ 370\n- Compre JBL Tune 520BT no Magalu\n\n## **27\\. Caixa de Som Portátil JBL GO 5**\n\nA **JBL GO 5** é uma caixa de som portátil para quem gosta de ouvir música em qualquer lugar. Compacta e fácil de transportar, é uma boa companhia para viagens, passeios, encontros com amigos ou até para animar o ambiente de casa.\n\n- Faixa de preço: R$ 360 a R$ 400\n- Compre JBL Tune 520BT no Magalu\n\n## **28\\. JBL Quantum 100M2**\n\nO **JBL Quantum 100M2** é um headset para quem gosta de jogar e conversar com amigos durante as partidas. Tem formato over-ear, que envolve as orelhas, microfone removível para comunicação durante os jogos e conexão com fio.\n\n- Faixa de preço: R$ 183 a R$ 380\n- Compre JBL Quantum 100M2 no Magalu\n\n## **29\\. JBL Boombox 4**\n\nJá a **JBL Boombox 4** é para quem gosta de música em alto volume e quer levar o som para diferentes ambientes. A caixa portátil tem potência de até 210 W, conexão Bluetooth e resistência à água.\n\n- Faixa de preço: R$ 2.293 a R$ 3.149\n- Compre JBL Boombox 4 no Magalu\n\n## **30\\. DJI Osmo Mobile 7**\n\nO **estabilizador para smartphones** ajuda a gravar vídeos mais suaves e acompanhar movimentos automaticamente. É uma boa escolha para quem produz conteúdo para redes sociais, registra viagens ou gosta de filmar com o celular.\n\n- Faixa de preço: R$ 769 a R$ 1.699\n- Compre DJI Osmo Mobile 7 no Magalu\n\nVale lembrar que um **presente tech** não precisa ser o eletrônico mais caro da loja. O segredo é escolher um produto que combine com os hábitos de quem vai receber. Você também pode gostar de ver 5 presentes de Natal para quem ama organização ou dicas de presente de Natal para quem está sempre com pouca bateria no celular.",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/AVKQo6mpKX-r4k4g7v9ZfwS_8FE=/1200x675/smart/filters:format(webp):quality(85)/e14a63eb-feef-42c6-a73c-56570f9e83fb.jpg",
+    "https://tl.ctcdn.com.br/4O1vLZesFu_J0y2tJP3Ld2LDcYQ=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Natal"
    ],
    "searches": []
   },
   {
-   "id": "orcioparatornaragentesdeiainteroperaveis",
-   "title": "Nvidia, OpenAI e Microsoft Formarão Consórcio para Tornar Agentes de IA Interoperáveis",
+   "id": "criarpostseapresentacoeseditaveisdegraca",
+   "title": "Canva lança IA para criar posts e apresentações editáveis de graça",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/internet-e-redes-sociais/canva-lanca-ia-para-criar-posts-e-apresentacoes-editaveis-de-graca/",
+   "published": "2026-12-08T18:00:00+00:00",
+   "summary": "Canva lança IA para criar posts e apresentações editáveis de graça O Canva lançou nesta terça-feira (8) o Cora , um assistente de inteligência artificial (IA) que funciona como um chatbot dentro da plataforma de design. Na conversa, o usuário pode enviar a foto de um produto, pedir um post para o Instagram e, depois de ver a arte, explicar o que gostaria de mudar. A liberação é global e inclui usu",
+   "score": 4.81,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/2QNR81uIyBAeTsAMC-KNkwKHQrY=/1200x675/smart/filters:format(webp):quality(85)/5dd391c8-1388-424a-95b8-f120447f02bb.png",
+   "text": "Parceiro\n\nPublicidade\n\nHome\n\nNotícias\n\nTudo sobre Internet e Redes Sociais\n\n# Canva lança IA para criar posts e apresentações editáveis de graça\n\nPor Marcelo Fischer \\| 08/12/2026 às 15:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mail\n\nPrefira o CT no Google\n\nCT Link\n\n:quality(85)/5dd391c8-1388-424a-95b8-f120447f02bb.png)Marcelo Fischer/Canaltech\n\nO Canva lançou nesta terça-feira (8) o **Cora**, um assistente de inteligência artificial (IA) que funciona como um chatbot dentro da plataforma de design. Na conversa, o usuário pode enviar a foto de um produto, pedir um post para o Instagram e, depois de ver a arte, explicar o que gostaria de mudar.\n\nContinua após a publicidade\n\nA liberação é global e inclui usuários brasileiros dos planos individuais gratuitos e pagos, segundo a empresa.\n\nNo **plano grátis**, as ferramentas de IA Padrão e Premium têm uma cota mensal compartilhada. Uma apresentação com várias páginas pode consumir mais dessa cota do que um post.\n\nO **Canaltech** teve acesso antecipado à versão alfa do Cora em português. Usamos uma conta Canva Pro, com o modo Premium selecionado, para criar um logotipo, montar um carrossel e transformar um plano de investimento em uma apresentação.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## **O que dá para fazer no chat do Canva?**\n\nO pedido pode ser feito por texto ou voz, com a opção de anexar arquivos ou usar um design salvo no Canva como referência. Enquanto a pessoa digita, o Cora sugere modelos da biblioteca. É possível escolher um deles como ponto de partida ou combinar referências de estilos diferentes.\n\nA peça aparece no histórico do chat. Ali, dá para perguntar por que a IA escolheu determinada imagem ou abrir o editor e pedir ajustes pelo painel ao lado do projeto. Nos testes, conseguimos acompanhar mais de uma tarefa ao mesmo tempo, cada uma em sua conversa.\n\nSegundo o Canva, uma mesma conversa pode reunir peças de formatos diferentes. Quem organiza uma feira, por exemplo, pode pedir um cartaz para imprimir e depois aproveitar as datas, as cores e as imagens em um post para o Instagram ou em um site com a programação.\n\nA empresa afirma que tarefas já iniciadas podem continuar em segundo plano mesmo após o usuário fechar o notebook.\n\nAlém disso, durante a apresentação à imprensa, executivos do Canva mostraram que dá para fazer **pedidos que buscam informações externas na internet**.\n\nEm um deles, pediram ao Cora que reunisse notícias de diferentes portais em um carrossel. Em outro, mostraram a criação de um infográfico sobre a origem do petróleo no mundo a partir de um comando no quadro branco.\n\n## **De um logotipo a um carrossel para o Instagram**\n\nContinua após a publicidade\n\nAo escolher “Logotipos”, encontramos uma galeria de modelos e a frase “Um logotipo para” no campo de texto. O atalho ajuda a começar, mas dá a impressão de que poucas palavras bastam. Para a ICE POWER, marca fictícia de energéticos sem açúcar, indicamos a idade do público (18 a 35 anos) e descrevemos o mascote como um “pinguim doidinho”.\n\nO logotipo ficou pronto em menos de cinco minutos. No chat, o Cora explicou a escolha das cores e até apontou que o “I” de ICE parecia uma barra inclinada. Esse registro pode ajudar quem precisa explicar as escolhas de design à equipe.\n\nEm seguida, anexamos o logotipo e a foto da lata para criar um carrossel sobre a marca. O Cora montou seis páginas, mas o pinguim do rótulo mudava de aparência entre elas.\n\nContinua após a publicidade\n\n“Por que o pinguim está diferente em cada imagem?”, perguntamos no próprio chat. O Cora explicou que havia redesenhado a embalagem e ofereceu substituir as ilustrações pelos arquivos enviados. Escolhemos reutilizar a foto da lata e o logotipo originais, e a troca corrigiu o problema.\n\n## **Como o Cora monta uma apresentação com gráficos?**\n\nNa demonstração à imprensa, o Canva combinou uma planilha e um modelo de slides em uma apresentação para investidores. No nosso teste, enviamos um plano de investimento criado no ChatGPT para a Banana Reta, uma empresa fictícia que desentorta bananas.\n\nContinua após a publicidade\n\nO Cora entregou **dez slides em cerca de três minutos**. A escolha do estilo e das cores ficou por conta da IA. Gostamos do equilíbrio entre a banana amarela em destaque na capa e os gráficos de rosca e de barras que explicavam o investimento e as projeções financeiras.\n\nBaixamos a apresentação em PDF e abrimos o projeto em outra aba pelo botão “Editar design”. Pedimos um visual mais simples, com cores menos vivas, e os blocos amarelo e preto do slide sobre o público-alvo deram lugar a um fundo creme. Para ajustes menores, como trocar uma palavra no título, dá para editar o slide diretamente, sem pedir outra versão à IA.\n\n## **Como usar o Cora?**\n\nContinua após a publicidade\n\nO Cora possui uma aba própria no menu lateral do Canva, logo abaixo do botão “Criar”. Veja como acessar o assistente pelo navegador:\n\n1. Acesse o Canva (canva.com) e entre na sua conta;\n\n2. Clique em “Cora” no menu lateral;\n\n3. Escolha um dos formatos de design sugeridos ou descreva o que deseja criar;\n\n4. Selecione o modo de IA e envie o pedido.\n\nO histórico de conversas fica disponível na própria aba do Cora. Para iniciar outro projeto, basta clicar em “Novo chat”.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\ninscreva-se\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/2QNR81uIyBAeTsAMC-KNkwKHQrY=/1200x675/smart/filters:format(webp):quality(85)/5dd391c8-1388-424a-95b8-f120447f02bb.png",
+    "https://tl.ctcdn.com.br/C4UdxNd-6LT15ohXXYN6z3b6XBs=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "IA"
+   ],
+   "searches": []
+  },
+  {
+   "id": "vitorolivierdadecadeapostamnaiaenobrasil",
+   "title": "Por Que Berthier Ribeiro-Neto, da Ume, e Vitor Olivier, da Decade, Apostam na IA e no Brasil",
    "source": "Forbes",
-   "url": "https://forbes.com.br/forbes-tech/2026/12/nvidia-openai-e-microsoft-formarao-consorcio-para-tornar-agentes-de-ia-interoperaveis/",
-   "published": "2026-12-07T20:28:56+00:00",
-   "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. Iniciativa busca facilitar a troca de informações entre sistemas e ampliar a compatibilidade entre plataformas O post Nvidia, OpenAI e Microsoft Formarão Consórcio para Tornar Agentes de IA Interoperáveis apareceu primeiro em Forbes Brasil .",
-   "score": 4.89,
+   "url": "https://forbes.com.br/brand-voice/2026/12/por-que-berthier-ribeiro-neto-da-ume-e-vitor-olivier-da-decade-apostam-na-ia-e-no-brasil/",
+   "published": "2026-12-08T20:45:14+00:00",
+   "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. No Forbes Cast, os ex-executivos do Google e do Nubank contam como a tecnologia mudou a forma de empreender e comentam o cenário nacional O post Por Que Berthier Ribeiro-Neto, da Ume, e Vitor Olivier, da Decade, Apostam na IA e no Brasil apareceu primeiro em Forbes Brasil .",
+   "score": 4.38,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
    "image": "",
-   "text": "Forbes, a mais conceituada revista de negócios e economia do mundo. As empresas Nvidia, Microsoft e OpenAI estão formando um consórcio para ajudar os usuários a trocar dados entre diferentes agentes de inteligência artificial, de acordo com uma carta publicada no site da iniciativa nesta segunda-feira (7). A iniciativa surge em um momento em que empresas de tecnologia competem para criar agentes de IA capazes de executar tarefas complexas, mas que frequentemente operam de forma isolada. Nesse contexto, padrões como o Model Context Protocol da Anthropic e o Agent2Agent do Google estão surgindo para ajudar a conectá-los. As empresas emitiram uma carta convidando outras a participar, embora os desenvolvedores de software de IA possam melhorar a compatibilidade por meio de uma interface de programação de aplicativos (API) sem precisar aderir, de acordo com a Bloomberg News, que noticiou a iniciativa em primeira mão. A startup de produtividade Notion também faz parte do grupo, que se compromete a expandir o suporte para padrões novos e existentes que permitem o compartilhamento de dados e contexto entre agentes. A carta afirmava que nem todos os dados precisam ser compartilhados, observando que históricos de conversas, memórias e personalização podem razoavelmente permanecer privados dentro de um agente ou plataforma O post Nvidia, OpenAI e Microsoft Formarão Consórcio para Tornar Agentes de IA Interoperáveis apareceu primeiro em Forbes Brasil .",
+   "text": "Forbes, a mais conceituada revista de negócios e economia do mundo. O Forbes Cast recebeu Berthier Ribeiro-Neto , cofundador e CEO da Ume , e Vitor Olivier , cofundador da Decade , para uma conversa sobre empreendedorismo, inteligência artificial e Brasil. Os dois representam gerações diferentes do empreendedorismo tecnológico. Berthier fundou a Akwan em março de 2000, mês do crash da Nasdaq, e vendeu a empresa para o Google, onde liderou a engenharia da companhia no país por duas décadas. Vitor deixou o BTG Pactual em 2014 para ser um dos primeiros engenheiros do Nubank , onde trabalhou por 11 anos e meio e ocupou o cargo de CTO. Hoje, ambos comandam negócios construídos sobre a IA . A Ume é uma plataforma de tecnologia que permite a varejistas criar as próprias soluções de crédito. A Decade quer levar a uma população ampla a gestão financeira antes restrita aos ultrarricos. Para o executivo da Ume, as empresas tradicionais que não abraçarem a IA em seus processos vão ficar para trás, porque terão rotinas lentas demais para resolver problemas antigos e pouca energia para atacar os novos. Vitor explica que a aposta da Decade é substituir a planilha do fim do mês e os robôs-advisors, que classificam o investidor apenas nos perfis conservador, moderado ou arrojado após um breve questionário, por recomendações personalizadas e ajustadas ao longo do tempo. Os dois concordam que o empreendedorismo não é um caminho fácil e aconselham partir de um problema relevante. “Você precisa achar um problema importante e uma solução que tenha market fit. Se não tiver, pode ter a melhor engenharia, o melhor produto, não adianta nada”, destaca Berthier. A própria tecnologia também cria problemas, e é deles que nascem oportunidades de negócio. Vitor diz que hoje o brasileiro médio tem oito contas bancárias e uma oferta de investimentos difícil de navegar. “Até pouco tempo atrás, investir fora do Brasil era algo que poucas pessoas conseguiam. Hoje, em dois ou três cliques na maioria das plataformas, você tem acesso às maiores empresas do mundo”, observa o executivo da Decade. Para Berthier, é esse o olhar que o empreendedor precisa ter. “A cabeça do empreendedor diante de uma nova tecnologia se pergunta quais problemas de interesse da sociedade podem ser atacados agora, quando antes eram inconcebíveis”, completa. O tom dos dois empresários é positivo quando o assunto é o Brasil. Vitor aposta numa nova geração que viu casos nacionais de sucesso e tem acesso inédito a capital e infraestrutura para construir o país que quer ver. “Se quer construir, ganhar dinheiro, mudar as coisas e fazer algo que importa, você tem que ser otimista”, afirma. Berthier compara a dificuldade de criar uma empresa de tecnologia no país em 2005 com o cenário atual, de dezenas de unicórnios, e critica o que chama de síndrome do pequeno. “Em vez de ficar pensando que aqui não há as condições de outros lugares, pense: que condições eu tenho aqui e o que faço com elas?”, provoca. O post Por Que Berthier Ribeiro-Neto, da Ume, e Vitor Olivier, da Decade, Apostam na IA e no Brasil apareceu primeiro em Forbes Brasil .",
    "text_source": "rss",
    "images": [],
+   "videos": [
+    "https://www.youtube.com/watch?v=ZCbSgYZ1-Xg"
+   ],
+   "keywords": [
+    "Que",
+    "Berthier",
+    "Ribeiro-Neto"
+   ],
+   "searches": []
+  },
+  {
+   "id": "mnews1052007datacentercoalitionstandards",
+   "title": "A data center trade group set new standards for companies",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+   "published": "2026-12-08T18:46:52+00:00",
+   "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now […]",
+   "score": 4.26,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/STKS528_DATA_CENTERS2_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "text": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now committed to limiting the impact their data centers have on energy and water systems, in part by being more transparent about their operations. \"It's in recognition of hearing from not just lawmakers at every level of government, but local communities as well,\" Dan Diorio, the coalition's executi … Read the full story at The Verge.",
+   "text_source": "rss",
+   "images": [
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/STKS528_DATA_CENTERS2_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+   ],
    "videos": [],
    "keywords": [
-    "OpenAI",
-    "Microsoft",
-    "Formarão"
+    "A",
+    "data",
+    "center"
+   ],
+   "searches": []
+  },
+  {
+   "id": "apidogemini4carboneargonconfiraosvalores",
+   "title": "Google dobra preços de API do Gemini 4 Carbon e Argon; confira os valores",
+   "source": "TecMundo",
+   "url": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/google-dobra-precos-de-api-do-gemini-4-carbon-e-argon-confira-os-valores/",
+   "published": "2026-12-08T18:00:00+00:00",
+   "summary": "",
+   "score": 4.21,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://www.estadao.com.br/resizer/v2/NKL6P4UXABAL7MYSYBBDB4DF5I.webp?quality=80&auth=f8a49f7cbe9f88014802ecb6e4d11cef13e0311db632978c9129b2dc3b397b11&width=710",
+   "text": "Ficou mais caro fazer chamadas de API para o Gemini 4 Carbon e o Gemini 4 Argon, reportou o site The Register . O custo de utilização dos dois modelos de inteligência artificial do Google dobrou em 1º de dezembro, com o fim dos preços promocionais de lançamento. As chamadas de API para modelos de IA são utilizadas principalmente por desenvolvedores, que precisam acionar os modelos generativos do Google por meio de ferramentas externas. As APIs permitem integrar esses recursos a outros programas sem que eles tenham acesso direto à infraestrutura da empresa . A tabela de preços promocional do Gemini 4 Carbon acabou em 30 de novembro. Foto: Google/Divulgação A tabela de preços foi revista para os modelos Gemini 4 Carbon e Gemini 4 Argon. Abaixo, confira os novos preços das chamadas de API dos dois modelos na modalidade Standard, por milhão de tokens: O aumento de preços é especialmente relevante para as equipes de desenvolvimento . O analista de mercado Alan Lui, ouvido pelo The Register , pontuou: “A maior parte das alterações nos preços de IA que registramos este ano consistiu em reduções. Já a duplicação do custo de um mesmo modelo envia um sinal diferente: o valor gasto para executar IA tornou-se uma rubrica orçamentária que pode sofrer variações desfavoráveis. Uma equipe que gasta 1 mil libras por mês com o Gemini 4 Carbon passará a pagar cerca de 2 mil libras mensais a partir de 1° de dezembro pelo mesmo trabalho — a menos que mude de modelo ou passe a utilizar mais recursos de cache”. A revisão na precificação não é uma surpresa, porém . Quando os modelos foram lançados , os preços anunciados eram promocionais, e o Google deixou claro que os descontos acabariam em dezembro. “Estas atualizações refletem o término, já previsto, dos descontos introdutórios temporários de 50% anunciados no lançamento, passando a vigorar as tarifas padrão publicadas — não se tratando, portanto, de aumentos de preços inesperados. Nossos descontos para context caching (armazenamento em cache de contexto) permanecem em vigor, e continuamos a oferecer modelos Gemini em diferentes níveis de preço e desempenho”, disse um porta-voz da empresa ao site. Gemini 4 Argon será descontinuado Além de revisar os preços das chamadas de API, o Google também vai descontinuar o Gemini 4 Argon . A partir de 15 de dezembro deste ano, não será possível selecionar o modelo no Google AI Studio, e todas as chamadas de API endereçadas ao gemini-4-argon serão automaticamente redirecionadas para o Gemini 4 Carbon ( gemini-4-carbon ). O Gemini 4 Argon foi o primeiro modelo dessa nova família de inteligências artificiais do Google , mas foi sucedido pelos LLMs mais recentes. Atualmente, o Gemini 4 Carbon é a alternativa com maior capacidade de raciocínio, o Gemini 4 Neon é o modelo intermediário, e o Gemini 4 Hydrogen é a opção mais rápida e econômica. Quer ficar por dentro das novidades do mundo da tecnologia? Acesse o TecMundo e acompanhe as últimas notícias sobre Google, inteligência artificial e desenvolvimento de software. /Com informações de The Register .",
+   "text_source": "rss",
+   "images": [
+    "https://www.estadao.com.br/resizer/v2/NKL6P4UXABAL7MYSYBBDB4DF5I.webp?quality=80&auth=f8a49f7cbe9f88014802ecb6e4d11cef13e0311db632978c9129b2dc3b397b11&width=710"
+   ],
+   "videos": [],
+   "keywords": [
+    "API",
+    "Gemini",
+    "4"
+   ],
+   "searches": []
+  },
+  {
+   "id": "willadd300tonewcarpricesby2027reportsays",
+   "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+   "published": "2026-12-08T17:53:05+00:00",
+   "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+   "score": 4.2,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg",
+   "text": "Anyone looking to buy a new car could pay higher prices because of the global semiconductor shortage driven by AI data centers. It's the latest knock-on effect of Big Tech’s fierce competition for the world’s limited chip production capacity. The average cost of a new car will be $300 higher in 2027 because automakers are struggling to compete with tech companies in securing chip supplies, according to the automotive intelligence firm Mobility Global in Wall Street Journal reporting. Although automotive production delays have not yet become the norm due to chip shortages, The Wall Street Journal pointed to Japan’s Subaru being forced to temporarily idle its US factory for several days in October and November. Competition for scarce chips, especially memory chips, has worsened for anyone not building an AI data center, as chip suppliers divert production capacity to Big Tech’s needs. This supply shift is happening because data center developers are often “willing to pay up to 10 times the normal market price for semiconductors,” according to The Wall Street Journal. Read full article Comments",
+   "text_source": "rss",
+   "images": [
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "AI"
    ],
    "searches": []
   }
