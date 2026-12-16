@@ -1,51 +1,51 @@
 {
- "generated_at": "2026-12-16T04:00:37.331085+00:00",
+ "generated_at": "2026-12-16T19:13:31.545438+00:00",
  "trends": [
   {
-   "term": "pe de meia",
+   "term": "al-fayha vs al-nassr standings",
    "traffic": 500
   },
   {
-   "term": "donovan mitchell",
-   "traffic": 100
+   "term": "rafael tolói",
+   "traffic": 200
   },
   {
-   "term": "trail blazers x nuggets",
+   "term": "crystal palace x sunderland",
+   "traffic": 2000
+  },
+  {
+   "term": "atropelamento",
+   "traffic": 200
+  },
+  {
+   "term": "previsão do tempo campos dos goytacazes",
+   "traffic": 200
+  },
+  {
+   "term": "real sociedad x",
+   "traffic": 200
+  },
+  {
+   "term": "posiciones de al feiha contra al-nassr",
+   "traffic": 200
+  },
+  {
+   "term": "coolritiba",
+   "traffic": 200
+  },
+  {
+   "term": "feyenoord",
    "traffic": 500
   },
   {
-   "term": "tobias harris",
-   "traffic": 100
-  },
-  {
-   "term": "stephon castle",
-   "traffic": 100
-  },
-  {
-   "term": "cinema",
-   "traffic": 200
-  },
-  {
-   "term": "exército brasileiro",
-   "traffic": 200
-  },
-  {
-   "term": "record ao vivo",
-   "traffic": 500
-  },
-  {
-   "term": "tobey maguire",
-   "traffic": 200
-  },
-  {
-   "term": "loki",
+   "term": "inflação",
    "traffic": 200
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 132,
-  "used_today": 7,
+  "used": 140,
+  "used_today": 15,
   "daily_allowance": 42
  },
  "sources": [
@@ -64,8 +64,8 @@
   {
    "name": "TecMundo",
    "feed": "https://rss.tecmundo.com.br/feed",
-   "count": 25,
-   "ok": true
+   "count": 0,
+   "ok": false
   },
   {
    "name": "The Verge",
@@ -82,13 +82,13 @@
   {
    "name": "ScienceDaily",
    "feed": "https://www.sciencedaily.com/rss/top/technology.xml",
-   "count": 9,
+   "count": 8,
    "ok": true
   },
   {
    "name": "Popsci",
    "feed": "https://www.popsci.com/feed/",
-   "count": 16,
+   "count": 20,
    "ok": true
   },
   {
@@ -112,7 +112,7 @@
   {
    "name": "Technologyreview",
    "feed": "https://www.technologyreview.com/feed",
-   "count": 5,
+   "count": 7,
    "ok": true
   },
   {
@@ -149,117 +149,48 @@
  "manual": [],
  "stories": [
   {
-   "id": "gadoresdoutordestinoumatragediaanunciada",
-   "title": "Crítica Vingadores: Doutor Destino | Uma tragédia anunciada",
+   "id": "ustariaumatvdeplasmade42hojecomainflacao",
+   "title": "Quanto custaria uma TV de plasma de 42” hoje, com a inflação?",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/entretenimento/critica-vingadores-doutor-destino-uma-tragedia-anunciada/",
-   "published": "2026-12-15T23:00:00+00:00",
-   "summary": "Crítica Vingadores: Doutor Destino | Uma tragédia anunciada Você sabe sobre aqueles filmes de tragédia, nos quais a humanidade luta contra ondas gigantes, caos climático e coisas do gênero? Vingadores: Doutor Destino , desde o início, se propõe a ser do mesmo modo. Porém, neste caso, Victor Von Doom é o desastre que todos tentam evitar. Uma verdadeira força da natureza, o personagem interpretado p",
-   "score": 8.84,
+   "url": "https://canaltech.com.br/tv/quanto-custaria-uma-tv-de-plasma-de-42-hoje-com-a-inflacao/",
+   "published": "2026-12-16T13:09:08+00:00",
+   "summary": "Quanto custaria uma TV de plasma de 42” hoje, com a inflação? As TVs de plasma de 42 polegadas já foram artigos de luxo no mercado brasileiro. Nos anos 2000, modelos de marcas como Gradiente, Philips e Panasonic chegavam a custar quase R$ 18 mil. Mas quanto seria necessário desembolsar para comprar uma dessas televisões em 2026? Entre 2005 e 2006, os preços caíram rapidamente, acompanhando a popul",
+   "score": 8.77,
    "why": [
-    "Em alta no Google: cinema"
+    "Em alta no Google: inflação"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/sLmikCdIkHs3tBeAs0Lh-jn1zlQ=/1200x675/smart/filters:format(webp):quality(85)/959d9af0-e92e-4b25-b120-7fd415061696.jpg",
-   "text": "Home\n\nAnálise\n\nTudo sobre Entretenimento\n\n# Crítica Vingadores: Doutor Destino \\| Uma tragédia anunciada\n\nPor Diego Corumba \\| 15/12/2026 às 20:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Link\n\n:quality(85)/959d9af0-e92e-4b25-b120-7fd415061696.jpg)Divulgação/Marvel Studios\n\nVocê sabe sobre aqueles filmes de tragédia, nos quais a humanidade luta contra ondas gigantes, caos climático e coisas do gênero? **Vingadores: Doutor Destino**, desde o início, se propõe a ser do mesmo modo. Porém, neste caso, Victor Von Doom é o desastre que todos tentam evitar.\n\nContinua após a publicidade\n\nUma verdadeira força da natureza, o personagem interpretado por **Robert Downey Jr.**(Oppenheimer e Sherlock Holmes) carrega toda a história nas costas. Assim como Thanos em **Vingadores: Guerra Infinita** (2018), o enredo é sobre como o grande vilão realiza a sua “maior façanha”.\n\nO longa-metragem também reúne, pela primeira vez, Quarteto Fantástico, Vingadores, Novos Vingadores e os X-Men nas telonas. Contudo, essa união passa longe de ser o grande destaque da produção — que tem como principal objetivo construir o terreno para **Guerras Secretas**.\n\nVingadores: Doutor Destino, por mais que tenha muitos pontos altos, pode ser divisivo e é marcado por trazer mais perguntas do que respostas. Há coragem em correr para a ação e deixar as explicações de lado, mas até que ponto isso impacta a experiência? Confira em nossa crítica:\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n### Prós\n\n- A união de heróis convence\n\n- Todos recebem uma atenção na trama\n\n- Cenas de ação trazem efeitos especiais de ponta\n\n### Contras\n\n- Pouquíssimas explicações e justificativas\n\n- Roteiro vazado já entregou os momentos mais impactantes\n\n- Completamente previsível para os fãs de HQs\n\n## Avante, Vingadores\n\nO pior aconteceu e as **Incursões** começaram no multiverso. Elas são responsáveis por colidir planetas e destruir realidades por inteiro, como um verdadeiro evento de extinção. No meio disso, estão três universos: dos Vingadores, do Quarteto Fantástico e dos X-Men.\n\nOs mutantes já enfrentaram uma Incursão antes e venceram, mas ao custo de zilhões de vidas. Os Vingadores não fazem ideia do que vão encarar, mas o Quarteto Fantástico atua entre os dois para fundamentar um plano que, na teoria, manterá todos os três vivos para ver o sol mais uma vez.\n\nContinua após a publicidade\n\nMesmo com dezenas de super-heróis reunidos e com participações pontuais na construção da história, o foco é o vilão da trama — o próprio Doutor Destino. O título do longa-metragem não leva o seu nome à toa e toda a narrativa gira em torno do que o personagem se propõe a fazer.\n\nAo ser procurado por Reed Richards para ajudar a concretizar o plano do Quarteto Fantástico de salvar as três realidades, ele se une a todo o grupo com um objetivo sombrio. Ainda que todos já saibam a posição do antagonista, o desdobramento surpreende e mostra todo o potencial que ele carrega.\n\n> “Como diria o sábio Chorão, ‘cuidado com o destino, ele brinca com as pessoas’” - Diego Corumba\n\nNão entregaremos spoilers da narrativa, porém o resultado não impressionará o público. Victor Von Doom sempre foi um mestre da manipulação, somado à sua mente genial e o seu poder mágico sem precedentes, logo não há qualquer chance do vilão ter seus planos interrompidos.\n\nContinua após a publicidade\n\nO crossover funciona bem para os heróis e apresenta alguns momentos que dão um certo brilho para cada um. Todos possuem cenas nas quais seu envolvimento é vital para a narrativa, assim como trazem diálogos que ajudam a formular todo o progresso dos defensores.\n\nGostaria de destacar a participação de **Paul Rudd** (Ghostbusters: Mais Além e Anaconda) como Homem-Formiga e **Chris Hemsworth**(Resgate e Rush: No Limite da Emoção) como Thor, que trazem um toque diferente para seus personagens e demonstram nuances inéditas no **Universo Cinematográfico Marvel**(MCU).\n\nAlguns deles parecem “aleatórios”, como é o caso da Gaviã Arqueira e da Ms. Marvel. Ainda assim, elas integram bem a trama para estabelecer os papéis de super-heróis grandiosos e os menores dentro do que Vingadores: Doutor Destino apresenta. Estão ali só como um aceno de que não foram esquecidos.\n\nContinua após a publicidade\n\n## O destino é imutável\n\nUm aspecto que impacta é a falta de grandes reviravoltas na produção. Um roteiro vazou há alguns meses e já definia muito bem alguns eventos e trechos da trama — o que acaba por tirar uma parte daquilo que devia ter sido guardado a sete chaves.\n\nDito isso, para quem bateu o olho nas redes sociais enquanto esse conteúdo era compartilhado ou até para quem lê as HQs, os eventos são totalmente previsíveis. Tem um grande potencial de pegar aqueles que só acompanham o MCU, porém os demais não sentirão empolgação.\n\nEm resumo, todos os leitores sabem que, para existir Vingadores: Guerras Secretas, apenas um resultado é possível no fim dessa narrativa. Esse fator tira um pouco da graça, até porque, diferente de Thanos, não sentimos, em nenhuma cena, que Victor Von Doom perderá o embate.\n\nContinua após a publicidade\n\nToda a construção de Vingadores: Doutor Destino, quando alcança determinado momento, prova que o antagonista é implacável e que já estava pronto para cada um deles. Nem mesmo em confrontos de “todos contra um” você verá uma faísca de esperança por resultados alternativos.\n\nEm comparação a Thanos, vemos o vilão perder vantagem por vantagem até conseguir todas as Joias do Infinito e vencer o embate. O Doutor Destino já começa “sem nada” e seus trunfos funcionam exatamente da forma como ele prevê — o que ressalta um roteiro sem tanta criatividade.\n\nO longa também decepcionará quem espera por grandes explicações e justificativas na história. Grandes mistérios continuam a ser mantidos por todo o fio narrativo e você terá de aguardar por Vingadores: Guerras Secretas para compreender alguns deles.\n\nContinua após a publicidade\n\nUm exemplo é a identidade de Victor Von Doom. Por qual razão ele tem o mesmo rosto de Tony Stark? Ainda que poucos personagens notem esse detalhe, em nenhum trecho ele é definido — com teorias reforçadas de que ele é uma variante, mas nenhum fato oficialmente dito em diálogos.\n\nAlguns aspectos são mencionados aqui e ali, mas a obra se reserva a explicar menos e trazer mais embates. Do começo ao fim, há pouco espaço para respirar e discutir os desdobramentos daquilo que é visto no cinema e isso vai deixar muitos fãs desanimados com o que encontrarão.\n\n> “Sem tempo para discutir, Vingadores: Doutor Destino se preocupa em trazer o vilão aos holofotes enquanto deixa todas as explicações para uma oportunidade futura” - Diego Corumba\n\nOs poderes de Franklin Richards continuam a ser um segredo, o destino de alguns personagens presentes em séries e filmes e até a forma como o antagonista moldou o seu plano — tudo é jogado para baixo do tapete. Temos conversas em torno das batalhas, mas com um contexto básico e até raso.\n\nContinua após a publicidade\n\nIsso não impede o filme de trazer algumas surpresas. O espaço que o Quarteto Fantástico possui na história é bem amplo e aproveitado — principalmente para **Vanessa Kirby** (The Crown e Pedaços de uma Mulher), no papel de Susan Storm. Nem mesmo o “clima” com Namor nas HQs é esquecido na sua participação.\n\nOs efeitos visuais também impressionam e mostram o resultado após anos que a **Marvel Studios** economizou a grana. Se você é uma das pessoas que reclamava de **Thor: Amor e Trovão** (2022), **Mulher-Hulk**(2022) e **Homem-Formiga e Vespa: Quantumania** (2023), fica claro para que a **Disney** poupou o orçamento.\n\nAlém disso, há uma razão pontual para o retorno de **Chris Evans** (Gifted e Amores Materialistas) como Steve Rogers. Ainda que fosse o desejo de muitos para que o seu papel fosse “pequeno”, sua participação é vital para a trama e ele movimenta o seu progresso até o fim do filme.\n\nContinua após a publicidade\n\n## Vale a pena ver Vingadores: Doutor Destino?\n\nSe você acompanhou o MCU nos seus tempos de ouro e na sua recente queda, a obra é consistente e consegue criar um ambiente propício para o que será visto em Guerras Secretas — no qual é esperado, de fato, o maior crossover de gerações já visto nas telonas.\n\nVingadores, Quarteto Fantástico e X-Men juntos em cena servem apenas como um “aperitivo gourmet” do que o futuro reserva. Para continuar a seguir as histórias, passar por ele é necessário, mas não se deixe consumir pelas expectativas. Ele funciona mais como uma ponte do que como uma construção sólida.\n\nEle segue um caminho diferente do que foi visto em Vingadores: Guerra Infinita, por exemplo. Não é um problema, mas também não causa o mesmo impacto — mesmo com algumas mortes e momentos tocantes. Você deve assisti-lo como um “esquenta” para o verdadeiro arrasa-quarteirões.\n\nContinua após a publicidade\n\nO ponto principal é que Vingadores: Doutor Destino ao menos entrega aquilo que promete: apresentar o vilão adequadamente, mostrá-lo em seu ápice e como a sua manipulação funciona. Os heróis, as lutas e o drama só servem para construir algo em torno disso e essa decisão foi sustentada pela Marvel Studios.\n\nDe resto, você terá exatamente o que espera: fanservice, aparições especiais de surpresa, embates aguardados, interações divertidas, um toque melodramático aqui e ali, mas tudo servindo como um caminho para o fim. E o final, apenas o Destino pode resolver.\n\nVai se preparar para ir aos cinemas? Confira o que assistir antes de Vingadores: Doutor Destino!",
+   "image": "https://tl.ctcdn.com.br/Ue_djiwL526zhk0I2j10fFjXfPY=/1200x675/smart/filters:format(webp):quality(85)/272349e5-5d71-4302-82fd-75882e911eb8.jpeg",
+   "text": "Home\n\nArtigos\n\nTudo sobre TV\n\n# Quanto custaria uma TV de plasma de 42” hoje, com a inflação?\n\nPor Nathan Vieira • Editado por Léo Müller \\| 16/12/2026 às 10:09\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-eletro/ \"CT Eletro\")\n[](https://www.philco.com.br/ \"Ir para o site de PHILCO\")\n\n:quality(85)/272349e5-5d71-4302-82fd-75882e911eb8.jpeg)Divulgação/Samsung\n\nAs **TVs de plasma de 42 polegadas** já foram artigos de luxo no mercado brasileiro. Nos anos 2000, modelos de marcas como Gradiente, Philips e Panasonic chegavam a custar quase R$ 18 mil. Mas quanto seria necessário desembolsar para comprar uma dessas televisões em 2026?\n\nContinua após a publicidade\n\nEntre 2005 e 2006, os preços caíram rapidamente, acompanhando a popularização das telas planas e a concorrência entre fabricantes. Mesmo assim, uma TV de plasma de 42 polegadas poderia custar hoje entre aproximadamente R$ 13 mil e R$ 55 mil, considerando os registros históricos e a correção monetária.\n\n- 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas\n\nNo início de 2005, uma televisão de **plasma de 42 polegadas da Gradiente chegou a ser anunciada por R$ 17.999.** Naquele período, a tecnologia ainda era novidade para boa parte dos consumidores brasileiros, e os aparelhos tinham preços bastante elevados.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## **Quanto custava uma TV de plasma de 42 polegadas?**\n\nA situação começou a mudar no final daquele ano. Philips, LG e Gradiente organizaram ações comerciais para tentar popularizar os televisores antes da Copa do Mundo de 2006. As três fabricantes colocaram modelos de plasma de 42 polegadas à venda por R$ 9.999.\n\nOutras marcas também começaram a reduzir os preços. Uma **TV da Panasonic** com o mesmo tamanho de tela, por exemplo, era encontrada por R$ 8.999 em dezembro de 2005.\n\nA queda continuou nos meses seguintes. Entre abril e junho de 2006, uma TV de plasma de 42 polegadas da Philips também era vendida por R$ 8.999, mas já podia ser encontrada por aproximadamente R$ 5 mil.\n\nA Gradiente seguiu caminho semelhante. Um aparelho que custava R$ 17.999 em março de 2005 passou a aparecer por R$ 7.999 no início de 2006. Em outro levantamento daquele ano, os preços variavam entre R$ 4.500 e R$ 6 mil. Considerando esses registros, calculamos quanto os aparelhos custariam atualmente após a correção pela inflação:\n\n| Marca | Preço na época | Período | Preço corrigido para 2026 |\n| --- | --- | --- | --- |\n| Gradiente | R$ 17.999 | Mar. 2005 | R$ 55 mil |\n| Philips | R$ 9.999 | Dez. 2005 | R$ 30,6 mil |\n| Panasonic | R$ 8.999 | Dez. 2005 | R$ 27,5 mil |\n| Philips | R$ 8.999 | Abr.–jun. 2006 | R$ 26,2 mil |\n| Gradiente | R$ 7.999 | Início de 2006 | R$ 23,3 mil |\n| Gradiente | R$ 4.500 a R$ 6.000 | 2006 | R$ 13,1 mil a R$ 17,5 mil |\n\n## **Por que as TVs de plasma eram tão caras?**\n\nContinua após a publicidade\n\nNo começo dos anos 2000, as **televisões de plasma** representavam uma grande mudança em relação aos tradicionais aparelhos de tubo. Tinham telas maiores e estrutura mais fina e permitiam instalar o televisor na parede e economizar espaço na sala.\n\nO tamanho de **42 polegadas** virou uma referência nesse segmento, mas o preço ainda era um obstáculo. Na época, uma televisão convencional de 29 polegadas custava cerca de R$ 1.300, enquanto um modelo de plasma de 42 polegadas chegava a R$ 9.999.\n\nA proximidade da Copa do Mundo de 2006 também ajudou a movimentar o mercado. As fabricantes enxergaram no evento uma oportunidade para convencer os consumidores a trocar seus televisores antigos por modelos de tela plana.\n\nOutro fator importante era o custo de fabricação. Segundo representantes da indústria, os componentes eram importados, e a redução dos preços também acompanhava a queda do dólar e a popularização da tecnologia.\n\nContinua após a publicidade\n\n## **Afinal, quanto custaria uma TV de plasma de 42 polegadas hoje?**\n\nEntão, considerando os preços registrados entre 2005 e 2006 e a correção pelo IPCA, uma **TV de plasma de 42 polegadas** custaria entre aproximadamente **R$ 13 mil** e **R$ 55 mil em 2026**.\n\nGostou da comparação? Então veja quanto custaria um Galaxy S3 hoje, corrigido pela inflação.\n\n### Fonte\n\nFolha de S. Paulo O Globo\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/sLmikCdIkHs3tBeAs0Lh-jn1zlQ=/1200x675/smart/filters:format(webp):quality(85)/959d9af0-e92e-4b25-b120-7fd415061696.jpg",
-    "https://tl.ctcdn.com.br/glk51WgiR1Nx9wgIvQ_o5MMzSuQ=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/Ue_djiwL526zhk0I2j10fFjXfPY=/1200x675/smart/filters:format(webp):quality(85)/272349e5-5d71-4302-82fd-75882e911eb8.jpeg",
+    "https://tl.ctcdn.com.br/K9w4yGPBiW8UFMmfSNlR_lnkj2M=/216x0/eccdefa9-3fa3-4ad5-9d61-d97c3d1f2abc.png",
+    "https://tl.ctcdn.com.br/1wAagPhv6vw6FekvK0WPiD86Dv4=/216x0/a272719e-f6c5-45b2-ae84-64aa70a78c3b.png",
+    "https://tl.ctcdn.com.br/lxHg91JM3Qf_4yCFT036PbOy8yk=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "Vingadores",
-    "Doutor",
-    "Destino"
+    "TV",
+    "42"
    ],
    "searches": [
-    "vingadores doutor destino",
-    "vingadores doutor destino spoiler",
-    "vingadores doutor destino trailer dublado",
-    "vingadores doutor destino trailer legendado",
-    "vingadores doutor destino trailer react",
-    "vingadores doutor destino teaser"
+    "tv 42 oled",
+    "tv 427",
+    "tv 42 polegadas",
+    "tv 42",
+    "tv 42 polegadas custo beneficio",
+    "tv 42 polegadas samsung"
    ]
   },
   {
-   "id": "lcoreanocotadoaooscar2027jaestananetflix",
-   "title": "Amor Possível: filme sul-coreano cotado ao Oscar 2027 já está na Netflix",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/entretenimento/amor-possivel-filme-sul-coreano-cotado-ao-oscar-2027-ja-esta-na-netflix/",
-   "published": "2026-12-15T20:01:00+00:00",
-   "summary": "Amor Possível: filme sul-coreano cotado ao Oscar 2027 já está na Netflix Não é de hoje que o cinema sul-coreano vem marcando presença em diversas premiações importantes do cinema, e o filme Amor Possível é uma das grandes apostas para a temporada de premiações de 2027. O longa tem direção de Lee Chang-dong (Em Chamas) e já pode ser assistido no conforto da sua casa na Netflix. Representante da Cor",
-   "score": 8.65,
-   "why": [
-    "Em alta no Google: cinema"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/K_oRzNaa-lv9sIw2noWVAQgtVig=/1200x675/smart/filters:format(webp):quality(85)/19420ef8-9133-4193-b1bf-99d6ff7b61c5.jpg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Entretenimento\n\n# Amor Possível: filme sul-coreano cotado ao Oscar 2027 já está na Netflix\n\nPor Jaqueline Sousa • Editado por Jones Oliveira \\| 15/12/2026 às 17:01\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Link\n\n:quality(85)/19420ef8-9133-4193-b1bf-99d6ff7b61c5.jpg)Divulgação/Netflix\n\nNão é de hoje que o cinema sul-coreano vem marcando presença em diversas premiações importantes do cinema, e o filme **Amor Possível** é uma das grandes apostas para a temporada de premiações de 2027. O longa tem direção de Lee Chang-dong (Em Chamas) e já pode ser assistido no conforto da sua casa na Netflix.\n\nContinua após a publicidade\n\nRepresentante da Coreia do Sul na disputa por uma vaga na categoria de Melhor Filme Internacional no Oscar 2027, Amor Possível já vem ganhando **reconhecimento na indústria cinematográfica** desde que ganhou o Leão de Prata no Festival de Veneza de 2026, em setembro.\n\nO filme também marcou presença na lista de indicados ao Globo de Ouro 2027, aparecendo em categorias importantes, como Melhor Filme de Drama e Melhor Filme em Língua Não Inglesa. A expectativa é que o prestígio se repita no Oscar 2027, cujos indicados serão divulgados no dia 21 de janeiro.\n\n## Qual é a história de Amor Possível?\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nEm Amor Possível, acompanhamos o **choque de realidade** entre dois casais de mundos opostos cujas vidas se intercalam em uma jornada complexa e transformadora.\n\nNa trama, Ho-seok (Sul Kyung-gu) fica desempregado depois de uma repressão violenta a uma greve de metalúrgicos. Emocionalmente fragilizado, ele começa a trabalhar em uma fábrica de máscaras para sustentar a casa, que divide com a esposa, Mi-ok (Jeon Do-yeon), e o filho pequeno.\n\nTudo muda para eles quando um funeral os aproxima de um casal rico e bem-sucedido formado por Ye-ji (Cho Yeo-jeong), uma documentarista que está fazendo um projeto sobre os trabalhadores demitidos na greve, e seu marido, o empresário Sang-woo (Zo In-sung).\n\nÀ medida que Ye-ji se aproxima de Ho-seok e Mi-ok para fazer o filme, as relações entre os dois casais se misturam, **expondo diferenças e desejos** que nem eles haviam se dado conta.\n\n## Drama elogiado pela crítica\n\nAmor Possível não está chamando a atenção de Hollywood à toa: o filme sul-coreano recebeu diversos elogios da crítica especializada ao redor do mundo, destacando-se pela forma como faz um **retrato íntimo e melancólico** sobre relações humanas.\n\nPor meio dos quatro protagonistas, o filme fala bastante sobre desigualdade social e luta de classes sem apostar em uma sátira escrachada, mas focando nas nuances e diferenças entre um casal da classe trabalhadora e um casal da elite.\n\nContinua após a publicidade\n\nA trama ainda trata da precarização do trabalho, da construção de narrativas e de **crises conjugais**, explorando as expectativas e frustrações de casamentos que acumulam tensões não ditas.\n\nCaso você tenha ficado interessado no filme, Amor Possível está disponível para streaming na Netflix. Aproveite também para conhecer 6 filmes coreanos que mostram por que o cinema do país é tão elogiado.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/K_oRzNaa-lv9sIw2noWVAQgtVig=/1200x675/smart/filters:format(webp):quality(85)/19420ef8-9133-4193-b1bf-99d6ff7b61c5.jpg",
-    "https://tl.ctcdn.com.br/4DB5BaRp_jw43-RibgHbaOHkJKw=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Possível",
-    "Oscar",
-    "2027"
-   ],
-   "searches": []
-  },
-  {
-   "id": "idadesnoappsaudesiriaisafariemaisconfira",
-   "title": "Apple lança iOS 27.3 com novidades no app Saúde, Siri AI, Safari e mais; confira",
-   "source": "TecMundo",
-   "url": "https://www.estadao.com.br/tecmundo/produto-e-review/apple-lanca-ios-273-com-novidades-no-app-saude-siri-ai-safari-e-mais-confira/",
-   "published": "2026-12-14T20:45:00+00:00",
-   "summary": "",
-   "score": 8.45,
-   "why": [
-    "3 sites cobrindo",
-    "Tema de alto interesse"
-   ],
-   "also_in": [
-    {
-     "source": "The Verge",
-     "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app"
-    },
-    {
-     "source": "Technologyreview",
-     "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
-    }
-   ],
-   "image": "https://www.estadao.com.br/resizer/v2/H7JPHHDIIRDVTOTBUC7MZDN6WU.jpg?quality=80&auth=00a0cd9bce0d26dec945f038a57ca3ceb13a9e2872d9a9c3baa4bb916e110fd0&width=710",
-   "text": "Home Estadão\n\nTecMundo Jornal do Carro E-Investidor Pulsa Paladar Descubra Assine\n\nRádio EldoradoEm AltaOpinião - Colunas do diaJogos\n\nTecMundo Jornal do Carro E-Investidor Pulsa Paladar Descubra Assine\n\nHoje TecMundo JC E-Investidor Pulsa Paladar Descubra Assine\n\nHome - Produto e Review\n\nPUBLICIDADE\n\nPor André Luiz Dias Gonçalves\n\n14/12/2026 \\| 17h45\n\nWhatsApp e Telegram pedem atualização urgente do iOS em iPhones\n\nA Apple lançou nesta segunda-feira (14) o iOS 27.3, **liberando o app Saúde redesenhado para o público em geral** **e tornando a Siri AI ainda mais poderosa**, permitindo que ela execute tarefas complexas em diversos apps e seja usada em novos idiomas. A atualização também inclui melhorias no Safari e no Fitness+.\n\nO update adiciona, ainda, funcionalidades ao iPhone Duo. Quem tem um dobrável da marca agora pode **configurá-lo para desbloquear usando a câmera frontal na tela externa**, mover temporariamente o lado esquerdo ou direito da tela para ficar ao alcance do polegar e encontrar novos apps otimizados para o modelo, com a lista ultrapassando a marca de 500 mil softwares adaptados.\n\n### Informação em dia porR$1,90/mês\\*\n\nSaia das distrações e atualize-se com informação que realmente importam!\n\nSem distração, atualize-se com informação que realmente importam!\n\nASSINE O ESTADÃO\n\n\\*Preço promocional por tempo determinado, consulte as condições.\n\n### Principais novidades do iOS 27.3\n\nCom o novo app Saúde da Apple é possível obter uma **visão abrangente dos dados de saúde a longo prazo**. Uma nova aba “Insights” reúne informações em tempo real sobre coração, sono, condicionamento físico, sinais vitais, disposição e ciclo menstrual, fazendo um resumo atualizado ao longo do dia.\n\n- Dentro dela, a seção “Para Você” fornece recomendações personalizadas e uma biblioteca de artigos relevantes;\n- Já a aba “Longevidade” oferece **informações detalhadas sobre as medições da saúde cardíaca, motora e metabólica, audição e nutrição**, além de incluir a “Idade da Saúde”, que mostra os impactos de hábitos diários a longo prazo;\n- No Safari, o usuário encontrará uma navegação mais prática, com a opção de **organizar as abas verticalmente**, maximizando o espaço das páginas;\n- O navegador também recebe o **modo escuro adaptável**, ajustando automaticamente os sites sem suporte nativo ao modo escuro.\n\nPUBLICIDADE\n\nO app Saúde está mais completo e inteligente. Foto: Apple/Divulgação\n\nPUBLICIDADE\n\nPara o Apple Fitness+, o update adiciona a “Força na Academia”. A experiência de treino traz **planos personalizados e progressivos de quatro semanas**, que se adaptam aos objetivos, disponibilidade e equipamentos de cada pessoa, registrando todos os avanços.\n\nVale destacar, ainda, o **modo Em Espera repaginado, com mais opções de mostradores para Calendário e Tempo**, designs renovados para relógios analógicos e digitais e um novo mostrador para o app Fotos compatível com álbuns compartilhados. O usuário consegue criar diferentes versões dos mostradores e alternar entre elas, segundo a Apple.\n\nInformação de credibilidadeporR$1,90/mês\\*APROVEITE A OFERTA\\\n\\*Preço promocional por tempo determinado, consulte as condições.\n\n### Siri AI com novas funções e suporte a mais idiomas\n\nOutro destaque do iOS 23.7 está nas melhorias associadas à Siri AI. A assistente virtual passa a auxiliar em **tarefas nos apps Calendário, Mensagens, Fotos, Notas, Mapas, Tempo e Saúde, entre diversos outros**.\n\nCom simples comandos, é possível pedir à IA que **simplifique uma agenda lotada**, organizando melhor os compromissos para evitar conflitos de horários, por exemplo. Ela também é capaz de limpar a caixa de entrada do email, criar álbuns de fotos para ocasiões específicas e gerenciar as abas no Safari.\n\nPUBLICIDADE\n\nNo iPadOS 27.3, o destaque é o Modo Siri na Câmera. Foto: Apple/Divulgação\n\nAnalisar seus dados de saúde, oferecendo explicações mais fáceis de entender, extrair detalhes de mensagens de voz e percorrer o histórico de conversas em busca de informações são outras de suas capacidades. Além disso, ela organiza a área de trabalho, adiciona vários eventos ao calendário de uma vez e **ganhou suporte aos idiomas chinês, norueguês, turco e vietnamita**.\n\nNo iPad, o Modo Siri na Câmera possibilita descobrir mais informações sobre o mundo ao redor e realizar tarefas. Basta acessar a Inteligência Visual com o Apple Pencil e circular em qualquer lugar da tela, fazendo perguntas ou fornecendo orientações.\n\n### Atualizações em outros sistemas da Apple\n\nJunto com o iOS 27.3, a gigante de Cupertino liberou a versão mais recente para os sistemas que alimentam os demais dispositivos da marca. Já estão disponíveis o **iPadOS 27.3**, **watchOS 27.3**, **tvOS 27.3**, **visionOS 27.3** e **macOS Golden Gate 27.3**.\n\nEsses updates trazem novidades específicas para cada dispositivo e estão sendo liberados gradualmente nos modelos compatíveis. Para conferir a disponibilidade, **basta acessar o menu de configurações do gadget**.\n\nPUBLICIDADE\n\nSiga no TecMundo e confira os lançamentos da Apple mais esperados para 2027.\n\nEncontrou algum erro? Entre em contato\n\nTudo sobre\n\n- Apple\n- [ios \\[sistema operacional\\]](https://www.estadao.com.br/tudo-sobre/ios-sistema-operacional/)\n- iPhone\n\n0 Comentário\n\n1 debatedor online1 online\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nGostaria de dar sua opinião sobre este artigo?\n\n### Ofertas\n\nMais lidas\n\n1.\\\n\\\nCarros e canhões: Mythbusters mostra que a Física pode ser divertida 2.\\\n\\\nXPPen Artist Ultra 16: OLED 4K, 16K de pressão e um toque de futuro para artistas digitais 3.\\\n\\\nDestiny 2: A Mente Bélica ganha trailer eletrizante e chega nesta terça [4.\\\n\\\nHome office: 145 vagas para trabalho remoto \\[11/12\\]](https://www.estadao.com.br/tecmundo/home-office-145-vagas-para-trabalho-remoto-1112/ \"Home office: 145 vagas para trabalho remoto [11/12]\") 5.\\\n\\\nMicrosoft vai aumentar preços de assinaturas comerciais do Office em 2026\n\nPUBLICIDADE\n\nHoje\n\nEm Alta\n\nOpinião\n\nJogos\n\nDescubra",
-   "text_source": "firecrawl",
-   "images": [
-    "https://www.estadao.com.br/resizer/v2/H7JPHHDIIRDVTOTBUC7MZDN6WU.jpg?quality=80&auth=00a0cd9bce0d26dec945f038a57ca3ceb13a9e2872d9a9c3baa4bb916e110fd0&width=710",
-    "https://www.estadao.com.br/resizer/v2/H7JPHHDIIRDVTOTBUC7MZDN6WU.jpg?quality=80&auth=00a0cd9bce0d26dec945f038a57ca3ceb13a9e2872d9a9c3baa4bb916e110fd0&width=1200&height=630&focal=581,687",
-    "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fauthor-service-images-prod-us-east-1.publishing.aws.arc.pub%2Festadao%2FUEXZ4KUAO5FGNLP4MV7EF2GHYI.png?quality=80&auth=fd23adfe9245fb8376aeb2b8e0626809beda900f1711bdd1703675ab2f447060&width=60&height=60&smart=true",
-    "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fd32dgtrnmhd45e.cloudfront.net%2F12-07-2026%2Ft_4f638a442b2f4542968dab319b7b09f8_name_WhatsApp_e_Telegram_pedem_atualiza__o_urgente_do_iOS_em_iPhones.jpg?quality=80&auth=7e98a5dc3023081d778ead9e2099ee6e97c54f0f221493a2b8204c37ddbefd09&height=292",
-    "https://cloudfront-us-east-1.images.arcpublishing.com/estadao/Z3O6OIPW6RC67LL55INUKOTVL4.png",
-    "https://cloudfront-us-east-1.images.arcpublishing.com/estadao/KMMZKL7UCNBXBLTYT2WOLTLVOA.png",
-    "https://www.estadao.com.br/resizer/v2/H7JPHHDIIRDVTOTBUC7MZDN6WU.jpg?quality=80&auth=00a0cd9bce0d26dec945f038a57ca3ceb13a9e2872d9a9c3baa4bb916e110fd0&width=1200",
-    "https://www.estadao.com.br/resizer/v2/CLW6764KCVEXXN5VLFJ2GOTOHQ.jpg?quality=80&auth=637f34b90c725ef46bd1e4778b6ffe18ef71a601ea2acf4be62882f2c72964d5&width=1200"
-   ],
-   "videos": [],
-   "keywords": [
-    "27",
-    "3",
-    "Saúde"
-   ],
-   "searches": []
-  },
-  {
-   "id": "ndevendadechipslegalizadosdeiaparaachina",
-   "title": "Nvidia suspende venda de chips ‘legalizados’ de IA para a China",
-   "source": "TecMundo",
-   "url": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/nvidia-suspende-venda-de-chips-legalizados-de-ia-para-a-china/",
-   "published": "2026-12-15T13:45:00+00:00",
-   "summary": "",
-   "score": 6.51,
+   "id": "uscasemiaapospressaodepaiseescolasdoseua",
+   "title": "Google libera busca sem IA após pressão de pais e escolas dos EUA",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/google-libera-busca-sem-ia-apos-pressao-de-pais-e-escolas-dos-eua/",
+   "published": "2026-12-16T18:37:24+00:00",
+   "summary": "Com a mudança, escolas poderão controlar recursos de IA por grupos e séries, em meio a preocupações sobre aprendizagem e autonomia O post Google libera busca sem IA após pressão de pais e escolas dos EUA apareceu primeiro em Olhar Digital .",
+   "score": 7.36,
    "why": [
     "2 sites cobrindo",
     "Tema de alto interesse"
@@ -267,265 +198,344 @@
    "also_in": [
     {
      "source": "Forbes",
-     "url": "https://forbes.com.br/forbes-tech/2026/12/nvidia-suspende-envios-para-china-de-chips-que-atendem-regras-de-exportacao-dos-eua-dizem-fontes/"
+     "url": "https://forbes.com.br/forbes-money/2026/12/google-pagara-us-1-bilhao-e-permitira-que-escolas-dos-eua-desativem-ia-nas-buscas/"
     }
    ],
-   "image": "https://www.estadao.com.br/resizer/v2/DPB374YI6JESLOV22ZJ4YQMMCU.jpg?quality=80&auth=a72fb692eb0d5a5e9228fae39fcf1eb488723f94cb9aa1f82af1a667980d473a&width=710",
-   "text": "Home Estadão\n\nTecMundo Jornal do Carro E-Investidor Pulsa Paladar Descubra Assine\n\nRádio EldoradoEm AltaOpinião - Colunas do diaJogos\n\nTecMundo Jornal do Carro E-Investidor Pulsa Paladar Descubra Assine\n\nHoje TecMundo JC E-Investidor Pulsa Paladar Descubra Assine\n\nHome - Inteligência Artificial\n\nPUBLICIDADE\n\nPor Nilton Kleina\n\n15/12/2026 \\| 10h45\n\nA Nvidia “abusou da Regra Três” e acabou com a inocência na IA\n\nDiscutir o futuro do mundo exige tirar a tecnologia do pedestal mágico e encará-la como infraestrutura crítica e poder geopolítico. Crédito: edição: Jefferson Perleberg\n\nA fabricante Nvidia decidiu paralisar unilateralmente a comercialização de diversos modelos de chips para inteligência artificial (IA) com clientes da China. A informação é da agência de notícias _Reuters_.\n\nPUBLICIDADE\n\nDe acordo com a agência de notícias, a companhia já comunicou clientes do país asiático sobre as novas medidas. A suspensão envolve **apenas componentes que estavam devidamente autorizados** a serem transportados entre as duas nações.\n\n### Informação em dia porR$1,90/mês\\*\n\nSaia das distrações e atualize-se com informação que realmente importam!\n\nSem distração, atualize-se com informação que realmente importam!\n\nASSINE O ESTADÃO\n\n\\*Preço promocional por tempo determinado, consulte as condições.\n\nAs fontes consultadas pela _Reuters_ afirmam que a exportação foi encerrada de forma abrupta para os seguintes chips de IA da Nvidia:\n\n- L20;\n- RTX Pro 5000;\n- RTX Pro 6000D;\n- e RTX Pro 5500.\n\nPUBLICIDADE\n\nEssas unidades de processamento gráfico (GPUs) podem ser usadas em data centers para ajudar no treinamento e na manutenção de sistemas de IA, incluindo grandes modelos de linguagem.\n\nA China ainda não tem uma indústria de componentes tão desenvolvida para o setor de IA. Por isso, companhias locais **ainda dependiam de peças dos EUA para usar nos servidores**, o que geraria uma nova fonte de receita para a fabricante.\n\nInformação de credibilidadeporR$1,90/mês\\*APROVEITE A OFERTA\\\n\\*Preço promocional por tempo determinado, consulte as condições.\n\nUma das placas com vendas suspensas é a RTX Pro 5500 da Nvidia, aqui em versão para estações de trabalho. Foto: Nvidia/Divulgação\n\nPorém, a disputa comercial e política entre China e EUA **gerou sanções e controles de exportação entre os países**. Chips de ponta para IA da Nvidia, como modelos das arquiteturas Blackwell e Vera Rubin, não podem ser vendidos para clientes chineses.\n\n### Caso Jensen Huang complicou relações\n\nO governo de Donald Trump **aprovou a comercialização de chips de IA de menor capacidade com a China**, mas a Nvidia decidiu cancelar encomendas já esperadas para dezembro deste ano com o país.\n\nPUBLICIDADE\n\nA Nvidia não se manifestou oficialmente sobre o assunto, mas a mudança de rumos pode ter relação com o escândalo de casos extraconjugais do CEO e cofundador da empresa, Jensen Huang.\n\nO executivo manteve relações com Alice Huang, acusada de ser uma espiã chinesa e executiva de uma empresa de Singapura. A companhia, segundo denúncias, **teria ajudado a repassar chips da Nvidia para empresas chinesas** de forma ilegal.\n\nJensen Huang ainda está sob investigação em caso de possível contrabando de chips para a China. Foto: I-HWA CHENG\n\nHuang chegou a renunciar ao cargo e foi restituído como CEO após decisão do conselho da empresa. Ele prestou depoimento em sessões no Legislativo dos EUA, mas as investigações continuam para saber se o executivo sabia das irregularidades e permitiu essas negociações, consideradas um risco para a segurança nacional.\n\nEmpresas como ByteDance, Alibaba e Tencent estão na lista de grandes companhias que teriam adquirido desses componentes e aguardavam a entrega, **em um total de US$ 35 bilhões gastos**.\n\nPUBLICIDADE\n\nComo a atual crise dos chips de memória vai derrubar o mercado de PCs e celulares em 2027? Entenda aqui! _/Com informações de Reuters._\n\nEncontrou algum erro? Entre em contato\n\nTudo sobre\n\n- NVIDIA\n- chip\n- inteligência artificial\n- [China \\[Ásia\\]](https://www.estadao.com.br/tudo-sobre/china-asia/)\n\n0 Comentário\n\n16 debatedores online16 online\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nGostaria de dar sua opinião sobre este artigo?\n\n### Ofertas\n\nMais lidas\n\n1.\\\n\\\nNeuralese: o que é a ‘linguagem secreta das IAs’ que deixou a Microsoft preocupada? 2.\\\n\\\nGrok vaza mais de 370 mil conversas com nomes e senhas de usuários 3.\\\n\\\nTriste fim: app de teclado Swype foi descontinuado pela desenvolvedora 4.\\\n\\\nPhilips: monitor Gamer de 144 Hz começa a ser produzido no Brasil 5.\\\n\\\nAs 7 melhores carteiras digitais disponíveis em dispositivos móveis\n\nPUBLICIDADE\n\nHoje\n\nEm Alta\n\nOpinião\n\nJogos\n\nDescubra",
+   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/busca-do-google-1024x683.jpg",
+   "text": "# Google libera busca sem IA após pressão de pais e escolas dos EUA\n\nTudo sobre Google\n\nver mais\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nO Google permitirá que escolas e famílias utilizem seu mecanismo de busca sem recursos de inteligência artificial (IA). Segundo o _The New York Times_, a mudança ocorre após semanas de pressão de pais, educadores e autoridades, que questionaram a integração de chatbots às ferramentas usadas por estudantes.\n\nContinua após a publicidade\n\nO anúncio foi feito nesta quarta-feira (16) e faz parte de um acordo de US$ 1 bilhão (R$ 5,7 bilhões) com a Comissão Federal de Comércio dos Estados Unidos (FTC).\n\n_A decisão encerra semanas de reação negativa de escolas e pais diante do uso de chatbots nas salas de aula._ – Imagem: Koshiro K/Shutterstock\n\n## **Pressão de pais e educadores levou Google a rever sua política**\n\nA reação começou após o Google anunciar, no mês passado, mudanças no acesso de estudantes aos seus produtos de inteligência artificial. A empresa pretendia desativar essas ferramentas por padrão nas contas escolares, mas impôs uma condição: as instituições que quisessem manter o acesso à busca também teriam de aceitar os recursos de IA incorporados ao serviço.\n\nLeia também\n\n- \\\n**Dell 15: o notebook de 15,6 polegadas pensado para produtividade no dia a dia** \\\n\\\nLounge Dell9 min\n- \\\n**Câmara aprova urgência de projeto que regulamenta IA no Brasil** \\\n\\\nInteligência Artificial4 min\n- \\\n**Biblioteca Nacional licencia acervo para criar IA brasileira** \\\n\\\nInteligência Artificial2 min\n\nNa prática, as escolas não poderiam oferecer o Google Search tradicional sem os recursos de inteligência artificial. A empresa chegou a afirmar que a tecnologia estava profundamente integrada ao buscador e que não seria possível separá-la.\n\nA proposta provocou críticas de grupos de pais, dirigentes escolares e autoridades. Zohran Mamdani, prefeito de Nova York, e Richard Blumenthal, senador democrata por Connecticut, estavam entre os críticos. Ambos questionaram a influência do Google sobre as decisões das instituições de ensino.\n\nA mobilização também envolveu parlamentares e organizações ligadas à educação e à proteção de crianças. Dezenas de integrantes do Congresso americano pediram que órgãos federais investigassem se a empresa estava impedindo escolas de limitar o acesso dos alunos à inteligência artificial. Outras entidades defenderam que os administradores tivessem autonomia para decidir quando e em quais séries a tecnologia poderia ser utilizada.\n\nO debate faz parte de uma reação mais ampla ao uso de tecnologia nas salas de aula. Desde a primavera americana, grupos de pais passaram a pressionar distritos escolares para reduzir a presença de dispositivos e aplicativos no ensino. Pesquisadores também alertaram que delegar tarefas escolares a chatbots pode prejudicar o pensamento crítico, enquanto médicos demonstraram preocupação com possíveis efeitos dessas ferramentas sobre a saúde mental dos jovens.\n\n## **Escolas terão autonomia para escolher como alunos usam IA**\n\nA mudança anunciada pelo Google permitirá que administradores escolares escolham quais recursos estarão disponíveis para diferentes grupos de estudantes, inclusive conforme a série escolar.\n\nA versão sem inteligência artificial não terá o AI Overviews, que apresenta resumos de respostas gerados por IA, nem o Modo IA, que permite interagir com o buscador por meio de perguntas. A alternativa deverá chegar às escolas nos próximos meses.\n\nA decisão foi recebida positivamente por representantes de grandes redes de ensino. Kamar Samuels, chanceler do distrito escolar de Nova York, afirmou que a reversão demonstra que a mobilização das comunidades funciona. Ele também criticou as dificuldades que a política anterior impunha às instituições para proteger os estudantes.\n\nNicholas Melvoin, integrante do conselho escolar de Los Angeles, destacou que a decisão sobre o uso da inteligência artificial deve ficar com os distritos e conselhos escolares, e não com as grandes empresas de tecnologia.\n\nContinua após a publicidade\n\nEm setembro, os dois maiores distritos escolares dos Estados Unidos, em Nova York e Los Angeles, suspenderam o acesso dos estudantes a produtos de IA generativa para avaliar os possíveis riscos e benefícios dos chatbots antes de introduzi-los nas salas de aula.\n\n_O Google informou que administradores escolares receberão nos próximos meses busca sem Visão Geral de IA e Modo de IA._ – Imagem: hafakot/Shutterstock\n\n## **Acordo com a FTC envolve privacidade de crianças**\n\nAlém da mudança na política educacional, o Google pagará US$ 1 bilhão (R$ 5,7 bilhões) para encerrar questionamentos da FTC. Segundo a _Reuters_, a investigação envolveu acusações de que a empresa lançou de maneira enganosa o chatbot Gemini para menores de 13 anos sem obter consentimento dos responsáveis e violou regras federais sobre coleta de dados de crianças.\n\nO acordo deverá ser apresentado à Justiça nesta quarta-feira (16). Ele representa o maior compromisso financeiro já firmado sob a Lei de Proteção à Privacidade Online das Crianças (COPPA). O recorde anterior era do TikTok, que fechou um acordo de US$ 400 milhões em agosto.\n\nContinua após a publicidade\n\nValdir Antonelli\n\nValdir Antonelli é jornalista com especialização em marketing digital e consumo.\n\nVer todos os artigos →",
    "text_source": "firecrawl",
    "images": [
-    "https://www.estadao.com.br/resizer/v2/DPB374YI6JESLOV22ZJ4YQMMCU.jpg?quality=80&auth=a72fb692eb0d5a5e9228fae39fcf1eb488723f94cb9aa1f82af1a667980d473a&width=710",
-    "https://www.estadao.com.br/resizer/v2/ASZRXCIPPVCTRILW3TIEYPFRPQ.jpg?quality=80&auth=b0663dd3889ed516f15c1dc81e56ad81ae785fb30754901418a1f8b9c7ba3130&width=1200&height=630&focal=2883,1179",
-    "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fauthor-service-images-prod-us-east-1.publishing.aws.arc.pub%2Festadao%2FSXUG4BP3BFB33AQ6LXZMRNCC4U.png?quality=80&auth=06cdd00e00d0082a1d7b1d0a626c18883bb4560f28ecfedabe3e6b49b9a2b77f&width=60&height=60&smart=true",
-    "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fd32dgtrnmhd45e.cloudfront.net%2F12-07-2026%2Ft_4ca8af5a9c3c4baea3c5e8ff579320d8_name_HUGN_scaled.jpg?quality=80&auth=7f1c1680f748ca8b3c4c059b1eac737a484822d10dcf1b3df288aaef505f9f75&height=292",
-    "https://cloudfront-us-east-1.images.arcpublishing.com/estadao/Z3O6OIPW6RC67LL55INUKOTVL4.png",
-    "https://cloudfront-us-east-1.images.arcpublishing.com/estadao/KMMZKL7UCNBXBLTYT2WOLTLVOA.png",
-    "https://www.estadao.com.br/resizer/v2/DPB374YI6JESLOV22ZJ4YQMMCU.jpg?quality=80&auth=a72fb692eb0d5a5e9228fae39fcf1eb488723f94cb9aa1f82af1a667980d473a&width=1200",
-    "https://www.estadao.com.br/resizer/v2/ASZRXCIPPVCTRILW3TIEYPFRPQ.jpg?quality=80&auth=b0663dd3889ed516f15c1dc81e56ad81ae785fb30754901418a1f8b9c7ba3130&width=1200"
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/busca-do-google-1024x683.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/busca-do-google-1.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/busca-do-google-1024x683.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/Dell_15-3-1.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/ia_brasil.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/biblioteca-nacional-1.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/google_modo_ia-1024x768.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2025/07/valdir-antonelli-150x150.jpg"
    ],
    "videos": [],
    "keywords": [
     "IA",
-    "China"
+    "EUA"
    ],
    "searches": [
-    "ia china",
-    "ia china eua",
-    "ia china bolha",
-    "ia china gratis",
-    "ia china usa",
-    "ia chinesa"
+    "ia eua",
+    "ia eua china",
+    "eu amei ia"
    ]
   },
   {
-   "id": "rfaculdadeinteiraeganhadiplomasemestudar",
-   "title": "Engenheiro usa agente de IA para fazer faculdade inteira e ganha diploma sem estudar",
+   "id": "aiagentschatgptthibaultsottiauxinterview",
+   "title": "OpenAI thinks AI agents need to get simpler",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+   "published": "2026-12-16T18:36:51+00:00",
+   "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]",
+   "score": 7.36,
+   "why": [
+    "2 sites cobrindo",
+    "Tema de alto interesse"
+   ],
+   "also_in": [
+    {
+     "source": "Techcrunch",
+     "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
+    }
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "text": "# OpenAI thinks AI agents need to get simpler\n\nThe company wants to expand agents’ reach in 2027, even as safety threats loom.\n\nThe company wants to expand agents’ reach in 2027, even as safety threats loom.\n\nbyHayden Field\n\nDec 16, 2026, 11:33 AM EST\n\n0Comments\n\nImage: The Verge\n\n[](https://www.theverge.com/authors/hayden-field)\n\nHayden Fieldis The Verge’s senior AI reporter. An AI beat reporter for more than five years, her work has also appeared in CNBC, MIT Technology Review, Wired UK, and other outlets.\n\nSince the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech’s development: There was the year of ideation, the year of experimentation, the year of deployment, and — most recently — the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI’s head of core products and platforms, frames the next year as one of streamlining: making it as simple as possible for people to use agentic AI. It’s a strategy that OpenAI and other labs hope will expand their customer bases in 2027, even as public concerns about AI loom.\n\nIn an interview with _The Verge_, Sottiaux says OpenAI is aiming to integrate as many of ChatGPT’s capabilities as possible into a single interface — the most recent advancement being merging ChatGPT and ChatGPT Work. “Simplicity” is what the company is going for, he says, recalling that AI search was also a separate experience for a while before it was brought into ChatGPT. The company has widely publicized its hopes to make AI agents frictionless, allowing people to integrate the products and tools they use every day. Sottiaux envisions AI agents that people use _in actuality_, not just in theory, to handle emails, order meals, book travel, and shop.\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\n“You don’t need to over-complexify things in order to deliver a lot of value,” he says.\n\nThe goal fits with OpenAI’s 2026 move away from so-called “side quests” (like AI video generation, a standalone browser, and ChatGPT sexting) and toward key revenue drivers like enterprise and coding, particularly as reports suggest the company is planning an IPO in early 2027.\n\nSubscribe to The Vergeto continue reading.\n\n## Most Popular\n\nMost Popular\n\n1. I tried Apple’s new indoor security camera\n\n2. Gemini’s computer use is now free on Mac\n\n3. Grand Theft Auto VI on PS5 is discounted for the first time\n\n4. Nintendo’s Switch 2 Pro Controller is receiving a rare discount right now\n\n5. ChatGPT’s Skydive is a wild vision of the AI computer future\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\\\n\\",
+   "text_source": "firecrawl",
+   "images": [
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/HAYDEN_BLURPLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
+    "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+   ],
+   "videos": [],
+   "keywords": [
+    "AI"
+   ],
+   "searches": [
+    "ai ce me liga",
+    "ainda bem",
+    "ailson e ailsinho",
+    "ai",
+    "ainda que a figueira não floresça",
+    "air supply"
+   ]
+  },
+  {
+   "id": "bftcsettlementletkidsoptoutofaiinschools",
+   "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+   "published": "2026-12-16T17:49:10+00:00",
+   "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+   "score": 7.31,
+   "why": [
+    "2 sites cobrindo",
+    "Tema de alto interesse"
+   ],
+   "also_in": [
+    {
+     "source": "Techcrunch",
+     "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+    }
+   ],
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
+   "text": "Google reverses\n\n# Google’s hard stance on AI search in schools just cost it $1 billion\n\nFTC gets Google to cave to parents’ demands on AI search in schools.\n\nAshley Belanger\n–\nDec 16, 2026 12:49 PM\\| 25\n\n...\n\n...\n\n...\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win.jpeg)\n\nFamilies join nationwide protest over AI in schools, rallying outside Google's downtown Chicago office.\n\nCredit:\n\nAshley Belanger\n\nFamilies join nationwide protest over AI in schools, rallying outside Google's downtown Chicago office.\n\nCredit:\n\nAshley Belanger\n\nOn Wednesday, Google agreed to pay $1 billion to resolve Federal Trade Commission claims that it deceptively rolled out Gemini to users under the age of 13 and improperly collected children’s data.\n\nAn FTC official told Reuters that the settlement also represents a big win for parents who objected to Google’s initial plan to offer no way to disable AI features when kids use its search tools at school. Amid calls for AI moratoriums in public schools in major cities, Google insisted that the inclusion of the features was “non-negotiable,” but the FTC deal forced a reversal.\n\nGoogle will now “let parents and schools use its online search engine without AI mode,” Reuters reported.\n\nExact terms of the settlement will be filed later today, Reuters’ report said.\n\nIn a press release, the FTC confirmed “penalty is the largest amount ever obtained for a violation of the Children’s Online Privacy Protection Rule” (COPPA). It prohibits Google from misrepresenting children’s access to AI tools and required Google to delete “any personal information collected from any child through Gemini, unless it has notified and obtained parental consent to retain such information, or where deletion of such information is managed by schools.”\n\nGoogle also agreed to implement a program to ensure its AI tools comply with COPPA.\n\nIn a statement, Christopher Mufarrige, Director of the FTC’s Bureau of Consumer Protection, said that “parents, not technology companies, get to decide when and how their children interact with powerful new technologies. Today’s historic settlement highlights the high price companies will pay when they try to take control away from parents about their children’s online interactions.”\n\n## Google accused of using kids to boost AI\n\nFor Google, pressure to let kids opt out of AI in school didn’t come only from the FTC and parents—some of whom sued Google in a Texas federal court to halt the plan, Bloomberg reported. Its own employees protested the move, and dozens of lawmakers demanded probes into Google’s seeming bid to “strong-arm” schools into using its AI, Bloomberg reported.\n\nIn late November, lawmakers sent a letter to FTC chair Andrew Ferguson and the Department of Justice Acting Assistant Attorney General Stanley Woodward, Jr. They warned that Google’s bid to force AI on kids could “expose students to technology that appears more and more likely to have serious negative impacts on young learners.”\n\nNot only would Google “essentially shut down their access to the open Internet,” lawmakers alleged, but surveys indicated that students using AI may also become vulnerable to “cognitive decline, emotional dependence, and depressed academic performance.”\n\nTo lawmakers, Google seemed to be trying to force kids to “submit to digital surveillance” to expand its tech empire. Accusing Google of putting its “business interests over students’ education and wellbeing,” lawmakers suggested that Google was ultimately angling to use its dominant position in schools to boost key AI market shares.\n\n“More than 150 million students use Google Classroom, and about 59 percent of the devices shipped to US schools last year were Google Chromebooks,” lawmakers said. “The heavy reliance of schools on Google Search, Chromebooks, and Google Classroom presented an opportunity for Google to gain market share for its AI search products, and Google took it.”\n\n## Google heard parents, FTC “clearly”\n\nIn a blog post discussing the FTC settlement, Google said it “heard clearly” from parents, lawmakers, and the FTC “that schools and families want more control over AI products for students.”\n\n“Today, based on their feedback and following an agreement with the Federal Trade Commission (FTC), we’re giving schools and families more control,” Google said.\n\nAs Google explained, K-12 school administrators around the world will see new options appear “in the coming months.” Specifically, administrators can choose to use “a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs.”\n\n“Parents will also be able to do the same at home for their kids’ accounts through Family Link,” Google said.\n\nThe company was less willing to accept the negative characterization of its tools, though. Google reminded schools that they can choose who gets access to AI by grade level, and it defended its AI tools as beneficial to learners, so long as they’re “responsibly designed” and “student-appropriate.”\n\nAccording to Google, its tools are “built with learning guardrails in place that help students think critically rather than getting shortcuts to the answer.” While acknowledging families’ and educators’ concerns, the blog post makes it clear that Google plans to keep building tools to expand its AI user base in schools that opt into AI features.\n\n“As a first step, we are piloting Guided Learning in Search, which walks students through problems step-by-step for a range of homework topics in AI Overviews and AI Mode,” Google said.\n\nMoving forward, Gemini will remain off by default, Google said, and parents and schools will continue receiving notifications when students use Gemini and Search “inside and outside of the classroom.”\n\nPrior to the settlement, child safety advocates, such as Fairplay, urged schools to boycott Google. Fairplay Campaign Director David Monahan warned that “Google has become entwined in education by pretending to be a benevolent partner.”\n\n“Google will always put profits ahead of kids’ well-being,” Monahan said, while urging schools to “kick Google Search to the curb.”\n\nCassie Creswell, executive director of Illinois Families for Public Schools, led a protest outside Google’s Chicago offices, which Ars covered in November. Ahead of the settlement, she said that “the tech industry has taken control of far too much of what our children’s educational experience is like.”\n\n“These decisions should actually be up to educators, families, and elected school boards,” Creswell said. “Schools should say enough is enough—tech companies aren’t in charge of our AI policy.”\n\nOn Wednesday, Fairplay celebrated the FTC settlement as a “big win” for parents, among other groups defending children’s online privacy. Megan Iorio, Senior Counsel and Director of the Platform Governance Program at the Electronic Privacy Information Center, slammed “Google’s rollout of Gemini to schools” as “a blatant violation of kids’ privacy rights.” She urged “all school districts to protect kids’ privacy by turning Google’s AI features off in their schools.”\n\n[](https://arstechnica.com/author/ashleybelanger/)\n\nAshley Belanger Senior Policy Reporter\n\nAshley Belanger Senior Policy Reporter\n\nAshley is a senior policy reporter for Ars Technica, dedicated to tracking social impacts of emerging policies and new technologies. She is a Chicago-based journalist with 20 years of experience.\n\n25 Comments\n\nComments\n\nForum view\n\nLoading comments...\n\nPrev story\n\nNext story\n\nMost Read\n\n1. [](https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/)\n\n1. SpaceX's next Starship flight will shut main engines down 1 second earlier\n\n2. 2. A month after declaring \"Code Red,\" Microsoft suffers another outage\n\n3. 3. The satellite launch market is broken—how might we fix it?\n\n4. 4. Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge\n\n5. 5. Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+   "text_source": "firecrawl",
+   "images": [
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-640x480.jpeg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2022/06/Ashley-Belanger-400x400.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305018954-500x500.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "AI",
+    "1"
+   ],
+   "searches": [
+    "ai 103",
+    "ai 101",
+    "ai 1880",
+    "ai 101 with brandon leshchinsky",
+    "ai 1ue calor",
+    "ai 103 questions and answers"
+   ]
+  },
+  {
+   "id": "obephotoshoplightroomdisablegenerativeai",
+   "title": "Photoshop and Lightroom will let you disable generative AI",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+   "published": "2026-12-16T15:45:27+00:00",
+   "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency […]",
+   "score": 6.48,
+   "why": [
+    "2 sites cobrindo",
+    "Tema de alto interesse"
+   ],
+   "also_in": [
+    {
+     "source": "Techcrunch",
+     "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+    }
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "text": "# Photoshop and Lightroom will let you disable generative AI\n\nAdobe is making generative features optional following online labeling issues around what is and isn’t AI fakery.\n\nAdobe is making generative features optional following online labeling issues around what is and isn’t AI fakery.\n\nbyJess Weatherbed\n\nDec 16, 2026, 10:45 AM EST\n\n2Comments (All New)\n\nImage: Adobe\n\n[](https://www.theverge.com/authors/jess-weatherbed)\n\nJess Weatherbedis a news writer focused on creative industries, computing, and internet culture. Jess started her career at TechRadar, covering news and hardware reviews.\n\nAfter increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off “all generative AI features in Creative Cloud” starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency around how the technology is used in their work.\n\nThe setting can be found as an “Enable generative AI features” toggle under the Generative AI menu in Settings, which is available now for the latest versions of Photoshop (desktop and web) and Lightroom (desktop, Classic and web).\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\nThis update follows growing transparency issues surrounding how images and videos are made or edited using generative AI tools like those in Adobe’s creative suite, with people and online platforms finding it increasingly difficult to distinguish between authentic content and AI fakery. Facebook and Instagram have had issues with erroneously applying AI labels to lightly edited content while AI-generated deepfakes slip through Meta’s detection systems. The _New York Times_ also warned its photographers in November to avoid using newer versions of Photoshop over concerns that metadata will flag editorial photographs as AI-generated because it “may not be apparent” that editing features are using generative AI.\n\n[](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Photoshop.png?quality=90&strip=all&crop=0,0,100,100)\n\n_Here’s how the toggle appears under the Preferences settings in Photoshop._Image: Adobe\n\n[](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Lightroom.png?quality=90&strip=all&crop=0,0,100,100)\n\n_Its appearance under Lightroom’s settings is very similar._Image: Adobe\n\nTurning the setting off will disable features like Generative Fill and Generative Expand in Photoshop and Generative Remove in Lightroom, but won’t impact AI-powered tools like Select Subject or Masking which don’t use generative technology. Features won’t disappear in Photoshop, however, as Adobe notes that they’ll appear in a grayed out state to help users identify which tools use generative AI, while some generative features in Lightroom will either be grayed out or hidden depending on where they’re located in the software.\n\n“We know this addresses only part of what you’ve asked for, and we’ll build on it with additional controls and greater in-product clarity across Creative Cloud over the coming months,” Adobe product marketing head Deepa Subramaniam said in Adobe’s blog announcement. “In our ongoing conversations with the creative community, news organizations, media companies and creative and marketing agencies, we’ve heard how much it matters to know which tools use generative AI and how using them may be reflected in the content you create and share, particularly as you work to meet editorial standards, client requirements and other obligations.”\n\nSome of the changes Adobe is working on include giving creative the ability to choose which specific generative AI features to switch off, standardizing how they’ll appear when disabled, and bringing the setting to additional Creative Cloud apps across desktop, web, and mobile. Adobe says it’ll be available for Illustrator and InDesign in January, followed by Premiere, After Effects, and more in the spring.\n\n2 Comments\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Jess Weatherbed\n\n## Most Popular\n\nMost Popular\n\n1. I tried Apple’s new indoor security camera\n\n2. Gemini’s computer use is now free on Mac\n\n3. Nintendo’s Switch 2 Pro Controller is receiving a rare discount right now\n\n4. Grand Theft Auto VI on PS5 is discounted for the first time\n\n5. Former Microsoft exec Joe Belfiore is back with a new AI app\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\\\n\\",
+   "text_source": "firecrawl",
+   "images": [
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&strip=all&crop=14.571%2C0%2C83.658%2C100&w=1200",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&strip=all&crop=29.95%2C0%2C65.7%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/author_profile_images/195820/JESSICA_WEATHERBED.0.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Photoshop.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Lightroom.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
+   ],
+   "videos": [],
+   "keywords": [
+    "Lightroom",
+    "AI"
+   ],
+   "searches": [
+    "lightroom ai",
+    "lightroom ai culling",
+    "lightroom ai editing",
+    "lightroom ai remove",
+    "lightroom ai tutorial",
+    "lightroom ai color grading"
+   ]
+  },
+  {
+   "id": "aoquevaideixarcelularesmaisrapidosem2027",
+   "title": "Samsung é premiada por invenção que vai deixar celulares mais rápidos em 2027",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/inteligencia-artificial/engenheiro-usa-agente-de-ia-para-fazer-faculdade-inteira-e-ganha-diploma-sem-estudar/",
-   "published": "2026-12-15T23:02:00+00:00",
-   "summary": "Engenheiro usa agente de IA para fazer faculdade inteira e ganha diploma sem estudar O engenheiro de software Riley Walz conseguiu um diploma de ensino superior sem estudar para uma única prova. Para isso, o americano criou um agente de inteligência artificial (IA) capaz de acompanhar as aulas, realizar avaliações e entregar trabalhos acadêmicos em seu lugar. O experimento foi detalhado pelo própr",
-   "score": 4.69,
+   "url": "https://canaltech.com.br/smartphone/samsung-e-premiada-por-invencao-que-vai-deixar-celulares-mais-rapidos-em-2027/",
+   "published": "2026-12-16T19:07:05+00:00",
+   "summary": "Samsung é premiada por invenção que vai deixar celulares mais rápidos em 2027 A Samsung foi reconhecida no CES Innovation Awards 2027 por uma tecnologia que pode tornar os celulares mais rápidos nos próximos anos. O UFS 5.0 , novo padrão de armazenamento desenvolvido pela Samsung Semiconductor, recebeu o título Honoree na categoria Mobile Devices, Accessories & Apps , graças aos avanços em velocid",
+   "score": 4.99,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/3-K7cGu3DbIZNvaNvYqisXHxAjI=/1200x675/smart/filters:format(webp):quality(85)/a127e339-feac-4f36-b0f9-05f4730f8a27.jpg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Inteligência Artificial\n\n# Engenheiro usa agente de IA para fazer faculdade inteira e ganha diploma sem estudar\n\nPor Marcelo Fischer \\| 15/12/2026 às 20:02\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Link\n\n:quality(85)/a127e339-feac-4f36-b0f9-05f4730f8a27.jpg)Reprodução/Hitesh Choudhary/Unsplash\n\nO engenheiro de software Riley Walz conseguiu um diploma de ensino superior sem estudar para uma única prova. Para isso, o americano criou um agente de inteligência artificial (IA) capaz de acompanhar as aulas, realizar avaliações e entregar trabalhos acadêmicos em seu lugar.\n\nContinua após a publicidade\n\nO experimento foi detalhado pelo próprio engenheiro em um artigo de opinião publicado nesta segunda-feira (14) no jornal The New York Times.\n\nWalz se matriculou em maio de 2025 em um curso superior de Estudos Gerais da Newlane University, universidade online sediada no estado de Utah, nos Estados Unidos. A instituição permite que os alunos concluam as disciplinas no próprio ritmo.\n\n“Depois de concluir 22 disciplinas, participar de 22 videochamadas e não estudar absolutamente nada, recebi um diploma em setembro. Nunca fui acusado de nenhuma irregularidade”, escreveu o engenheiro, em tradução livre.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nWalz abandonou a faculdade em 2022, poucas semanas após o lançamento do ChatGPT. A ideia do experimento surgiu após uma conversa com antigos colegas de turma, que relataram o uso frequente de IA para colar nas avaliações.\n\n## Como a IA conseguiu fazer uma faculdade inteira?\n\nO engenheiro passou um fim de semana configurando e testando o agente de IA, que recebeu acesso à plataforma utilizada pela universidade para a realização de provas e entrega de trabalhos.\n\nUma das preocupações de Walz era que a qualidade dos textos gerados pela IA levantasse suspeitas entre os professores. Por isso, instruiu o agente a se comportar como um **“estudante universitário medíocre, abaixo da média”**.\n\nA ferramenta cometia erros de digitação aleatórios, utilizava gírias e escrevia frases excessivamente longas. O agente também realizava apenas uma tarefa por vez, fazia pausas em intervalos aleatórios e trabalhava somente entre a manhã e a noite.\n\nA estratégia rendeu até mesmo um elogio da professora de antropologia Amiee Flynn-Curran, que recomendou ao estudante diminuir a informalidade nos próximos trabalhos.\n\n“Admito que, em um mundo em que a escrita por IA é cada vez mais comum, encontrar uma voz humana foi realmente revigorante”, escreveu a professora.\n\n## E as provas orais?\n\nContinua após a publicidade\n\nA Newlane University exige que os estudantes participem de uma avaliação oral por videochamada ao final de cada disciplina. A própria instituição classifica o procedimento como uma das melhores práticas para combater o plágio no ensino a distância.\n\nWalz precisou participar das chamadas, que duravam cerca de 30 minutos, mas também contou com a ajuda da IA nessa etapa.\n\nO agente ouvia as perguntas dos professores e, **um ou dois segundos depois, exibia as respostas na parte superior da tela**. O engenheiro repetia o conteúdo em voz alta, praticamente palavra por palavra.\n\nA ferramenta chegou a incluir algumas hesitações, como “ah” e “hum”, nas respostas para que o estudante soasse mais natural.\n\nContinua após a publicidade\n\n## O que a universidade disse sobre o experimento?\n\nEm novembro, Walz procurou a professora de antropologia para revelar a autoria do trabalho que havia recebido elogios pela escrita supostamente humana.\n\n“Você acabou comigo em nível pessoal, porque agora me lembro da sua redação”, respondeu Flynn-Curran, segundo o engenheiro.\n\nContinua após a publicidade\n\nAo tomar conhecimento do experimento, o presidente da universidade, Ben Blair, afirmou que Walz violou as normas de integridade acadêmica da instituição e que o caso seria analisado pelo conselho acadêmico.\n\nRecentemente, o engenheiro repetiu parte do experimento com a versão gratuita do Muse, agente de IA da Meta. Para isso, criou um site universitário fictício com um trabalho de história pendente.\n\nEm poucos minutos, a ferramenta acessou a plataforma, pesquisou fontes bibliográficas, escreveu a redação e entregou o documento, segundo Walz.\n\nVeja também no Canaltech: O que muda no GPT-6.3 Astra? Confira novidades\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "image": "https://tl.ctcdn.com.br/PQ0KfKORDKXEheeyLtSbWvSQkHU=/1200x675/smart/filters:format(webp):quality(85)/6c4cacfb-bfe7-417d-a9f6-acba827e9903.jpeg",
+   "text": "Home\n\nNotícias\n\nTudo sobre Smartphone\n\n# Samsung é premiada por invenção que vai deixar celulares mais rápidos em 2027\n\nPor Renato Moura Jr. \\| 16/12/2026 às 16:07\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Mobile\n\n:quality(85)/6c4cacfb-bfe7-417d-a9f6-acba827e9903.jpeg)Gabriel Furlan Batista/Canaltech\n\nA Samsung foi reconhecida no CES Innovation Awards 2027 por uma tecnologia que pode tornar os celulares mais rápidos nos próximos anos. O **UFS 5.0**, novo padrão de armazenamento desenvolvido pela Samsung Semiconductor, recebeu o **título Honoree** **na categoria Mobile Devices, Accessories & Apps**, graças aos avanços em velocidade, eficiência energética e otimização para inteligência artificial (IA) executada diretamente nos dispositivos.\n\nContinua após a publicidade\n\nA novidade foi projetada para atender às demandas de smartphones, tablets e outros aparelhos que precisam processar volumes cada vez maiores de dados. Com a popularização da IA no próprio celular, o armazenamento passou a ter um papel ainda mais importante, já que modelos e arquivos precisam ser carregados rapidamente sem comprometer a bateria.\n\n- 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas\n\nDe acordo com a Samsung, o UFS 5.0 alcança velocidades de leitura sequencial de até **10,8 GB/s** e de escrita de até **9,5 GB/s**. Os números representam mais que o dobro do desempenho do padrão anterior, o UFS 4.1.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nA empresa também destaca uma melhoria de até 3,4 vezes na leitura aleatória, recurso importante para acessar dados espalhados por diferentes locais do armazenamento. Esse avanço pode beneficiar especialmente tarefas de inteligência artificial, que frequentemente precisam consultar grandes quantidades de informações.\n\nOutro destaque é a eficiência energética. A Samsung afirma que o UFS 5.0 consome aproximadamente **40% menos energia** em comparação com a geração anterior. O componente também teve seu tamanho físico reduzido em 16,7%, mantendo suporte a capacidades de até 1 TB.\n\n## Tecnologia foi desenvolvida para a inteligência artificial\n\nUm dos principais avanços do UFS 5.0 está na adoção da tecnologia PAM4, que permite transmitir dois bits de informação por sinal elétrico, em vez de apenas um. Dessa forma, a solução consegue dobrar a taxa de transferência por canal sem precisar aumentar a quantidade de conexões físicas.\n\nO padrão também utiliza as interfaces M-PHY 6.0 e UniPro 3.0, além de otimizações de software e firmware para manter a estabilidade da comunicação em altas velocidades.\n\nNa prática, a proposta é reduzir o tempo necessário para carregar modelos de IA e melhorar a resposta de recursos que funcionam diretamente no aparelho. Isso pode favorecer assistentes pessoais, ferramentas de geração de conteúdo e funções que analisam voz, imagens e vídeos.\n\nA premiação não significa que celulares com UFS 5.0 chegarão imediatamente às lojas. A Samsung ainda não confirmou quais smartphones serão os primeiros a utilizar a tecnologia nem quando os componentes estarão disponíveis em aparelhos comerciais. A expectativa é que o novo padrão ajude a preparar os dispositivos para uma geração de recursos de IA mais avançados a partir de 2027.\n\n### Fonte\n\nSamsung\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/3-K7cGu3DbIZNvaNvYqisXHxAjI=/1200x675/smart/filters:format(webp):quality(85)/a127e339-feac-4f36-b0f9-05f4730f8a27.jpg",
-    "https://tl.ctcdn.com.br/bfds5BhHBk9eRjfRpbAtezV_HVg=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/PQ0KfKORDKXEheeyLtSbWvSQkHU=/1200x675/smart/filters:format(webp):quality(85)/6c4cacfb-bfe7-417d-a9f6-acba827e9903.jpeg",
+    "https://tl.ctcdn.com.br/PTuWIgCvFR9enuyrfm6oEAbqRp4=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "IA"
+    "2027"
    ],
    "searches": [
-    "ia ia ô",
-    "ia",
-    "ian neves",
-    "iang cast",
-    "iaiao",
-    "iae break"
+    "2027 nissan skyline",
+    "2027",
+    "2027 funk",
+    "2027 kia telluride",
+    "2027 honda odyssey",
+    "2027 silverado 1500"
    ]
   },
   {
-   "id": "uedeguerravemcomtrenalaserquemedeate12km",
-   "title": "Novo celular \"tanque de guerra\" vem com trena laser que mede até 1,2 km",
+   "id": "listadecriteriosparaescolherumcomputador",
+   "title": "Inteligência artificial entra na lista de critérios para escolher um computador",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/smartphone/novo-celular-tanque-de-guerra-vem-com-trena-laser-que-mede-ate-12-km/",
-   "published": "2026-12-15T20:51:42+00:00",
-   "summary": "Novo celular \"tanque de guerra\" vem com trena laser que mede até 1,2 km A Ulefone lançou nesta segunda-feira (14) o Armor 35 Pro, seu novo celular \"tanque de guerra\" que tem uma trena laser integrada capaz de medir distâncias de até 1,2 km. O aparelho também oferece ferramentas que podem auxiliar profissionais da construção civil ou quem costuma praticar atividades ao ar livre. A trena laser tem 1",
-   "score": 4.55,
+   "url": "https://canaltech.com.br/inteligencia-artificial/inteligencia-artificial-entra-na-lista-de-criterios-para-escolher-um-computador/",
+   "published": "2026-12-16T17:00:00+00:00",
+   "summary": "Inteligência artificial entra na lista de critérios para escolher um computador A inteligência artificial vem mudando a forma como as pessoas trabalham, estudam e realizam tarefas cotidianas. Essa transformação também chegou ao mercado de computadores, com equipamentos que incorporam componentes específicos para executar aplicações de IA diretamente no dispositivo. Mas, em meio à popularização da ",
+   "score": 4.86,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/8ZHFxoTGxZx-EUsDXFaGqCRT58k=/1200x675/smart/filters:format(webp):quality(85)/e9142561-0652-4686-9207-5c97a565ff31.png",
-   "text": "Home\n\nNotícias\n\nTudo sobre Smartphone\n\n# Novo celular \"tanque de guerra\" vem com trena laser que mede até 1,2 km\n\nPor Bruno Bertonzin \\| 15/12/2026 às 17:51\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Mobile\n\n:quality(85)/e9142561-0652-4686-9207-5c97a565ff31.png)Divulgação/Ulefone\n\nA **Ulefone** lançou nesta segunda-feira (14) o **Armor 35 Pro,** seu **novo celular \"tanque de guerra\"** que tem uma trena laser integrada capaz de medir distâncias de até 1,2 km. O aparelho também oferece ferramentas que podem auxiliar profissionais da construção civil ou quem costuma praticar atividades ao ar livre.\n\nContinua após a publicidade\n\nA trena laser tem 13 modos de medição e permite, por exemplo, calcular a altura de árvores, a área de terrenos e até o volume de galpões. O alcance mínimo é de dois metros, e o sensor é capaz de realizar até quatro medições por segundo.\n\nPara facilitar a localização do ponto que se deseja medir, principalmente a longas distâncias, o celular conta com uma câmera dedicada com zoom de até 30 vezes. A Ulefone também vende separadamente um kit com tripé para auxiliar nas medições.\n\n## Bateria gigante e lanterna integrada\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nOutro diferencial do Ulefone Armor 35 Pro é a **lanterna de 800 lúmens** na traseira. Além do ajuste de intensidade e da possibilidade de programar seu desligamento, ela conta com um modo SOS para sinalização em situações de emergência.\n\nO celular também tem dois alto-falantes que atingem um volume de até 107 decibéis e certificações **IP68 e IP69K** de resistência à água e à poeira.\n\nJá a bateria tem **capacidade de 11.000 mAh,** com suporte para carregamento de 33 W. O aparelho ainda pode funcionar como uma espécie de power bank para recarregar outros dispositivos.\n\n## Especificações técnicas\n\nO Armor 35 Pro é equipado com o chipset **MediaTek Helio G200,** aliado a 12 GB de memória RAM e 256 GB de armazenamento interno, expansível em até 2 TB via cartão microSD. A tela tem 6,78 polegadas, resolução Full HD+ e taxa de atualização de 120 Hz.\n\nO conjunto fotográfico inclui uma câmera principal de 50 MP com estabilização óptica de imagem, uma ultrawide de 16 MP que também funciona como macro e um sensor de 20 MP com visão noturna.\n\nO celular ainda é compatível com eSIM e oferece recursos de inteligência artificial, como Google Gemini, Circule para Pesquisar, tradução e resumo de chamadas.\n\nContinua após a publicidade\n\n## Preço e disponibilidade\n\nO Ulefone Armor 35 Pro já está disponível no mercado internacional pelo preço promocional de US$ 429,99, ante os US$ 469,99 sugeridos pela fabricante.\n\nO modelo é comercializado em plataformas como AliExpress, Amazon e Mercado Livre, além da loja oficial da Ulefone.\n\n### Fonte\n\nGizmochina\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "image": "https://tl.ctcdn.com.br/gUqUyANich0kk9tVm3ap--qYLNk=/1200x675/smart/filters:format(webp):quality(85)/0178f6ae-ed74-450a-ba0a-5251de1b0158.png",
+   "text": "Home\n\nColunas\n\nTudo sobre Inteligência Artificial\n\n# Inteligência artificial entra na lista de critérios para escolher um computador\n\nPor Giovana Gaiolli \\| 16/12/2026 às 14:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Link\n\n:quality(85)/0178f6ae-ed74-450a-ba0a-5251de1b0158.png)Gerada por IA/ChatGPT\n\nA inteligência artificial vem mudando a forma como as pessoas trabalham, estudam e realizam tarefas cotidianas. Essa transformação também chegou ao mercado de computadores, com equipamentos que incorporam componentes específicos para executar aplicações de IA diretamente no dispositivo. Mas, em meio à popularização da tecnologia, surge uma dúvida importante para o consumidor: investir em um AI PC realmente faz diferença ou o selo ainda representa uma promessa de mercado?\n\nContinua após a publicidade\n\nO interesse pela inteligência artificial já aparece no comportamento dos brasileiros. Segundo a AI Sentiment Survey 2026, pesquisa realizada pela EY com mais de 18 mil pessoas em 23 países, 94% dos entrevistados no Brasil utilizaram ferramentas de IA nos seis meses anteriores ao levantamento. O índice supera a média global, de 84%. Embora o resultado mostre a presença crescente dessas ferramentas na rotina, usar plataformas de IA não significa necessariamente precisar de um computador preparado para executar esse processamento localmente.\n\nEssa diferença também aparece no comportamento de compra. De acordo com a PC Horizons Consumer Survey 2026, da Omdia, 69% dos entrevistados que utilizam computadores para trabalhar afirmaram que pagariam mais por um equipamento capaz de executar tarefas de IA diretamente no dispositivo. Apesar disso, apenas 9% apontaram os recursos de inteligência artificial como principal motivo para a compra do último computador. O levantamento mostra que existe interesse na tecnologia, mas que critérios como desempenho, confiabilidade e adequação às necessidades de cada usuário continuam tendo peso na decisão.\n\nNo caso dos computadores, uma das principais diferenças de um AI PC está na presença de uma unidade de processamento neural, conhecida como NPU (Neural Processing Unit). Ela trabalha em conjunto com a CPU, responsável pelo processamento geral do sistema, e a GPU, voltada principalmente ao processamento gráfico e a operações paralelas. Enquanto esses componentes já fazem parte dos computadores tradicionais, a NPU é projetada especificamente para executar determinadas tarefas de inteligência artificial com maior eficiência energética, conforme explica a Intel em sua documentação sobre AI PCs.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nNa prática, isso permite que determinadas atividades sejam processadas diretamente no dispositivo, sem depender exclusivamente de servidores externos ou da conexão com a internet. É o que chamamos de processamento local. Algumas funcionalidades de edição de imagens, tradução, geração de conteúdo e aprimoramento de chamadas de vídeo podem utilizar esse tipo de processamento, dependendo da configuração do equipamento e da compatibilidade dos programas.\n\nUm exemplo está no Windows Studio Effects, conjunto de funcionalidades da Microsoft que utiliza a NPU para aprimorar a experiência em chamadas de vídeo. Entre os recursos disponíveis estão o ajuste automático do enquadramento, o foco na voz do usuário e os efeitos de fundo. Nesse cenário, o benefício não está necessariamente em executar uma tarefa inédita, mas em permitir que determinadas operações sejam realizadas com menor dependência da CPU e da GPU, liberando capacidade para outras atividades.\n\nEssa diferença também pode ser relevante para quem trabalha com criação de conteúdo, edição de imagens e vídeos ou utiliza diferentes ferramentas simultaneamente. Algumas aplicações já conseguem aproveitar a NPU para executar tarefas específicas de inteligência artificial, enquanto outras continuam dependendo da CPU, da GPU ou de processamento em nuvem. Por isso, ter um AI PC não significa que todos os programas passarão a funcionar com inteligência artificial ou que qualquer ferramenta ficará automaticamente mais rápida.\n\nOutro aspecto importante é a privacidade. Quando uma aplicação consegue processar informações localmente, os dados daquela operação permanecem no próprio computador, reduzindo a necessidade de enviá-los a servidores externos. Isso pode ser interessante para quem trabalha com documentos, arquivos e informações pessoais. Ainda assim, nem toda ferramenta de IA funciona dessa maneira. Muitos assistentes e serviços generativos continuam dependendo da nuvem, independentemente de o computador possuir uma NPU. O processamento local pode ampliar o controle sobre os dados, mas a proteção também depende das práticas e do funcionamento de cada aplicação.\n\nMas existe uma diferença entre identificar um computador como AI PC e entender quais recursos ele realmente oferece. O mercado trabalha com diferentes configurações de hardware, e nem todos os equipamentos possuem a mesma capacidade de processamento neural. Um exemplo é a categoria Copilot+ PC, definida pela Microsoft, que exige uma NPU com capacidade de pelo menos 40 TOPS, ou seja, 40 trilhões de operações por segundo. Esse requisito permite acesso a um conjunto específico de funcionalidades do Windows, mas não deve ser confundido com uma exigência universal para todos os computadores classificados como AI PCs. A documentação técnica da Microsoft detalha essas especificações.\n\nO preço também precisa entrar nessa avaliação. Em fevereiro de 2026, a Gartner além de um possível aumento de 17% nos preços dos PCs em comparação com 2025, impulsionado principalmente pelo encarecimento de componentes como memória e armazenamento. A consultoria também apontou que esse cenário poderia desacelerar a adoção dos AI PCs até 2027. Esse contexto reforça a importância de avaliar o conjunto do equipamento e não apenas o destaque dado a um recurso específico.\n\nAntes de considerar o selo como um diferencial suficiente para justificar a compra, vale observar a capacidade da NPU, a quantidade de memória RAM, o armazenamento, o processador e, principalmente, a compatibilidade entre o hardware e os programas que fazem parte da rotina. Afinal, um computador pode ter recursos avançados de inteligência artificial, mas não atender às necessidades de quem precisa de mais espaço para arquivos, melhor desempenho gráfico ou capacidade para executar softwares específicos.\n\nContinua após a publicidade\n\nTambém é importante considerar que muitas ferramentas de inteligência artificial disponíveis atualmente funcionam em computadores convencionais, pois realizam o processamento em servidores na nuvem. Isso significa que quem utiliza assistentes virtuais, ferramentas de pesquisa ou plataformas generativas pela internet não precisa necessariamente de uma NPU para ter acesso a esses serviços.\n\nA vantagem do AI PC também está na possibilidade de oferecer maior eficiência energética em determinadas tarefas, contribuindo para o aproveitamento da bateria. Como CPU, GPU e NPU podem dividir as atividades de acordo com suas características, o equipamento consegue direcionar determinados processamentos para o componente mais adequado. Além disso, a presença desse hardware pode ampliar a compatibilidade com novas aplicações e funcionalidades de inteligência artificial que devem chegar ao mercado nos próximos anos.\n\nPor isso, quando penso na decisão de compra de um computador, acredito que a pergunta mais importante não seja simplesmente se ele possui inteligência artificial, mas como essa tecnologia será utilizada. Para quem participa de reuniões frequentes, produz conteúdo, trabalha com edição ou pretende explorar aplicações que executam IA diretamente no dispositivo, os benefícios podem fazer diferença. Já para quem utiliza o computador principalmente para navegar na internet, estudar, acessar documentos e consumir conteúdo, outros critérios de desempenho podem ter um peso maior na escolha.\n\nA inteligência artificial tende a se tornar cada vez mais presente nos computadores, assim como aconteceu com outras evoluções do hardware. Mas acompanhar essa transformação não significa necessariamente precisar trocar de equipamento imediatamente. Entender o que cada configuração oferece e quais recursos realmente fazem parte da rotina é o primeiro passo para diferenciar uma novidade tecnológica de um benefício que justifique o investimento.\n\nContinua após a publicidade\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/8ZHFxoTGxZx-EUsDXFaGqCRT58k=/1200x675/smart/filters:format(webp):quality(85)/e9142561-0652-4686-9207-5c97a565ff31.png",
-    "https://tl.ctcdn.com.br/312IuF9MTiD20k1k052YaY_g5LA=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/gUqUyANich0kk9tVm3ap--qYLNk=/1200x675/smart/filters:format(webp):quality(85)/0178f6ae-ed74-450a-ba0a-5251de1b0158.png",
+    "https://tl.ctcdn.com.br/UwK3Ih5aLvEmVX5lip8JdkzaxaE=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "1",
-    "2"
-   ],
-   "searches": [
-    "1 2 3 palavrinhas",
-    "1 2 3 bençãos que não tem fim",
-    "1 2 3 indiozinhos",
-    "1 2 3",
-    "1 2 3 go",
-    "1 2 3 4"
-   ]
-  },
-  {
-   "id": "avancadosozinhoeconsomelimitedoplanoplus",
-   "title": "ChatGPT volta a ativar raciocínio avançado sozinho e consome limite do plano Plus",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/inteligencia-artificial/chatgpt-volta-a-ativar-raciocinio-avancado-sozinho-e-consome-limite-do-plano-plus/",
-   "published": "2026-12-15T18:30:00+00:00",
-   "summary": "ChatGPT volta a ativar raciocínio avançado sozinho e consome limite do plano Plus A OpenAI começou a unificar as abas “Chat” e “Work” em uma única interface do ChatGPT nas versões web, mobile e desktop. Com a mudança, a inteligência artificial pode voltar a ativar automaticamente níveis mais altos de raciocínio quando identifica tarefas complexas. A atualização começou a ser liberada em 14 de deze",
-   "score": 4.41,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/hV0Z8mJmvu8_0CEx5ymUEBPaDig=/1200x675/smart/filters:format(webp):quality(85)/09e331f5-4e77-4505-880c-d981d18e3466.png",
-   "text": "Home\n\nNotícias\n\nTudo sobre Inteligência Artificial\n\n# ChatGPT volta a ativar raciocínio avançado sozinho e consome limite do plano Plus\n\nPor Viviane França \\| 15/12/2026 às 15:30\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Link\n\n:quality(85)/09e331f5-4e77-4505-880c-d981d18e3466.png)Marcelo Fischer/Canaltech\n\nA OpenAI começou a **unificar as abas “Chat” e “Work”** em uma única interface do ChatGPT nas versões web, mobile e desktop. Com a mudança, a inteligência artificial pode voltar a ativar automaticamente níveis mais altos de raciocínio quando identifica tarefas complexas. A atualização começou a ser liberada em 14 de dezembro de 2026 para assinantes do plano Pro e está sendo expandida para os planos Plus e Business, além de chegar ao plano Enterprise nas próximas semanas. A novidade também afeta a franquia de uso, que agora é compartilhada entre o ChatGPT e o Codex.\n\nContinua após a publicidade\n\nNa nova interface, as conversas começam por padrão no modo “Instant”, destinado a tarefas cotidianas. Quando identifica uma solicitação que precisa de processamento adicional, porém, o ChatGPT pode **mudar para o raciocínio avançado sem pedir autorização**. Um exemplo seria o pedido “Cancele minha assinatura de streaming”, que também pode levar a IA a abrir o navegador integrado para executar a tarefa.\n\nEm outras situações, o sistema pode apenas **recomendar a troca** para um nível de raciocínio superior e aguardar a confirmação antes de continuar.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nA mudança também interfere no consumo dos limites da conta. As conversas simples no modo Instant continuam ilimitadas e não descontam da franquia, mesmo com pesquisas na web, envio de arquivos ou uso de Python. Os limites de upload e armazenamento, porém, continuam valendo e os relatórios de Deep Research podem consumir a franquia compartilhada mesmo quando a conversa começa no modo Instant. Já o uso de raciocínio avançado, geração de imagens, recursos de voz e modelos mais sofisticados **consome a cota compartilhada**.\n\nNo plano Plus, há dois limites de utilização: um período de cinco horas e uma franquia semanal. Relatos de assinantes nos fóruns da OpenAI indicam que a **cota está acabando mais rapidamente** desde 7 de dezembro. A empresa, por sua vez, afirma que a maioria das pessoas não precisará aguardar a renovação dos limites com mais frequência do que antes.\n\nA unificação também traz **ferramentas de produtividade** na mesma janela de conversa. Com isso, é possível criar sites, editar arquivos na nuvem e gerar apresentações de slides sem alternar entre as interfaces Chat e Work. Esses recursos, porém, exigem raciocínio médio ou superior e não funcionam quando o usuário permanece apenas no modo Instant.\n\nOutra novidade para os assinantes Plus é a chegada do **modelo GPT-6.3 Astra** ao chat convencional. Antes restrito ao ambiente Work e ao Codex, ele agora aparece como opção no seletor de modelos, com níveis de raciocínio que vão de Light a Medium.\n\n## Como desativar a mudança automática de modelos?\n\nQuem não quiser que o ChatGPT ative níveis mais altos de raciocínio automaticamente pode **desativar a opção nas configurações** da plataforma. Para isso:\n\n1. Acesse “Configurações”;\n\n2. Vá em “Geral”;\n\n3. Desative a opção “Higher Intelligence” (Inteligência Superior).\n\nContinua após a publicidade\n\nCom a configuração desligada, o ChatGPT **deixa de iniciar respostas com raciocínio avançado** por conta própria. A plataforma ainda pode recomendar a troca de modelo ao identificar uma tarefa complexa, mas a decisão de continuar com o processamento mais elevado fica a cargo do usuário. Porém, a desativação não recupera a antiga aba Work separada, já que a unificação das interfaces continua valendo.\n\nPara **acompanhar o consumo da franquia** e consultar os horários de renovação dos limites de cinco horas e semanal, basta acessar “Configurações” > “Uso”. Vale reforçar que mesmo depois de atingir a cota de recursos avançados, o assinante pode continuar usando o ChatGPT no modo Instant, sem limite de mensagens.\n\nSe você gostou do conteúdo, talvez também se interesse por conferir “ Assinou o ChatGPT Plus? 5 recursos que você precisa conhecer”.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/hV0Z8mJmvu8_0CEx5ymUEBPaDig=/1200x675/smart/filters:format(webp):quality(85)/09e331f5-4e77-4505-880c-d981d18e3466.png",
-    "https://tl.ctcdn.com.br/tohxEzZpa4IbbY86_y2FQto_iwg=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Plus"
+    "Inteligência",
+    "artificial",
+    "entra"
    ],
    "searches": []
   },
   {
-   "id": "quetomadecisoessemprecisarescrevertextos",
-   "title": "Nvidia lança modelo de IA que toma decisões sem precisar escrever textos",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/nvidia-lanca-modelo-de-ia-que-toma-decisoes-sem-precisar-escrever-textos/",
-   "published": "2026-12-16T03:45:02+00:00",
-   "summary": "Chamado Nemotron 3.5 Decision, o sistema tem 8 bilhões de parâmetros, disponibiliza pesos abertos e pode ser personalizado por desenvolvedores para diferentes aplicações O post Nvidia lança modelo de IA que toma decisões sem precisar escrever textos apareceu primeiro em Olhar Digital .",
-   "score": 4.38,
+   "id": "nharpindocelularsodeobservarvocedigitalo",
+   "title": "GPT-6.3 Astra consegue adivinhar PIN do celular só de observar você digitá-lo",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/inteligencia-artificial/gpt-63-astra-consegue-adivinhar-pin-do-celular-so-de-observar-voce-digita-lo/",
+   "published": "2026-12-16T16:02:00+00:00",
+   "summary": "GPT-6.3 Astra consegue adivinhar PIN do celular só de observar você digitá-lo O GPT-6.3 Astra, novo modelo de inteligência artificial (IA) da OpenAI, conseguiu descobrir a senha de desbloqueio de um celular em quatro de cinco vídeos de pessoas digitando o código, mesmo com a tela do aparelho completamente escondida, segundo um experimento da startup americana Intelligence. A empresa, responsável p",
+   "score": 4.8,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/nvidia-4-1024x576.jpg",
-   "text": "# Nvidia lança modelo de IA que toma decisões sem precisar escrever textos\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nA Nvidia lançou seu primeiro modelo de inteligência artificial (IA) especializado em decisões automatizadas. Chamado Nemotron 3.5 Decision, o sistema tem oito bilhões de parâmetros, disponibiliza pesos abertos e pode ser personalizado por desenvolvedores para diferentes aplicações. A novidade coloca a empresa na disputa com a TypeSafe AI, criadora do Jev, modelo que ajudou a popularizar essa categoria de tecnologia.\n\nContinua após a publicidade\n\nDiferentemente de chatbots tradicionais, o Nemotron 3.5 Decision não foi desenvolvido para produzir textos ou conversas. Sua função é avaliar informações e escolher entre alternativas predefinidas, como determinar se uma solicitação é urgente, selecionar uma ferramenta para um agente de IA ou verificar se uma ação atende a critérios de segurança.\n\nA proposta é acelerar tarefas repetitivas realizadas por agentes de IA e reduzir a necessidade de acionar modelos maiores e mais caros a cada etapa de uma operação.\n\nLeia também\n\n- \\\n**EUA querem investir R$ 275 bilhões em infraestrutura de IA para uso militar** \\\n\\\nInteligência Artificial4 min\n- \\\n**G20 usa termo “Superinteligência” em declaração final; Brasil não assina documento** \\\n\\\nInteligência Artificial4 min\n- \\\n**Dell 14 ou Dell 15: qual notebook escolher em 2026?** \\\n\\\nLounge Dell5 min\n\n## Como funciona o modelo de decisão da Nvidia?\n\n- O Nemotron 3.5 Decision recebe informações sobre uma situação, uma pergunta e uma lista de respostas possíveis. Em seguida, calcula probabilidades para cada alternativa e devolve o resultado em formato estruturado, sem precisar gerar uma explicação em texto;\n- Um exemplo seria um sistema de atendimento ao consumidor que precisa identificar se determinado chamado é urgente. Em vez de consultar um modelo de linguagem grande para analisar o caso e redigir uma resposta, o agente pode encaminhar a informação ao Nemotron e receber uma avaliação entre opções, como “sim” e “não”;\n- O mesmo princípio pode ser utilizado para escolher qual ferramenta um agente deve acionar, classificar documentos, avaliar riscos e decidir quando uma tarefa precisa ser encaminhada a um sistema mais avançado ou a um funcionário humano;\n- A Nvidia afirma que o modelo também pode funcionar como uma camada de segurança antes de agentes executarem ações, verificando se determinadas operações atendem às regras estabelecidas pelos desenvolvedores.\n\n## Modelo tem pesos abertos e pode ser personalizado\n\nUm dos diferenciais do lançamento é a disponibilização dos pesos do modelo, que podem ser baixados por desenvolvedores na plataforma Hugging Face. Isso permite executar o sistema em infraestrutura própria ou em serviços de computação em nuvem.\n\nO Nemotron 3.5 Decision também pode passar por um processo de pós-treinamento com dados de cada empresa. Dessa forma, organizações podem adaptar o comportamento do sistema às próprias regras, critérios de avaliação e fluxos de trabalho.\n\nA ficha técnica informa que o modelo possui aproximadamente 8,49 bilhões de parâmetros e aceita entradas de até 131.072 tokens. A Nvidia disponibiliza versões em diferentes formatos de precisão, além de ferramentas para personalização e implantação.\n\nProposta é acelerar tarefas repetitivas realizadas por agentes de IA e reduzir a necessidade de acionar modelos maiores e mais caros a cada etapa de uma operação – Imagem: Hepha1st0s/Shutterstock\n\nSegundo a empresa, o modelo alcançou latência mediana de aproximadamente 18 milissegundos por decisão em testes realizados com uma GPU RTX PRO 6000. O resultado o colocou entre as opções mais rápidas de sua faixa de tamanho no Decision Index, ranking mantido na Hugging Face.\n\nA companhia também apresentou resultados de empresas que experimentaram a tecnologia. Em uma tarefa de classificação de documentos da Docusign, por exemplo, a pontuação F1 subiu de aproximadamente 66% para 82% após o pós-treinamento do modelo com dados específicos.\n\n**Leia mais:**\n\n- Perplexity dispara em valor e recebe apoio milionário da Nvidia\n- Nvidia suspende envio de chips de IA autorizados pelos EUA à China\n- Nvidia: Jensen Huang admite outros relacionamentos com estrangeiras em depoimento\n\n## Nvidia entra em disputa com Jev e outras empresas\n\nO lançamento coloca a Nvidia em um mercado que ganhou força com o Jev, desenvolvido pela startup TypeSafe AI. Apresentado em setembro, o modelo ajudou a estabelecer a categoria de sistemas especializados em decisões estruturadas.\n\nContinua após a publicidade\n\nSegundo o _TechCrunch_, modelos desse tipo, principalmente o Jev, representaram cerca de um quarto das solicitações feitas pelo gateway de IA da Vercel em novembro. A plataforma é utilizada por empresas e desenvolvedores para encaminhar solicitações a diferentes modelos.\n\nA Nvidia não é a única concorrente da TypeSafe AI. A Amazon também lançou um modelo de decisão com pesos abertos, enquanto Microsoft, Google, Cloudflare e Perplexity oferecem alternativas próprias ou hospedadas.\n\nA diferença da aposta da Nvidia está na combinação de pesos abertos, possibilidade de personalização e integração com seu ecossistema de hardware e software. A empresa também permite que o modelo seja executado em serviços de nuvem de diferentes fornecedores, incluindo Amazon, Google e Microsoft.\n\nEntre as organizações que já utilizaram o Nemotron 3.5 Decision, segundo a Nvidia, estão CrowdStrike, Docusign, Factory, Harvey, Plurai, SAP, ServiceNow, Thoughtworks e Writer.\n\nContinua após a publicidade\n\nCom o lançamento, a fabricante de chips amplia sua atuação no desenvolvimento de modelos de IA, indo além da infraestrutura computacional que fornece para outras empresas. A estratégia também reforça a aposta em sistemas especializados que trabalham em conjunto com modelos de linguagem maiores, em vez de tentar substituí-los em todas as tarefas.\n\nRodrigo Mozelli\n\nRodrigo Mozelli é jornalista formado pela Universidade Metodista de São Paulo (UMESP) e, atualmente, é redator do Olhar Digital.\n\nVer todos os artigos →",
+   "image": "https://tl.ctcdn.com.br/EfgG5KZ0w-Z8FtNmxnLsiMClZOI=/1200x675/smart/filters:format(webp):quality(85)/aacd2d74-2340-4f30-85f0-f6aae8d7b587.png",
+   "text": "Home\n\nNotícias\n\nTudo sobre Inteligência Artificial\n\n# GPT-6.3 Astra consegue adivinhar PIN do celular só de observar você digitá-lo\n\nPor Marcelo Fischer \\| 16/12/2026 às 13:02\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Link\n\n:quality(85)/aacd2d74-2340-4f30-85f0-f6aae8d7b587.png)Reprodução/OpenAI\n\nO GPT-6.3 Astra, novo modelo de inteligência artificial (IA) da OpenAI, conseguiu descobrir a senha de desbloqueio de um celular em **quatro de cinco vídeos** de pessoas digitando o código, mesmo com a tela do aparelho completamente escondida, segundo um experimento da startup americana Intelligence.\n\nContinua após a publicidade\n\nA empresa, responsável pela plataforma de avaliação de inteligências artificiais Design Arena, divulgou os resultados em uma publicação no X (antigo Twitter) que já ultrapassou 9 milhões de visualizações.\n\nPara contabilizar um acerto, os pesquisadores consideraram os casos em que a senha correta estava entre os **dez primeiros palpites da IA**.\n\nA OpenAI lançou o GPT-6.3 Astra na última sexta-feira (11). Entre os principais avanços em relação à geração anterior está a capacidade de interpretar áudios e vídeos.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Como o GPT-6.3 Astra descobriu a senha do celular?\n\nSegundo John Fish, integrante da Intelligence, todos os vídeos utilizados no experimento foram gravados com a webcam de um MacBook.\n\nA intenção era reproduzir uma gravação que poderia ser feita em um local público ou durante uma videochamada pelo Zoom sem que a pessoa percebesse.\n\nNa demonstração compartilhada pela startup, é possível acompanhar o movimento do polegar de uma pessoa enquanto ela digita a senha de desbloqueio de um iPhone 17 Pro Max. A tela do celular permanece oculta durante o procedimento.\n\nA empresa também submeteu modelos de inteligência artificial do Google e da Anthropic ao mesmo experimento. Os resultados foram os seguintes:\n\n- **GPT-6.3 Astra (OpenAI):** acertou a senha em quatro dos cinco vídeos;\n\n- **Gemini 4 Neon (Google):** acertou a senha em um dos cinco vídeos;\n\n- **Claude Opus 5.5 (Anthropic):** recusou as cinco solicitações.\n\nSegundo a Intelligence, o Claude também **não conseguiu identificar nenhuma das senhas** após receber uma autorização que a empresa descreveu como “defense access” (acesso para fins de defesa, em tradução livre).\n\nContinua após a publicidade\n\nO **Canaltech** procurou a OpenAI para saber se a empresa tem conhecimento do experimento, se conseguiu reproduzir os resultados e quais mecanismos de segurança o GPT-6.3 Astra possui para impedir a identificação de senhas de terceiros a partir de vídeos. O texto será atualizado assim que houver uma resposta.\n\n## A IA consegue descobrir qualquer senha?\n\nApesar dos resultados, o experimento possui algumas limitações. Além de utilizar apenas cinco vídeos, a startup não divulgou a metodologia completa dos testes.\n\nAinda não se sabe, por exemplo, se as gravações enviadas aos modelos continham áudio e se os sons emitidos pelo celular durante a digitação contribuíram para a identificação dos números.\n\nContinua após a publicidade\n\nTambém não foram divulgados os comandos enviados às IAs, as ferramentas às quais os modelos tiveram acesso e quantas pessoas participaram das gravações.\n\nOutro ponto é que o experimento não demonstrou que a inteligência artificial conseguiu efetivamente desbloquear os celulares. Alguns aparelhos restringem novas tentativas de acesso após a inserção consecutiva de senhas incorretas.\n\n**Veja também no Canaltech:** 8 maneiras de usar os dots do ChatGPT\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
    "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/nvidia-4-1024x576.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/nvidia-5.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/casa_branca_ia.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/donald_trump-2-e1797367990800.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/11/dell-15-vs-dell-14-1-695x500.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/nvidia-4-1024x576.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/03/mozelli-150x150.jpg"
+    "https://tl.ctcdn.com.br/EfgG5KZ0w-Z8FtNmxnLsiMClZOI=/1200x675/smart/filters:format(webp):quality(85)/aacd2d74-2340-4f30-85f0-f6aae8d7b587.png",
+    "https://tl.ctcdn.com.br/2tFWCi_imYMgPuLo4ynRfJjQvCo=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "IA"
+    "3",
+    "Astra",
+    "PIN"
    ],
    "searches": []
   },
   {
-   "id": "cecomgadgetparatirarsonodemarkzuckerberg",
-   "title": "Lembra da HTC? Marca reaparece com gadget para tirar sono de Mark Zuckerberg",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/produtos/lembra-da-htc-marca-reaparece-com-gadget-para-tirar-sono-de-mark-zuckerberg/",
-   "published": "2026-12-15T16:44:11+00:00",
-   "summary": "Lembra da HTC? Marca reaparece com gadget para tirar sono de Mark Zuckerberg A HTC , que já foi uma das principais fabricantes de celulares Android do mundo, prepara um novo dispositivo para disputar espaço com a Meta, de Mark Zuckerberg, no segmento de vestíveis com inteligência artificial. A marca taiwanesa trabalha em um pingente inteligente com recursos de tradução simultânea. O acessório apar",
-   "score": 4.3,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/pGqV1ec38kuV865b0ZS14V3_m7A=/1200x675/smart/filters:format(webp):quality(85)/fe45ecc4-c5dd-40f9-a208-55486fdcd257.png",
-   "text": "Lembra da HTC? Marca reaparece com gadget para tirar sono de Mark Zuckerberg A HTC , que já foi uma das principais fabricantes de celulares Android do mundo, prepara um novo dispositivo para disputar espaço com a Meta, de Mark Zuckerberg, no segmento de vestíveis com inteligência artificial. A marca taiwanesa trabalha em um pingente inteligente com recursos de tradução simultânea. O acessório apareceu no banco de dados da FCC , órgão dos Estados Unidos equivalente à Anatel no Brasil, sob o nome de Wearable AI Device 004. O registro revelou detalhes sobre o visual do aparelho e algumas das suas funcionalidades. De acordo com o site chinês IT Home, o dispositivo será capaz de traduzir até mesmo conteúdos de áudio e vídeo. Há, ainda, indícios de um recurso que permite clonar a voz do usuário. Outra possibilidade é fazer traduções sem acesso à internet. Apesar disso, a maior parte das funções do pingente depende da conexão com um celular, feita exclusivamente por Bluetooth. Pingente inteligente tem visual de rastreador À primeira vista, o novo acessório da HTC pode facilmente ser confundido com um rastreador de objetos, como o AirTag, da Apple. Ele tem formato circular, acabamento em plástico e uma pequena tela na parte frontal, logo acima do logotipo da fabricante. O modelo aparece em pelo menos quatro opções de cores, entre elas laranja, amarelo, vermelho e branco. Para alimentar o conjunto, o dispositivo conta com uma bateria de 400 mAh e uma case de carregamento, assim como os fones de ouvido sem fio. Já para controlar o acessório pelo celular, a HTC prepara um aplicativo chamado ZNP. Por enquanto, porém, o software permite apenas criar um perfil de usuário e parear o dispositivo com o smartphone. Ainda não há informações sobre o preço ou a previsão de lançamento do pingente inteligente da HTC.",
-   "text_source": "rss",
-   "images": [
-    "https://tl.ctcdn.com.br/pGqV1ec38kuV865b0ZS14V3_m7A=/1200x675/smart/filters:format(webp):quality(85)/fe45ecc4-c5dd-40f9-a208-55486fdcd257.png",
-    "https://tl.ctcdn.com.br/zHJAlWWe5PudQTTJ__LO_sH-0yU=/0x0/filters:format(webp):quality(85)/84fd77e2-f4b0-4a16-a9bd-2f1365fba50d.png"
-   ],
-   "videos": [],
-   "keywords": [
-    "HTC",
-    "Marca",
-    "Mark"
-   ],
-   "searches": []
-  },
-  {
-   "id": "odeatrapalhariasquetentaminvadirsistemas",
-   "title": "Fala AI: Tetris pode atrapalhar IAs que tentam invadir sistemas",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/15/colunistas/fala-ai-tetris-pode-atrapalhar-ias-que-tentam-invadir-sistemas/",
-   "published": "2026-12-16T02:03:45+00:00",
-   "summary": "Roberto Pena Spinelli, colunista do Olhar Digital News, explica como uma ferramenta incomum pode combater ciberataques impulsionados por IA O post Fala AI: Tetris pode atrapalhar IAs que tentam invadir sistemas apareceu primeiro em Olhar Digital .",
-   "score": 4.28,
+   "id": "mparceriasdamercorcomgigantesdaiaemrisco",
+   "title": "Ataques Cibernéticos Colocam Parcerias da Mercor com Gigantes da IA em Risco",
+   "source": "Forbes",
+   "url": "https://forbes.com.br/forbes-tech/2026/12/ataques-ciberneticos-colocam-parcerias-da-mercor-com-gigantes-da-ia-em-risco/",
+   "published": "2026-12-16T15:48:54+00:00",
+   "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. Segundo fontes, Google suspendeu a parceria com a startup após o incidente, que também pode ter comprometido dados da OpenAI O post Ataques Cibernéticos Colocam Parcerias da Mercor com Gigantes da IA em Risco apareceu primeiro em Forbes Brasil .",
+   "score": 4.79,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
    "image": "",
-   "text": "Pesquisadores descobriram que jogos como Tetris podem distrair agentes de IA que tentam invadir sistemas. Este é o tema da coluna Fala AI desta terça-feira, com Roberto Pena Spinelli, físico pela USP, com especialidade em Machine Learning por Stanford e pesquisador na área de Inteligência Artificial. Confira!\n\nConteúdo exclusivo para assinantes Este artigo é exclusivo para membros do Clube Olhar Digital . Assine o plano Prime e tenha acesso ilimitado.\n\nNavegue sem anúncios Conteúdos e newsletters exclusivas Cursos gratuitos e descontos em cursos Prime Comunidade ativa e eventos especiais Assinar Prime Já sou assinante — Entrar Pagamento seguro Acesso imediato Cancele quando quiser Roberto \"Pena\" Spinelli Roberto \"Pena\" Spinelli, físico pela Universidade de São Paulo, com especialização em Machine Learning pela Universidade de Stanford, e colunista do Olhar Digital.",
-   "text_source": "basic",
-   "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2023/02/shutterstock_1797933301.jpg",
-    "https://www.facebook.com/tr?id=1221644929160171&ev=PageView&noscript=1",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/03/Roberto-Pena-Spinelli-150x150.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2023/02/shutterstock_1797933301.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2025/09/inteligencia-artificial-365x232.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Agente-de-IA-compras-na-internet-365x232.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/agentes-de-ia-2-365x232.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2025/12/geminideas-taquara-14122025-1-365x232.jpeg"
-   ],
+   "text": "Forbes, a mais conceituada revista de negócios e economia do mundo. O ataque cibernético sofrido pela Mercor, empresa de rotulagem de dados avaliada em US$ 20 bilhões, pode ter afetado clientes importantes, como OpenAI e Google. Segundo novas fontes, o incidente levou a gigante de tecnologia a suspender sua parceria com a startup. A Forbes noticiou na semana passada que o Google havia suspendido sua parceria com a Mercor. Embora a notícia tenha surgido poucos dias depois de a empresa se envolver em uma polêmica pública sobre o fornecimento de dados de treinamento para laboratórios chineses, uma fonte familiarizada com a situação disse à Forbes que a decisão não estava relacionada aos negócios da Mercor na China. A natureza do ataque cibernético ainda não está clara, assim como quais dados do Google podem ter sido comprometidos. Uma fonte familiarizada com a situação afirmou que a multinacional de tecnologia continua investigando o incidente. Segundo a apuração, a invasão foi tão grave que a Mercor está mobilizando todos os seus recursos para se recuperar. A Mercor, o Google e a OpenAI recusaram-se a comentar. Fundada em 2023, a companhia tornou-se um exemplo da ascensão de startups de IA no Vale do Silício, lideradas por executivos jovens e ricos. Os três cofundadores, que se conheceram na equipe de debates do ensino médio na região da Baía de São Francisco, tinham 22 anos quando se tornaram os bilionários mais jovens do mundo, em outubro de 2025. Mesmo após o ataque cibernético registrado no mês passado, a startup anunciou, no mesmo período, que havia captado US$ 750 milhões de investidores como Benchmark, Felicis e General Catalyst, alcançando uma avaliação de US$ 20 bilhões. O episódio representa mais um revés para a empresa, que trabalha com alguns dos maiores laboratórios de IA e startups do Vale do Silício. A Mercor desenvolve conjuntos de dados para treinar modelos de inteligência artificial com a contribuição de especialistas humanos em áreas como ciência da computação, saúde e direito. A invasão também ocorre em um momento de aumento dos incidentes de segurança cibernética, à medida que a inteligência artificial se torna cada vez mais capaz de identificar vulnerabilidades. Ataques recentes atingiram agências governamentais dos Estados Unidos, supermercados na Austrália e fábricas na Coreia do Sul. Os primeiros sinais da invasão à Mercor começaram a aparecer em 30 de novembro, quando contratados da empresa passaram a relatar interrupções nas plataformas. Os trabalhadores estavam impossibilitados de fazer login ou acessar seus projetos. A instabilidade parece ter durado vários dias, e alguns suspeitaram que a causa fosse uma violação de segurança. Esse, porém, não foi o primeiro grande incidente do tipo enfrentado pela Mercor. Em março, a empresa afirmou ter sofrido uma grave violação de segurança e explicou que estava entre as milhares de companhias atingidas por um ataque em larga escala relacionado ao projeto de código aberto LiteLLM. Após o ocorrido, a Meta suspendeu sua parceria com a Mercor. A gigante das redes sociais ainda não retomou os trabalhos com a startup, segundo duas pessoas familiarizadas com a situação. A Meta não respondeu aos pedidos de comentários. Reportagem publicada originalmente em Forbes.com O post Ataques Cibernéticos Colocam Parcerias da Mercor com Gigantes da IA em Risco apareceu primeiro em Forbes Brasil .",
+   "text_source": "rss",
+   "images": [],
    "videos": [],
    "keywords": [
-    "AI",
-    "Tetris",
-    "IAs"
+    "Cibernéticos",
+    "Colocam",
+    "Parcerias"
    ],
    "searches": []
   },
   {
-   "id": "iareportedlypausesaichipshipmentstochina",
-   "title": "Nvidia reportedly pauses AI chip shipments to China",
-   "source": "Techcrunch",
-   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-   "published": "2026-12-15T15:11:14+00:00",
-   "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-   "score": 4.2,
+   "id": "narraeeditavideosinteirosdeate60segundos",
+   "title": "Agente do Google Flow agora cria, narra e edita vídeos inteiros de até 60 segundos",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/inteligencia-artificial/agente-do-google-flow-agora-cria-narra-e-edita-videos-inteiros-de-ate-60-segundos/",
+   "published": "2026-12-16T15:32:00+00:00",
+   "summary": "Agente do Google Flow agora cria, narra e edita vídeos inteiros de até 60 segundos O Google anunciou nesta terça-feira (15) uma atualização do agente de inteligência artificial (IA) do Flow que permite criar vídeos completos de até 60 segundos de duração . A ferramenta consegue planejar as cenas, gerar as imagens, produzir a narração e editar o conteúdo a partir de uma descrição do usuário. Por en",
+   "score": 4.77,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "",
-   "text": "Nvidia reportedly pauses AI chip shipments to China Rebecca Bellan 7:11 AM PST · December 15, 2026 Nvidia is pausing shipments of some of its AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws, Reuters reported , citing anonymous sources.\n\nIf true, the company’s decision would appear to be spurred by a spate of investigations and probes into its CEO Jensen Huang, who has come under fire for allegedly diverting some of Nvidia’s more powerful AI chips to China.\n\nThe decision would also represent a sea change from Nvidia’s previous stance, which prioritized finding ways to boost sales in China and prove a strong signal of whether Nvidia is either playing ball with the U.S. government or simply covering gaps.\n\nOnly two weeks ago, Huang was defending the company’s China strategy, saying that selling chips to China, with limitations, is the best strategy for ensuring American dominance in AI infrastructure. He also said at the time that Nvidia had “complied with all applicable export control and national security laws” and that it did not sell restricted chips to “any customer it believed was diverting or would divert chips to China.”\n\nFor years, the chipmaker’s CEO has lobbied for looser export-control restrictions to China, arguing that by selling chips to China, it would hinder the country’s own industry and make it dependent on the United States.\n\nIn late November, Nvidia also introduced a new set of controls on its chips , including tracking requirements.\n\nNvidia will suspend its sales of four chips — including the L20, RTX Pro 5000, and RTX Pro 6000D — that are used to run AI models and train smaller models, per Reuters.\n\nThe company also reportedly told customers it has canceled plans to ship small numbers of its newly developed RTX Pro 5500 chip in December, in part because the system’s computing power would have exceeded U.S. export-control limitations. That cancellation will hit Chinese tech giants ByteDance, Alibaba, and Tencent, which had collectively prepared more than $35 billion for the RTX Pro 5500 cards.\n\nFollowing the announcement of new, sweeping export controls by the U.S. that aim to hinder Chinese companies’ ability to use advanced AI chips via data centers located in other countries, Nvidia last month reportedly paused shipments of its chips to some countries in Southeast Asia, including Malaysia, Thailand, Singapore, and Indonesia.\n\nNvidia did not immediately respond to a request for comment.\n\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n\nRebecca Bellan is a senior reporter at TechCrunch where she covers the business, policy, and emerging trends shaping artificial intelligence. Her work has also appeared in Forbes, Bloomberg, The Atlantic, The Daily Beast, and other publications.\n\nYou can contact or verify outreach from Rebecca by emailing [email protected] or via encrypted message at rebeccabellan.491 on Signal.\n\n2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nOracle said it immediately sold Microsoft’s abandoned GPUs Julie Bort\n\nMicrosoft is investigating a new outage affecting Microsoft 365 services, including Teams Sarah Perez\n\nThis iPhone app re-creates the iPod — and turns the Duo into an iTunes library Sarah Perez\n\nThe quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’ Connie Loizos\n\nAI agent Instinct rolls out its own app ahead of WhatsApp removal Ivan Mehta\n\nGovernment immigration systems around the world exposed millions of people’s passports and travel data Zack Whittaker\n\nNvidia has reduced CEO Jensen Huang’s salary to $1 Russell Brandom\n\nX LinkedIn Facebook Instagram youTube Mastodon Threads Bluesky TechCrunch Staff Contact Us Advertise Site Map Terms of Service Privacy Policy RSS Terms of Use Code of Conduct Jensen Huang Nvidia Trump Crowdstrike Anthropic Tech Layoffs ChatGPT © 2026 TechCrunch Media LLC.",
-   "text_source": "basic",
-   "images": [
-    "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-2216028442.jpg?w=1024",
-    "https://techcrunch.com/wp-content/uploads/2025/04/RebeccaBellan_default-large-1-e1787760589727.jpg?w=150"
-   ],
-   "videos": [],
-   "keywords": [
-    "AI",
-    "China"
-   ],
-   "searches": []
-  },
-  {
-   "id": "problemamatematicoquevalemaisder5milhoes",
-   "title": "OpenAI afirma ter resolvido problema matemático que vale mais de R$ 5 milhões",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/15/ciencia-e-espaco/openai-afirma-ter-resolvido-problema-matematico-que-vale-mais-de-r-5-milhoes/",
-   "published": "2026-12-15T23:48:00+00:00",
-   "summary": "Empresa publicou um artigo de 45 páginas com a demonstração atribuída a um modelo interno de IA, ainda não divulgado O post OpenAI afirma ter resolvido problema matemático que vale mais de R$ 5 milhões apareceu primeiro em Olhar Digital .",
-   "score": 4.14,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/openai_logo-1024x681.jpg",
-   "text": "A OpenAI afirma ter encontrado uma solução para a conjectura de Beal, um problema matemático que permanece sem resposta desde 1993 e oferece um prêmio de US$ 1 milhão (cerca de R$ 5,5 milhões). A empresa publicou um artigo de 45 páginas com a demonstração atribuída a um modelo interno de inteligência artificial (IA) , ainda não divulgado. A validade do resultado, porém, depende de uma análise independente da comunidade matemática. O trabalho, intitulado Beal’s conjecture and primes of order three , foi disponibilizado no repositório público de pesquisas matemáticas da OpenAI. O texto afirma demonstrar que, quando a soma de duas potências inteiras positivas resulta em uma terceira, com todos os expoentes iguais ou superiores a 3, os três números usados como bases precisam compartilhar pelo menos um fator primo. A conjectura foi formulada pelo banqueiro e matemático amador Andrew Beal em 1993. Desde então, matemáticos tentam demonstrar que a relação proposta é verdadeira para todos os números inteiros positivos que atendem às condições. Como funciona o problema matemático? A conjectura de Beal envolve uma equação com três potências: x elevado a i, somado a y elevado a j, resulta em z elevado a k. Os três expoentes precisam ser iguais ou superiores a 3; A afirmação é que, sempre que essa igualdade acontece, os números x, y e z têm algum fator primo em comum. Em outras palavras, não seria possível encontrar uma solução em que as três bases não compartilhem nenhum número primo; O problema tem uma relação direta com o Último Teorema de Fermat. Quando os três expoentes da equação são iguais, a conjectura de Beal implica que não existem soluções positivas para a soma de duas potências que resulte em uma terceira sem um fator comum entre as bases; O teorema de Fermat foi demonstrado pelo matemático britânico Andrew Wiles em 1994, depois de mais de três séculos de tentativas. A OpenAI afirma que seu trabalho também apresenta uma nova demonstração desse resultado. Leia mais: OpenAI apresenta respostas para problemas matemáticos sem solução OpenAI lança Skydive, ferramenta que controla o computador por comandos de voz e texto Sam Altman compara novo app da OpenAI ao lançamento do iPhone Trabalho foi disponibilizado no repositório público de pesquisas matemáticas da OpenAI – Imagem: Samuel Boivin/Shutterstock Prova da OpenAI ainda precisa de avaliação independente A empresa disponibilizou uma versão da demonstração em Lean, uma linguagem usada para formalizar provas matemáticas e permitir que um sistema verifique os passos de um raciocínio. A verificação computacional foi concluída com sucesso. Isso, entretanto, não encerra a discussão. A própria documentação da OpenAI informa que a demonstração em Lean utiliza um caminho diferente daquele apresentado no artigo. A formalização também não cobre todos os resultados dos trabalhos complementares. Por isso, a publicação ainda precisa passar pelo escrutínio de matemáticos independentes. Até o momento, não há confirmação externa de que a conjectura tenha sido definitivamente resolvida. Como funciona o prêmio de R$ 5,5 milhões? A recompensa é administrada pela Sociedade Americana de Matemática (AMS, na sigla em inglês), que mantém um fundo de US$ 1 milhão destinado a quem apresentar uma demonstração válida da conjectura de Beal ou um contraexemplo. As regras não permitem que um manuscrito ainda não publicado seja considerado diretamente para o prêmio. O trabalho precisa aparecer em uma publicação matemática respeitada, submetida à revisão por pares, e ser amplamente aceito pela comunidade científica. Além disso, a comissão responsável pela premiação exige um período de pelo menos dois anos após a publicação para avaliar a aceitação do resultado. Portanto, mesmo que a demonstração da OpenAI seja confirmada, o recebimento do prêmio não seria imediato. O post OpenAI afirma ter resolvido problema matemático que vale mais de R$ 5 milhões apareceu primeiro em Olhar Digital .",
+   "image": "https://tl.ctcdn.com.br/vGKqVE9YVl_DlpibfJYUuGriGe4=/1200x675/smart/filters:format(webp):quality(85)/6a7f4019-d2db-4250-bf64-f304fd30e9b1.png",
+   "text": "Agente do Google Flow agora cria, narra e edita vídeos inteiros de até 60 segundos O Google anunciou nesta terça-feira (15) uma atualização do agente de inteligência artificial (IA) do Flow que permite criar vídeos completos de até 60 segundos de duração . A ferramenta consegue planejar as cenas, gerar as imagens, produzir a narração e editar o conteúdo a partir de uma descrição do usuário. Por enquanto, a nova versão do agente está disponível em acesso antecipado para assinantes elegíveis do Google AI Ultra maiores de 18 anos, exclusivamente pelo navegador no computador. A expansão para mais usuários está prevista para o início de 2027. Durante o período de testes, o planejamento das produções pelo agente não terá custo adicional. A geração de imagens e vídeos, por sua vez, continuará consumindo os créditos do Flow. O que o novo agente do Google Flow consegue fazer? Em um exemplo divulgado pelo Google, um usuário pode solicitar a criação de um vídeo de um minuto para o lançamento de um produto e enviar fotos de referência e o logotipo da empresa diretamente pelo chat. A partir dessas informações, o agente elabora uma lista de cenas com sugestões de enquadramentos, referências visuais, estilo de filmagem e uma narrativa para o vídeo. Entre as funções disponíveis na nova versão do Flow, estão: Pesquisar informações na internet e no Google Maps para contextualizar as cenas; Escrever o texto e gerar a narração do vídeo; Sincronizar os cortes das cenas com o áudio; Criar uma trilha sonora com o Lyria, modelo de IA generativa de músicas do Google; Animar logotipos, textos, diagramas e gráficos; Adaptar o vídeo para os formatos horizontal (16:9), vertical (9:16) e quadrado (1:1). Também é possível solicitar alterações pontuais sem precisar gerar todo o vídeo novamente . O usuário pode, por exemplo, pedir para substituir uma das cenas, mudar o texto de abertura ou ajustar o momento em que uma frase da narração é reproduzida. Todo o processo de criação e edição ocorre em uma mesma conversa com o agente, que conta com dois modos de funcionamento, o Standard (Padrão, em português) e o Deep Thinking (Raciocínio Profundo). Os assinantes elegíveis terão acesso automático à nova interface ao entrar no Google Flow . Quem preferir a versão anterior poderá retornar a ela a qualquer momento pelas configurações da plataforma. Veja também no Canaltech: Como transformar um roteiro em vídeo para o YouTube usando IA?",
    "text_source": "rss",
    "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/openai_logo-1024x681.jpg"
+    "https://tl.ctcdn.com.br/vGKqVE9YVl_DlpibfJYUuGriGe4=/1200x675/smart/filters:format(webp):quality(85)/6a7f4019-d2db-4250-bf64-f304fd30e9b1.png",
+    "https://tl.ctcdn.com.br/pgSBHSGQPNyE3rkioe4qFKBKMNk=/0x0/filters:format(webp):quality(85)/84de2cb5-fe24-4a2f-ab5c-29140978393b.png"
    ],
    "videos": [],
    "keywords": [
-    "R",
-    "5"
+    "Google",
+    "Flow",
+    "60"
+   ],
+   "searches": []
+  },
+  {
+   "id": "aeevitamacidentescompetsvejacomofunciona",
+   "title": "Carros com IA já chamam ambulância e evitam acidentes com pets; veja como funciona",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/carros/carros-com-ia-ja-chamam-ambulancia-e-evitam-acidentes-com-pets-veja-como-funciona/",
+   "published": "2026-12-16T14:02:00+00:00",
+   "summary": "Carros com IA já chamam ambulância e evitam acidentes com pets; veja como funciona A inteligência artificial (IA) já se tornou parte ativa da experiência ao volante nos carros modernos , conforme destaca levantamento recente da Quatro Rodas. Prova disso são as montadoras globais como Tesla, Volvo, BYD, Mercedes-Benz e Rivian, que integram sistemas inteligentes nos veículos para tornar a condução m",
+   "score": 4.68,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/7XBIiK0trabs9aOKtSzWmpA4Y94=/1200x675/smart/filters:format(webp):quality(85)/dbea43bd-8dbc-4d08-9bec-3094eedfe55e.png",
+   "text": "Carros com IA já chamam ambulância e evitam acidentes com pets; veja como funciona A inteligência artificial (IA) já se tornou parte ativa da experiência ao volante nos carros modernos , conforme destaca levantamento recente da Quatro Rodas. Prova disso são as montadoras globais como Tesla, Volvo, BYD, Mercedes-Benz e Rivian, que integram sistemas inteligentes nos veículos para tornar a condução mais autônoma, proporcionar mais conforto e prevenir acidentes. Além de aprender preferências de rota e climatização, a tecnologia transformou os comandos por voz em diálogos naturais e ágeis . Modelos equipados com a plataforma Google Automotive, como os carros da Volvo, estão adotando o assistente Gemini, enquanto o novo Mercedes-Benz GLB incorporou o ChatGPT, da OpenAI, para responder às solicitações dos ocupantes em tempo real. Na área de prevenção de acidentes, a IA atua de forma proativa dentro e fora da cabine . Por exemplo, considere o elétrico Volvo EX90: este carro usa sensores internos para detectar crianças ou animais esquecidos no carro e aciona o ar-condicionado automaticamente para evitar insolação. Já a BYD apresentou um recurso capaz de comparar imagens do solo antes e depois da parada para identificar possíveis animais escondidos sob o veículo. Tecnologia nos carros Já a Mercedes-Benz elevou o nível no novo Classe S com monitores que identificam emergências médicas do motorista , acionando o pisca-alerta e chamando uma ambulância por conta, antes que o cenário se agrave. Para guiar o veículo, a Tesla, de Elon Musk, aposta no sistema Full Self-Driving (FSD) , que interpreta imagens das câmeras do trânsito em tempo real em vez de seguir regras rígidas predefinidas. Na mesma linha de monitoramento inteligente, a picape elétrica Rivian R1T conta com o Gear Guard, recurso que analisa as imagens das câmeras 360° para gravar movimentações suspeitas ao redor do carro e alertar o proprietário. Aproveite para conhecer carros vendidos no Brasil que já utilizam IA para ajudar o motorista !",
+   "text_source": "rss",
+   "images": [
+    "https://tl.ctcdn.com.br/7XBIiK0trabs9aOKtSzWmpA4Y94=/1200x675/smart/filters:format(webp):quality(85)/dbea43bd-8dbc-4d08-9bec-3094eedfe55e.png",
+    "https://tl.ctcdn.com.br/D0vmZTQrK9-Mqp4fRTBHOfgGbkU=/0x0/filters:format(webp):quality(85)/563980cd-5e31-4ed2-9901-e2289369ba2c.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "IA"
+   ],
+   "searches": []
+  },
+  {
+   "id": "osemaudioimersivoscomtrilhasonoradefundo",
+   "title": "Gemini Notebook vai ganhar resumos em áudio imersivos com trilha sonora de fundo",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/apps/gemini-notebook-vai-ganhar-resumos-em-audio-imersivos-com-trilha-sonora-de-fundo/",
+   "published": "2026-12-16T13:55:00+00:00",
+   "summary": "Gemini Notebook vai ganhar resumos em áudio imersivos com trilha sonora de fundo O Google prepara uma atualização para o Gemini Notebook que vai adicionar trilhas sonoras aos resumos em áudio da plataforma. Chamado Immersive Audio Overviews (Resumos em Áudio Imersivos), o recurso promete transformar as sínteses em produções semelhantes a podcasts, com música e efeitos sonoros. A novidade foi antec",
+   "score": 4.67,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/1MZdX3Lq6IlcpOnjuQiRDrSvPOg=/1200x675/smart/filters:format(webp):quality(85)/5957d543-12e9-4f97-b343-c2b97b267ed5.jpg",
+   "text": "Gemini Notebook vai ganhar resumos em áudio imersivos com trilha sonora de fundo O Google prepara uma atualização para o Gemini Notebook que vai adicionar trilhas sonoras aos resumos em áudio da plataforma. Chamado Immersive Audio Overviews (Resumos em Áudio Imersivos), o recurso promete transformar as sínteses em produções semelhantes a podcasts, com música e efeitos sonoros. A novidade foi antecipada pela conta oficial do Gemini Notebook no X, que publicou uma mensagem sobre a chegada de novos recursos aos resumos em áudio. Pouco depois, o perfil TestingCatalog conseguiu ativar o recurso antecipadamente e divulgou um clipe de exemplo, gerado com base nas notícias de inteligência artificial da última semana, além de detalhes sobre as novas opções da plataforma. Além da trilha sonora, a ferramenta vai oferecer controles para personalizar a geração dos áudios , como ajustes na velocidade da fala, nos tipos de voz, no número de apresentadores e na música. O sistema também poderá gerar diferentes amostras curtas para que o usuário escolha a versão preferida. Outra novidade será a possibilidade de baixar os resumos em formato de vídeo com legendas integradas . A página oficial de suporte do Google já mencionava um formato imersivo, com diálogos entre vários apresentadores, música e efeitos sonoros. No entanto, os controles individuais, a prévia de diferentes versões e a exportação em vídeo são recursos adicionais identificados no vazamento. A atualização chega após o Google começar a integração do Gemini Notebook aos modelos Gemini 4, que, segundo informações divulgadas sobre a novidade, reduziram em 93% as alucinações de inteligência artificial . Quando o recurso chega ao Gemini Notebook? O Google ainda não anunciou uma data para o lançamento dos Resumos em Áudio Imersivos. Segundo o TestingCatalog, porém, a previsão é que a novidade seja liberada ainda nesta semana. Se você gostou do conteúdo, talvez também se interesse por conferir “ Como criar relatórios interativos no Gemini Notebook? ”.",
+   "text_source": "rss",
+   "images": [
+    "https://tl.ctcdn.com.br/1MZdX3Lq6IlcpOnjuQiRDrSvPOg=/1200x675/smart/filters:format(webp):quality(85)/5957d543-12e9-4f97-b343-c2b97b267ed5.jpg",
+    "https://tl.ctcdn.com.br/6Anuq6ml-zXOG8c8PKjhDdrbJFY=/0x0/filters:format(webp):quality(85)/0918de3d-7bd8-4295-9ddb-30770a5716c2.jpeg"
+   ],
+   "videos": [],
+   "keywords": [
+    "Notebook"
    ],
    "searches": []
   }
