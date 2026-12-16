@@ -1,52 +1,52 @@
 {
- "generated_at": "2026-12-15T05:55:29.762569+00:00",
+ "generated_at": "2026-12-16T04:00:37.331085+00:00",
  "trends": [
   {
-   "term": "lakers",
+   "term": "pe de meia",
+   "traffic": 500
+  },
+  {
+   "term": "donovan mitchell",
+   "traffic": 100
+  },
+  {
+   "term": "trail blazers x nuggets",
+   "traffic": 500
+  },
+  {
+   "term": "tobias harris",
+   "traffic": 100
+  },
+  {
+   "term": "stephon castle",
+   "traffic": 100
+  },
+  {
+   "term": "cinema",
    "traffic": 200
   },
   {
-   "term": "jalen green",
-   "traffic": 100
-  },
-  {
-   "term": "morre irmão do cantor bruno",
-   "traffic": 5000
-  },
-  {
-   "term": "raul",
-   "traffic": 100
-  },
-  {
-   "term": "michael porter jr.",
+   "term": "exército brasileiro",
    "traffic": 200
   },
   {
-   "term": "thunderbolts",
-   "traffic": 100
+   "term": "record ao vivo",
+   "traffic": 500
   },
   {
-   "term": "felipe prior",
+   "term": "tobey maguire",
    "traffic": 200
   },
   {
-   "term": "cam spencer",
-   "traffic": 100
-  },
-  {
-   "term": "miami heat",
+   "term": "loki",
    "traffic": 200
-  },
-  {
-   "term": "racionais",
-   "traffic": 100
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 125,
-  "used_today": 8,
-  "daily_allowance": 40
+  "used": 132,
+  "used_today": 7,
+  "daily_allowance": 42
  },
  "sources": [
   {
@@ -76,7 +76,7 @@
   {
    "name": "Ars Technica",
    "feed": "https://feeds.arstechnica.com/arstechnica/index",
-   "count": 15,
+   "count": 20,
    "ok": true
   },
   {
@@ -88,7 +88,7 @@
   {
    "name": "Popsci",
    "feed": "https://www.popsci.com/feed/",
-   "count": 10,
+   "count": 16,
    "ok": true
   },
   {
@@ -112,7 +112,7 @@
   {
    "name": "Technologyreview",
    "feed": "https://www.technologyreview.com/feed",
-   "count": 3,
+   "count": 5,
    "ok": true
   },
   {
@@ -136,7 +136,7 @@
   {
    "name": "Spaceflightnow",
    "feed": "https://spaceflightnow.com/feed/",
-   "count": 3,
+   "count": 1,
    "ok": true
   },
   {
@@ -149,13 +149,74 @@
  "manual": [],
  "stories": [
   {
+   "id": "gadoresdoutordestinoumatragediaanunciada",
+   "title": "Crítica Vingadores: Doutor Destino | Uma tragédia anunciada",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/entretenimento/critica-vingadores-doutor-destino-uma-tragedia-anunciada/",
+   "published": "2026-12-15T23:00:00+00:00",
+   "summary": "Crítica Vingadores: Doutor Destino | Uma tragédia anunciada Você sabe sobre aqueles filmes de tragédia, nos quais a humanidade luta contra ondas gigantes, caos climático e coisas do gênero? Vingadores: Doutor Destino , desde o início, se propõe a ser do mesmo modo. Porém, neste caso, Victor Von Doom é o desastre que todos tentam evitar. Uma verdadeira força da natureza, o personagem interpretado p",
+   "score": 8.84,
+   "why": [
+    "Em alta no Google: cinema"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/sLmikCdIkHs3tBeAs0Lh-jn1zlQ=/1200x675/smart/filters:format(webp):quality(85)/959d9af0-e92e-4b25-b120-7fd415061696.jpg",
+   "text": "Home\n\nAnálise\n\nTudo sobre Entretenimento\n\n# Crítica Vingadores: Doutor Destino \\| Uma tragédia anunciada\n\nPor Diego Corumba \\| 15/12/2026 às 20:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Link\n\n:quality(85)/959d9af0-e92e-4b25-b120-7fd415061696.jpg)Divulgação/Marvel Studios\n\nVocê sabe sobre aqueles filmes de tragédia, nos quais a humanidade luta contra ondas gigantes, caos climático e coisas do gênero? **Vingadores: Doutor Destino**, desde o início, se propõe a ser do mesmo modo. Porém, neste caso, Victor Von Doom é o desastre que todos tentam evitar.\n\nContinua após a publicidade\n\nUma verdadeira força da natureza, o personagem interpretado por **Robert Downey Jr.**(Oppenheimer e Sherlock Holmes) carrega toda a história nas costas. Assim como Thanos em **Vingadores: Guerra Infinita** (2018), o enredo é sobre como o grande vilão realiza a sua “maior façanha”.\n\nO longa-metragem também reúne, pela primeira vez, Quarteto Fantástico, Vingadores, Novos Vingadores e os X-Men nas telonas. Contudo, essa união passa longe de ser o grande destaque da produção — que tem como principal objetivo construir o terreno para **Guerras Secretas**.\n\nVingadores: Doutor Destino, por mais que tenha muitos pontos altos, pode ser divisivo e é marcado por trazer mais perguntas do que respostas. Há coragem em correr para a ação e deixar as explicações de lado, mas até que ponto isso impacta a experiência? Confira em nossa crítica:\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n### Prós\n\n- A união de heróis convence\n\n- Todos recebem uma atenção na trama\n\n- Cenas de ação trazem efeitos especiais de ponta\n\n### Contras\n\n- Pouquíssimas explicações e justificativas\n\n- Roteiro vazado já entregou os momentos mais impactantes\n\n- Completamente previsível para os fãs de HQs\n\n## Avante, Vingadores\n\nO pior aconteceu e as **Incursões** começaram no multiverso. Elas são responsáveis por colidir planetas e destruir realidades por inteiro, como um verdadeiro evento de extinção. No meio disso, estão três universos: dos Vingadores, do Quarteto Fantástico e dos X-Men.\n\nOs mutantes já enfrentaram uma Incursão antes e venceram, mas ao custo de zilhões de vidas. Os Vingadores não fazem ideia do que vão encarar, mas o Quarteto Fantástico atua entre os dois para fundamentar um plano que, na teoria, manterá todos os três vivos para ver o sol mais uma vez.\n\nContinua após a publicidade\n\nMesmo com dezenas de super-heróis reunidos e com participações pontuais na construção da história, o foco é o vilão da trama — o próprio Doutor Destino. O título do longa-metragem não leva o seu nome à toa e toda a narrativa gira em torno do que o personagem se propõe a fazer.\n\nAo ser procurado por Reed Richards para ajudar a concretizar o plano do Quarteto Fantástico de salvar as três realidades, ele se une a todo o grupo com um objetivo sombrio. Ainda que todos já saibam a posição do antagonista, o desdobramento surpreende e mostra todo o potencial que ele carrega.\n\n> “Como diria o sábio Chorão, ‘cuidado com o destino, ele brinca com as pessoas’” - Diego Corumba\n\nNão entregaremos spoilers da narrativa, porém o resultado não impressionará o público. Victor Von Doom sempre foi um mestre da manipulação, somado à sua mente genial e o seu poder mágico sem precedentes, logo não há qualquer chance do vilão ter seus planos interrompidos.\n\nContinua após a publicidade\n\nO crossover funciona bem para os heróis e apresenta alguns momentos que dão um certo brilho para cada um. Todos possuem cenas nas quais seu envolvimento é vital para a narrativa, assim como trazem diálogos que ajudam a formular todo o progresso dos defensores.\n\nGostaria de destacar a participação de **Paul Rudd** (Ghostbusters: Mais Além e Anaconda) como Homem-Formiga e **Chris Hemsworth**(Resgate e Rush: No Limite da Emoção) como Thor, que trazem um toque diferente para seus personagens e demonstram nuances inéditas no **Universo Cinematográfico Marvel**(MCU).\n\nAlguns deles parecem “aleatórios”, como é o caso da Gaviã Arqueira e da Ms. Marvel. Ainda assim, elas integram bem a trama para estabelecer os papéis de super-heróis grandiosos e os menores dentro do que Vingadores: Doutor Destino apresenta. Estão ali só como um aceno de que não foram esquecidos.\n\nContinua após a publicidade\n\n## O destino é imutável\n\nUm aspecto que impacta é a falta de grandes reviravoltas na produção. Um roteiro vazou há alguns meses e já definia muito bem alguns eventos e trechos da trama — o que acaba por tirar uma parte daquilo que devia ter sido guardado a sete chaves.\n\nDito isso, para quem bateu o olho nas redes sociais enquanto esse conteúdo era compartilhado ou até para quem lê as HQs, os eventos são totalmente previsíveis. Tem um grande potencial de pegar aqueles que só acompanham o MCU, porém os demais não sentirão empolgação.\n\nEm resumo, todos os leitores sabem que, para existir Vingadores: Guerras Secretas, apenas um resultado é possível no fim dessa narrativa. Esse fator tira um pouco da graça, até porque, diferente de Thanos, não sentimos, em nenhuma cena, que Victor Von Doom perderá o embate.\n\nContinua após a publicidade\n\nToda a construção de Vingadores: Doutor Destino, quando alcança determinado momento, prova que o antagonista é implacável e que já estava pronto para cada um deles. Nem mesmo em confrontos de “todos contra um” você verá uma faísca de esperança por resultados alternativos.\n\nEm comparação a Thanos, vemos o vilão perder vantagem por vantagem até conseguir todas as Joias do Infinito e vencer o embate. O Doutor Destino já começa “sem nada” e seus trunfos funcionam exatamente da forma como ele prevê — o que ressalta um roteiro sem tanta criatividade.\n\nO longa também decepcionará quem espera por grandes explicações e justificativas na história. Grandes mistérios continuam a ser mantidos por todo o fio narrativo e você terá de aguardar por Vingadores: Guerras Secretas para compreender alguns deles.\n\nContinua após a publicidade\n\nUm exemplo é a identidade de Victor Von Doom. Por qual razão ele tem o mesmo rosto de Tony Stark? Ainda que poucos personagens notem esse detalhe, em nenhum trecho ele é definido — com teorias reforçadas de que ele é uma variante, mas nenhum fato oficialmente dito em diálogos.\n\nAlguns aspectos são mencionados aqui e ali, mas a obra se reserva a explicar menos e trazer mais embates. Do começo ao fim, há pouco espaço para respirar e discutir os desdobramentos daquilo que é visto no cinema e isso vai deixar muitos fãs desanimados com o que encontrarão.\n\n> “Sem tempo para discutir, Vingadores: Doutor Destino se preocupa em trazer o vilão aos holofotes enquanto deixa todas as explicações para uma oportunidade futura” - Diego Corumba\n\nOs poderes de Franklin Richards continuam a ser um segredo, o destino de alguns personagens presentes em séries e filmes e até a forma como o antagonista moldou o seu plano — tudo é jogado para baixo do tapete. Temos conversas em torno das batalhas, mas com um contexto básico e até raso.\n\nContinua após a publicidade\n\nIsso não impede o filme de trazer algumas surpresas. O espaço que o Quarteto Fantástico possui na história é bem amplo e aproveitado — principalmente para **Vanessa Kirby** (The Crown e Pedaços de uma Mulher), no papel de Susan Storm. Nem mesmo o “clima” com Namor nas HQs é esquecido na sua participação.\n\nOs efeitos visuais também impressionam e mostram o resultado após anos que a **Marvel Studios** economizou a grana. Se você é uma das pessoas que reclamava de **Thor: Amor e Trovão** (2022), **Mulher-Hulk**(2022) e **Homem-Formiga e Vespa: Quantumania** (2023), fica claro para que a **Disney** poupou o orçamento.\n\nAlém disso, há uma razão pontual para o retorno de **Chris Evans** (Gifted e Amores Materialistas) como Steve Rogers. Ainda que fosse o desejo de muitos para que o seu papel fosse “pequeno”, sua participação é vital para a trama e ele movimenta o seu progresso até o fim do filme.\n\nContinua após a publicidade\n\n## Vale a pena ver Vingadores: Doutor Destino?\n\nSe você acompanhou o MCU nos seus tempos de ouro e na sua recente queda, a obra é consistente e consegue criar um ambiente propício para o que será visto em Guerras Secretas — no qual é esperado, de fato, o maior crossover de gerações já visto nas telonas.\n\nVingadores, Quarteto Fantástico e X-Men juntos em cena servem apenas como um “aperitivo gourmet” do que o futuro reserva. Para continuar a seguir as histórias, passar por ele é necessário, mas não se deixe consumir pelas expectativas. Ele funciona mais como uma ponte do que como uma construção sólida.\n\nEle segue um caminho diferente do que foi visto em Vingadores: Guerra Infinita, por exemplo. Não é um problema, mas também não causa o mesmo impacto — mesmo com algumas mortes e momentos tocantes. Você deve assisti-lo como um “esquenta” para o verdadeiro arrasa-quarteirões.\n\nContinua após a publicidade\n\nO ponto principal é que Vingadores: Doutor Destino ao menos entrega aquilo que promete: apresentar o vilão adequadamente, mostrá-lo em seu ápice e como a sua manipulação funciona. Os heróis, as lutas e o drama só servem para construir algo em torno disso e essa decisão foi sustentada pela Marvel Studios.\n\nDe resto, você terá exatamente o que espera: fanservice, aparições especiais de surpresa, embates aguardados, interações divertidas, um toque melodramático aqui e ali, mas tudo servindo como um caminho para o fim. E o final, apenas o Destino pode resolver.\n\nVai se preparar para ir aos cinemas? Confira o que assistir antes de Vingadores: Doutor Destino!",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/sLmikCdIkHs3tBeAs0Lh-jn1zlQ=/1200x675/smart/filters:format(webp):quality(85)/959d9af0-e92e-4b25-b120-7fd415061696.jpg",
+    "https://tl.ctcdn.com.br/glk51WgiR1Nx9wgIvQ_o5MMzSuQ=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Vingadores",
+    "Doutor",
+    "Destino"
+   ],
+   "searches": [
+    "vingadores doutor destino",
+    "vingadores doutor destino spoiler",
+    "vingadores doutor destino trailer dublado",
+    "vingadores doutor destino trailer legendado",
+    "vingadores doutor destino trailer react",
+    "vingadores doutor destino teaser"
+   ]
+  },
+  {
+   "id": "lcoreanocotadoaooscar2027jaestananetflix",
+   "title": "Amor Possível: filme sul-coreano cotado ao Oscar 2027 já está na Netflix",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/entretenimento/amor-possivel-filme-sul-coreano-cotado-ao-oscar-2027-ja-esta-na-netflix/",
+   "published": "2026-12-15T20:01:00+00:00",
+   "summary": "Amor Possível: filme sul-coreano cotado ao Oscar 2027 já está na Netflix Não é de hoje que o cinema sul-coreano vem marcando presença em diversas premiações importantes do cinema, e o filme Amor Possível é uma das grandes apostas para a temporada de premiações de 2027. O longa tem direção de Lee Chang-dong (Em Chamas) e já pode ser assistido no conforto da sua casa na Netflix. Representante da Cor",
+   "score": 8.65,
+   "why": [
+    "Em alta no Google: cinema"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/K_oRzNaa-lv9sIw2noWVAQgtVig=/1200x675/smart/filters:format(webp):quality(85)/19420ef8-9133-4193-b1bf-99d6ff7b61c5.jpg",
+   "text": "Home\n\nNotícias\n\nTudo sobre Entretenimento\n\n# Amor Possível: filme sul-coreano cotado ao Oscar 2027 já está na Netflix\n\nPor Jaqueline Sousa • Editado por Jones Oliveira \\| 15/12/2026 às 17:01\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Link\n\n:quality(85)/19420ef8-9133-4193-b1bf-99d6ff7b61c5.jpg)Divulgação/Netflix\n\nNão é de hoje que o cinema sul-coreano vem marcando presença em diversas premiações importantes do cinema, e o filme **Amor Possível** é uma das grandes apostas para a temporada de premiações de 2027. O longa tem direção de Lee Chang-dong (Em Chamas) e já pode ser assistido no conforto da sua casa na Netflix.\n\nContinua após a publicidade\n\nRepresentante da Coreia do Sul na disputa por uma vaga na categoria de Melhor Filme Internacional no Oscar 2027, Amor Possível já vem ganhando **reconhecimento na indústria cinematográfica** desde que ganhou o Leão de Prata no Festival de Veneza de 2026, em setembro.\n\nO filme também marcou presença na lista de indicados ao Globo de Ouro 2027, aparecendo em categorias importantes, como Melhor Filme de Drama e Melhor Filme em Língua Não Inglesa. A expectativa é que o prestígio se repita no Oscar 2027, cujos indicados serão divulgados no dia 21 de janeiro.\n\n## Qual é a história de Amor Possível?\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nEm Amor Possível, acompanhamos o **choque de realidade** entre dois casais de mundos opostos cujas vidas se intercalam em uma jornada complexa e transformadora.\n\nNa trama, Ho-seok (Sul Kyung-gu) fica desempregado depois de uma repressão violenta a uma greve de metalúrgicos. Emocionalmente fragilizado, ele começa a trabalhar em uma fábrica de máscaras para sustentar a casa, que divide com a esposa, Mi-ok (Jeon Do-yeon), e o filho pequeno.\n\nTudo muda para eles quando um funeral os aproxima de um casal rico e bem-sucedido formado por Ye-ji (Cho Yeo-jeong), uma documentarista que está fazendo um projeto sobre os trabalhadores demitidos na greve, e seu marido, o empresário Sang-woo (Zo In-sung).\n\nÀ medida que Ye-ji se aproxima de Ho-seok e Mi-ok para fazer o filme, as relações entre os dois casais se misturam, **expondo diferenças e desejos** que nem eles haviam se dado conta.\n\n## Drama elogiado pela crítica\n\nAmor Possível não está chamando a atenção de Hollywood à toa: o filme sul-coreano recebeu diversos elogios da crítica especializada ao redor do mundo, destacando-se pela forma como faz um **retrato íntimo e melancólico** sobre relações humanas.\n\nPor meio dos quatro protagonistas, o filme fala bastante sobre desigualdade social e luta de classes sem apostar em uma sátira escrachada, mas focando nas nuances e diferenças entre um casal da classe trabalhadora e um casal da elite.\n\nContinua após a publicidade\n\nA trama ainda trata da precarização do trabalho, da construção de narrativas e de **crises conjugais**, explorando as expectativas e frustrações de casamentos que acumulam tensões não ditas.\n\nCaso você tenha ficado interessado no filme, Amor Possível está disponível para streaming na Netflix. Aproveite também para conhecer 6 filmes coreanos que mostram por que o cinema do país é tão elogiado.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/K_oRzNaa-lv9sIw2noWVAQgtVig=/1200x675/smart/filters:format(webp):quality(85)/19420ef8-9133-4193-b1bf-99d6ff7b61c5.jpg",
+    "https://tl.ctcdn.com.br/4DB5BaRp_jw43-RibgHbaOHkJKw=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Possível",
+    "Oscar",
+    "2027"
+   ],
+   "searches": []
+  },
+  {
    "id": "idadesnoappsaudesiriaisafariemaisconfira",
    "title": "Apple lança iOS 27.3 com novidades no app Saúde, Siri AI, Safari e mais; confira",
    "source": "TecMundo",
    "url": "https://www.estadao.com.br/tecmundo/produto-e-review/apple-lanca-ios-273-com-novidades-no-app-saude-siri-ai-safari-e-mais-confira/",
    "published": "2026-12-14T20:45:00+00:00",
    "summary": "",
-   "score": 9.83,
+   "score": 8.45,
    "why": [
     "3 sites cobrindo",
     "Tema de alto interesse"
@@ -163,15 +224,11 @@
    "also_in": [
     {
      "source": "The Verge",
-     "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
+     "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app"
     },
     {
-     "source": "The Verge",
-     "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview"
-    },
-    {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+     "source": "Technologyreview",
+     "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
     }
    ],
    "image": "https://www.estadao.com.br/resizer/v2/H7JPHHDIIRDVTOTBUC7MZDN6WU.jpg?quality=80&auth=00a0cd9bce0d26dec945f038a57ca3ceb13a9e2872d9a9c3baa4bb916e110fd0&width=710",
@@ -196,325 +253,279 @@
    "searches": []
   },
   {
-   "id": "tivodogeminipararivalizarcomdotemetamuse",
-   "title": "Google lança agente proativo do Gemini para rivalizar com Dot e Meta Muse",
+   "id": "ndevendadechipslegalizadosdeiaparaachina",
+   "title": "Nvidia suspende venda de chips ‘legalizados’ de IA para a China",
    "source": "TecMundo",
-   "url": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/google-lanca-agente-proativo-do-gemini-para-rivalizar-com-dot-e-meta-muse/",
-   "published": "2026-12-14T21:30:00+00:00",
+   "url": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/nvidia-suspende-venda-de-chips-legalizados-de-ia-para-a-china/",
+   "published": "2026-12-15T13:45:00+00:00",
    "summary": "",
-   "score": 6.87,
+   "score": 6.51,
    "why": [
     "2 sites cobrindo",
     "Tema de alto interesse"
    ],
    "also_in": [
     {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+     "source": "Forbes",
+     "url": "https://forbes.com.br/forbes-tech/2026/12/nvidia-suspende-envios-para-china-de-chips-que-atendem-regras-de-exportacao-dos-eua-dizem-fontes/"
     }
    ],
-   "image": "https://www.estadao.com.br/resizer/v2/B7LT4QHI3ZHSZFX3TSHJLUZMVM.png?quality=80&auth=58e715943c7d32dfed6af3de530292cf735696ab2d7c9fc84b26937431eb75ee&width=710",
-   "text": "Home Estadão\n\nTecMundo Jornal do Carro E-Investidor Pulsa Paladar Descubra Assine\n\nRádio EldoradoEm AltaOpinião - Colunas do diaJogos\n\nTecMundo Jornal do Carro E-Investidor Pulsa Paladar Descubra Assine\n\nHoje TecMundo JC E-Investidor Pulsa Paladar Descubra Assine\n\nHome - Inteligência Artificial\n\nPUBLICIDADE\n\nPor Igor Almenara Carneiro\n\n14/12/2026 \\| 18h30\n\nNesta segunda-feira (14), o Google enfim começou a disputar o mercado de agentes de inteligência artificial proativos com o novo agente do Gemini. Chamado simplesmente de “Gemini agent” (ou “agente Gemini”, em tradução livre), o assistente virtual responde a perguntas, executa atividades em segundo plano e adota uma postura proativa frente às demandas do usuário.\n\n**O Gemini agent tem uma proposta muito similar à do ChatGPT Dot e à do Meta Muse**, mas sem uma persona própria como os concorrentes. O assistente de IA funciona de maneira persistente e foi desenvolvido para atender às demandas do usuário em uma conversa contínua, sem exigir a alternância entre diferentes modos de uso.\n\n### Informação em dia porR$1,90/mês\\*\n\nSaia das distrações e atualize-se com informação que realmente importam!\n\nSem distração, atualize-se com informação que realmente importam!\n\nASSINE O ESTADÃO\n\n\\*Preço promocional por tempo determinado, consulte as condições.\n\nGemini agent IA persistente Foto: Google/Divulgação\n\nPUBLICIDADE\n\n“Em vez de começar do zero ou alternar entre diferentes modos ao longo do dia, agora você pode reunir perguntas rápidas, planos em andamento e tarefas do cotidiano em uma única conversa contínua, na aba ‘Agente’”, explica o Google.\n\nAssim como os assistentes virtuais das rivais, **o Gemini agent pode tomar iniciativas sem receber uma solicitação direta**. O agente pode iniciar conversas com sugestões de atividades, oferecer resumos de mudanças recentes em serviços da Conta Google vinculada ou ficar de olho em possíveis pendências, como contas a pagar, reservas duplicadas ou tarefas aparentemente esquecidas.\n\nPUBLICIDADE\n\nEm vez de se manifestar como um mascote, **o Gemini adota uma personalidade mais impessoal**. A logo da IA aparece no topo da tela, assim como acontece com o Dot e o Muse, e muda de forma para sinalizar que o assistente está trabalhando em alguma tarefa ou acionando um conector disponível.\n\nO agente Gemini é desenvolvido para ser usado de forma abrangente e contínua, dispensando o gerenciamento de múltiplos chats. Foto: Google/Divulgação\n\n**O novo agente do Google não substitui as conversas tradicionais, ressaltou a empresa**. As conversas e as atividades mais longas ainda estão disponíveis e continuam com as mesmas funções de antes. Além disso, segundo a Gigante das Buscas, os modos “Chat” e “Tasks” serão unificados em um só, poupando o usuário de escolher entre o modo de chatbot e o modo agêntico.\n\nInformação de credibilidadeporR$1,90/mês\\*APROVEITE A OFERTA\\\n\\*Preço promocional por tempo determinado, consulte as condições.\n\nDe forma geral, o Gemini agent compartilha características com os novos minis do Google Workspace. Enquanto os agentes corporativos são especializados em funções ou projetos específicos, o novo assistente do Gemini é voltado para demandas mais abrangentes do cotidiano dos usuários.\n\n**O Google liberou o Gemini agent sem custo adicional para um grupo inicial de países: Estados Unidos, Canadá, Austrália e Coreia do Sul**. A expansão para mais países está prevista para acontecer no começo de 2027.\n\nPUBLICIDADE\n\n### Novas capacidades do Gemini Live\n\n**O Gemini Live, a ferramenta de chat de voz do assistente do Google, ganhou novas capacidades no Android e no iOS**. Graças à velocidade do Gemini 4 Live, o assistente consegue responder ao conteúdo captado pela câmera e executar ações em segundo plano, como digitalizar itens em uma loja para criar uma lista de desejos ou registrar o conteúdo de caixas organizadoras em uma planilha do Google.\n\nMais rápido graças ao Gemini 4 Live, o Gemini Live consegue responder perguntas sobre o conteúdo captado pela câmera e executar tarefas em segundo plano. Foto: Google/Divulgação\n\nSegundo a empresa, as interações com o assistente também tendem a ser mais fluidas. Em vez de transmitir os comandos todos de uma vez, o usuário pode interromper o raciocínio, expressar ideias paralelas e só depois retomar o assunto, sem comprometer a compreensão da IA. Além disso, o assistente continua trabalhando no que foi solicitado mesmo que o usuário encerre o papo por voz antes da conclusão da tarefa.\n\n**As novidades do Gemini Live estão sendo distribuídas sem custo adicional em todas as regiões em que o assistente de voz está disponível**. A interação continua no mesmo lugar: basta tocar no ícone “Live” no app Gemini para iniciar a conversa.\n\nQuer ficar por dentro das novidades do mundo da tecnologia? Acesse o **TecMundo** e acompanhe as últimas notícias sobre Google, Gemini e agentes de IA.\n\nPUBLICIDADE\n\nEncontrou algum erro? Entre em contato\n\nTudo sobre\n\n- Google\n- inteligência artificial\n\n0 Comentário\n\n30 debatedores online30 online\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nGostaria de dar sua opinião sobre este artigo?\n\n### Ofertas\n\nMais lidas\n\n1.\\\n\\\nGrok vaza mais de 370 mil conversas com nomes e senhas de usuários 2.\\\n\\\nDo Heliópolis ao doutorado em física quântica: A história do Doutor Cria \\| Triturando Dados [3.\\\n\\\nHome office: 80 vagas para trabalho remoto internacional \\[13/12\\]](https://www.estadao.com.br/tecmundo/home-office-80-vagas-para-trabalho-remoto-internacional-1312/ \"Home office: 80 vagas para trabalho remoto internacional [13/12]\") 4.\\\n\\\nO que se sabe sobre a falha global que derrubou WhatsApp, Instagram e serviços da Microsoft 5.\\\n\\\nApple lança iOS 27.3 com novidades no app Saúde, Siri AI, Safari e mais; confira\n\nPUBLICIDADE\n\nHoje\n\nEm Alta\n\nOpinião\n\nJogos\n\nDescubra",
+   "image": "https://www.estadao.com.br/resizer/v2/DPB374YI6JESLOV22ZJ4YQMMCU.jpg?quality=80&auth=a72fb692eb0d5a5e9228fae39fcf1eb488723f94cb9aa1f82af1a667980d473a&width=710",
+   "text": "Home Estadão\n\nTecMundo Jornal do Carro E-Investidor Pulsa Paladar Descubra Assine\n\nRádio EldoradoEm AltaOpinião - Colunas do diaJogos\n\nTecMundo Jornal do Carro E-Investidor Pulsa Paladar Descubra Assine\n\nHoje TecMundo JC E-Investidor Pulsa Paladar Descubra Assine\n\nHome - Inteligência Artificial\n\nPUBLICIDADE\n\nPor Nilton Kleina\n\n15/12/2026 \\| 10h45\n\nA Nvidia “abusou da Regra Três” e acabou com a inocência na IA\n\nDiscutir o futuro do mundo exige tirar a tecnologia do pedestal mágico e encará-la como infraestrutura crítica e poder geopolítico. Crédito: edição: Jefferson Perleberg\n\nA fabricante Nvidia decidiu paralisar unilateralmente a comercialização de diversos modelos de chips para inteligência artificial (IA) com clientes da China. A informação é da agência de notícias _Reuters_.\n\nPUBLICIDADE\n\nDe acordo com a agência de notícias, a companhia já comunicou clientes do país asiático sobre as novas medidas. A suspensão envolve **apenas componentes que estavam devidamente autorizados** a serem transportados entre as duas nações.\n\n### Informação em dia porR$1,90/mês\\*\n\nSaia das distrações e atualize-se com informação que realmente importam!\n\nSem distração, atualize-se com informação que realmente importam!\n\nASSINE O ESTADÃO\n\n\\*Preço promocional por tempo determinado, consulte as condições.\n\nAs fontes consultadas pela _Reuters_ afirmam que a exportação foi encerrada de forma abrupta para os seguintes chips de IA da Nvidia:\n\n- L20;\n- RTX Pro 5000;\n- RTX Pro 6000D;\n- e RTX Pro 5500.\n\nPUBLICIDADE\n\nEssas unidades de processamento gráfico (GPUs) podem ser usadas em data centers para ajudar no treinamento e na manutenção de sistemas de IA, incluindo grandes modelos de linguagem.\n\nA China ainda não tem uma indústria de componentes tão desenvolvida para o setor de IA. Por isso, companhias locais **ainda dependiam de peças dos EUA para usar nos servidores**, o que geraria uma nova fonte de receita para a fabricante.\n\nInformação de credibilidadeporR$1,90/mês\\*APROVEITE A OFERTA\\\n\\*Preço promocional por tempo determinado, consulte as condições.\n\nUma das placas com vendas suspensas é a RTX Pro 5500 da Nvidia, aqui em versão para estações de trabalho. Foto: Nvidia/Divulgação\n\nPorém, a disputa comercial e política entre China e EUA **gerou sanções e controles de exportação entre os países**. Chips de ponta para IA da Nvidia, como modelos das arquiteturas Blackwell e Vera Rubin, não podem ser vendidos para clientes chineses.\n\n### Caso Jensen Huang complicou relações\n\nO governo de Donald Trump **aprovou a comercialização de chips de IA de menor capacidade com a China**, mas a Nvidia decidiu cancelar encomendas já esperadas para dezembro deste ano com o país.\n\nPUBLICIDADE\n\nA Nvidia não se manifestou oficialmente sobre o assunto, mas a mudança de rumos pode ter relação com o escândalo de casos extraconjugais do CEO e cofundador da empresa, Jensen Huang.\n\nO executivo manteve relações com Alice Huang, acusada de ser uma espiã chinesa e executiva de uma empresa de Singapura. A companhia, segundo denúncias, **teria ajudado a repassar chips da Nvidia para empresas chinesas** de forma ilegal.\n\nJensen Huang ainda está sob investigação em caso de possível contrabando de chips para a China. Foto: I-HWA CHENG\n\nHuang chegou a renunciar ao cargo e foi restituído como CEO após decisão do conselho da empresa. Ele prestou depoimento em sessões no Legislativo dos EUA, mas as investigações continuam para saber se o executivo sabia das irregularidades e permitiu essas negociações, consideradas um risco para a segurança nacional.\n\nEmpresas como ByteDance, Alibaba e Tencent estão na lista de grandes companhias que teriam adquirido desses componentes e aguardavam a entrega, **em um total de US$ 35 bilhões gastos**.\n\nPUBLICIDADE\n\nComo a atual crise dos chips de memória vai derrubar o mercado de PCs e celulares em 2027? Entenda aqui! _/Com informações de Reuters._\n\nEncontrou algum erro? Entre em contato\n\nTudo sobre\n\n- NVIDIA\n- chip\n- inteligência artificial\n- [China \\[Ásia\\]](https://www.estadao.com.br/tudo-sobre/china-asia/)\n\n0 Comentário\n\n16 debatedores online16 online\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nGostaria de dar sua opinião sobre este artigo?\n\n### Ofertas\n\nMais lidas\n\n1.\\\n\\\nNeuralese: o que é a ‘linguagem secreta das IAs’ que deixou a Microsoft preocupada? 2.\\\n\\\nGrok vaza mais de 370 mil conversas com nomes e senhas de usuários 3.\\\n\\\nTriste fim: app de teclado Swype foi descontinuado pela desenvolvedora 4.\\\n\\\nPhilips: monitor Gamer de 144 Hz começa a ser produzido no Brasil 5.\\\n\\\nAs 7 melhores carteiras digitais disponíveis em dispositivos móveis\n\nPUBLICIDADE\n\nHoje\n\nEm Alta\n\nOpinião\n\nJogos\n\nDescubra",
    "text_source": "firecrawl",
    "images": [
-    "https://www.estadao.com.br/resizer/v2/B7LT4QHI3ZHSZFX3TSHJLUZMVM.png?quality=80&auth=58e715943c7d32dfed6af3de530292cf735696ab2d7c9fc84b26937431eb75ee&width=710",
-    "https://www.estadao.com.br/resizer/v2/B7LT4QHI3ZHSZFX3TSHJLUZMVM.png?quality=80&auth=58e715943c7d32dfed6af3de530292cf735696ab2d7c9fc84b26937431eb75ee&width=1200&height=630&focal=968,261",
-    "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fauthor-service-images-prod-us-east-1.publishing.aws.arc.pub%2Festadao%2FAVL5JOHB3RBTDGIV6FNC75RSKA.png?quality=80&auth=a68eb1761da759718287bfdf84264b455685fb787423ca289c0d3a9197a77b33&width=60&height=60&smart=true",
+    "https://www.estadao.com.br/resizer/v2/DPB374YI6JESLOV22ZJ4YQMMCU.jpg?quality=80&auth=a72fb692eb0d5a5e9228fae39fcf1eb488723f94cb9aa1f82af1a667980d473a&width=710",
+    "https://www.estadao.com.br/resizer/v2/ASZRXCIPPVCTRILW3TIEYPFRPQ.jpg?quality=80&auth=b0663dd3889ed516f15c1dc81e56ad81ae785fb30754901418a1f8b9c7ba3130&width=1200&height=630&focal=2883,1179",
+    "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fauthor-service-images-prod-us-east-1.publishing.aws.arc.pub%2Festadao%2FSXUG4BP3BFB33AQ6LXZMRNCC4U.png?quality=80&auth=06cdd00e00d0082a1d7b1d0a626c18883bb4560f28ecfedabe3e6b49b9a2b77f&width=60&height=60&smart=true",
+    "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fd32dgtrnmhd45e.cloudfront.net%2F12-07-2026%2Ft_4ca8af5a9c3c4baea3c5e8ff579320d8_name_HUGN_scaled.jpg?quality=80&auth=7f1c1680f748ca8b3c4c059b1eac737a484822d10dcf1b3df288aaef505f9f75&height=292",
     "https://cloudfront-us-east-1.images.arcpublishing.com/estadao/Z3O6OIPW6RC67LL55INUKOTVL4.png",
     "https://cloudfront-us-east-1.images.arcpublishing.com/estadao/KMMZKL7UCNBXBLTYT2WOLTLVOA.png",
-    "https://www.estadao.com.br/resizer/v2/B7LT4QHI3ZHSZFX3TSHJLUZMVM.png?quality=80&auth=58e715943c7d32dfed6af3de530292cf735696ab2d7c9fc84b26937431eb75ee&width=1200",
-    "https://www.estadao.com.br/resizer/v2/YCKGZYEC3RBNBDJ47MB2FGD3W4.png?quality=80&auth=d72aa5228cfedfb80fa8538ee904db51e58b93d297e90585e261241838601e6e&width=1200",
-    "https://www.estadao.com.br/resizer/v2/2AAQEV5NOVBFHMBZMD76RF73O4.png?quality=80&auth=07eeffb1d8c9abac58d07e8d7a63b7e3590480302547d8fa7f8f7d7d357021c3&width=1200"
+    "https://www.estadao.com.br/resizer/v2/DPB374YI6JESLOV22ZJ4YQMMCU.jpg?quality=80&auth=a72fb692eb0d5a5e9228fae39fcf1eb488723f94cb9aa1f82af1a667980d473a&width=1200",
+    "https://www.estadao.com.br/resizer/v2/ASZRXCIPPVCTRILW3TIEYPFRPQ.jpg?quality=80&auth=b0663dd3889ed516f15c1dc81e56ad81ae785fb30754901418a1f8b9c7ba3130&width=1200"
    ],
    "videos": [],
    "keywords": [
-    "Gemini",
-    "Dot",
-    "Meta"
-   ],
-   "searches": []
-  },
-  {
-   "id": "ce1055846openaiskydivechatgptcomputeruse",
-   "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-   "published": "2026-12-14T19:34:24+00:00",
-   "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
-   "score": 6.75,
-   "why": [
-    "2 sites cobrindo",
-    "Tema de alto interesse"
-   ],
-   "also_in": [
-    {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
-    }
-   ],
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "text": "# OpenAI claims ChatGPT will use your computer faster than you can with Skydive\n\nChatGPT’s speedier Skydive interface can also place drawings or text overlays on your screen to show you what it’s doing.\n\nChatGPT’s speedier Skydive interface can also place drawings or text overlays on your screen to show you what it’s doing.\n\nbyEmma Roth\n\nDec 14, 2026, 2:00 PM EST\n\n24Comments (All New)\n\nImage: OpenAI\n\n[](https://www.theverge.com/authors/emma-roth)\n\nEmma Rothis a news writer who covers the streaming wars, consumer tech, crypto, social media, and much more. Previously, she was a writer and editor at MUO.\n\nOpenAI is rolling out a big upgrade to ChatGPT’s macOS desktop app, saying it can now control your computer to get things done “in a fraction of the time it would take a human.” It’s calling the speedier interface Skydive, and it operates using OpenAI’s new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilities.\n\nAnthropic, Perplexity, Google, and Microsoft have rolled out AI computer-controlling features of their own over the last few years, but OpenAI says advancements in the GPT-6 model family helped speed up Skydive beyond what was previously possible. Instead of a system that relies on interpreting a series of screenshots of your desktop, GPT-6.1 Terra is now capable of receiving a live video feed of your screen while it processes your voice directly to improve responsiveness and understand context better.\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\nIn evaluations on OSWorld 2.1, a benchmark that measures how AI models perform while completing tasks in desktop software, Skydive took about two minutes to complete a task, compared to 11 minutes with the old setup.\n\n[](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Product-Image.png?quality=90&strip=all&crop=0,0,100,100)\n\nUnlike ChatGPT’s previous computer-controlling feature, Skydive can point out details using text, drawings and annotations that appear as overlays on your screen. If you need help creating layer masks in a photo-editing tool, for example, OpenAI says Skydive might circle where you need to click. You can watch Skydive while it uses apps and browsers on your computer, provide feedback or instructions, adjust the speed of its cursor, as well as turn it off at any time using the on-screen “stop” button or hitting the escape key twice. Skydive will ask for your permission before taking certain actions, like sending a message or permanently deleting files, as well.\n\nThe images, videos, and audio captured by Skydive “are never stored or retained,” according to OpenAI. However, OpenAI may save a transcript of interactions with Skydive, a text-based summary of what’s on screen, or a record of Skydive’s actions, if built-in safeguards flag a potentially unsafe action, which it can block. OpenAI plans to bring Skydive to Windows, too, _Bloomberg_ reports.\n\nVideo: OpenAI\n\n### Related\n\n- OpenAI says GPT-6.3 Astra now natively understands video and audio\n\nThough Skydive may be much faster than ChatGPT’s previous computer-controlling capabilities, OpenAI notes that it will still have to wait for apps and websites to respond, which may slow it down. OpenAI is rolling out Skydive in the ChatGPT desktop app on macOS to all Pro users, except for those located in the European Economic Area, Switzerland, and the UK. It’s also available to all business premium users.\n\n24 Comments\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Emma Roth\n\n## Most Popular\n\nMost Popular\n\n1. The best games of 2026\n\n2. Apple’s iOS 27.3 update expands Siri AI\n\n3. Xbox lifts bans triggered by profane GTA VI achievement\n\n4. OpenAI claims ChatGPT will use your computer faster than you can with Skydive\n\n5. Boox’s Picco takes the tiny e-reader crown\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\\\n\\",
-   "text_source": "firecrawl",
-   "images": [
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/author_profile_images/195810/EMMA_ROTH.0.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Product-Image.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
-   ],
-   "videos": [],
-   "keywords": [
-    "ChatGPT",
-    "Skydive"
-   ],
-   "searches": []
-  },
-  {
-   "id": "cursogratuitocomvantagenspoucoconhecidas",
-   "title": "Apple forma jovens brasileiros em curso gratuito com vantagens pouco conhecidas",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/mercado/apple-forma-jovens-brasileiros-em-curso-gratuito-com-vantagens-pouco-conhecidas/",
-   "published": "2026-12-14T20:52:28+00:00",
-   "summary": "Apple forma jovens brasileiros em curso gratuito com vantagens pouco conhecidas Uma nova turma de universitários brasileiros do Apple Developer Academy celebrou a sua formatura na última quinta-feira (10) em Porto Alegre. Ao todo, a criadora do iPhone mantém 10 centros de tecnologia em todo o Brasil para ensinar jovens a criarem seus próprios negócios a partir de soluções baseadas em software. O C",
-   "score": 4.43,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/mjgE8zW0wDhbFmH6HDm3VJKRiGc=/1200x675/smart/filters:format(webp):quality(85)/223b4d2c-25cd-477b-bdb0-68bb04c13b11.JPG",
-   "text": "Home\n\nArtigos\n\nTudo sobre Mercado\n\n# Apple forma jovens brasileiros em curso gratuito com vantagens pouco conhecidas\n\nPor Léo Müller \\| 14/12/2026 às 17:52\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Link\n\n:quality(85)/223b4d2c-25cd-477b-bdb0-68bb04c13b11.JPG)Léo/Müller\n\nUma nova turma de universitários brasileiros do Apple Developer Academy celebrou a sua formatura na última quinta-feira (10) em Porto Alegre. Ao todo, a criadora do iPhone mantém **10 centros de tecnologia em todo o Brasil** para ensinar jovens a criarem seus próprios negócios a partir de soluções baseadas em software. O Canaltech marcou presença na cerimônia e conversou com os formandos e com a equipe da Apple que cuida do programa.\n\nContinua após a publicidade\n\nNeste ano, foram **230 estudantes formados em cinco unidades do programa**, localizadas em Porto Alegre, Curitiba, Campinas, São Paulo e Brasília. A cerimônia aconteceu no Tecnopuc, parque científico e tecnológico da Pontifícia Universidade Católica do Rio Grande do Sul (PUCRS), e reuniu projetos que vão de jogos e aplicativos educacionais a ferramentas de acessibilidade e inteligência artificial.\n\nO Brasil tem uma relação especial com a iniciativa. **Foi aqui, em 2013, que a Apple inaugurou sua primeira Developer Academy no mundo**. Desde então, mais de **5 mil pessoas passaram pelos dez polos brasileiros**, e o projeto foi expandido para outros países, totalizando 19 unidades internacionais.\n\nO programa é gratuito, oferece bolsas de estudo e fornece equipamentos como iPhone e MacBook Pro. Mais importante, porém, é a oportunidade de **desenvolver um aplicativo do zero, aprender a transformá-lo em negócio** e, em alguns casos, sair da formação com um produto já disponível na App Store.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nDurante a visita, o Canaltech conheceu cinco projetos desenvolvidos por estudantes de diferentes regiões do país. Todos partiram de problemas ou oportunidades identificados pelos próprios alunos.\n\n## Conheça os aplicativos criados pelos estudantes\n\n### FonFon: um jogo que ajuda crianças a desenvolver a fala\n\nUm dos projetos que mais chamaram a atenção foi o FonFon, desenvolvido por alunos da Apple Developer Academy de Porto Alegre. Trata-se de um aplicativo que transforma exercícios de fonoaudiologia em pequenos jogos para crianças de 4 a 8 anos.\n\nEm vez de repetir palavras e sons como uma tarefa escolar, a criança acompanha as aventuras de um monstrinho que precisa recuperar os sons desaparecidos de seu mundo. Para avançar, ela deve pronunciar corretamente determinados fonemas, sílabas e palavras.\n\nO aplicativo utiliza inteligência artificial para reconhecer a pronúncia e oferecer respostas em tempo real. O modelo foi desenvolvido pela própria equipe e funciona diretamente no dispositivo, sem a necessidade de enviar as gravações de voz das crianças para a nuvem.\n\nSegundo Bárbara Dapper, uma das desenvolvedoras, o objetivo é tornar o treinamento mais frequente e independente.\n\n> \"A intenção é transformar a prática da fala em uma aventura lúdica e engajante, que não pareça uma tarefa para a criança, mas algo divertido\", explicou ao Canaltech.\n\nContinua após a publicidade\n\nAlém da experiência infantil, o FonFon tem uma interface voltada aos fonoaudiólogos. Os profissionais podem definir quais exercícios estarão disponíveis para cada paciente, acompanhar a frequência de uso e receber sugestões de inteligência artificial para personalizar as próximas sessões.\n\nDurante a demonstração, Bárbara e Sofia Leitão explicaram que também precisaram construir uma base própria de gravações para treinar o sistema de reconhecimento de fala, recorrendo a estudantes, familiares e voluntários.\n\nO projeto ainda tem desafios pela frente, especialmente para reconhecer diferentes sotaques brasileiros. A equipe pretende ampliar a base de dados e incluir todos os fonemas previstos no aplicativo.\n\nContinua após a publicidade\n\n### Cursus: uma inteligência artificial para organizar a vida universitária\n\nOutro aplicativo apresentado foi o Cursus, desenvolvido por estudantes do Instituto Eldorado, em Campinas. A ferramenta nasceu de um problema que seus próprios criadores enfrentavam: a dificuldade de conciliar aulas, trabalhos, provas e compromissos pessoais.\n\nJoão Perosso e Rodrigo Borges, dois dos desenvolvedores, demonstraram como o aplicativo utiliza inteligência artificial para organizar o semestre praticamente sozinho.\n\nBasta fotografar a grade de horários para adicionar as aulas ao calendário. O sistema também consegue analisar o plano de ensino de cada disciplina, identificar datas de avaliações e compreender como as notas são calculadas.\n\nContinua após a publicidade\n\nCom essas informações, o Cursus permite simular quanto o estudante precisa tirar nas próximas provas para atingir uma determinada média. A ferramenta ainda organiza horários de estudo conforme as aulas, os compromissos e os períodos de descanso do usuário.\n\nOutra função interessante é o controle automático de presença. O estudante informa onde acontecem suas aulas e o aplicativo pode utilizar sua localização para ajudar a registrar a frequência.\n\n> \"A gente percebeu que um problema muito grande dos estudantes era realmente a questão de se organizar\", explicou a equipe durante a demonstração.\n\nContinua após a publicidade\n\nO aplicativo já está disponível na App Store para dispositivos Apple, incluindo iPhone, iPad e Mac, com sincronização das informações. Os desenvolvedores também **começaram a testar um modelo de assinatura, com mensalidade de R$ 10 e plano anual de R$ 70.**\n\nPara os estudantes, a experiência foi além de aprender programação. Foi necessário pesquisar o mercado, entrevistar alunos de diferentes universidades, desenvolver o produto e encontrar maneiras de transformá-lo em um negócio sustentável.\n\n### YADDA: aplicativo dá voz a pessoas com dificuldades de comunicação\n\nDe Brasília veio o YADDA, desenvolvido por alunos da Universidade Católica de Brasília (UCB).\n\nContinua após a publicidade\n\nO projeto é voltado a pessoas com dificuldades de comunicação verbal e utiliza recursos de comunicação aumentativa e alternativa (CAA), tecnologia que permite construir frases com palavras, símbolos e comandos na tela.\n\nUma pessoa que tenha dificuldade para se expressar verbalmente pode selecionar elementos de uma frase, e o aplicativo reproduz a mensagem em voz alta.\n\nO diferencial do YADDA está na inteligência artificial utilizada para adaptar as sugestões ao contexto de uma conversa.\n\nDurante a demonstração, os estudantes Manuel Teles e Marcos Albuquerque mostraram o chamado modo de escuta. Quando ativado, o recurso acompanha o contexto de uma interação e oferece respostas que podem ser selecionadas rapidamente.\n\nContinua após a publicidade\n\nIsso pode ajudar, por exemplo, alguém que precise responder a uma pergunta no trabalho, mas tenha dificuldade para encontrar as palavras adequadas em um aplicativo convencional.\n\n> \"A intenção é trazer realmente mais autonomia para essas pessoas se comunicarem com os toques na tela\", explicou a equipe.\n\nOs estudantes também destacaram um problema de acessibilidade encontrado durante suas pesquisas: muitas ferramentas semelhantes apresentam uma interface infantilizada, mesmo quando são utilizadas por adolescentes e adultos.\n\nPor isso, o YADDA foi pensado para oferecer uma experiência mais adequada a esses públicos, com opções de personalização e recursos de acessibilidade.\n\nContinua após a publicidade\n\nEntre os próximos passos está a possibilidade de reproduzir mensagens com uma voz personalizada, em vez de utilizar apenas uma voz sintética padrão. Outra ideia é adaptar as sugestões ao local e às preferências de cada usuário.\n\n### Mola: animações que respondem aos movimentos do usuário\n\nEnquanto os projetos anteriores tentam resolver problemas específicos do cotidiano, o Mola aposta na criatividade.\n\nDesenvolvido por estudantes da Apple Developer Academy do Mackenzie, em São Paulo, o aplicativo transforma o iPad em uma ferramenta para criar animações interativas.\n\nContinua após a publicidade\n\nMatias Castanha e Rafael de Oliveira mostraram que o usuário pode começar desenhando uma animação simples, quadro a quadro, como em um pequeno livro ilustrado.\n\nA grande diferença aparece depois: em vez de reproduzir a animação apenas em uma sequência fixa, o aplicativo permite associar movimentos a comandos que podem ser acionados durante a apresentação.\n\n> \"O que faz o Mola ser diferente de outros aplicativos de animação é que qualquer parte do meu desenho pode virar um botão\", explicou Matias.\n\nEm um dos exemplos, os estudantes demonstraram um personagem cujas expressões faciais podiam ser controladas individualmente. Isso permite criar apresentações interativas, personagens para transmissões ao vivo e até materiais educacionais.\n\nA equipe desenvolveu um mecanismo próprio de animação utilizando a tecnologia Metal, da Apple, e aproveitou recursos da Apple Pencil Pro para tornar a experiência de desenho mais responsiva.\n\nOs criadores também experimentaram a ferramenta com pessoas sem experiência em desenho e profissionais de animação, procurando torná-la acessível a diferentes públicos.\n\nPara Rafael, a Academy também teve impacto profissional. Durante o programa, ele conciliou a formação com um estágio no Itaú e relatou que os conhecimentos adquiridos contribuíram para sua efetivação.\n\nMatias, por sua vez, contou que a experiência ampliou seu interesse por novas áreas do design e abriu caminho para continuar os estudos na França.\n\n### Bound Around: um jogo em que ninguém perde\n\nA equipe da Apple Developer Academy de Curitiba apresentou o Bound Around, um jogo de exploração em três dimensões que se afasta da lógica tradicional de vencer inimigos ou superar desafios cada vez mais difíceis.\n\nNo game, o jogador percorre uma ilha, conversa com personagens e utiliza um lampião mágico para reconstruir lugares e recuperar memórias esquecidas.\n\nO objetivo é oferecer uma experiência relaxante, sem mortes, derrotas ou punições por erros.\n\n> \"O personagem não tem como morrer. Você só vai explorar a ilha, fazer as missões e ter esse momento para relaxar\", explicaram os desenvolvedores ao Canaltech.\n\nA proposta se inspira em jogos de exploração como _The Legend of Zelda_ e _A Short Hike_, mas aposta em um ritmo mais tranquilo e em uma estética própria.\n\nSegundo a equipe, praticamente todos os elementos do jogo foram desenvolvidos pelos estudantes, incluindo modelagem tridimensional, ilustrações, efeitos sonoros e trilha musical.\n\nA experiência representa uma oportunidade de transformar uma ideia criativa em um produto completo e publicável, mesmo para quem não começou sua trajetória profissional no desenvolvimento de software.\n\n## Projetos continuam depois da formatura\n\nA Apple também mostrou que o impacto do programa não termina com a entrega dos diplomas. Durante uma visita ao Instituto Caldeira, em Porto Alegre, o Canaltech conheceu o Lora, um aplicativo desenvolvido por uma equipe ligada ao Instituto Eldorado, formada majoritariamente por ex-participantes da Developer Academy.\n\nO projeto utiliza o sensor LiDAR presente em modelos Pro do iPhone para ajudar pesquisadores a realizar medições de árvores e reunir informações importantes para o acompanhamento de florestas.\n\nCom a câmera e os sensores do celular, o sistema permite registrar características como o diâmetro das árvores e organizar informações sobre espécies, localização e estimativas relacionadas ao armazenamento de carbono.\n\nOs dados também podem ser consultados em um aplicativo para Mac, facilitando o trabalho de pesquisadores e organizações ambientais.\n\nA equipe explicou que o objetivo não é apenas digitalizar uma medição tradicional, mas tornar o processo mais rápido, acessível e organizado, com potencial para auxiliar iniciativas de conservação e recuperação ambiental.\n\nOutro exemplo de continuidade profissional apareceu na história de Bruno Veloso, integrante da primeira turma brasileira da Developer Academy, em 2013.\n\nDurante sua formação, ele conheceu colegas com quem desenvolveria diferentes projetos e acabaria criando empresas. Um dos primeiros trabalhos do grupo foi o Nebula, um jogo com recursos de áudio espacial pensado para permitir que pessoas com deficiência visual também participassem das partidas.\n\n> \"Durante a Apple Academy, a gente tinha desafios. Em um deles, a gente se juntou e nunca mais se separou. Até hoje somos sócios\", relembrou Bruno.\n\nO grupo passou por diferentes negócios de desenvolvimento de software até fundar a Singular, empresa que hoje trabalha com projetos tecnológicos de maior complexidade para clientes corporativos.\n\nPara Bruno, uma das principais contribuições da formação foi aprender a importância do design, da qualidade e da atenção aos detalhes, características que continuaram presentes na sua trajetória profissional.\n\n## Como funciona o Apple Developer Academy\n\nDiferentemente de uma faculdade tradicional de programação, o Apple Developer Academy utiliza uma metodologia conhecida como _Challenge-Based Learning_, ou aprendizagem baseada em desafios.\n\nEm vez de apenas assistir a aulas teóricas e reproduzir exercícios, os estudantes são incentivados a identificar problemas reais e desenvolver soluções para eles.\n\nOs tutores orientam os participantes durante todas as etapas, desde a pesquisa e a definição do problema até a criação, os testes, a apresentação e a eventual comercialização do aplicativo.\n\nO programa principal dura dois anos e exige dedicação de aproximadamente 20 horas semanais, com atividades presenciais. Durante esse período, os estudantes passam por diferentes projetos, experimentando funções como programação, design de interfaces, pesquisa com usuários, marketing e gestão de negócios.\n\nA ideia é formar profissionais que compreendam o processo completo de desenvolvimento de produtos, e não apenas uma linguagem de programação.\n\nEssa abordagem também ajuda a explicar a diversidade de participantes. Entre o **s 230 formandos de 2026, 46% são mulheres e 35% vieram de áreas de formação que não pertencem às ciências exatas**, engenharia ou tecnologia.\n\nA chegada da inteligência artificial também modificou parte das ferramentas utilizadas pelos alunos, mas não eliminou a necessidade de estudar programação.\n\nEm conversa com jornalistas, Gordon Shukwit, diretor sênior global da Apple Developer Academy, explicou que a IA permite automatizar parte da execução de um aplicativo, liberando mais tempo para as etapas de pesquisa e planejamento.\n\n> \"Os estudantes precisam passar mais tempo entendendo o problema que estão tentando resolver, e não pensando apenas na rapidez com que conseguem colocar a solução em prática\", afirmou o executivo.\n\nPara Shukwit, esse é um dos principais benefícios que a inteligência artif",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/mjgE8zW0wDhbFmH6HDm3VJKRiGc=/1200x675/smart/filters:format(webp):quality(85)/223b4d2c-25cd-477b-bdb0-68bb04c13b11.JPG",
-    "https://tl.ctcdn.com.br/wYXUw1kvUK7zcQtZuZdo-lRPCSE=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Apple",
-    "forma",
-    "jovens"
-   ],
-   "searches": []
-  },
-  {
-   "id": "planetasbebesbrincandodeestrelaspela1vez",
-   "title": "James Webb flagra planetas “bebês” “brincando” de estrelas pela 1ª vez",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/ciencia-e-espaco/james-webb-flagra-planetas-bebes-brincando-de-estrelas-pela-1-vez/",
-   "published": "2026-12-14T20:08:00+00:00",
-   "summary": "James Webb flagra planetas “bebês” “brincando” de estrelas pela 1ª vez Uma equipe de astrônomos liderada por Mary Anne Limbach, da Universidade de Michigan, anunciou a detecção de planetas “bebês” disparando erupções energéticas semelhantes às das estrelas . A descoberta foi feita com o telescópio espacial James Webb e foi publicada na revista The Astrophysical Journal Letters. O fenômeno inédito ",
-   "score": 4.39,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/-l_gWSgLpw17BUuTPkzkLWCmhbc=/1200x675/smart/filters:format(webp):quality(85)/20a39598-991c-41f3-b5e7-3326a82095da.png",
-   "text": "Home\n\nNotícias\n\nTudo sobre Ciência e Espaço\n\n# James Webb flagra planetas “bebês” “brincando” de estrelas pela 1ª vez\n\nPor Danielle Cassita \\| 14/12/2026 às 17:08\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Link\n\n:quality(85)/20a39598-991c-41f3-b5e7-3326a82095da.png)Kevin Gill/Reprodução\n\nUma **equipe de astrônomos liderada por Mary Anne Limbach, da Universidade de Michigan, anunciou a detecção de planetas “bebês” disparando erupções energéticas semelhantes às das estrelas**. A descoberta foi feita com o telescópio espacial James Webb e foi publicada na revista The Astrophysical Journal Letters.\n\nContinua após a publicidade\n\nO **fenômeno inédito foi registrado com o Webb ao longo de observações do Aglomerado da Nebulosa de Órion**, um berçário estelar situado a cerca de 1.000 anos-luz da Terra, por meio do projeto GO 8155. Basicamente, a iniciativa é voltada ao monitoramento de dezenas de corpos com massa planetária na região.\n\n\\[foto\\]\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nO projeto já rendeu a detecção de três possíveis exoluas e, segundo os autores, fenômenos como as erupções são comuns nas estrelas jovens. É aqui que está um dos aspectos mais surpreendentes do estudo: **nunca se havia observado ou sequer cogitado que planetas em formação pudessem liberar esse tipo de explosão luminosa**.\n\n## **Explosão planetária**\n\nCom idade estimada entre 1 e 3 milhões de anos, os **mundos recém-nascidos de Órion oferecem um retrato primitivo da evolução planetária** — principalmente porque são muito mais jovens que nosso Sistema Solar, que tem mais ou menos 4,5 bilhões de anos. Ao analisar a energia liberada nessas erupções, a cientista Maggie Ju, da Universidade de Wisconsin, e seus colegas calcularam que o campo magnético desses objetos supera os 100 gauss.\n\nIsso significa que **esses planetas têm campo magnético muito mais forte que aquele dos nossos vizinhos** — Júpiter, por exemplo, é o mais forte entre os planetas da nossa vizinhança cósmica, com cerca de 10 gauss. Assim, a descoberta sugere que o próprio gigante gasoso do Sistema Solar possa ter apresentado erupções parecidas em sua juventude.\n\nPara os próximos passos, os **cientistas planejam novas observações combinando o James Webb e o recém-inaugurado Telescópio Espacial Nancy Grace Roman, da NASA**. O próximo alvo será o aglomerado Westerlund 2, onde a equipe espera ampliar o monitoramento de 500 para até 10 mil fontes astronômicas.\n\nCurtiu o tema? Aproveite para conferir nossa matéria sobre quais planetas já foram explorados por missões espaciais.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/-l_gWSgLpw17BUuTPkzkLWCmhbc=/1200x675/smart/filters:format(webp):quality(85)/20a39598-991c-41f3-b5e7-3326a82095da.png",
-    "https://tl.ctcdn.com.br/aYUPanPqfKlwjP_TyEq8MPrwbPQ=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Webb"
+    "IA",
+    "China"
    ],
    "searches": [
-    "webbie",
-    "webbullying geração z",
-    "webbie type beat",
-    "webb pierce",
-    "webb pierce there stands the glass",
-    "webbullying naldo"
+    "ia china",
+    "ia china eua",
+    "ia china bolha",
+    "ia china gratis",
+    "ia china usa",
+    "ia chinesa"
    ]
   },
   {
-   "id": "avenderfonecomsomdaboseefuncaoinesperada",
-   "title": "Motorola começa a vender fone com som da Bose e função inesperada",
+   "id": "rfaculdadeinteiraeganhadiplomasemestudar",
+   "title": "Engenheiro usa agente de IA para fazer faculdade inteira e ganha diploma sem estudar",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/fone-de-ouvido/motorola-comeca-a-vender-fone-com-som-da-bose-e-funcao-inesperada/",
-   "published": "2026-12-14T19:47:01+00:00",
-   "summary": "Motorola começa a vender fone com som da Bose e função inesperada A Motorola começou a vender no Brasil o moto buds 2 ultra , fone sem fio da marca lançado em novembro deste ano e que combina tecnologias de áudio da Bose com recursos de inteligência artificial (IA). Um dos destaques do novo acessório é a Tradução ao Vivo, recurso que promete reproduzir versões traduzidas de conversas em tempo real",
-   "score": 4.37,
+   "url": "https://canaltech.com.br/inteligencia-artificial/engenheiro-usa-agente-de-ia-para-fazer-faculdade-inteira-e-ganha-diploma-sem-estudar/",
+   "published": "2026-12-15T23:02:00+00:00",
+   "summary": "Engenheiro usa agente de IA para fazer faculdade inteira e ganha diploma sem estudar O engenheiro de software Riley Walz conseguiu um diploma de ensino superior sem estudar para uma única prova. Para isso, o americano criou um agente de inteligência artificial (IA) capaz de acompanhar as aulas, realizar avaliações e entregar trabalhos acadêmicos em seu lugar. O experimento foi detalhado pelo própr",
+   "score": 4.69,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/g4spcqzgXvl1Yb0tFAOPt9oPnEw=/1200x675/smart/filters:format(webp):quality(85)/5c2f2a93-d3e7-44f7-a6f0-106eb7e57759.jpeg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Fone de Ouvido\n\n# Motorola começa a vender fone com som da Bose e função inesperada\n\nPor João Melo \\| 14/12/2026 às 16:47\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Mobile\n\n:quality(85)/5c2f2a93-d3e7-44f7-a6f0-106eb7e57759.jpeg)Divulgação/Motorola\n\nA Motorola começou a vender no Brasil o **moto buds 2 ultra**, fone sem fio da marca lançado em novembro deste ano e que combina tecnologias de áudio da Bose com recursos de inteligência artificial (IA). Um dos destaques do novo acessório é a Tradução ao Vivo, recurso que promete reproduzir versões traduzidas de conversas em tempo real.\n\nContinua após a publicidade\n\nO acessório também é compatível com o aplicativo **Moto Buds**, disponível para Android e iOS. A ferramenta permite personalizar configurações de áudio, ajustar o cancelamento de ruído e gerenciar os recursos inteligentes do dispositivo.\n\n- 🎧 Veja as melhores promoções de fones de ouvido no WhatsApp do CT Ofertas\n\nNa parte de resistência, o fone conta com **certificação IP57 contra água e poeira.** Segundo a Motorola, a proteção permite utilizar o acessório em situações de chuva ou durante atividades que provoquem suor.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nJá a sua bateria promete até oito horas de reprodução contínua e chega a **37 horas com as recargas do estojo**, que aceita carregamento sem fio.\n\n## Áudio tem tecnologias da Bose e cancelamento de ruído\n\nA parceria com a Bose é um dos diferenciais do acessório e aparece no sistema de áudio e no cancelamento ativo de ruído. O moto buds 2 ultra combina um driver dinâmico de 11 mm com outro de armadura balanceada, configuração que busca **equilibrar graves e clareza nas frequências altas.**\n\nO cancelamento Bose QuietControl ANC ajusta a redução de sons externos conforme o ambiente e **pode chegar a 55 dB**. Há ainda um **Modo Transparência**, que permite acompanhar os sons ao redor sem retirar os fones.\n\nEm smartphones Motorola compatíveis, o acessório oferece áudio espacial com Dolby Atmos e **Dolby Head Tracking**. Esse último recurso acompanha os movimentos da cabeça para ajustar a percepção sonora, enquanto seis microfones ajudam a captar a voz durante chamadas e gravações.\n\n## Tradução em tempo real e outros recursos inteligentes\n\nContinua após a publicidade\n\nA Tradução ao Vivo é uma das ferramentas de IA presentes no acessório. A função permite ouvir traduções de conversas em tempo real, com aplicações que vão de interações durante viagens a **reuniões e palestras em outros idiomas**.\n\nO modelo também tem integração com a **Motorola Qira**, permitindo conversar com a assistente diretamente pelos fones. Entre os recursos adicionais estão a conexão simultânea a dois dispositivos, a pausa automática da reprodução quando um dos lados é retirado e o compartilhamento de áudio com outro par compatível.\n\nO moto buds 2 ultra está disponível no site oficial da Motorola nas cores azul e areia, e chega ao Brasil com o preço inicial de **R$ 1.999**. Pagamentos à vista reduzem o preço para **R$ 1.799,10**.\n\nComo destacado anteriormente, o novo acessório da Motorola promete entregar uma tecnologia avançada de cancelamento de ruído, e o Canaltech te mostra se esse recurso pode ser prejudicial à sua audição.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "image": "https://tl.ctcdn.com.br/3-K7cGu3DbIZNvaNvYqisXHxAjI=/1200x675/smart/filters:format(webp):quality(85)/a127e339-feac-4f36-b0f9-05f4730f8a27.jpg",
+   "text": "Home\n\nNotícias\n\nTudo sobre Inteligência Artificial\n\n# Engenheiro usa agente de IA para fazer faculdade inteira e ganha diploma sem estudar\n\nPor Marcelo Fischer \\| 15/12/2026 às 20:02\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Link\n\n:quality(85)/a127e339-feac-4f36-b0f9-05f4730f8a27.jpg)Reprodução/Hitesh Choudhary/Unsplash\n\nO engenheiro de software Riley Walz conseguiu um diploma de ensino superior sem estudar para uma única prova. Para isso, o americano criou um agente de inteligência artificial (IA) capaz de acompanhar as aulas, realizar avaliações e entregar trabalhos acadêmicos em seu lugar.\n\nContinua após a publicidade\n\nO experimento foi detalhado pelo próprio engenheiro em um artigo de opinião publicado nesta segunda-feira (14) no jornal The New York Times.\n\nWalz se matriculou em maio de 2025 em um curso superior de Estudos Gerais da Newlane University, universidade online sediada no estado de Utah, nos Estados Unidos. A instituição permite que os alunos concluam as disciplinas no próprio ritmo.\n\n“Depois de concluir 22 disciplinas, participar de 22 videochamadas e não estudar absolutamente nada, recebi um diploma em setembro. Nunca fui acusado de nenhuma irregularidade”, escreveu o engenheiro, em tradução livre.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nWalz abandonou a faculdade em 2022, poucas semanas após o lançamento do ChatGPT. A ideia do experimento surgiu após uma conversa com antigos colegas de turma, que relataram o uso frequente de IA para colar nas avaliações.\n\n## Como a IA conseguiu fazer uma faculdade inteira?\n\nO engenheiro passou um fim de semana configurando e testando o agente de IA, que recebeu acesso à plataforma utilizada pela universidade para a realização de provas e entrega de trabalhos.\n\nUma das preocupações de Walz era que a qualidade dos textos gerados pela IA levantasse suspeitas entre os professores. Por isso, instruiu o agente a se comportar como um **“estudante universitário medíocre, abaixo da média”**.\n\nA ferramenta cometia erros de digitação aleatórios, utilizava gírias e escrevia frases excessivamente longas. O agente também realizava apenas uma tarefa por vez, fazia pausas em intervalos aleatórios e trabalhava somente entre a manhã e a noite.\n\nA estratégia rendeu até mesmo um elogio da professora de antropologia Amiee Flynn-Curran, que recomendou ao estudante diminuir a informalidade nos próximos trabalhos.\n\n“Admito que, em um mundo em que a escrita por IA é cada vez mais comum, encontrar uma voz humana foi realmente revigorante”, escreveu a professora.\n\n## E as provas orais?\n\nContinua após a publicidade\n\nA Newlane University exige que os estudantes participem de uma avaliação oral por videochamada ao final de cada disciplina. A própria instituição classifica o procedimento como uma das melhores práticas para combater o plágio no ensino a distância.\n\nWalz precisou participar das chamadas, que duravam cerca de 30 minutos, mas também contou com a ajuda da IA nessa etapa.\n\nO agente ouvia as perguntas dos professores e, **um ou dois segundos depois, exibia as respostas na parte superior da tela**. O engenheiro repetia o conteúdo em voz alta, praticamente palavra por palavra.\n\nA ferramenta chegou a incluir algumas hesitações, como “ah” e “hum”, nas respostas para que o estudante soasse mais natural.\n\nContinua após a publicidade\n\n## O que a universidade disse sobre o experimento?\n\nEm novembro, Walz procurou a professora de antropologia para revelar a autoria do trabalho que havia recebido elogios pela escrita supostamente humana.\n\n“Você acabou comigo em nível pessoal, porque agora me lembro da sua redação”, respondeu Flynn-Curran, segundo o engenheiro.\n\nContinua após a publicidade\n\nAo tomar conhecimento do experimento, o presidente da universidade, Ben Blair, afirmou que Walz violou as normas de integridade acadêmica da instituição e que o caso seria analisado pelo conselho acadêmico.\n\nRecentemente, o engenheiro repetiu parte do experimento com a versão gratuita do Muse, agente de IA da Meta. Para isso, criou um site universitário fictício com um trabalho de história pendente.\n\nEm poucos minutos, a ferramenta acessou a plataforma, pesquisou fontes bibliográficas, escreveu a redação e entregou o documento, segundo Walz.\n\nVeja também no Canaltech: O que muda no GPT-6.3 Astra? Confira novidades\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/g4spcqzgXvl1Yb0tFAOPt9oPnEw=/1200x675/smart/filters:format(webp):quality(85)/5c2f2a93-d3e7-44f7-a6f0-106eb7e57759.jpeg",
-    "https://tl.ctcdn.com.br/mW2BpMTqM9XInOsWRVmzwmS4qFQ=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/3-K7cGu3DbIZNvaNvYqisXHxAjI=/1200x675/smart/filters:format(webp):quality(85)/a127e339-feac-4f36-b0f9-05f4730f8a27.jpg",
+    "https://tl.ctcdn.com.br/bfds5BhHBk9eRjfRpbAtezV_HVg=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "Bose"
+    "IA"
    ],
    "searches": [
-    "bose quietcomfort",
-    "bose quietcomfort ultra 2nd gen",
-    "bose ultra open earbuds",
-    "bose soundlink max",
-    "bose",
-    "bose soundlink plus"
+    "ia ia ô",
+    "ia",
+    "ian neves",
+    "iang cast",
+    "iaiao",
+    "iae break"
    ]
   },
   {
-   "id": "donestasegundavejacomosalvarseusprojetos",
-   "title": "Claude Design encerra site separado nesta segunda; veja como salvar seus projetos",
+   "id": "uedeguerravemcomtrenalaserquemedeate12km",
+   "title": "Novo celular \"tanque de guerra\" vem com trena laser que mede até 1,2 km",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/inteligencia-artificial/claude-design-encerra-site-separado-nesta-segunda-veja-como-salvar-seus-projetos/",
-   "published": "2026-12-14T19:00:00+00:00",
-   "summary": "Claude Design encerra site separado nesta segunda; veja como salvar seus projetos A Anthropic encerra, nesta segunda-feira (14), o site independente do Claude Design, sua ferramenta de inteligência artificial (IA) para a criação de materiais visuais. A plataforma foi lançada em abril deste ano e continuará funcionando dentro do próprio Claude, na seção de Artefatos (Artifacts). Os usuários precisa",
-   "score": 4.32,
+   "url": "https://canaltech.com.br/smartphone/novo-celular-tanque-de-guerra-vem-com-trena-laser-que-mede-ate-12-km/",
+   "published": "2026-12-15T20:51:42+00:00",
+   "summary": "Novo celular \"tanque de guerra\" vem com trena laser que mede até 1,2 km A Ulefone lançou nesta segunda-feira (14) o Armor 35 Pro, seu novo celular \"tanque de guerra\" que tem uma trena laser integrada capaz de medir distâncias de até 1,2 km. O aparelho também oferece ferramentas que podem auxiliar profissionais da construção civil ou quem costuma praticar atividades ao ar livre. A trena laser tem 1",
+   "score": 4.55,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/7hsADN3QG0FIBwnr3-J9B_yMLUw=/1200x675/smart/filters:format(webp):quality(85)/4c03a197-4217-4ac2-aba7-761c16cb8d12.png",
-   "text": "Home\n\nNotícias\n\nTudo sobre Inteligência Artificial\n\n# Claude Design encerra site separado nesta segunda; veja como salvar seus projetos\n\nPor Marcelo Fischer \\| 14/12/2026 às 16:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Link\n\n:quality(85)/4c03a197-4217-4ac2-aba7-761c16cb8d12.png)Marcelo Salvatico/Canaltech\n\nA Anthropic encerra, nesta segunda-feira (14), o site independente do Claude Design, sua ferramenta de inteligência artificial (IA) para a criação de materiais visuais. A plataforma foi lançada em abril deste ano e continuará funcionando dentro do próprio Claude, na seção de Artefatos (Artifacts).\n\nContinua após a publicidade\n\n**Os usuários precisam transferir ou baixar seus projetos antes que o site saia do ar.** Segundo a Anthropic, os arquivos que permanecerem na antiga plataforma serão excluídos após o encerramento.\n\nA empresa anunciou a descontinuação do site em 1º de dezembro, mas não informou o horário exato em que ele deixará de funcionar.\n\n## Como salvar seus projetos do Claude Design?\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nA Anthropic oferece duas opções para preservar os projetos: transferi-los individualmente para o Claude ou baixá-los de uma só vez em um arquivo ZIP.\n\nEm ambos os casos, **os históricos de conversas e comentários não serão preservados**. A recomendação é copiar manualmente essas informações caso sejam importantes para a continuidade dos trabalhos.\n\n### Como transferir projetos para o Claude\n\n- Acesse o site claude.ai/design;\n\n- Abra o projeto que deseja transferir;\n\n- Clique em “Move to Claude”;\n\n- Confira quais informações serão transferidas;\n\n- Confirme a migração.\n\nO projeto ficará disponível na seção de Artefatos do Claude. A transferência é irreversível e, após sua conclusão, a versão original ficará disponível apenas para leitura enquanto o antigo site estiver no ar.\n\nApenas os proprietários dos projetos podem realizar a migração. A Anthropic também alerta que alguns elementos externos incorporados aos designs e funcionalidades de edição podem deixar de funcionar após a transferência.\n\n### Como baixar todos os projetos do Claude Design\n\nPara baixar seus projetos:\n\nContinua após a publicidade\n\n- Acesse a página inicial do Claude Design;\n\n- Clique em “Download”;\n\n- Selecione “Download everything”;\n\n- Salve o arquivo ZIP no seu dispositivo.\n\nO procedimento é gratuito e não consome os limites de utilização da inteligência artificial.\n\n## Como usar o Claude Design a partir de agora?\n\nContinua após a publicidade\n\nAs funcionalidades do Claude Design foram incorporadas às conversas convencionais do Claude e estão disponíveis para usuários de todos os planos, incluindo o gratuito.\n\nÉ possível solicitar à IA a criação de apresentações de slides, protótipos de sites e aplicativos, infográficos e outros materiais visuais diretamente pelo chat, além de pedir alterações nos projetos existentes por meio de comandos de texto.\n\nA ferramenta também pode ser utilizada nos aplicativos do Claude para Android e iOS e no Claude Code.\n\nAlgumas funcionalidades permanecem restritas aos assinantes de planos pagos, como a possibilidade de criar sistemas de design personalizados, que permitem à IA utilizar elementos da identidade visual de uma empresa, como fontes, cores e componentes gráficos, em diferentes projetos.\n\nContinua após a publicidade\n\nConfira também no Canaltech: 5 artefatos do Claude que você precisa conhecer\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "image": "https://tl.ctcdn.com.br/8ZHFxoTGxZx-EUsDXFaGqCRT58k=/1200x675/smart/filters:format(webp):quality(85)/e9142561-0652-4686-9207-5c97a565ff31.png",
+   "text": "Home\n\nNotícias\n\nTudo sobre Smartphone\n\n# Novo celular \"tanque de guerra\" vem com trena laser que mede até 1,2 km\n\nPor Bruno Bertonzin \\| 15/12/2026 às 17:51\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Mobile\n\n:quality(85)/e9142561-0652-4686-9207-5c97a565ff31.png)Divulgação/Ulefone\n\nA **Ulefone** lançou nesta segunda-feira (14) o **Armor 35 Pro,** seu **novo celular \"tanque de guerra\"** que tem uma trena laser integrada capaz de medir distâncias de até 1,2 km. O aparelho também oferece ferramentas que podem auxiliar profissionais da construção civil ou quem costuma praticar atividades ao ar livre.\n\nContinua após a publicidade\n\nA trena laser tem 13 modos de medição e permite, por exemplo, calcular a altura de árvores, a área de terrenos e até o volume de galpões. O alcance mínimo é de dois metros, e o sensor é capaz de realizar até quatro medições por segundo.\n\nPara facilitar a localização do ponto que se deseja medir, principalmente a longas distâncias, o celular conta com uma câmera dedicada com zoom de até 30 vezes. A Ulefone também vende separadamente um kit com tripé para auxiliar nas medições.\n\n## Bateria gigante e lanterna integrada\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nOutro diferencial do Ulefone Armor 35 Pro é a **lanterna de 800 lúmens** na traseira. Além do ajuste de intensidade e da possibilidade de programar seu desligamento, ela conta com um modo SOS para sinalização em situações de emergência.\n\nO celular também tem dois alto-falantes que atingem um volume de até 107 decibéis e certificações **IP68 e IP69K** de resistência à água e à poeira.\n\nJá a bateria tem **capacidade de 11.000 mAh,** com suporte para carregamento de 33 W. O aparelho ainda pode funcionar como uma espécie de power bank para recarregar outros dispositivos.\n\n## Especificações técnicas\n\nO Armor 35 Pro é equipado com o chipset **MediaTek Helio G200,** aliado a 12 GB de memória RAM e 256 GB de armazenamento interno, expansível em até 2 TB via cartão microSD. A tela tem 6,78 polegadas, resolução Full HD+ e taxa de atualização de 120 Hz.\n\nO conjunto fotográfico inclui uma câmera principal de 50 MP com estabilização óptica de imagem, uma ultrawide de 16 MP que também funciona como macro e um sensor de 20 MP com visão noturna.\n\nO celular ainda é compatível com eSIM e oferece recursos de inteligência artificial, como Google Gemini, Circule para Pesquisar, tradução e resumo de chamadas.\n\nContinua após a publicidade\n\n## Preço e disponibilidade\n\nO Ulefone Armor 35 Pro já está disponível no mercado internacional pelo preço promocional de US$ 429,99, ante os US$ 469,99 sugeridos pela fabricante.\n\nO modelo é comercializado em plataformas como AliExpress, Amazon e Mercado Livre, além da loja oficial da Ulefone.\n\n### Fonte\n\nGizmochina\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/7hsADN3QG0FIBwnr3-J9B_yMLUw=/1200x675/smart/filters:format(webp):quality(85)/4c03a197-4217-4ac2-aba7-761c16cb8d12.png",
-    "https://tl.ctcdn.com.br/JhLFxLFnEPmL5rh6iHPdBo-w1k8=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/8ZHFxoTGxZx-EUsDXFaGqCRT58k=/1200x675/smart/filters:format(webp):quality(85)/e9142561-0652-4686-9207-5c97a565ff31.png",
+    "https://tl.ctcdn.com.br/312IuF9MTiD20k1k052YaY_g5LA=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "Design"
+    "1",
+    "2"
    ],
-   "searches": []
+   "searches": [
+    "1 2 3 palavrinhas",
+    "1 2 3 bençãos que não tem fim",
+    "1 2 3 indiozinhos",
+    "1 2 3",
+    "1 2 3 go",
+    "1 2 3 4"
+   ]
   },
   {
-   "id": "rradoantesdonatalsaibacomorecuperardados",
-   "title": "Navegador Arc será encerrado antes do Natal; saiba como recuperar dados",
+   "id": "avancadosozinhoeconsomelimitedoplanoplus",
+   "title": "ChatGPT volta a ativar raciocínio avançado sozinho e consome limite do plano Plus",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/software/navegador-arc-sera-encerrado-antes-do-natal-saiba-como-recuperar-dados/",
-   "published": "2026-12-14T17:02:00+00:00",
-   "summary": "Navegador Arc será encerrado antes do Natal; saiba como recuperar dados O navegador Arc será desativado definitivamente em 22 de dezembro de 2026 . Desenvolvido pela The Browser Company para macOS e Windows, o programa vai deixar de funcionar nos computadores, e os usuários perderão o acesso às contas e aos dados armazenados localmente, como Espaços e abas abertas. As contas serão desativadas, e a",
-   "score": 4.19,
+   "url": "https://canaltech.com.br/inteligencia-artificial/chatgpt-volta-a-ativar-raciocinio-avancado-sozinho-e-consome-limite-do-plano-plus/",
+   "published": "2026-12-15T18:30:00+00:00",
+   "summary": "ChatGPT volta a ativar raciocínio avançado sozinho e consome limite do plano Plus A OpenAI começou a unificar as abas “Chat” e “Work” em uma única interface do ChatGPT nas versões web, mobile e desktop. Com a mudança, a inteligência artificial pode voltar a ativar automaticamente níveis mais altos de raciocínio quando identifica tarefas complexas. A atualização começou a ser liberada em 14 de deze",
+   "score": 4.41,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/B355h-WQQu24u531k3QhP7GtfLQ=/1200x675/smart/filters:format(webp):quality(85)/54768bd2-f887-40cd-a7a8-d6ce19a7d2e2.png",
-   "text": "Home\n\nNotícias\n\nTudo sobre Software\n\n# Navegador Arc será encerrado antes do Natal; saiba como recuperar dados\n\nPor Viviane França • Editado por Jones Oliveira \\| 14/12/2026 às 14:02\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Link\n\n:quality(85)/54768bd2-f887-40cd-a7a8-d6ce19a7d2e2.png)Viviane França/Canaltech\n\nO navegador Arc será **desativado definitivamente em 22 de dezembro de 2026**. Desenvolvido pela The Browser Company para macOS e Windows, o programa vai deixar de funcionar nos computadores, e os usuários perderão o acesso às contas e aos dados armazenados localmente, como Espaços e abas abertas. As contas serão desativadas, e as informações pessoais associadas ao serviço serão excluídas em até 30 dias.\n\nContinua após a publicidade\n\nSegundo a empresa, a decisão está relacionada à **dificuldade de manter os padrões de segurança necessários** para um navegador na era da inteligência artificial. Por isso, a equipe de segurança vai concentrar os esforços no Dia, novo navegador construído com recursos de IA integrados e construído do zero para proteger contra ataques de segurança modernos.\n\nParte das ferramentas do Arc já foi **incorporada ao Dia**, incluindo Espaços, agora reimaginados como Perfis, pastas, abas fixadas e seletor de abas. Vale reforçar que a desativação e a exclusão de informações afetam somente os dados vinculados à conta do Arc. Portanto, quem também tem uma conta no Dia não perderá as informações associadas ao novo navegador.\n\nO fim do Arc foi anunciado em 22 de outubro de 2026, mesma data em que a empresa **bloqueou a criação de novas contas** no navegador. Em 23 de novembro, os aplicativos para macOS e Windows começaram a mostrar avisos sobre a desativação, e os recursos de IA, login e sincronização do Arc Search foram desligados.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nAté o desligamento definitivo, o Arc para computadores continuará **recebendo atualizações básicas e correções de rotina**, mas não terá novos recursos. O suporte ao usuário seguirá ativo nesse período, porém com atendimento restrito a falhas graves que afetem muitos usuários, como travamentos ou problemas para abrir o navegador. Agora, os erros menores não serão mais corrigidos, e a empresa deixou de aceitar sugestões de melhorias e pedidos de novos recursos.\n\nA mudança também **afeta o Arc Search para celulares**. Em 23 de novembro de 2026, os recursos de inteligência artificial, login e sincronização foram desativados nas versões para iOS e Android. O aplicativo para iPhone continuará funcionando como um navegador básico, e a edição para Android será descontinuada e removida da Google Play Store em 22 de dezembro. Quem já tem o aplicativo instalado poderá continuar usando suas funções simplificadas.\n\n## Como recuperar os dados do navegador Arc?\n\nQuem utiliza o Arc no computador precisa exportar ou migrar as informações antes de 22 de dezembro. Depois dessa data, os aplicativos para macOS e Windows não poderão mais ser abertos.\n\nHá várias formas de preservar os dados, dependendo do tipo de informação e do destino escolhido.\n\n### Migrar os dados para o navegador Dia\n\nContinua após a publicidade\n\nA opção mais completa é **transferir as informações para o Dia**. Para isso, é só baixar o navegador pelo site ( diabrowser.com) e selecionar a importação do Arc durante a configuração inicial.\n\nO processo transfere Espaços, Favoritos, abas fixadas, pastas, marcadores, histórico de navegação, senhas salvas e extensões. A ferramenta está disponível para macOS e Windows.\n\n### Exportar Espaços e abas manualmente\n\nQuem não pretende migrar para o Dia pode **salvar os Espaços e as abas** como uma lista de links. A exportação manual deve ser feita antes do encerramento do Arc, para que os endereços continuem acessíveis em outro navegador.\n\nContinua após a publicidade\n\n### Exportar abas abertas no celular\n\nO Arc Search também oferece opções para salvar a lista de abas abertas nos dispositivos móveis. O caminho varia conforme o sistema operacional:\n\nContinua após a publicidade\n\n- **iOS**: abra o Arc Search, toque no ícone do seletor de abas, no canto inferior esquerdo, acesse as “Configurações” (ícone de engrenagem) e selecione “Export Open Tabs…” (Exportar abas abertas).\n\n- **Android**: entre nas Configurações do aplicativo, acesse “Armazenamento” e toque em “Exportar dados”.\n\n### Solicitar uma cópia dos dados pessoais da conta\n\nAté 15 de dezembro de 2026, os usuários podem entrar em **contato com a equipe de suporte pelo botão de chat** no canto da página da Central de Ajuda do Arc para solicitar uma cópia das informações pessoais vinculadas à conta ou pedir a exclusão definitiva desses dados. O prazo foi estabelecido para que a equipe consiga processar os pedidos antes do desligamento total do serviço, em 22 de dezembro.\n\nO arquivo inclui nome, endereço de e-mail, data de criação da conta e registros de uso do serviço. No entanto, a cópia **não contém dados armazenados localmente no dispositivo**, como histórico de navegação e senhas salvas. A The Browser Company não tem acesso a essas informações, portanto, quem deseja preservá-las precisa importá-las para o Dia antes de 22 de dezembro.\n\nContinua após a publicidade\n\nSe você gostou do conteúdo, talvez também se interesse por conferir “ O que é um navegador com IA e o que ele tem de diferente? Entenda”.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "image": "https://tl.ctcdn.com.br/hV0Z8mJmvu8_0CEx5ymUEBPaDig=/1200x675/smart/filters:format(webp):quality(85)/09e331f5-4e77-4505-880c-d981d18e3466.png",
+   "text": "Home\n\nNotícias\n\nTudo sobre Inteligência Artificial\n\n# ChatGPT volta a ativar raciocínio avançado sozinho e consome limite do plano Plus\n\nPor Viviane França \\| 15/12/2026 às 15:30\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Link\n\n:quality(85)/09e331f5-4e77-4505-880c-d981d18e3466.png)Marcelo Fischer/Canaltech\n\nA OpenAI começou a **unificar as abas “Chat” e “Work”** em uma única interface do ChatGPT nas versões web, mobile e desktop. Com a mudança, a inteligência artificial pode voltar a ativar automaticamente níveis mais altos de raciocínio quando identifica tarefas complexas. A atualização começou a ser liberada em 14 de dezembro de 2026 para assinantes do plano Pro e está sendo expandida para os planos Plus e Business, além de chegar ao plano Enterprise nas próximas semanas. A novidade também afeta a franquia de uso, que agora é compartilhada entre o ChatGPT e o Codex.\n\nContinua após a publicidade\n\nNa nova interface, as conversas começam por padrão no modo “Instant”, destinado a tarefas cotidianas. Quando identifica uma solicitação que precisa de processamento adicional, porém, o ChatGPT pode **mudar para o raciocínio avançado sem pedir autorização**. Um exemplo seria o pedido “Cancele minha assinatura de streaming”, que também pode levar a IA a abrir o navegador integrado para executar a tarefa.\n\nEm outras situações, o sistema pode apenas **recomendar a troca** para um nível de raciocínio superior e aguardar a confirmação antes de continuar.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nA mudança também interfere no consumo dos limites da conta. As conversas simples no modo Instant continuam ilimitadas e não descontam da franquia, mesmo com pesquisas na web, envio de arquivos ou uso de Python. Os limites de upload e armazenamento, porém, continuam valendo e os relatórios de Deep Research podem consumir a franquia compartilhada mesmo quando a conversa começa no modo Instant. Já o uso de raciocínio avançado, geração de imagens, recursos de voz e modelos mais sofisticados **consome a cota compartilhada**.\n\nNo plano Plus, há dois limites de utilização: um período de cinco horas e uma franquia semanal. Relatos de assinantes nos fóruns da OpenAI indicam que a **cota está acabando mais rapidamente** desde 7 de dezembro. A empresa, por sua vez, afirma que a maioria das pessoas não precisará aguardar a renovação dos limites com mais frequência do que antes.\n\nA unificação também traz **ferramentas de produtividade** na mesma janela de conversa. Com isso, é possível criar sites, editar arquivos na nuvem e gerar apresentações de slides sem alternar entre as interfaces Chat e Work. Esses recursos, porém, exigem raciocínio médio ou superior e não funcionam quando o usuário permanece apenas no modo Instant.\n\nOutra novidade para os assinantes Plus é a chegada do **modelo GPT-6.3 Astra** ao chat convencional. Antes restrito ao ambiente Work e ao Codex, ele agora aparece como opção no seletor de modelos, com níveis de raciocínio que vão de Light a Medium.\n\n## Como desativar a mudança automática de modelos?\n\nQuem não quiser que o ChatGPT ative níveis mais altos de raciocínio automaticamente pode **desativar a opção nas configurações** da plataforma. Para isso:\n\n1. Acesse “Configurações”;\n\n2. Vá em “Geral”;\n\n3. Desative a opção “Higher Intelligence” (Inteligência Superior).\n\nContinua após a publicidade\n\nCom a configuração desligada, o ChatGPT **deixa de iniciar respostas com raciocínio avançado** por conta própria. A plataforma ainda pode recomendar a troca de modelo ao identificar uma tarefa complexa, mas a decisão de continuar com o processamento mais elevado fica a cargo do usuário. Porém, a desativação não recupera a antiga aba Work separada, já que a unificação das interfaces continua valendo.\n\nPara **acompanhar o consumo da franquia** e consultar os horários de renovação dos limites de cinco horas e semanal, basta acessar “Configurações” > “Uso”. Vale reforçar que mesmo depois de atingir a cota de recursos avançados, o assinante pode continuar usando o ChatGPT no modo Instant, sem limite de mensagens.\n\nSe você gostou do conteúdo, talvez também se interesse por conferir “ Assinou o ChatGPT Plus? 5 recursos que você precisa conhecer”.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/B355h-WQQu24u531k3QhP7GtfLQ=/1200x675/smart/filters:format(webp):quality(85)/54768bd2-f887-40cd-a7a8-d6ce19a7d2e2.png",
-    "https://tl.ctcdn.com.br/TguRJlEGkzz_lRrxR8Ct_IP03ek=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/hV0Z8mJmvu8_0CEx5ymUEBPaDig=/1200x675/smart/filters:format(webp):quality(85)/09e331f5-4e77-4505-880c-d981d18e3466.png",
+    "https://tl.ctcdn.com.br/tohxEzZpa4IbbY86_y2FQto_iwg=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "Arc",
-    "Natal"
+    "Plus"
    ],
    "searches": []
   },
   {
-   "id": "hevergecomtech1055733googlegeminiaiagent",
-   "title": "Gemini AI is getting a Muse-like agentic makeover",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-   "published": "2026-12-14T16:49:08+00:00",
-   "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and […]",
-   "score": 4.18,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-8.31.28-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "text": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year , that was initially gated behind Google's AI Ultra plan, and it didn't make as much of a splash as Meta's free Muse. Google recently rebranded Spark as \"Tasks\" and made it free, but now the company is pushing harder to position Gemini as a competitor in the AI agent race. Google is pitching the updated Gemini agent, available in a new \"Agent\" tab, as a tool to give you \"personal, proactive … Read the full story at The Verge.",
-   "text_source": "rss",
-   "images": [
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-8.31.28-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-   ],
-   "videos": [],
-   "keywords": [
-    "AI",
-    "Muse-like"
-   ],
-   "searches": []
-  },
-  {
-   "id": "aceemaisvejaoslancamentosdegamesdasemana",
-   "title": "Silver Palace e mais! Veja os lançamentos de games da semana",
-   "source": "TecMundo",
-   "url": "https://www.estadao.com.br/tecmundo/voxel/silver-palace-e-mais-veja-os-lancamentos-de-games-da-semana/",
-   "published": "2026-12-13T22:30:00+00:00",
-   "summary": "",
-   "score": 4.04,
-   "why": [
-    "2 sites cobrindo"
-   ],
-   "also_in": [
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/14/cinema-e-streaming/disney-hbo-max-netflix-e-prime-video-veja-os-lancamentos-da-semana-14-a-20-de-dezembro/"
-    }
-   ],
-   "image": "https://www.estadao.com.br/resizer/v2/RRMPXZIVGFFAXANQYLIMPMC3M4.jpg?quality=80&auth=cfc7876ab8eddbb60c9dcfacae69f4fabc2447c208fc277aaee09fd8342ef7ac&width=710",
-   "text": "Domingo é dia da nossa lista de lançamentos de jogos, para que você possa programar a sua agenda nos próximos dias. O destaque dessa vez é Silver Palace, esperado game de RPG de ação em tempo real, desenvolvido na Unreal Engine 5, e que será lançado de graça para PC, consoles e plataformas mobile. Outro destaque é Commandos: Origins . O capítulo mais recente da aclamada franquia de estratégia chega aos consoles com uma série de novidades, entre elas um modo cooperativo em tela dividida. Confira a lista completa de lançamentos da semana e seus respectivos preços! Stardust: Wish of Witch - 14 de dezembro Plataformas: PS5 e Nintendo Switch 2 Stardust: Wish of Witch é um RPG de estratégia por turnos , com gráficos em pixel art e animações em 2D. Na história, o jogador acompanha a guerreira Star e o mago Yu em uma jornada por um mundo onde diferentes facções disputam uma estrela capaz de realizar desejos. Nas batalhas, é preciso ler os movimentos dos adversários para executar contra-ataques e montar combinações entre os membros do grupo. Para isso, é necessário aproveitar as habilidades específicas de cada aliado recrutado ao longo da campanha. O game já está em pré-venda por R$ 74,99. Silver Palace - 14 de dezembro Plataformas: PS5, PC, Android e iOS Silver Palace é um RPG de ação gratuito em mundo aberto desenvolvido na Unreal Engine 5. A aventura se passa em Silvernia, uma metrópole de arquitetura gótica, inspirada na era vitoriana, que prosperou graças ao Silverium, uma substância disputada por diversas facções da cidade. No papel de um detetive, o jogador investiga cenas de crime, reúne pistas, interage com moradores para desvendar conspirações e participa de combates em tempo real. Durante os confrontos, é possível alternar livremente entre os personagens da equipe para encadear golpes e combinar habilidades especiais. Tudo isso com um progresso que pode ser compartilhado entre todas as plataformas. O jogo será lançado de graça, e já é possível fazer o pré-registro. Commandos: Origins Deluxe Edition - 15 de dezembro Plataformas: Nintendo Switch 2 Commandos: Origins Deluxe Edition é o capítulo mais recente da icônica série de tática e infiltração em tempo real. Depois de muita espera, o game finalmente será lançado para o Nintendo Switch 2. Ambientada na Segunda Guerra Mundial, a campanha mostra a formação da unidade de forças especiais liderada pelo Boina Verde Jack O’Hara em mais de 10 missões que vão do Ártico ao deserto africano. A edição para o console da Nintendo traz suporte aos controles estilo mouse dos Joy-Con 2, integração com o recurso GameChat e modo cooperativo para dois jogadores tanto online quanto em tela dividida local. O pacote inclui o jogo base, seis visuais inspirados em Commandos 2 , trilha sonora digital e um modelo para impressão 3D do Boina Verde. O game ainda não possui um preço definido. Compre jogos com cupons Confira nossas páginas de cupons especiais no KaBuM!, Hype Games e outras para comprar jogos, periféricos e mais com desconto. Cupons de desconto no KaBuM! ; Cupons de desconto na Hype Games ; Cupons de desconto na Terabyte ; Cupons de desconto na Nuuvem . E na sua opinião, qual o game mais esperado da semana? Conte para a gente aqui nos comentários! Essa matéria não é patrocinada, mas contém links de parceiros. O TecMundo pode ganhar comissão pelas vendas geradas por meio desses links. Reiteramos nosso compromisso em indicar apenas produtos e promoções curados e selecionados pelos nossos especialistas, sempre levando em consideração a experiência dos nossos leitores.",
-   "text_source": "rss",
-   "images": [
-    "https://www.estadao.com.br/resizer/v2/RRMPXZIVGFFAXANQYLIMPMC3M4.jpg?quality=80&auth=cfc7876ab8eddbb60c9dcfacae69f4fabc2447c208fc277aaee09fd8342ef7ac&width=710"
-   ],
-   "videos": [],
-   "keywords": [
-    "Palace",
-    "Veja"
-   ],
-   "searches": []
-  },
-  {
-   "id": "ergianuclearparaabastecerdatacentersdeia",
-   "title": "Empresa de Trump aposta em energia nuclear para abastecer data centers de IA",
+   "id": "quetomadecisoessemprecisarescrevertextos",
+   "title": "Nvidia lança modelo de IA que toma decisões sem precisar escrever textos",
    "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/14/pro/empresa-de-trump-aposta-em-energia-nuclear-para-abastecer-data-centers-de-ia/",
-   "published": "2026-12-14T23:51:19+00:00",
-   "summary": "Trump Media & Technology Group, empresa responsável pela rede social Truth Social, de Donald Trump, aprovou uma fusão com a TAE Technologies O post Empresa de Trump aposta em energia nuclear para abastecer data centers de IA apareceu primeiro em Olhar Digital .",
-   "score": 4.02,
+   "url": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/nvidia-lanca-modelo-de-ia-que-toma-decisoes-sem-precisar-escrever-textos/",
+   "published": "2026-12-16T03:45:02+00:00",
+   "summary": "Chamado Nemotron 3.5 Decision, o sistema tem 8 bilhões de parâmetros, disponibiliza pesos abertos e pode ser personalizado por desenvolvedores para diferentes aplicações O post Nvidia lança modelo de IA que toma decisões sem precisar escrever textos apareceu primeiro em Olhar Digital .",
+   "score": 4.38,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://olhardigital.com.br/wp-content/uploads/2025/08/shutterstock_2070700886-1-1024x683.jpg",
-   "text": "A Trump Media & Technology Group, empresa responsável pela rede social Truth Social , de Donald Trump , presidente dos Estados Unidos, aprovou uma fusão com a TAE Technologies, companhia que desenvolve tecnologia de fusão nuclear. O negócio, anunciado originalmente em dezembro de 2025, aproxima uma empresa de mídia e investimentos ligada ao presidente dos EUA de uma iniciativa que pretende produzir energia para abastecer, entre outras aplicações, data centers de inteligência artificial (IA) . Os acionistas da Trump Media aprovaram a operação nesta segunda-feira (14), com aproximadamente 98,8% dos votos favoráveis. A TAE também confirmou a aprovação de seus investidores. A conclusão formal da transação está prevista para até sexta-feira (18), segundo comunicado divulgado pela Trump Media à Comissão de Valores Mobiliários dos Estados Unidos (SEC, na sigla em inglês). A operação será realizada por meio da emissão de ações, sem pagamento em dinheiro aos investidores da TAE. Quando foi anunciada, a combinação empresarial foi avaliada em mais de US$ 6 bilhões (cerca de R$ 34,6 bilhões). Entretanto, a forte desvalorização das ações da Trump Media reduziu consideravelmente o valor estimado do negócio. Com base na cotação de fechamento de 11 de dezembro, o periódico Barron’s calculou que a companhia combinada valeria aproximadamente US$ 1,8 bilhão (R$ 10,4 bilhões). O que a dona da Truth Social pretende com a fusão? A Trump Media busca diversificar suas atividades e participar do mercado de energia necessário para sustentar a expansão da IA. A construção de data centers exige quantidades cada vez maiores de eletricidade, o que tem despertado interesse por fontes capazes de oferecer fornecimento contínuo e em grande escala; A fusão permitirá que a TAE tenha acesso a recursos financeiros e ao mercado de capitais. Em contrapartida, a Trump Media passará a controlar uma empresa que tenta transformar a fusão nuclear em uma fonte comercial de eletricidade; A tecnologia reproduz, em condições controladas, o processo que alimenta o Sol e outras estrelas: dois núcleos atômicos leves se unem para formar um núcleo mais pesado, liberando energia. O desafio é manter a reação estável e produzir eletricidade de maneira economicamente viável; Apesar de décadas de pesquisas, a fusão nuclear ainda não resultou em um reator comercialmente viável. A TAE trabalha no desenvolvimento de equipamentos experimentais e pretende demonstrar a produção de energia por fusão em 2031, por meio de uma instalação planejada chamada Da Vinci; A empresa prevê iniciar a construção do projeto ainda em 2026, alcançar o primeiro plasma em 2029 e demonstrar a tecnologia em 2031. Essas datas, porém, dependem de aprovações, financiamento e avanços técnicos. Os próprios documentos enviados à SEC reconhecem que atrasos podem prolongar o cronograma ou impedir que as metas sejam alcançadas; A TAE também gasta mais de US$ 100 milhões (aproximadamente R$ 577 milhões) por ano em pesquisa e desenvolvimento, o que ajuda a dimensionar os recursos necessários para transformar a tecnologia em uma fonte comercial de energia. Trump Media já emprestou R$ 1,7 bilhão à TAE Embora a fusão ainda não estivesse concluída, a Trump Media já havia começado a financiar a empresa de energia. Segundo documentos apresentados à SEC, foram concedidos US$ 200 milhões (cerca de R$ 1,15 bilhão) em dezembro de 2025 e outros US$ 100 milhões (aproximadamente R$ 577 milhões) em outubro de 2026. O total de US$ 300 milhões (R$ 1,73 bilhão) foi estruturado como empréstimo conversível. A TAE pretende utilizar os recursos em suas atividades, incluindo o desenvolvimento da futura usina experimental Da Vinci. O financiamento, contudo, acontece em um momento de dificuldades para a Trump Media. A companhia registrou prejuízo líquido de US$ 712,3 milhões (cerca de R$ 4,1 bilhões) em 2025, diante de uma receita de apenas US$ 3,7 milhões (aproximadamente R$ 21,3 milhões). Uma parcela expressiva das perdas esteve relacionada à desvalorização de ativos digitais e investimentos associados. A empresa havia apostado no Bitcoin como parte de sua estratégia de diversificação, mas a queda da criptomoeda prejudicou os resultados. Em novembro, a Trump Media também tomou empréstimos de aproximadamente US$ 450 milhões (R$ 2,6 bilhões) usando suas reservas de Bitcoin como garantia, com o objetivo de pagar dívidas anteriores. Se a cotação da criptomoeda continuar caindo, a companhia poderá precisar oferecer mais ativos ou dinheiro como garantia, reduzindo sua capacidade de financiar outras iniciativas. Trump Media controla a Truth Social, rede social do presidente estadunidense – Imagem: Rokas Tenys/Shutterstock A situação também afetou o valor da fusão. As ações da Trump Media chegaram a uma mínima histórica de US$ 3,17 (cerca de R$ 18,30) antes da votação, segundo a Reuters . No fechamento de segunda-feira, os papéis terminaram a US$ 3,05 (aproximadamente R$ 17,60). A participação de Donald Trump na empresa, que chegou a representar cerca de US$ 6 bilhões em seu patrimônio, estava avaliada em aproximadamente US$ 365 milhões (R$ 2,1 bilhões), de acordo com a Reuters . A agência também estimou que os acionistas acumularam perdas superiores a US$ 2,2 bilhões (cerca de R$ 12,7 bilhões). Leia mais: Trump defende CEO da Nvidia e pede fim de audiências no Congresso Intervenção de Trump na volta de Jensen Huang à Nvidia entra na mira do Congresso americano Trump ordena uso de IA para combater ataques hackers contra a Casa Branca Fusão levanta questionamentos no Congresso dos EUA A operação também está sob escrutínio de parlamentares democratas. Em 8 de dezembro, o deputado Jamie Raskin, principal democrata da Comissão Judiciária da Câmara dos Representantes, enviou uma carta às duas empresas solicitando documentos e informações sobre as negociações. Raskin quer esclarecer se executivos discutiram a possibilidade de utilizar a fusão para facilitar o acesso a contratos, empréstimos, subsídios ou financiamentos do governo federal. O parlamentar também pediu registros de comunicações com integrantes do governo Trump e órgãos envolvidos na política de energia de fusão. A preocupação está relacionada ao fato de que Donald Trump deverá deter pouco mais de 20% da companhia combinada por meio de um fundo administrado por seu filho, Donald Trump Jr., que também deve integrar o conselho da empresa. Caso a TAE receba recursos públicos ou seja beneficiada por decisões regulatórias do governo, Trump poderá ter interesses financeiros associados a essas medidas. Raskin questiona justamente a possibilidade de o negócio criar uma situação de conflito de interesses. O Departamento de Energia dos Estados Unidos havia anunciado, em outubro de 2025, um plano para acelerar o desenvolvimento comercial da fusão nuclear em parceria com empresas privadas. Dois meses depois, Trump Media e TAE divulgaram o acordo. Em resposta às críticas, a Trump Media afirmou que democratas no Congresso tentam demonizar a fusão. A empresa também questionou as motivações de Raskin. O parlamentar estabeleceu 22 de dezembro como prazo para que as companhias entreguem os documentos solicitados. Ele deverá assumir a presidência da Comissão Judiciária quando os democratas passarem a controlar a Câmara, em janeiro. Quem ficará com a empresa combinada? O acordo prevê que os atuais acionistas da Trump Media e da TAE tenham participações próximas de 49,5% cada na companhia resultante, considerando a base totalmente diluída de ações. O restante corresponde a uma participação de 1% destinada à Yorkville Ives, conforme a estrutura da operação. Donald Trump manterá uma participação superior a 20% por meio do fundo administrado por Donald Trump Jr. O filho do presidente também deverá permanecer no conselho da companhia. Os investidores da TAE incluem empresas e instituições, como Google, Chevron e Goldman Sachs, além do escritório familiar da família Charles Schwab. A empresa combinada deverá manter o nome Trump Media & Technology Group e continuar operando a Truth Social, enquanto financia o desenvolvimento da tecnologia de fusão nuclear. O post Empresa de Trump aposta em energia nuclear para abastecer data centers de IA apareceu primeiro em Olhar Digital .",
-   "text_source": "rss",
+   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/nvidia-4-1024x576.jpg",
+   "text": "# Nvidia lança modelo de IA que toma decisões sem precisar escrever textos\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nA Nvidia lançou seu primeiro modelo de inteligência artificial (IA) especializado em decisões automatizadas. Chamado Nemotron 3.5 Decision, o sistema tem oito bilhões de parâmetros, disponibiliza pesos abertos e pode ser personalizado por desenvolvedores para diferentes aplicações. A novidade coloca a empresa na disputa com a TypeSafe AI, criadora do Jev, modelo que ajudou a popularizar essa categoria de tecnologia.\n\nContinua após a publicidade\n\nDiferentemente de chatbots tradicionais, o Nemotron 3.5 Decision não foi desenvolvido para produzir textos ou conversas. Sua função é avaliar informações e escolher entre alternativas predefinidas, como determinar se uma solicitação é urgente, selecionar uma ferramenta para um agente de IA ou verificar se uma ação atende a critérios de segurança.\n\nA proposta é acelerar tarefas repetitivas realizadas por agentes de IA e reduzir a necessidade de acionar modelos maiores e mais caros a cada etapa de uma operação.\n\nLeia também\n\n- \\\n**EUA querem investir R$ 275 bilhões em infraestrutura de IA para uso militar** \\\n\\\nInteligência Artificial4 min\n- \\\n**G20 usa termo “Superinteligência” em declaração final; Brasil não assina documento** \\\n\\\nInteligência Artificial4 min\n- \\\n**Dell 14 ou Dell 15: qual notebook escolher em 2026?** \\\n\\\nLounge Dell5 min\n\n## Como funciona o modelo de decisão da Nvidia?\n\n- O Nemotron 3.5 Decision recebe informações sobre uma situação, uma pergunta e uma lista de respostas possíveis. Em seguida, calcula probabilidades para cada alternativa e devolve o resultado em formato estruturado, sem precisar gerar uma explicação em texto;\n- Um exemplo seria um sistema de atendimento ao consumidor que precisa identificar se determinado chamado é urgente. Em vez de consultar um modelo de linguagem grande para analisar o caso e redigir uma resposta, o agente pode encaminhar a informação ao Nemotron e receber uma avaliação entre opções, como “sim” e “não”;\n- O mesmo princípio pode ser utilizado para escolher qual ferramenta um agente deve acionar, classificar documentos, avaliar riscos e decidir quando uma tarefa precisa ser encaminhada a um sistema mais avançado ou a um funcionário humano;\n- A Nvidia afirma que o modelo também pode funcionar como uma camada de segurança antes de agentes executarem ações, verificando se determinadas operações atendem às regras estabelecidas pelos desenvolvedores.\n\n## Modelo tem pesos abertos e pode ser personalizado\n\nUm dos diferenciais do lançamento é a disponibilização dos pesos do modelo, que podem ser baixados por desenvolvedores na plataforma Hugging Face. Isso permite executar o sistema em infraestrutura própria ou em serviços de computação em nuvem.\n\nO Nemotron 3.5 Decision também pode passar por um processo de pós-treinamento com dados de cada empresa. Dessa forma, organizações podem adaptar o comportamento do sistema às próprias regras, critérios de avaliação e fluxos de trabalho.\n\nA ficha técnica informa que o modelo possui aproximadamente 8,49 bilhões de parâmetros e aceita entradas de até 131.072 tokens. A Nvidia disponibiliza versões em diferentes formatos de precisão, além de ferramentas para personalização e implantação.\n\nProposta é acelerar tarefas repetitivas realizadas por agentes de IA e reduzir a necessidade de acionar modelos maiores e mais caros a cada etapa de uma operação – Imagem: Hepha1st0s/Shutterstock\n\nSegundo a empresa, o modelo alcançou latência mediana de aproximadamente 18 milissegundos por decisão em testes realizados com uma GPU RTX PRO 6000. O resultado o colocou entre as opções mais rápidas de sua faixa de tamanho no Decision Index, ranking mantido na Hugging Face.\n\nA companhia também apresentou resultados de empresas que experimentaram a tecnologia. Em uma tarefa de classificação de documentos da Docusign, por exemplo, a pontuação F1 subiu de aproximadamente 66% para 82% após o pós-treinamento do modelo com dados específicos.\n\n**Leia mais:**\n\n- Perplexity dispara em valor e recebe apoio milionário da Nvidia\n- Nvidia suspende envio de chips de IA autorizados pelos EUA à China\n- Nvidia: Jensen Huang admite outros relacionamentos com estrangeiras em depoimento\n\n## Nvidia entra em disputa com Jev e outras empresas\n\nO lançamento coloca a Nvidia em um mercado que ganhou força com o Jev, desenvolvido pela startup TypeSafe AI. Apresentado em setembro, o modelo ajudou a estabelecer a categoria de sistemas especializados em decisões estruturadas.\n\nContinua após a publicidade\n\nSegundo o _TechCrunch_, modelos desse tipo, principalmente o Jev, representaram cerca de um quarto das solicitações feitas pelo gateway de IA da Vercel em novembro. A plataforma é utilizada por empresas e desenvolvedores para encaminhar solicitações a diferentes modelos.\n\nA Nvidia não é a única concorrente da TypeSafe AI. A Amazon também lançou um modelo de decisão com pesos abertos, enquanto Microsoft, Google, Cloudflare e Perplexity oferecem alternativas próprias ou hospedadas.\n\nA diferença da aposta da Nvidia está na combinação de pesos abertos, possibilidade de personalização e integração com seu ecossistema de hardware e software. A empresa também permite que o modelo seja executado em serviços de nuvem de diferentes fornecedores, incluindo Amazon, Google e Microsoft.\n\nEntre as organizações que já utilizaram o Nemotron 3.5 Decision, segundo a Nvidia, estão CrowdStrike, Docusign, Factory, Harvey, Plurai, SAP, ServiceNow, Thoughtworks e Writer.\n\nContinua após a publicidade\n\nCom o lançamento, a fabricante de chips amplia sua atuação no desenvolvimento de modelos de IA, indo além da infraestrutura computacional que fornece para outras empresas. A estratégia também reforça a aposta em sistemas especializados que trabalham em conjunto com modelos de linguagem maiores, em vez de tentar substituí-los em todas as tarefas.\n\nRodrigo Mozelli\n\nRodrigo Mozelli é jornalista formado pela Universidade Metodista de São Paulo (UMESP) e, atualmente, é redator do Olhar Digital.\n\nVer todos os artigos →",
+   "text_source": "firecrawl",
    "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2025/08/shutterstock_2070700886-1-1024x683.jpg"
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/nvidia-4-1024x576.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/nvidia-5.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/casa_branca_ia.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/donald_trump-2-e1797367990800.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/dell-15-vs-dell-14-1-695x500.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/nvidia-4-1024x576.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/03/mozelli-150x150.jpg"
    ],
    "videos": [],
    "keywords": [
-    "Trump",
     "IA"
    ],
    "searches": []
   },
   {
-   "id": "erx6800xtcompartilharemvramparatreinaria",
-   "title": "Dev faz GPUs Radeon e GeForce compartilharem VRAM para treinar IA",
+   "id": "cecomgadgetparatirarsonodemarkzuckerberg",
+   "title": "Lembra da HTC? Marca reaparece com gadget para tirar sono de Mark Zuckerberg",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/hardware/dev-faz-rtx-3080-e-rx-6800-xt-compartilharem-vram-para-treinar-ia/",
-   "published": "2026-12-14T22:07:00+00:00",
-   "summary": "Dev faz GPUs Radeon e GeForce compartilharem VRAM para treinar IA Um projeto experimental de código aberto chamado VRAMShare permite que placas de vídeo da NVIDIA e da AMD instaladas no mesmo PC troquem dados diretamente entre suas memórias de vídeo pelo barramento PCIe . O experimento elimina a necessidade de usar a memória RAM do sistema como ponte de comunicação entre GPUs incompatíveis, reduzi",
-   "score": 3.91,
+   "url": "https://canaltech.com.br/produtos/lembra-da-htc-marca-reaparece-com-gadget-para-tirar-sono-de-mark-zuckerberg/",
+   "published": "2026-12-15T16:44:11+00:00",
+   "summary": "Lembra da HTC? Marca reaparece com gadget para tirar sono de Mark Zuckerberg A HTC , que já foi uma das principais fabricantes de celulares Android do mundo, prepara um novo dispositivo para disputar espaço com a Meta, de Mark Zuckerberg, no segmento de vestíveis com inteligência artificial. A marca taiwanesa trabalha em um pingente inteligente com recursos de tradução simultânea. O acessório apar",
+   "score": 4.3,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/gjHX9a3NXF1g41Yz5FMLVm20ftw=/1200x675/smart/filters:format(webp):quality(85)/d9b2cf5a-60fa-4ec6-a337-cdd2d4b4b660.png",
-   "text": "Dev faz GPUs Radeon e GeForce compartilharem VRAM para treinar IA Um projeto experimental de código aberto chamado VRAMShare permite que placas de vídeo da NVIDIA e da AMD instaladas no mesmo PC troquem dados diretamente entre suas memórias de vídeo pelo barramento PCIe . O experimento elimina a necessidade de usar a memória RAM do sistema como ponte de comunicação entre GPUs incompatíveis, reduzindo a latência e dando sobrevida a placas antigas em meio à crise de preços no mercado de hardware. Em condições normais, quando duas placas de vídeo diferentes operam em conjunto no mesmo PC, elas dependem da memória RAM principal para transferir informações, criando um gargalo que aumenta a latência. O VRAMShare contorna essa limitação explorando o acesso direto via PCIe para que uma GPU leia ou escreva diretamente na VRAM da outra, funcionando inclusive entre várias gerações diferentes de GPUs . Resultados práticos são promissores Nos testes práticos do criador da ferramenta, a combinação de uma NVIDIA GeForce RTX 3080 de 12 GB com uma AMD Radeon RX 6800 XT de 16 GB demonstrou ganhos claros ao dispensar o tráfego pela RAM do sistema. Com a comunicação direta entre as placas, o desempenho de treinamento no PyTorch ficou cerca de 20% mais rápido , enquanto o processamento de prompts no llama.cpp avançou entre 14% e 22% e a geração de texto melhorou de 2% a 4% . Em outro experimento combinando placas de arquiteturas diferentes da própria NVIDIA (como RTX 2060 e RTX 3090 ou V100 e RTX 3090) em placas-mãe AMD B550 e X570, o ganho na velocidade de processamento chegou a 29% , enquanto o tráfego de dados entre as memórias subiu até 57% em comparação à comunicação tradicional via RAM. O projeto ainda possui restrições importantes. O VRAMShare funciona exclusivamente no Linux e exige que ao menos uma das placas esteja conectada diretamente às linhas PCIe do processador, já que duas GPUs ligadas apenas ao chipset da placa-mãe não se enxergam diretamente. Além disso, o recurso não funde duas placas em uma única GPU para jogos , focando apenas em cargas de computação local e IA.",
+   "image": "https://tl.ctcdn.com.br/pGqV1ec38kuV865b0ZS14V3_m7A=/1200x675/smart/filters:format(webp):quality(85)/fe45ecc4-c5dd-40f9-a208-55486fdcd257.png",
+   "text": "Lembra da HTC? Marca reaparece com gadget para tirar sono de Mark Zuckerberg A HTC , que já foi uma das principais fabricantes de celulares Android do mundo, prepara um novo dispositivo para disputar espaço com a Meta, de Mark Zuckerberg, no segmento de vestíveis com inteligência artificial. A marca taiwanesa trabalha em um pingente inteligente com recursos de tradução simultânea. O acessório apareceu no banco de dados da FCC , órgão dos Estados Unidos equivalente à Anatel no Brasil, sob o nome de Wearable AI Device 004. O registro revelou detalhes sobre o visual do aparelho e algumas das suas funcionalidades. De acordo com o site chinês IT Home, o dispositivo será capaz de traduzir até mesmo conteúdos de áudio e vídeo. Há, ainda, indícios de um recurso que permite clonar a voz do usuário. Outra possibilidade é fazer traduções sem acesso à internet. Apesar disso, a maior parte das funções do pingente depende da conexão com um celular, feita exclusivamente por Bluetooth. Pingente inteligente tem visual de rastreador À primeira vista, o novo acessório da HTC pode facilmente ser confundido com um rastreador de objetos, como o AirTag, da Apple. Ele tem formato circular, acabamento em plástico e uma pequena tela na parte frontal, logo acima do logotipo da fabricante. O modelo aparece em pelo menos quatro opções de cores, entre elas laranja, amarelo, vermelho e branco. Para alimentar o conjunto, o dispositivo conta com uma bateria de 400 mAh e uma case de carregamento, assim como os fones de ouvido sem fio. Já para controlar o acessório pelo celular, a HTC prepara um aplicativo chamado ZNP. Por enquanto, porém, o software permite apenas criar um perfil de usuário e parear o dispositivo com o smartphone. Ainda não há informações sobre o preço ou a previsão de lançamento do pingente inteligente da HTC.",
    "text_source": "rss",
    "images": [
-    "https://tl.ctcdn.com.br/gjHX9a3NXF1g41Yz5FMLVm20ftw=/1200x675/smart/filters:format(webp):quality(85)/d9b2cf5a-60fa-4ec6-a337-cdd2d4b4b660.png"
+    "https://tl.ctcdn.com.br/pGqV1ec38kuV865b0ZS14V3_m7A=/1200x675/smart/filters:format(webp):quality(85)/fe45ecc4-c5dd-40f9-a208-55486fdcd257.png",
+    "https://tl.ctcdn.com.br/zHJAlWWe5PudQTTJ__LO_sH-0yU=/0x0/filters:format(webp):quality(85)/84fd77e2-f4b0-4a16-a9bd-2f1365fba50d.png"
    ],
    "videos": [],
    "keywords": [
-    "GPUs",
-    "Radeon",
-    "GeForce"
+    "HTC",
+    "Marca",
+    "Mark"
+   ],
+   "searches": []
+  },
+  {
+   "id": "odeatrapalhariasquetentaminvadirsistemas",
+   "title": "Fala AI: Tetris pode atrapalhar IAs que tentam invadir sistemas",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/15/colunistas/fala-ai-tetris-pode-atrapalhar-ias-que-tentam-invadir-sistemas/",
+   "published": "2026-12-16T02:03:45+00:00",
+   "summary": "Roberto Pena Spinelli, colunista do Olhar Digital News, explica como uma ferramenta incomum pode combater ciberataques impulsionados por IA O post Fala AI: Tetris pode atrapalhar IAs que tentam invadir sistemas apareceu primeiro em Olhar Digital .",
+   "score": 4.28,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "",
+   "text": "Pesquisadores descobriram que jogos como Tetris podem distrair agentes de IA que tentam invadir sistemas. Este é o tema da coluna Fala AI desta terça-feira, com Roberto Pena Spinelli, físico pela USP, com especialidade em Machine Learning por Stanford e pesquisador na área de Inteligência Artificial. Confira!\n\nConteúdo exclusivo para assinantes Este artigo é exclusivo para membros do Clube Olhar Digital . Assine o plano Prime e tenha acesso ilimitado.\n\nNavegue sem anúncios Conteúdos e newsletters exclusivas Cursos gratuitos e descontos em cursos Prime Comunidade ativa e eventos especiais Assinar Prime Já sou assinante — Entrar Pagamento seguro Acesso imediato Cancele quando quiser Roberto \"Pena\" Spinelli Roberto \"Pena\" Spinelli, físico pela Universidade de São Paulo, com especialização em Machine Learning pela Universidade de Stanford, e colunista do Olhar Digital.",
+   "text_source": "basic",
+   "images": [
+    "https://olhardigital.com.br/wp-content/uploads/2023/02/shutterstock_1797933301.jpg",
+    "https://www.facebook.com/tr?id=1221644929160171&ev=PageView&noscript=1",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/03/Roberto-Pena-Spinelli-150x150.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2023/02/shutterstock_1797933301.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2025/09/inteligencia-artificial-365x232.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Agente-de-IA-compras-na-internet-365x232.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/agentes-de-ia-2-365x232.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2025/12/geminideas-taquara-14122025-1-365x232.jpeg"
+   ],
+   "videos": [],
+   "keywords": [
+    "AI",
+    "Tetris",
+    "IAs"
+   ],
+   "searches": []
+  },
+  {
+   "id": "iareportedlypausesaichipshipmentstochina",
+   "title": "Nvidia reportedly pauses AI chip shipments to China",
+   "source": "Techcrunch",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+   "published": "2026-12-15T15:11:14+00:00",
+   "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+   "score": 4.2,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "",
+   "text": "Nvidia reportedly pauses AI chip shipments to China Rebecca Bellan 7:11 AM PST · December 15, 2026 Nvidia is pausing shipments of some of its AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws, Reuters reported , citing anonymous sources.\n\nIf true, the company’s decision would appear to be spurred by a spate of investigations and probes into its CEO Jensen Huang, who has come under fire for allegedly diverting some of Nvidia’s more powerful AI chips to China.\n\nThe decision would also represent a sea change from Nvidia’s previous stance, which prioritized finding ways to boost sales in China and prove a strong signal of whether Nvidia is either playing ball with the U.S. government or simply covering gaps.\n\nOnly two weeks ago, Huang was defending the company’s China strategy, saying that selling chips to China, with limitations, is the best strategy for ensuring American dominance in AI infrastructure. He also said at the time that Nvidia had “complied with all applicable export control and national security laws” and that it did not sell restricted chips to “any customer it believed was diverting or would divert chips to China.”\n\nFor years, the chipmaker’s CEO has lobbied for looser export-control restrictions to China, arguing that by selling chips to China, it would hinder the country’s own industry and make it dependent on the United States.\n\nIn late November, Nvidia also introduced a new set of controls on its chips , including tracking requirements.\n\nNvidia will suspend its sales of four chips — including the L20, RTX Pro 5000, and RTX Pro 6000D — that are used to run AI models and train smaller models, per Reuters.\n\nThe company also reportedly told customers it has canceled plans to ship small numbers of its newly developed RTX Pro 5500 chip in December, in part because the system’s computing power would have exceeded U.S. export-control limitations. That cancellation will hit Chinese tech giants ByteDance, Alibaba, and Tencent, which had collectively prepared more than $35 billion for the RTX Pro 5500 cards.\n\nFollowing the announcement of new, sweeping export controls by the U.S. that aim to hinder Chinese companies’ ability to use advanced AI chips via data centers located in other countries, Nvidia last month reportedly paused shipments of its chips to some countries in Southeast Asia, including Malaysia, Thailand, Singapore, and Indonesia.\n\nNvidia did not immediately respond to a request for comment.\n\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n\nRebecca Bellan is a senior reporter at TechCrunch where she covers the business, policy, and emerging trends shaping artificial intelligence. Her work has also appeared in Forbes, Bloomberg, The Atlantic, The Daily Beast, and other publications.\n\nYou can contact or verify outreach from Rebecca by emailing [email protected] or via encrypted message at rebeccabellan.491 on Signal.\n\n2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nOracle said it immediately sold Microsoft’s abandoned GPUs Julie Bort\n\nMicrosoft is investigating a new outage affecting Microsoft 365 services, including Teams Sarah Perez\n\nThis iPhone app re-creates the iPod — and turns the Duo into an iTunes library Sarah Perez\n\nThe quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’ Connie Loizos\n\nAI agent Instinct rolls out its own app ahead of WhatsApp removal Ivan Mehta\n\nGovernment immigration systems around the world exposed millions of people’s passports and travel data Zack Whittaker\n\nNvidia has reduced CEO Jensen Huang’s salary to $1 Russell Brandom\n\nX LinkedIn Facebook Instagram youTube Mastodon Threads Bluesky TechCrunch Staff Contact Us Advertise Site Map Terms of Service Privacy Policy RSS Terms of Use Code of Conduct Jensen Huang Nvidia Trump Crowdstrike Anthropic Tech Layoffs ChatGPT © 2026 TechCrunch Media LLC.",
+   "text_source": "basic",
+   "images": [
+    "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-2216028442.jpg?w=1024",
+    "https://techcrunch.com/wp-content/uploads/2025/04/RebeccaBellan_default-large-1-e1787760589727.jpg?w=150"
+   ],
+   "videos": [],
+   "keywords": [
+    "AI",
+    "China"
+   ],
+   "searches": []
+  },
+  {
+   "id": "problemamatematicoquevalemaisder5milhoes",
+   "title": "OpenAI afirma ter resolvido problema matemático que vale mais de R$ 5 milhões",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/15/ciencia-e-espaco/openai-afirma-ter-resolvido-problema-matematico-que-vale-mais-de-r-5-milhoes/",
+   "published": "2026-12-15T23:48:00+00:00",
+   "summary": "Empresa publicou um artigo de 45 páginas com a demonstração atribuída a um modelo interno de IA, ainda não divulgado O post OpenAI afirma ter resolvido problema matemático que vale mais de R$ 5 milhões apareceu primeiro em Olhar Digital .",
+   "score": 4.14,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/openai_logo-1024x681.jpg",
+   "text": "A OpenAI afirma ter encontrado uma solução para a conjectura de Beal, um problema matemático que permanece sem resposta desde 1993 e oferece um prêmio de US$ 1 milhão (cerca de R$ 5,5 milhões). A empresa publicou um artigo de 45 páginas com a demonstração atribuída a um modelo interno de inteligência artificial (IA) , ainda não divulgado. A validade do resultado, porém, depende de uma análise independente da comunidade matemática. O trabalho, intitulado Beal’s conjecture and primes of order three , foi disponibilizado no repositório público de pesquisas matemáticas da OpenAI. O texto afirma demonstrar que, quando a soma de duas potências inteiras positivas resulta em uma terceira, com todos os expoentes iguais ou superiores a 3, os três números usados como bases precisam compartilhar pelo menos um fator primo. A conjectura foi formulada pelo banqueiro e matemático amador Andrew Beal em 1993. Desde então, matemáticos tentam demonstrar que a relação proposta é verdadeira para todos os números inteiros positivos que atendem às condições. Como funciona o problema matemático? A conjectura de Beal envolve uma equação com três potências: x elevado a i, somado a y elevado a j, resulta em z elevado a k. Os três expoentes precisam ser iguais ou superiores a 3; A afirmação é que, sempre que essa igualdade acontece, os números x, y e z têm algum fator primo em comum. Em outras palavras, não seria possível encontrar uma solução em que as três bases não compartilhem nenhum número primo; O problema tem uma relação direta com o Último Teorema de Fermat. Quando os três expoentes da equação são iguais, a conjectura de Beal implica que não existem soluções positivas para a soma de duas potências que resulte em uma terceira sem um fator comum entre as bases; O teorema de Fermat foi demonstrado pelo matemático britânico Andrew Wiles em 1994, depois de mais de três séculos de tentativas. A OpenAI afirma que seu trabalho também apresenta uma nova demonstração desse resultado. Leia mais: OpenAI apresenta respostas para problemas matemáticos sem solução OpenAI lança Skydive, ferramenta que controla o computador por comandos de voz e texto Sam Altman compara novo app da OpenAI ao lançamento do iPhone Trabalho foi disponibilizado no repositório público de pesquisas matemáticas da OpenAI – Imagem: Samuel Boivin/Shutterstock Prova da OpenAI ainda precisa de avaliação independente A empresa disponibilizou uma versão da demonstração em Lean, uma linguagem usada para formalizar provas matemáticas e permitir que um sistema verifique os passos de um raciocínio. A verificação computacional foi concluída com sucesso. Isso, entretanto, não encerra a discussão. A própria documentação da OpenAI informa que a demonstração em Lean utiliza um caminho diferente daquele apresentado no artigo. A formalização também não cobre todos os resultados dos trabalhos complementares. Por isso, a publicação ainda precisa passar pelo escrutínio de matemáticos independentes. Até o momento, não há confirmação externa de que a conjectura tenha sido definitivamente resolvida. Como funciona o prêmio de R$ 5,5 milhões? A recompensa é administrada pela Sociedade Americana de Matemática (AMS, na sigla em inglês), que mantém um fundo de US$ 1 milhão destinado a quem apresentar uma demonstração válida da conjectura de Beal ou um contraexemplo. As regras não permitem que um manuscrito ainda não publicado seja considerado diretamente para o prêmio. O trabalho precisa aparecer em uma publicação matemática respeitada, submetida à revisão por pares, e ser amplamente aceito pela comunidade científica. Além disso, a comissão responsável pela premiação exige um período de pelo menos dois anos após a publicação para avaliar a aceitação do resultado. Portanto, mesmo que a demonstração da OpenAI seja confirmada, o recebimento do prêmio não seria imediato. O post OpenAI afirma ter resolvido problema matemático que vale mais de R$ 5 milhões apareceu primeiro em Olhar Digital .",
+   "text_source": "rss",
+   "images": [
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/openai_logo-1024x681.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "R",
+    "5"
    ],
    "searches": []
   }
