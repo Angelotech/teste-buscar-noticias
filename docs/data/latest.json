@@ -1,52 +1,52 @@
 {
- "generated_at": "2026-12-17T01:40:16.549365+00:00",
+ "generated_at": "2026-12-17T15:30:35.414420+00:00",
  "trends": [
   {
-   "term": "raízen",
-   "traffic": 200
-  },
-  {
-   "term": "simone mendes",
-   "traffic": 200
-  },
-  {
-   "term": "quando acaba a novela quem ama cuida",
+   "term": "hora 1",
    "traffic": 100
   },
   {
-   "term": "thunder x kings",
+   "term": "qarabağ x kapaz pfk",
+   "traffic": 100
+  },
+  {
+   "term": "zé lucas",
    "traffic": 200
   },
   {
-   "term": "rockets x bucks",
-   "traffic": 200
-  },
-  {
-   "term": "leticia colin",
-   "traffic": 200
-  },
-  {
-   "term": "pelicans x knicks",
+   "term": "antônio fagundes",
    "traffic": 500
   },
   {
-   "term": "brad pitt",
+   "term": "lucas pavanato",
+   "traffic": 1000
+  },
+  {
+   "term": "agência nacional de saúde suplementar",
+   "traffic": 100
+  },
+  {
+   "term": "coolritiba",
+   "traffic": 1000
+  },
+  {
+   "term": "cauan baptistella",
    "traffic": 500
   },
   {
-   "term": "lotomania 3012",
-   "traffic": 500
-  },
-  {
-   "term": "lily collins",
+   "term": "stray kids skz-replay 2026 pt.2",
    "traffic": 200
+  },
+  {
+   "term": "al-riyadh x al-ittihad",
+   "traffic": 2000
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 146,
-  "used_today": 21,
-  "daily_allowance": 42
+  "used": 153,
+  "used_today": 7,
+  "daily_allowance": 43
  },
  "sources": [
   {
@@ -76,7 +76,7 @@
   {
    "name": "Ars Technica",
    "feed": "https://feeds.arstechnica.com/arstechnica/index",
-   "count": 16,
+   "count": 17,
    "ok": true
   },
   {
@@ -88,7 +88,7 @@
   {
    "name": "Popsci",
    "feed": "https://www.popsci.com/feed/",
-   "count": 18,
+   "count": 17,
    "ok": true
   },
   {
@@ -112,7 +112,7 @@
   {
    "name": "Technologyreview",
    "feed": "https://www.technologyreview.com/feed",
-   "count": 7,
+   "count": 8,
    "ok": true
   },
   {
@@ -149,91 +149,179 @@
  "manual": [],
  "stories": [
   {
-   "id": "bftcsettlementletkidsoptoutofaiinschools",
-   "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-   "published": "2026-12-16T17:49:10+00:00",
-   "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-   "score": 6.91,
+   "id": "irmadoiscarroseletricosparaobrasilem2027",
+   "title": "Nissan confirma dois carros elétricos para o Brasil em 2027",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/carros/nissan-confirma-dois-carros-eletricos-para-o-brasil-em-2027/",
+   "published": "2026-12-17T12:02:00+00:00",
+   "summary": "Nissan confirma dois carros elétricos para o Brasil em 2027 Depois de renovar sua atuação entre os SUVs compactos com Kicks e Kait, a Nissan vai ampliar o portfólio brasileiro em 2027 com modelos de categorias superiores. A fabricante confirmou a chegada de dois carros totalmente elétricos , desenvolvidos em parceria com a chinesa Dongfeng. As novidades são o sedan Primera e o SUV Arizon , que já ",
+   "score": 9.49,
    "why": [
-    "2 sites cobrindo",
+    "Em alta no Google: hora 1",
     "Tema de alto interesse"
    ],
-   "also_in": [
-    {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
-    }
-   ],
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
-   "text": "Google reverses\n\n# Google’s hard stance on AI search in schools just cost it $1 billion\n\nFTC gets Google to cave to parents’ demands on AI search in schools.\n\nAshley Belanger\n–\nDec 16, 2026 12:49 PM\\| 25\n\n...\n\n...\n\n...\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win.jpeg)\n\nFamilies join nationwide protest over AI in schools, rallying outside Google's downtown Chicago office.\n\nCredit:\n\nAshley Belanger\n\nFamilies join nationwide protest over AI in schools, rallying outside Google's downtown Chicago office.\n\nCredit:\n\nAshley Belanger\n\nOn Wednesday, Google agreed to pay $1 billion to resolve Federal Trade Commission claims that it deceptively rolled out Gemini to users under the age of 13 and improperly collected children’s data.\n\nAn FTC official told Reuters that the settlement also represents a big win for parents who objected to Google’s initial plan to offer no way to disable AI features when kids use its search tools at school. Amid calls for AI moratoriums in public schools in major cities, Google insisted that the inclusion of the features was “non-negotiable,” but the FTC deal forced a reversal.\n\nGoogle will now “let parents and schools use its online search engine without AI mode,” Reuters reported.\n\nExact terms of the settlement will be filed later today, Reuters’ report said.\n\nIn a press release, the FTC confirmed “penalty is the largest amount ever obtained for a violation of the Children’s Online Privacy Protection Rule” (COPPA). It prohibits Google from misrepresenting children’s access to AI tools and required Google to delete “any personal information collected from any child through Gemini, unless it has notified and obtained parental consent to retain such information, or where deletion of such information is managed by schools.”\n\nGoogle also agreed to implement a program to ensure its AI tools comply with COPPA.\n\nIn a statement, Christopher Mufarrige, Director of the FTC’s Bureau of Consumer Protection, said that “parents, not technology companies, get to decide when and how their children interact with powerful new technologies. Today’s historic settlement highlights the high price companies will pay when they try to take control away from parents about their children’s online interactions.”\n\n## Google accused of using kids to boost AI\n\nFor Google, pressure to let kids opt out of AI in school didn’t come only from the FTC and parents—some of whom sued Google in a Texas federal court to halt the plan, Bloomberg reported. Its own employees protested the move, and dozens of lawmakers demanded probes into Google’s seeming bid to “strong-arm” schools into using its AI, Bloomberg reported.\n\nIn late November, lawmakers sent a letter to FTC chair Andrew Ferguson and the Department of Justice Acting Assistant Attorney General Stanley Woodward, Jr. They warned that Google’s bid to force AI on kids could “expose students to technology that appears more and more likely to have serious negative impacts on young learners.”\n\nNot only would Google “essentially shut down their access to the open Internet,” lawmakers alleged, but surveys indicated that students using AI may also become vulnerable to “cognitive decline, emotional dependence, and depressed academic performance.”\n\nTo lawmakers, Google seemed to be trying to force kids to “submit to digital surveillance” to expand its tech empire. Accusing Google of putting its “business interests over students’ education and wellbeing,” lawmakers suggested that Google was ultimately angling to use its dominant position in schools to boost key AI market shares.\n\n“More than 150 million students use Google Classroom, and about 59 percent of the devices shipped to US schools last year were Google Chromebooks,” lawmakers said. “The heavy reliance of schools on Google Search, Chromebooks, and Google Classroom presented an opportunity for Google to gain market share for its AI search products, and Google took it.”\n\n## Google heard parents, FTC “clearly”\n\nIn a blog post discussing the FTC settlement, Google said it “heard clearly” from parents, lawmakers, and the FTC “that schools and families want more control over AI products for students.”\n\n“Today, based on their feedback and following an agreement with the Federal Trade Commission (FTC), we’re giving schools and families more control,” Google said.\n\nAs Google explained, K-12 school administrators around the world will see new options appear “in the coming months.” Specifically, administrators can choose to use “a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs.”\n\n“Parents will also be able to do the same at home for their kids’ accounts through Family Link,” Google said.\n\nThe company was less willing to accept the negative characterization of its tools, though. Google reminded schools that they can choose who gets access to AI by grade level, and it defended its AI tools as beneficial to learners, so long as they’re “responsibly designed” and “student-appropriate.”\n\nAccording to Google, its tools are “built with learning guardrails in place that help students think critically rather than getting shortcuts to the answer.” While acknowledging families’ and educators’ concerns, the blog post makes it clear that Google plans to keep building tools to expand its AI user base in schools that opt into AI features.\n\n“As a first step, we are piloting Guided Learning in Search, which walks students through problems step-by-step for a range of homework topics in AI Overviews and AI Mode,” Google said.\n\nMoving forward, Gemini will remain off by default, Google said, and parents and schools will continue receiving notifications when students use Gemini and Search “inside and outside of the classroom.”\n\nPrior to the settlement, child safety advocates, such as Fairplay, urged schools to boycott Google. Fairplay Campaign Director David Monahan warned that “Google has become entwined in education by pretending to be a benevolent partner.”\n\n“Google will always put profits ahead of kids’ well-being,” Monahan said, while urging schools to “kick Google Search to the curb.”\n\nCassie Creswell, executive director of Illinois Families for Public Schools, led a protest outside Google’s Chicago offices, which Ars covered in November. Ahead of the settlement, she said that “the tech industry has taken control of far too much of what our children’s educational experience is like.”\n\n“These decisions should actually be up to educators, families, and elected school boards,” Creswell said. “Schools should say enough is enough—tech companies aren’t in charge of our AI policy.”\n\nOn Wednesday, Fairplay celebrated the FTC settlement as a “big win” for parents, among other groups defending children’s online privacy. Megan Iorio, Senior Counsel and Director of the Platform Governance Program at the Electronic Privacy Information Center, slammed “Google’s rollout of Gemini to schools” as “a blatant violation of kids’ privacy rights.” She urged “all school districts to protect kids’ privacy by turning Google’s AI features off in their schools.”\n\n[](https://arstechnica.com/author/ashleybelanger/)\n\nAshley Belanger Senior Policy Reporter\n\nAshley Belanger Senior Policy Reporter\n\nAshley is a senior policy reporter for Ars Technica, dedicated to tracking social impacts of emerging policies and new technologies. She is a Chicago-based journalist with 20 years of experience.\n\n25 Comments\n\nComments\n\nForum view\n\nLoading comments...\n\nPrev story\n\nNext story\n\nMost Read\n\n1. [](https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/)\n\n1. SpaceX's next Starship flight will shut main engines down 1 second earlier\n\n2. 2. A month after declaring \"Code Red,\" Microsoft suffers another outage\n\n3. 3. The satellite launch market is broken—how might we fix it?\n\n4. 4. Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge\n\n5. 5. Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/MK60gidXRsyISJnQ9XwatU9CGXE=/1200x675/smart/filters:format(webp):quality(85)/26239069-92d6-4170-ab96-8162fc3c9d7e.jpg",
+   "text": "Home\n\nNotícias\n\nTudo sobre Carros\n\n# Nissan confirma dois carros elétricos para o Brasil em 2027\n\nPor Paulo Amaral \\| 17/12/2026 às 09:02\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Auto\n\n:quality(85)/26239069-92d6-4170-ab96-8162fc3c9d7e.jpg)Divulgação/Nissan\n\nDepois de **renovar sua atuação entre os SUVs compactos** com Kicks e Kait, a **Nissan vai ampliar o portfólio brasileiro em 2027** com modelos de categorias superiores. A fabricante confirmou a **chegada de dois carros totalmente elétricos**, desenvolvidos em parceria com a chinesa Dongfeng.\n\nContinua após a publicidade\n\nAs novidades são o **sedan Primera** e o **SUV Arizon**, que já foram flagrados em testes no Brasil. Os dois serão lançados no primeiro trimestre do próximo ano e, inicialmente, terão apenas versões elétricas a bateria por aqui.\n\nA ofensiva, porém, **não termina na dupla**. A Nissan também confirmou o retorno do **X-Trail**, agora equipado com o sistema híbrido e-Power. Com isso, a marca terá três novidades eletrificadas no país no mesmo período, embora apenas duas sejam elétricas que precisam ser recarregadas na tomada.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Como serão os novos carros elétricos da Nissan?\n\nO **Nissan Primera** é um sedan grande **conhecido na China como N7**. Com 4,93 metros de comprimento e entre-eixos de 2,91 metros, ele terá **porte superior ao antigo Sentra** e proposta próxima à de modelos como o BYD Seal. No mercado chinês, oferece motores de 218 cv ou 286 cv e baterias de 56 kWh ou 71 kWh, com autonomia de até 635 km pelo ciclo CLTC.\n\nJá o **Nissan Arizon**, chamado de NX8 na China, é um SUV de cinco lugares com 4,87 metros de comprimento. Por lá, existe em versões totalmente elétricas e com extensor de autonomia, mas a Nissan confirmou que o modelo vendido inicialmente no Brasil será 100% elétrico. A configuração mais potente chega a 340 cv e pode rodar até 650 km pelo ciclo chinês CLTC.\n\n## O que já se sabe sobre os lançamentos?\n\nApesar dos números divulgados na China, a Nissan ainda não revelou quais **baterias, motores, níveis de potência e autonomias** serão oferecidos no Brasil. Os alcances informados pela fabricante asiática seguem o padrão CLTC, que não deve ser confundido com os resultados de homologação do Inmetro. Preços e equipamentos também serão anunciados mais perto da estreia.\n\nO terceiro lançamento será o **X-Trail e-Power**, SUV que poderá levar até sete ocupantes. Nesse sistema, as rodas são movimentadas exclusivamente por motores elétricos, enquanto um propulsor 1.5 turbo a gasolina funciona como gerador de energia. Diferentemente de Primera e Arizon, portanto, ele não precisa ser conectado a um carregador externo.\n\nContinua após a publicidade\n\nA chegada dos novos modelos, aliás, vem em boa hora, já que a Nissan confirmou a aposentadoria de pelo menos 11 carros para um futuro próximo; saiba mais.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
    "images": [
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-640x480.jpeg",
-    "https://cdn.arstechnica.net/wp-content/uploads/2022/06/Ashley-Belanger-400x400.jpg",
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305018954-500x500.jpg"
+    "https://tl.ctcdn.com.br/MK60gidXRsyISJnQ9XwatU9CGXE=/1200x675/smart/filters:format(webp):quality(85)/26239069-92d6-4170-ab96-8162fc3c9d7e.jpg",
+    "https://tl.ctcdn.com.br/ue5Pgp-0lfYKJLlZDPhs7YFCLI0=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "AI",
-    "1"
+    "Brasil",
+    "2027"
    ],
    "searches": [
-    "ai 103",
-    "ai 101",
-    "ai 1880",
-    "ai 101 with brandon leshchinsky",
-    "ai 1ue calor",
-    "ai 103 questions and answers"
+    "brasil 2027",
+    "brasil 2027 economia",
+    "brasil 2027 copa",
+    "brasil 2027 meme",
+    "brasil 2027 musica",
+    "brasil 2027 vidente"
    ]
   },
   {
-   "id": "telligence1057612metaraybanaiglassesmuse",
-   "title": "You can talk to Muse on Meta’s AI smart glasses now",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-   "published": "2026-12-16T18:00:15+00:00",
-   "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
-   "score": 6.22,
+   "id": "umupgradessdsnvmegen4empromocaonaamazon5",
+   "title": "Hora de dar um upgrade: SSDs NVMe Gen4 em promoção na Amazon",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/17/reviews/hora-de-dar-um-upgrade-ssds-nvme-gen4-em-promocao-na-amazon-5/",
+   "published": "2026-12-17T14:51:50+00:00",
+   "summary": "Se o seu computador anda travando por falta de espaço ou você quer mais velocidade no dia a dia, esta é uma boa hora para agir. A Amazon está com uma seleção de SSDs NVMe com interface PCIe Gen4 em oferta — modelos da Western Digital e Kingston que entregam desempenho sólido para quem quer […] O post Hora de dar um upgrade: SSDs NVMe Gen4 em promoção na Amazon apareceu primeiro em Olhar Digital .",
+   "score": 8.96,
    "why": [
-    "2 sites cobrindo",
-    "Tema de alto interesse"
+    "Em alta no Google: hora 1"
+   ],
+   "also_in": [
+    {
+     "source": "Olhar Digital",
+     "url": "https://olhardigital.com.br/2026/12/17/reviews/hora-de-renovar-o-setup-selecao-de-notebooks-em-promocao-na-amazon-2/"
+    },
+    {
+     "source": "Olhar Digital",
+     "url": "https://olhardigital.com.br/2026/12/17/reviews/hora-de-jogar-de-verdade-selecao-de-notebooks-gamer-em-promocao-na-amazon/"
+    },
+    {
+     "source": "Olhar Digital",
+     "url": "https://olhardigital.com.br/2026/12/17/reviews/hora-de-economizar-iphones-apple-em-promocao-na-amazon-36/"
+    }
+   ],
+   "image": "https://m.media-amazon.com/images/I/316eR402YoL._SL500_.jpg",
+   "text": "# Hora de dar um upgrade: SSDs NVMe Gen4 em promoção na Amazon\n\nSe o seu computador anda travando por falta de espaço ou você quer mais velocidade no dia a dia, esta é uma boa hora para agir. A Amazon está com uma seleção de SSDs NVMe com interface PCIe Gen4 em oferta — modelos da Western Digital e Kingston que entregam desempenho sólido para quem quer fazer um upgrade sem complicação. Confira as opções abaixo.\n\n### Western Digital WD Green SN3000 NVMe 500GB\n\nO WD Green SN3000 de 500 GB é uma opção compacta e eficiente para quem precisa de mais agilidade no sistema sem investir em capacidade máxima. Com interface PCIe Gen4 e fator de forma M.2 2280, ele alcança velocidades de leitura de até 5.000 MB/s — uma diferença perceptível na inicialização do sistema operacional e na abertura de aplicativos pesados. Boa pedida para notebooks e desktops compatíveis.\n\nVer na Amazon →\n\n### Kingston NV3 1TB M.2 NVMe Gen4\n\nO Kingston NV3 de 1 TB combina boa capacidade de armazenamento com o desempenho da interface NVMe Gen4 no fator de forma M.2 2280. É uma escolha equilibrada para quem quer espaço de sobra para jogos, arquivos e aplicativos, sem abrir mão de velocidade. Ideal para quem está fazendo o primeiro upgrade de SSD em um desktop ou notebook com slot M.2 disponível.\n\nVer na Amazon →\n\n### Western Digital WD Green SN3000 NVMe 1TB\n\nA versão de 1 TB do WD Green SN3000 é para quem quer o melhor dos dois mundos: a velocidade de até 5.000 MB/s da interface PCIe Gen4 com espaço generoso para guardar tudo em um único drive. O padrão M.2 2280 garante compatibilidade ampla com placas-mãe modernas, e a marca Western Digital ainda traz o respaldo de uma das fabricantes mais tradicionais do segmento de armazenamento.\n\nVer na Amazon →\n\nOfertas de SSDs costumam girar rápido, especialmente em modelos com boa relação custo-benefício como esses. Se algum deles encaixa na sua necessidade, vale acessar o link e garantir o seu antes que o estoque ou a condição mude. Um upgrade de armazenamento é uma das melhorias mais perceptíveis que você pode fazer em qualquer computador.\n\n_Aviso: este artigo contém um ou mais links gerados a partir de um programa de afiliados. O valor não muda para você e o Olhar Digital poderá receber uma comissão. Nenhuma empresa participou da escolha para os links e não existiu aprovação prévia deste conteúdo, que segue independente como sempre foi._\n\nTags: produtos",
+   "text_source": "firecrawl",
+   "images": [
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/hero-ssds-e-armazenamento-17.jpg",
+    "https://m.media-amazon.com/images/I/316eR402YoL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/41jo8xhgyfL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/31R8FbqVPvL._SL500_.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "SSDs",
+    "NVMe",
+    "Gen4"
+   ],
+   "searches": []
+  },
+  {
+   "id": "caaservendidanobrasilvejaprecodaechotime",
+   "title": "\"Alexa com relógio\" começa a ser vendida no Brasil; veja preço da Echo Time",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/smartphone/alexa-com-relogio-comeca-a-ser-vendida-no-brasil-veja-preco-da-echo-time/",
+   "published": "2026-12-17T11:37:54+00:00",
+   "summary": "\"Alexa com relógio\" começa a ser vendida no Brasil; veja preço da Echo Time A Amazon começou a vender oficialmente a Echo Time no Brasil na última quarta-feira (16). O dispositivo chega ao mercado nacional por R$ 1.499 e combina os tradicionais recursos das caixas de som com Alexa com novas funções voltadas para a rotina de sono. A Echo Time foi desenvolvida especialmente para ficar na mesa de cab",
+   "score": 8.76,
+   "why": [
+    "Em alta no Google: hora 1"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/jD1SDhUpk2ZkJsUn8YpLSmAtQd4=/1200x675/smart/filters:format(webp):quality(85)/bfe2b3de-09eb-4cf1-83db-d31b012f7b46.png",
+   "text": "Home\n\nNotícias\n\nTudo sobre Smartphone\n\n# \"Alexa com relógio\" começa a ser vendida no Brasil; veja preço da Echo Time\n\nPor Bruno Bertonzin \\| 17/12/2026 às 08:37\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Mobile\n\n:quality(85)/bfe2b3de-09eb-4cf1-83db-d31b012f7b46.png)Divulgação/Amazon\n\nA Amazon começou a vender oficialmente a Echo Time no Brasil na última quarta-feira (16). O dispositivo chega ao mercado nacional por R$ 1.499 e combina os tradicionais recursos das caixas de som com Alexa com novas funções voltadas para a rotina de sono.\n\nContinua após a publicidade\n\nA Echo Time foi desenvolvida especialmente para ficar na mesa de cabeceira. Um dos seus diferenciais é a possibilidade de personalizar a aparência do relógio com centenas de mostradores, com diferentes estilos e opções de cores.\n\n## Despertador inteligente com Alexa\n\nUm dos principais atrativos da Echo Time é a capacidade de identificar períodos de sono mais leve para definir o melhor momento de acordar o usuário. Com a Alexa+, o dispositivo pode antecipar o despertador em alguns minutos para tornar esse processo mais natural.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nAlém disso, a tela do relógio aumenta o brilho aos poucos antes do horário programado para simular o nascer do sol. O despertador também pode começar com um volume mais baixo e aumentar a intensidade do som de forma gradual.\n\nA ideia é que o aparelho também seja útil na hora de dormir. É possível pedir à Alexa para reproduzir sons relaxantes, como ondas do mar, sem precisar recorrer ao celular.\n\nPara quem se preocupa com a privacidade, a Amazon permite desativar o monitoramento do sono pelo aplicativo Alexa. O recurso também é desabilitado ao desligar os microfones por meio de um botão físico no aparelho.\n\n## Controle da casa inteligente\n\nAssim como os demais dispositivos da linha Echo, o relógio permite controlar dispositivos de casa inteligente por comandos de voz e configurar rotinas automatizadas.\n\nÉ possível, por exemplo, sincronizar o despertador com lâmpadas inteligentes para iluminar o quarto aos poucos, programar a abertura de cortinas motorizadas ou ajustar a temperatura do ambiente antes de dormir.\n\nA compatibilidade com a Alexa+ também permite ter conversas mais naturais com a assistente virtual e obter respostas personalizadas de acordo com as preferências do usuário.\n\nContinua após a publicidade\n\n## Preço e disponibilidade\n\nA Amazon Echo Time já está disponível oficialmente no Brasil por R$ 1.499.\n\nA compra do dispositivo também dá direito a três meses gratuitos de Amazon Music Unlimited e Audible para novos assinantes dos respectivos serviços.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/jD1SDhUpk2ZkJsUn8YpLSmAtQd4=/1200x675/smart/filters:format(webp):quality(85)/bfe2b3de-09eb-4cf1-83db-d31b012f7b46.png",
+    "https://tl.ctcdn.com.br/o6gnMyh1LIY2YlkSsuXve540rp8=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Brasil",
+    "Echo",
+    "Time"
+   ],
+   "searches": [
+    "echo time brasil"
+   ]
+  },
+  {
+   "id": "02tiktokeudsafineaddictivedesignfeatures",
+   "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
+   "published": "2026-12-17T13:07:21+00:00",
+   "summary": "TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its addictive design\" on its users. The European Commission says it found that TikTok features such as infinite scroll, autoplay, short videos, and personalised feeds lead to \"excessive and compulsive use of the […]",
+   "score": 5.85,
+   "why": [
+    "2 sites cobrindo"
    ],
    "also_in": [
     {
      "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
-    },
-    {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+     "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/"
     }
    ],
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "text": "# You can talk to Muse on Meta’s AI smart glasses now\n\nMuse is arriving on Meta’s glasses in beta, but not all of the features are ready to go.﻿\n\nMuse is arriving on Meta’s glasses in beta, but not all of the features are ready to go.﻿\n\nbyStevie Bonifield\n\nDec 16, 2026, 1:30 PM EST\n\n3Comments (All New)\n\nPhoto: Amelia Holowaty Krales / The Verge\n\nPart Of\\\n\\\nAll the latest news on Meta’s cute, creepy Muse AI agent\\\n\\\nsee all updates\n\n[](https://www.theverge.com/authors/stevie-bonifield)\n\nStevie Bonifieldis a news writer covering all things consumer tech. Stevie started out at Laptop Mag writing news and reviews on hardware, gaming, and AI.\n\nMeta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse’s name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you’re shopping, asking for the next step on a travel itinerary you gave Muse, or telling the AI to add an event you spot on a flyer to your calendar. You can continue your conversations and tasks with Muse across different devices, like asking Muse to edit a document from your glasses and checking its changes on your phone.\n\nMeta says the beta is “starting with a focused set of experiences,” so there are some features that aren’t supported yet, including some music integrations, Live AI, autocapture, and navigation experiences. You can switch between Muse and Meta AI in your glasses settings if you need one of those features, but you can only have one of the AI assistants active at a time.\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\n_The Verge_’s Victoria Song found the current Muse Spark AI model powering the Ray-Ban Meta Audio is alright for basic queries and tasks like setting reminders, but often gets confused by more complex commands. The fully-fledged Muse agent may be better at handling complicated or multi-step tasks, but we’ll have to try it out to see how much of an improvement it offers. In our earlier test runs with Muse, it was able to clear out emails and handle shopping requests, although the amount of data it can access has raised privacy concerns.\n\nThe Muse beta will be available on Meta Glasses, Ray-Ban Meta (Gen 3), Ray-Ban Meta (Gen 2), Ray-Ban Meta Audio, Oakley Meta HSTN, Oakley Meta Vanguard.\n\n3 Comments\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Stevie Bonifield\n\n## More in: All the latest news on Meta’s cute, creepy Muse AI agent\n\nMuse AI now has a Windows app\n\nJay PetersDec 156\n\nMeta is testing Muse in its business plans.\n\nJay PetersDec 101\n\nThe Muse AI agent is now available in Messenger and Facebook.\n\nJay PetersDec 92\n\n## Most Popular\n\nMost Popular\n\n1. Gemini’s computer use is now free on Mac\n\n2. ChatGPT’s Skydive is a wild vision of the AI computer future\n\n3. Grand Theft Auto VI on PS5 is discounted for the first time\n\n4. I tried Apple’s new indoor security camera\n\n5. Nintendo’s Switch 2 Pro Controller is receiving a rare discount right now\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\\\n\\",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23951406/STK051_VRG_Illo_N_Barclay_6_tiktok.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "text": "# TikTok hit with record $1.6 billion EU fine over ‘addictive’ design\n\nThe European Commission says features like short videos, infinite scroll, and autoplay have a harmful impact on users.﻿\n\nThe European Commission says features like short videos, infinite scroll, and autoplay have a harmful impact on users.﻿\n\nbyJess Weatherbed\n\nDec 17, 2026, 8:07 AM EST\n\n4Comments (All New)\n\nIllustration by Nick Barclay / The Verge\n\n[](https://www.theverge.com/authors/jess-weatherbed)\n\nJess Weatherbedis a news writer focused on creative industries, computing, and internet culture. Jess started her career at TechRadar, covering news and hardware reviews.\n\nTrinity Player\n\nListen now\n\nListen to this article now\n\n3 min listen\n\n**Powered by** Trinity Audio\n\nEnglishDeutschFrançaisEspañol中文Italiano\n\n1.0x\n\n0.50.60.70.80.91.01.11.21.31.41.51.61.71.81.92.0\n\nTikTok has been fined €1.91 billion (about $1.6 billion) under the European Union’s online protection laws for “neglecting the harmful impact of its addictive design” on its users. The European Commission says it found that TikTok features such as infinite scroll, autoplay, short videos, and personalised feeds lead to “excessive and compulsive use of the app,” and is now requiring the video platform to change its design, which includes disabling addictive features.\n\n“We cannot accept that social media platforms put profits over well-being, and today’s decision proves it. TikTok’s addictive design poses serious well-being risks to all users,” EU tech chief Henna Virkkunen said in a statement. “The app functions like a slot machine, that even minors can access 24/7. To protect EU users’ well-being, TikTok must now adapt its design and set effective usage boundaries and safeguards.”\n\n### Related\n\n- TikTok’s For You page needs to change, says the EU\n\nIt’s the largest penalty ever handed out under the EU’s Digital Services Act (DSA), which imposes sweeping rules for online platforms around advertising, transparency, and moderation, and follows the bloc’s preliminary ruling in February that TikTok’s “addictive design” may be violating those laws. The fine is significantly more than the previous record, which saw AliExpress slapped with a €550 million (about $588 million) DSA penalty in July.\n\nIn today’s announcement, the European Commission says TikTok failed to put sufficient measures in place to protect its users from harms stemming from addictive design features, and that tools TikTok introduced, including screen time limits, “do not effectively help users manage their time on the platform.” Data cited by the Commission finds that 15 percent of minors spend more than four hours a day on the platform, and that 29 percent of teens between 13 and 17 spend more time than intended on TikTok.\n\nTikTok now has until the end of May 2027 to respond with measures to remedy the DSA infringements, which include removing key addictive features such as infinite scroll, preventing minors from using the service at night, and implementing effective screen time breaks. Failure to comply may result in TikTok being charged unspecified periodic penalty payments. We have reached out to TikTok for comment.\n\n4 Comments\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Jess Weatherbed\n\n## Most Popular\n\nMost Popular\n\n1. Avengers: Doomsday is the quintessential Marvel disappointment\n\n2. ChatGPT’s Skydive is a wild vision of the AI computer future\n\n3. Avengers: Doomsday’s post-credits scene is exclusive to ‘Infinity Vision’\n\n4. Grand Theft Auto VI on PS5 is discounted for the first time\n\n5. Detroit can’t hide from Chinese cars forever\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\\\n\\",
    "text_source": "firecrawl",
    "images": [
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STEVIE_BONIFIELD_BLURPLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
-    "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+    "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23951406/STK051_VRG_Illo_N_Barclay_6_tiktok.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23951406/STK051_VRG_Illo_N_Barclay_6_tiktok.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23951406/STK051_VRG_Illo_N_Barclay_6_tiktok.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/author_profile_images/195820/JESSICA_WEATHERBED.0.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
+    "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features"
    ],
    "videos": [],
    "keywords": [
-    "Muse",
-    "Meta",
-    "AI"
+    "1",
+    "6",
+    "EU"
    ],
    "searches": [
-    "muse meta ai how to use",
-    "muse meta ai",
-    "muse meta ai whatsapp",
-    "muse meta ai agent",
-    "muse meta ai review",
-    "muse meta ai mark zuckerberg"
+    "napoleon 1 vs 6 europe",
+    "season 1 episode 6 euphoria"
+   ]
+  },
+  {
+   "id": "dasplacasdevideoradeonnasproximassemanas",
+   "title": "AMD planeja novo aumento no preço das placas de vídeo Radeon nas próximas semanas",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/hardware/amd-planeja-novo-aumento-no-preco-das-placas-de-video-radeon-nas-proximas-semanas/",
+   "published": "2026-12-17T13:54:00+00:00",
+   "summary": "AMD planeja novo aumento no preço das placas de vídeo Radeon nas próximas semanas A AMD notificou seus parceiros comerciais de um novo aumento de preço , relacionado às memórias GDDR6 — utilizadas em placas de vídeo Radeon RX 9000 e RX 7000 . O reajuste ocorrerá ainda em dezembro e terá um impacto direto no valor final do produto nas lojas durante o primeiro trimestre de 2027. De acordo com o fóru",
+   "score": 4.9,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/HOUAEhv8XQBhEnUqjfDCpsT_KcU=/1200x675/smart/filters:format(webp):quality(85)/e0d5291c-cb6e-4cd8-9acb-77329bd77da3.png",
+   "text": "Home\n\nNotícias\n\nTudo sobre Hardware\n\n# AMD planeja novo aumento no preço das placas de vídeo Radeon nas próximas semanas\n\nPor Diego Corumba \\| 17/12/2026 às 10:54\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctup/ \"CTUP\")\n\n:quality(85)/e0d5291c-cb6e-4cd8-9acb-77329bd77da3.png)Divulgação/XFX\n\nA **AMD** notificou seus parceiros comerciais de um **novo aumento de preço**, relacionado às **memórias GDDR6** — utilizadas em placas de vídeo **Radeon RX 9000** e **RX 7000**. O reajuste ocorrerá ainda em dezembro e terá um impacto direto no valor final do produto nas lojas durante o primeiro trimestre de 2027.\n\nContinua após a publicidade\n\nDe acordo com o fórum Channel Gate, **é esperado um acréscimo entre US$ 50 e US$ 60**, o que representa uma escalada de aproximadamente 20%. As mudanças serão realizadas por conta da crise crescente de memória RAM no mercado, que atinge todos os fabricantes desde o ano passado.\n\nÉ relatado que a AMD não é a única que sofrerá com os aumentos, já que a **GeForce RTX 5050**, da **NVIDIA,** também utiliza módulos GDDR6. Os hardwares com GDDR7 serão impactados, o que **eleva o preço das demais GPUs RTX 50 da mesma forma**.\n\nNa prática, quem não aproveitou para comprar a sua placa de vídeo durante a **Black Friday** e datas como **11 do 11** ou **12 do 12** terá de gastar mais nas próximas semanas. Ainda não há uma previsão para a crise atual ser encerrada, logo a tendência é ver valores cada vez mais elevados de 2027 em diante.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Aumento de GPUs AMD em 2026\n\nAntes mesmo desse ajuste da fabricante, a ASRock implementou novos valores para as suas GPUs Radeon RX 7000 e RX 9000. Não foi revelado se o acréscimo já está relacionado às memórias GDDR6 ou se foi uma alteração da própria companhia. A alta chegou a quase US$ 100:\n\n- **Radeon AI PRO R9700:** +US$ 90\n\n- **Radeon RX 9070 XT:** +US$ 37\n\n- **Radeon RX 9070 GRE:** +US$ 53\n\n- **Radeon RX 9060 XT 16G:** +US$ 7,50\n\n- **Radeon RX 7650 GRE:** +US$ 75\n\nIsso significa que, se não houver relação com a movimentação, a partir do mês de janeiro os valores subirão novamente para a ASRock. As demais companhias parceiras da AMD mantiveram os custos, mas o comunicado já adianta que isso não vai durar por muito tempo. Nenhum fabricante se pronunciou oficialmente sobre os acréscimos.\n\nA crise de memória RAM e armazenamento já afeta os consumidores desde o fim de 2025, com escassez no estoque das principais lojas e fábricas. Grande parte da produção foi voltada para data centers e servidores de inteligência artificial — o que fez os preços dispararem.\n\nO mercado segue sem uma previsão de retornar aos custos antigos, o que leva o público a continuar vendo GPUs, processadores, notebooks e diversos outros eletrônicos com preços cada vez mais altos em 2027.\n\nPara completar, recentemente a AMD revelou falhas graves em GPUs Radeon; modelos antigos não receberão correção e deixa usuários preocupados.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/HOUAEhv8XQBhEnUqjfDCpsT_KcU=/1200x675/smart/filters:format(webp):quality(85)/e0d5291c-cb6e-4cd8-9acb-77329bd77da3.png",
+    "https://tl.ctcdn.com.br/BQ8JXk5xMZFP3uPXLvoq-Pi6mn0=/216x0/e6220043-ae7b-4bbe-b486-19e4ce1b8dc1.png",
+    "https://tl.ctcdn.com.br/L-fhKbnK5kUszLqxxSUL7AHol84=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Radeon"
+   ],
+   "searches": [
+    "radeon 9070 xt",
+    "radeon rx 9060 xt",
+    "radeon rx 9070 xt",
+    "radeon 780m",
+    "radeon 660m",
+    "radeon"
    ]
   },
   {
@@ -243,7 +331,7 @@
    "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
    "published": "2026-12-16T10:00:00+00:00",
    "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having…",
-   "score": 5.72,
+   "score": 4.86,
    "why": [
     "2 sites cobrindo",
     "Tema de alto interesse"
@@ -280,251 +368,169 @@
    ]
   },
   {
-   "id": "lvechippropriodeiaemparceriacomabroadcom",
-   "title": "SpaceX desenvolve chip próprio de IA em parceria com a Broadcom",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/16/pro/spacex-desenvolve-chip-proprio-de-ia-em-parceria-com-a-broadcom/",
-   "published": "2026-12-16T22:55:08+00:00",
-   "summary": "Projeto busca reduzir dependência da Nvidia e pode chegar à fabricação em 2028; produção deve ficar a cargo da taiwanesa TSMC O post SpaceX desenvolve chip próprio de IA em parceria com a Broadcom apareceu primeiro em Olhar Digital .",
-   "score": 4.83,
+   "id": "girloginapos3paginasdebuscanomodoanonimo",
+   "title": "Google passa a exigir login após 3 páginas de busca no modo anônimo",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/apps/google-passa-a-exigir-login-apos-3-paginas-de-busca-no-modo-anonimo/",
+   "published": "2026-12-17T12:30:45+00:00",
+   "summary": "Google passa a exigir login após 3 páginas de busca no modo anônimo O Google começou a exigir que os usuários façam login em uma conta para acessar resultados de pesquisa a partir da quarta página. A restrição limita a navegação sem autenticação aos primeiros 30 links, distribuídos em três páginas com dez resultados cada. Ao tentar avançar, a plataforma mostra uma mensagem que solicita a identific",
+   "score": 4.81,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://olhardigital.com.br/wp-content/uploads/2025/10/broadcom-1-1024x633.jpg",
-   "text": "# SpaceX desenvolve chip próprio de IA em parceria com a Broadcom\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nA SpaceX, empresa aeroespacial de Elon Musk, está desenvolvendo um chip próprio de inteligência artificial (IA) em parceria com a Broadcom. O projeto pode reduzir a dependência da companhia em relação à Nvidia, uma das principais fornecedoras de processadores utilizados no treinamento e na operação de sistemas de IA.\n\nContinua após a publicidade\n\nAs informações foram divulgadas pela _Reuters_ nesta quarta-feira (16), com base em relatos de duas pessoas familiarizadas com os planos. Segundo uma delas, a SpaceX pretende começar a produzir o componente em meados de 2028. No entanto, o projeto ainda pode demorar: as fontes afirmaram que o desenho do chip talvez só esteja pronto para fabricação em 2029.\n\nA produção ficaria a cargo da TSMC, fabricante de semicondutores de Taiwan. De acordo com a reportagem, os planos não incluem utilizar a Terafab, fábrica de chips que está sendo construída no Texas (EUA) por Tesla e SpaceX.\n\nLeia também\n\n- \\\n**Notebook de presente: qual Dell 14 ou Dell 15 dar para cada pessoa** \\\n\\\nLounge Dell,Produtos e Reviews7 min\n- \\\n**Bill Gates recomenda cinco livros para ler nas férias; veja a lista** \\\n\\\nPro5 min\n- \\\n**Senado aprova projeto que cria regras para big techs no Brasil** \\\n\\\nPro4 min\n\n**Leia mais:**\n\n- SpaceX lança foguete com carga secreta para agência de inteligência dos EUA\n- SpaceX prepara primeiro lançamento da Starship na Flórida e testa propulsor\n- SpaceX prepara voo da Starship com tentativa de recuperação inédita\n\nDe acordo com a reportagem, os planos não incluem utilizar a Terafab, fábrica de chips que está sendo construída no Texas (EUA) por Tesla e SpaceX – Imagem: Ascannio/Shutterstock\n\n## Broadcom ajudará a desenvolver o processador\n\n- A parceria aproxima a SpaceX da Broadcom, empresa que vem ampliando sua atuação no mercado de chips especializados para IA;\n- A companhia já trabalha com grandes empresas de computação em nuvem, como o Google, no desenvolvimento de processadores voltados a aplicações de IA;\n- Esse tipo de componente pode ser projetado para tarefas específicas, oferecendo alternativas aos processadores de uso mais amplo fornecidos por empresas como a Nvidia;\n- Para a SpaceX, desenvolver um chip próprio pode representar maior controle sobre os componentes utilizados em sua infraestrutura tecnológica e reduzir a dependência de fornecedores externos.\n\n## Projeto não será fabricado na Terafab\n\nApesar de a SpaceX também participar da construção da Terafab, no Texas, a unidade não deve ser responsável pela fabricação do novo chip. Segundo as fontes ouvidas pela _Reuters_, a empresa pretende contratar a TSMC para produzir o componente.\n\nA Terafab é um projeto de fabricação de semicondutores associado a Elon Musk e às empresas Tesla e SpaceX. A iniciativa busca ampliar a capacidade de produção de chips para atender às necessidades tecnológicas dos negócios do empresário.\n\nA _Reuters_ informou que SpaceX, Broadcom e Nvidia não responderam imediatamente aos pedidos de comentário. A TSMC, por sua vez, recusou-se a comentar.\n\nRodrigo Mozelli\n\nRodrigo Mozelli é jornalista formado pela Universidade Metodista de São Paulo (UMESP) e, atualmente, é redator do Olhar Digital.\n\nVer todos os artigos →",
+   "image": "https://tl.ctcdn.com.br/wHS3Lw9nhshQMJqhYtvg0Ggc3tU=/1200x675/smart/filters:format(webp):quality(85)/473a6d1c-ab4f-408c-b83e-7128b3e08bd2.png",
+   "text": "Home\n\nNotícias\n\nTudo sobre Apps\n\n# Google passa a exigir login após 3 páginas de busca no modo anônimo\n\nPor Viviane França \\| 17/12/2026 às 09:30\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Link\n\n:quality(85)/473a6d1c-ab4f-408c-b83e-7128b3e08bd2.png)Marcelo Fischer/Canaltech\n\nO Google começou a exigir que os **usuários façam login** em uma conta para acessar resultados de pesquisa a partir da quarta página. A restrição limita a navegação sem autenticação aos primeiros 30 links, distribuídos em três páginas com dez resultados cada. Ao tentar avançar, a plataforma mostra uma mensagem que solicita a identificação do usuário para liberar o restante da busca.\n\nContinua após a publicidade\n\nA mudança foi identificada pelo portal Search Engine Roundtable e confirmada em testes do PCMag e do Canaltech. Nos testes do PCMag, o Google solicitou a resolução de um CAPTCHA com seleção de imagens ao avançar para a terceira página e passou a exigir login na quarta. Já nas verificações do Canaltech, a navegação ocorreu normalmente até a terceira página, e o **bloqueio apareceu apenas na tentativa de acessar a quarta**.\n\nAté o momento, a limitação afeta apenas **navegadores para desktop**. Em celulares, ainda é possível avançar além dos primeiros 30 resultados sem entrar em uma conta, mesmo em uma guia anônima.\n\nA alteração também **gerou reclamações no Reddit** e afetou ferramentas de marketing digital e SEO, como Accuranker, DataforSEO, Semrush e Keyword.com. Os serviços enfrentam dificuldades para acompanhar o posicionamento de sites entre as posições 31 e 100 do Google, em meio à implantação da atualização de algoritmo December 2026 core update.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Por que o Google está solicitando login na guia anônima?\n\nO Google ainda **não apresentou uma explicação oficial** para a mudança. A mensagem exibida na tela de bloqueio, porém, indica uma justificativa: “Faça login para verificar se você é humano e ver mais resultados”.\n\nA medida pode fazer parte dos esforços da empresa para **combater o scraping**, processo de extração automatizada de informações de páginas da internet. O Google enfrenta um aumento na atividade de robôs que coletam dados da SERP (página de resultados de pesquisa), incluindo ferramentas de inteligência artificial, e mantém disputas legais com serviços especializados nesse tipo de extração, como o SerpApi.\n\nNos últimos anos, a companhia adotou outras medidas para dificultar essa atividade. Em 2025, o Google removeu o parâmetro num=100, que permitia carregar até 100 resultados de uma só vez. Em julho, começou a testar redirecionamentos do tipo goto nos links de pesquisa, e a frequência de **verificações humanas por CAPTCHA também aumentou**. Há cerca de um ano, a empresa estava contratando um engenheiro especializado em técnicas antirraspagem.\n\nA decisão também acompanha um movimento de outras plataformas para restringir a coleta automatizada de conteúdo, especialmente diante do avanço da inteligência artificial. Em outubro, o Reddit anunciou testes para solicitar login de visitantes com o objetivo declarado de dificultar o scraping de dados por IA.\n\nSe você gostou do conteúdo, talvez também se interesse por conferir “ Modo anônimo no ChatGPT: veja como usar os chats temporários na IA”.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
    "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2025/10/broadcom-1-1024x633.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/spacex-3.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/IMG_8372-dell-intel.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/bill_gates-1.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/congresso-nacional-2.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2025/10/broadcom-1-1024x633.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/03/mozelli-150x150.jpg"
+    "https://tl.ctcdn.com.br/wHS3Lw9nhshQMJqhYtvg0Ggc3tU=/1200x675/smart/filters:format(webp):quality(85)/473a6d1c-ab4f-408c-b83e-7128b3e08bd2.png",
+    "https://tl.ctcdn.com.br/J7w0U9DjBoO7K9rzi3LuQRIBl04=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "3"
+   ],
+   "searches": []
+  },
+  {
+   "id": "popscicomsciencenewpristinegalaxybigbang",
+   "title": "Astronomers find the most pristine galaxy ever observed",
+   "source": "Popsci",
+   "url": "https://www.popsci.com/science/new-pristine-galaxy-big-bang/",
+   "published": "2026-12-16T16:00:00+00:00",
+   "summary": "UMP-DLA-1 almost entirely made from hydrogen and helium created in the big bang. The post Astronomers find the most pristine galaxy ever observed appeared first on Popular Science .",
+   "score": 4.53,
+   "why": [
+    "2 sites cobrindo"
+   ],
+   "also_in": [
+    {
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
+    }
+   ],
+   "image": "https://www.popsci.com/wp-content/uploads/2026/12/pristine-galaxy-lead.png?quality=85",
+   "text": "# Astronomers find the most pristine galaxy ever observed\n\nThis artist’s illustration shows the newly discovered galaxy, UMP-DLA-1, positioned in front of a distant quasar—a supermassive black hole at the center of a galaxy that is actively feeding on nearby gas and releasing tremendous amounts of energy in the process.\n_Image: International Gemini Observatory/NOIRLab/NSF/AURA/M. Garlick_\n\nSome galaxies are known for their enormous black holes with star-filled arms swirling around. Some nebulas get nicknames due to their shapes like the Running Chicken Nebula, Betta Fish Nebula, or Ring Nebula. Galaxy UMP-DLA-1 may earn the nickname the Mr. Clean galaxy since this newly discovered galaxy is known for being clean. Chemically clean, that is.\n\nThe galaxy is about 12.6 billion light-years away from Earth, and is the most pristine galaxy in the early universe observed to date. In this case, clean means that it lacks many of the chemical elements required to forge life. A study published today in the journal _Nature_ details how UMP-DLA-1 opens a window into how our universe’s very first stars formed.\n\n## Where does star stuff come from?\n\nUMP-DLA-1 is so far away that it takes its light 12.6 billion years to reach Earth. Using the Gemini South telescope in Chile, an international team of researchers was able to look back and see this galaxy as it was 1.1 billion years after the big bang.\n\nAfter the big bang (13.8 billion years ago), the universe rapidly expanded. It then cooled and transformed from a big bushel of energy and particles into galaxies, stars, planets, and then life. While astronomer Carl Sagan’s notion that “we’re made of star stuff” may sound more like poetry than science, it is really true. Most of the atoms that make up everything on Earth formed inside of the cores of burning stars, like those that formed after the big bang.\n\nBillions of years ago, the stellar fusion was not producing the elements needed for life (carbon, oxygen, iron, etc.), which astronomers call metals. At this time before stellar-fusion, only the simplest atoms existed—helium and hydrogen. So if astronomers can look far back enough in our universe’s history, they should be able to spot galaxies mostly made of hydrogen and helium and little to no metals.\n\n## A chance encounter\n\nUMP-DLA-1 was discovered serendipitously while using the Gemini South observatory for a program called GHOSTLy. The program’s main objective is to use the Gemini High-Resolution Optical SpecTrograph (GHOST) to better understand the large-scale structure of the universe by observing and analyzing the cosmic web. The cosmic web forms the large-scale backbone of the universe. By using very luminous and distant sources, such as active black holes, astronomers can identify where light is absorbed by galaxies and galaxy clusters.\n\n“Instead of only passing through the cosmic web, one particular line of sight intersected UMP-DLA-1,” Sarah Bosman, a study author and astronomer at the University of Heidelberg and Max Planck Institute for Astronomy in Germany, said in a statement\n\nThe light intersecting UMP-DLA-1 comes from a quasar. These supermassive black holes at the center of a galaxy actively feed on nearby gas and then release huge amounts of energy. Just like a cloud passing in front of the sun, UMP-DLA-1’s presence over the intense light of the quasar at the center of the galaxy revealed its presence.\n\nGemini South, one half of the International Gemini Observatory which is supported in part by the U.S. National Science Foundation and operated by NSF NOIRLab, sits high atop Cerro Pachón in Chile, surrounded by gems of the southern night sky. One of these gems, the center of our Milky Way, is also the center of this image. The heart of our galaxy, densely packed with stars, is home to a supermassive black hole, known as Sagittarius A\\*, surrounded by the colossal clouds of cosmic dust of the Great Rift. While difficult to see in this image, these dark clouds house many interesting and beautiful deep-sky objects, like Ptolemy’s Cluster (Messier 7) and the Cat’s Paw Nebula (NGC 6334). Below the densest part of the Milky Way in this image is the constellation Scorpius (the Scorpion), which is best seen from southern latitudes. Its three-pronged ‘head’ and ‘claws’ stretch out from the ‘heart of the scorpion’, the bright red supergiant star Antares. To the right of Scorpius is the large deep red emission nebula Sh2-27, surrounding the star Zeta Ophiuchi. With all these dazzling objects, the southern sky is a favorite for astronomers and astrophotographers alike. This photo was taken as part of the NOIRLab 2022 Photo Expedition to all the NOIRLab sites. Petr Horálek, the photographer, is a NOIRLab Audiovisual Ambassador. Fulldome and 360 panorama versions of this photo are available. International Gemini Observatory\n\n## Lean and clean\n\nAccording to the team, UMP-DLA-1 is very small, likely containing fewer than 10,000 stars. By comparison, our home Milky Way galaxy has 100 to 400 billion stars. Even with the best telescopes in the world, a tiny galaxy like UMP-DLA-1 cannot be detected by just using its starlight alone. The only reason the team was able to spot and observe UMP-DLA-1 was this chance alignment with a bright background source and GHOST’s high-resolution and sensitivity.\n\nUMP-DLA-1 is the first in a new category of galaxy due to how few metals exist there. In this new category, the amounts of carbon and oxygen are so low that low-mass stars cannot form efficiently. Inside of UMP-DLA-1, carbon atoms are 11,000 times more rare than in our solar system. In environments like this with such a lack of heavy elements, astronomers believe that the star-making process is very different than elsewhere in the universe where more metals exist. Models of how stars form in these metal-poor environments are now testable for the first time, thanks to the discovery of UMP-DLA-1.\n\nAnother surprise was how UMP-DLA-1 is seen in its primitive state, about 1.1 billion years after the big bang. This is a fairly long time after the first stars formed. That occurred less than 0.1 billion years after the big bang. Some hypotheses propose that the explosive deaths of these first stars “polluted” most of the Universe with heavy elements, but the discovery of UMP-DLA-1 shows that untouched, pristine gas reservoirs survived for a surprisingly long time.\n\n“Before the discovery of UMP-DLA-1, such a pristine galaxy was not expected to exist at this epoch in the Universe,” added Bosman. “This implies a possible change of direction in our hunt to find examples of completely pristine first-generation stars.”\n\nInstead of looking to ever-larger distances to see these early systems, they can be found still forming long after those first generation of stars was born.\n\n## The cosmic time machine\n\nUMP-DLA-1 also gives astronomers a direct view of the chemical makeup left over by the large, low-metallicity stars that died out long before the present day. The team found that UMP-DLA-1 has an elevated oxygen-to-carbon ratio. This is likely a close representation of the chemical abundances left over from the universe’s first- or early second-generation stars.\n\n“Astronomy allows us to look back in time, and this galaxy offers one of the clearest views yet of the Universe before it became enriched with the elements that make planets and life possible,” said Martin Still, National Science Foundation Program Director for the International Gemini Observatory. “Discoveries like this showcase the scientific value of the International Gemini Observatory and the importance of sustained international partnerships in advancing humanity’s understanding of where we come from.”\n\nIn the future, the team looks forward to high-resolution surveys that will search for and uncover more ultra-metal-poor galaxies like UMP-DLA-1. A full census of these types of galaxies and their chemical abundance patterns will help improve our understanding of the universe’s chemical evolution and how many stars lived and died in order for life on Earth to form.\n\nGemini South is one half of the International Gemini Observatory, an international collaboration led by the United States National Science Foundation, in partnership with Canada, Chile, Brazil, Argentina, and the Republic of Korea, and operated by NSF NOIRLab.\n\n### Best of What’s New 2026\n\nThe 60 greatest innovations of the year.\n\nSee it",
+   "text_source": "firecrawl",
+   "images": [
+    "https://www.popsci.com/wp-content/uploads/2026/12/pristine-galaxy-lead.png?quality=85",
+    "https://www.popsci.com/wp-content/uploads/2026/12/pristine-galaxy-lead.png?quality=85&w=1200",
+    "https://www.popsci.com/wp-content/uploads/2026/12/pristine-galaxy-lead.png?quality=85&w=2000",
+    "https://www.popsci.com/wp-content/uploads/2026/12/gemini-south-embed.jpg?strip=all&quality=85",
+    "https://www.popsci.com/wp-content/uploads/2026/12/best-of-whats-new-popular-science-2026.png?quality=85&w=300"
+   ],
+   "videos": [],
+   "keywords": [
+    "Astronomers",
+    "find",
+    "most"
+   ],
+   "searches": []
+  },
+  {
+   "id": "rolaocomputadorentendaosriscosenvolvidos",
+   "title": "ChatGPT agora controla o computador; entenda os riscos envolvidos",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/chatgpt-agora-controla-o-computador-entenda-os-riscos-envolvidos/",
+   "published": "2026-12-17T14:34:28+00:00",
+   "summary": "A ferramenta da OpenAI pode facilitar o uso do computador, mas erros de execução e o armazenamento de transcrições levantam dúvidas O post ChatGPT agora controla o computador; entenda os riscos envolvidos apareceu primeiro em Olhar Digital .",
+   "score": 4.34,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/skydive-chatgpt-entry-point-1024x576.jpg",
+   "text": "A nova interface Skydive , da OpenAI, permite que o ChatGPT controle o computador por comandos de voz ou texto. A ferramenta promete agilizar tarefas e ampliar a acessibilidade, mas também levanta preocupações sobre segurança e privacidade. Para funcionar, o sistema precisa acessar a tela e o microfone do usuário, o que abre discussões sobre a exposição de informações pessoais. Segundo a OpenAI, o Skydive responde 17 vezes mais rápido do que o recurso anterior de controle do computador. – Imagem: Reprodução/OpenAI ChatGPT pode executar tarefas em diferentes aplicativos Com o Skydive, o ChatGPT consegue abrir programas, interpretar informações exibidas na tela e executar instruções dentro dos aplicativos. Em um vídeo de demonstração divulgado com a atualização, a OpenAI mostrou o sistema consultando o conteúdo de um compromisso na agenda e movimentando o item a pedido do usuário. Na mesma demonstração, o recurso abre a câmera do computador para ler uma receita de brownie e registrar as instruções. A proposta é permitir que as pessoas deleguem tarefas à inteligência artificial sem precisar executar cada etapa manualmente. Segundo a OpenAI, o Skydive responde 17 vezes mais rápido do que o recurso anterior de controle do computador do ChatGPT. No benchmark OSWorld 2.1, teste de desempenho em tarefas computacionais, o tempo médio para concluir uma atividade caiu de aproximadamente 11 minutos para cerca de dois minutos. A ferramenta também pode orientar usuários sobre como utilizar aplicativos que desconhecem e oferecer opiniões sobre suas ideias. Acessibilidade está entre os benefícios potenciais Um dos usos mais relevantes pode envolver pessoas com condições que afetam a destreza manual, como Parkinson e artrite avançada. Para esse público, a possibilidade de controlar o computador por comandos de voz pode facilitar a realização de diferentes atividades. Em outro vídeo promocional, o engenheiro da OpenAI Ryan Hileman explicou que sua própria condição relacionada à destreza manual influenciou seu trabalho no desenvolvimento do Skydive. Segundo ele, o recurso finalmente permite trabalhar na velocidade que deseja. “Com o Skydive, acredito que estamos entrando em uma era completamente nova, em que somos mais rápidos do que o teclado e o mouse”, afirmou. O controle por voz pode facilitar o uso do computador por pessoas com Parkinson ou artrite avançada. No entanto, falhas na interpretação de comandos podem levar à exclusão acidental de arquivos ou ao envio de documentos para destinos errados. – Imagem: Jutharat Jaroenwong/Shutterstock Controle por IA traz riscos de segurança e privacidade Apesar das possibilidades, permitir que o ChatGPT opere diretamente no computador também exige cautela. O chatbot ainda está sujeito a falhas e alucinações, quando produz informações incorretas ou interpreta instruções de maneira equivocada. Grupos de proteção infantil também já apontaram a ferramenta como um risco para adolescentes. Na prática, erros de execução podem levar à exclusão acidental de arquivos, ao envio de documentos para destinos errados ou à realização de comandos indesejados. A OpenAI afirma que o Skydive interrompe a operação para solicitar uma revisão antes de excluir arquivos permanentemente ou enviar mensagens. Para as demais atividades, recomenda que os usuários acompanhem o que o sistema está fazendo. Essa orientação, porém, contrasta com a proposta apresentada no vídeo de demonstração: utilizar o computador enquanto se realiza outra atividade. A necessidade de monitorar as ações da inteligência artificial pode limitar justamente a conveniência que a ferramenta pretende oferecer. A privacidade também merece atenção. Para funcionar, o Skydive exige uma transmissão ao vivo da área de trabalho e acesso ao microfone. A OpenAI afirma que não armazena vídeos ou áudios capturados durante o uso e que esses dados não são utilizados para treinar seus modelos. A empresa, entretanto, admite que pode salvar uma transcrição das interações. Para quem não deseja compartilhar informações sobre o uso do computador, esse registro pode ser um motivo para evitar o recurso. O post ChatGPT agora controla o computador; entenda os riscos envolvidos apareceu primeiro em Olhar Digital .",
+   "text_source": "rss",
+   "images": [
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/skydive-chatgpt-entry-point-1024x576.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/comando-de-voz-1024x576.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "ChatGPT",
+    "agora",
+    "controla"
+   ],
+   "searches": []
+  },
+  {
+   "id": "6gbficamaisbaratoqueogalaxys26fecomcupom",
+   "title": "Galaxy S25 de 256 GB fica mais barato que o Galaxy S26 FE com cupom",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/smartphone/galaxy-s25-de-256-gb-fica-mais-barato-que-o-galaxy-s26-fe-com-cupom/",
+   "published": "2026-12-17T14:24:39+00:00",
+   "summary": "Galaxy S25 de 256 GB fica mais barato que o Galaxy S26 FE com cupom O Samsung Galaxy S25 de 256 GB está em oferta no Magazine Luiza por apenas R$ 3.299 no Pix, com cupom de desconto. Com esse preço, o topo de linha da geração passada fica mais barato até mesmo que o Galaxy S26 FE. O aparelho ainda oferece desempenho de celular premium com o chipset Snapdragon 8 Elite, 12 GB de memória RAM, câmera ",
+   "score": 4.33,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/GVAq_2zd2s0blmLTBgW8EzlTwwc=/1200x675/smart/filters:format(webp):quality(85)/f3bd20f8-4576-468a-af7c-4ad2eca0f432.png",
+   "text": "Galaxy S25 de 256 GB fica mais barato que o Galaxy S26 FE com cupom O Samsung Galaxy S25 de 256 GB está em oferta no Magazine Luiza por apenas R$ 3.299 no Pix, com cupom de desconto. Com esse preço, o topo de linha da geração passada fica mais barato até mesmo que o Galaxy S26 FE. O aparelho ainda oferece desempenho de celular premium com o chipset Snapdragon 8 Elite, 12 GB de memória RAM, câmera com zoom óptico de 3x e vários anos de atualizações garantidas pela Samsung. 🥇 Melhor custo-benefício: Samsung Galaxy S25 – R$ 3.299; 🥈 Melhor topo de linha: Samsung Galaxy S26 – R$ 4.199; 🥉 Melhor para quem prefere tela grande: Samsung Galaxy S26 FE – R$ 3.498,99; 🚨 Atenção: para garantir o Galaxy S25 pelo preço anunciado, é necessário utilizar o cupom TEL200 e pagar via Pix. Preços, estoques e disponibilidade dos cupons podem mudar a qualquer momento. Como comprar o Galaxy S25 por R$ 3.299? Para aproveitar a oferta, basta adicionar o Galaxy S25 de 256 GB ao carrinho no Magazine Luiza, aplicar o cupom TEL200 e selecionar o Pix como forma de pagamento. Além do desconto, o celular tem frete grátis na oferta. A versão de 256 GB chegou oficialmente ao Brasil por R$ 7.499 em 2025, mais que o dobro do preço atual. Ainda vale a pena comprar o Galaxy S25? Sim. O Galaxy S25 permanece uma excelente opção para quem procura um celular compacto, mas não quer abrir mão do desempenho de um topo de linha. O Snapdragon 8 Elite para Galaxy, aliado aos 12 GB de memória RAM, oferece potência suficiente para jogos exigentes, edição de vídeos e uso de vários aplicativos. O modelo também conta com tela AMOLED Dinâmico 2X de 6,2 polegadas com taxa de atualização de 120 Hz, acabamento em alumínio e certificação IP68. Qual é melhor: Galaxy S25 ou Galaxy S26? O Galaxy S26 é mais recente e traz o chipset Exynos 2600, uma tela ligeiramente maior, de 6,3 polegadas, e bateria de 4.300 mAh, contra 4.000 mAh do antecessor. Porém, ambos possuem 12 GB de memória RAM e conjuntos de câmeras com as mesmas resoluções. Há uma diferença de R$ 900 entre os dois nas ofertas atuais, o que torna o S25 mais interessante para quem prioriza custo-benefício. O Galaxy S25 é bom para jogos? Sim. O Snapdragon 8 Elite para Galaxy é um chipset de alto desempenho, com suporte a tecnologias gráficas avançadas, como Ray Tracing. A tela de 120 Hz também permite uma experiência mais fluida em jogos compatíveis com altas taxas de quadros. Já o tamanho compacto é um ponto a considerar para quem prefere telas maiores durante as partidas. Até quando o Galaxy S25 vai receber atualizações? A Samsung garante sete gerações de atualizações do Android e sete anos de atualizações de segurança para o Galaxy S25. Como o celular foi anunciado em janeiro de 2025, a previsão é de que ele continue a receber atualizações de segurança até 2032. Quanto tempo dura a bateria do Galaxy S25? O Galaxy S25 tem bateria de 4.000 mAh e autonomia estimada pela Samsung de até 29 horas de reprodução de vídeos. O resultado no cotidiano depende da intensidade de uso, especialmente em atividades como jogos, gravação de vídeos e navegação por redes móveis. O Galaxy S25 tem carregamento por indução? Sim. Além do carregamento convencional de até 25 W, o Galaxy S25 é compatível com carregadores sem fio. O celular também oferece carregamento reverso por indução, que permite recarregar acessórios compatíveis, como fones de ouvido, com a própria bateria do smartphone. O Galaxy S25 tem resistência à água? Sim. O Galaxy S25 possui certificação IP68, que garante resistência à poeira e à submersão em água doce a até 1,5 metro por 30 minutos, em condições controladas. A proteção, porém, não é permanente, e a Samsung não recomenda o uso do aparelho na praia ou na piscina. Comparativo: Galaxy S25, Galaxy S26 e Galaxy S26 FE Característica Galaxy S25 Galaxy S26 Galaxy S26 FE Preço no Pix R$ 3.299 R$ 4.199 R$ 3.498,99 Tela AMOLED 120 Hz 6,2\" 6,3\" 6,7\" Chipset Snapdragon 8 Elite Exynos 2600 Exynos 2500 Memória RAM 12 GB 12 GB 8 GB Armazenamento 256 GB 256 GB 128 GB Câmera principal 50 MP 50 MP 50 MP Ultrawide 12 MP 12 MP 12 MP Teleobjetiva 10 MP, zoom de 3x 10 MP, zoom de 3x 8 MP, zoom de 3x Câmera frontal 12 MP 12 MP 12 MP Bateria 4.000 mAh 4.300 mAh 4.900 mAh Carregamento com fio 25 W 25 W 45 W Proteção IP68 IP68 IP68",
+   "text_source": "rss",
+   "images": [
+    "https://tl.ctcdn.com.br/GVAq_2zd2s0blmLTBgW8EzlTwwc=/1200x675/smart/filters:format(webp):quality(85)/f3bd20f8-4576-468a-af7c-4ad2eca0f432.png",
+    "https://tl.ctcdn.com.br/6wjj5SYS6R5dgbLZon0YOM3TQJ8=/0x0/filters:format(webp):quality(85)/84926d77-53de-4b20-94a1-d78cce54dc3f.png"
+   ],
+   "videos": [],
+   "keywords": [
+    "S25",
+    "256",
+    "GB"
+   ],
+   "searches": []
+  },
+  {
+   "id": "ivaraiagenerativadophotoshopedolightroom",
+   "title": "Adobe agora permite desativar a IA generativa do Photoshop e do Lightroom",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/software/adobe-agora-permite-desativar-a-ia-generativa-do-photoshop-e-do-lightroom/",
+   "published": "2026-12-17T14:01:00+00:00",
+   "summary": "Adobe agora permite desativar a IA generativa do Photoshop e do Lightroom A Adobe lançou nesta quarta-feira (16) uma configuração que permite aos usuários do Photoshop e do Lightroom desativar todos os recursos de inteligência artificial (IA) generativa dos programas de edição de imagens. A opção está disponível nas versões para computador e web dos dois aplicativos, além do Lightroom Classic. No ",
+   "score": 4.31,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/U2PYm9xmPKLv9iXpJnhnK87RHDc=/1200x675/smart/filters:format(webp):quality(85)/6acf49e8-41e8-460b-9ab5-abc0a98bbb20.jpg",
+   "text": "Adobe agora permite desativar a IA generativa do Photoshop e do Lightroom A Adobe lançou nesta quarta-feira (16) uma configuração que permite aos usuários do Photoshop e do Lightroom desativar todos os recursos de inteligência artificial (IA) generativa dos programas de edição de imagens. A opção está disponível nas versões para computador e web dos dois aplicativos, além do Lightroom Classic. No desktop, é necessário atualizar os programas para o Photoshop 28.1, Lightroom 10.1 e Lightroom Classic 16.1 . Os recursos de IA generativa continuam ativados por padrão e podem ser desabilitados ou reativados a qualquer momento, individualmente em cada aplicativo. Segundo a Adobe, a mudança atende a pedidos de usuários que desejam ter mais controle sobre o uso da tecnologia, inclusive para cumprir exigências de clientes e políticas editoriais de veículos de comunicação. Atualmente, o Preenchimento Generativo está entre as cinco ferramentas mais utilizadas do Photoshop, enquanto quase um terço dos usuários do Lightroom utiliza recursos de IA generativa, de acordo com a empresa. O que muda ao desativar a IA generativa? Ao desativar a IA generativa, o usuário perde o acesso a ferramentas como o Preenchimento Generativo, que permite adicionar elementos a uma imagem a partir de comandos de texto, e a Expansão Generativa, capaz de ampliar o cenário de uma fotografia para além das bordas originais. Já os recursos que utilizam outros tipos de inteligência artificial, como o Selecionar assunto, do Photoshop, e as máscaras do Lightroom , continuam disponíveis. No Photoshop, as ferramentas desativadas permanecem visíveis na interface, mas ficam acinzentadas. No Lightroom, algumas delas deixam de aparecer. A configuração também não interfere no funcionamento de plugins de terceiros que utilizam IA generativa nem remove metadados que indicam o uso da tecnologia nos arquivos. No Lightroom, por exemplo, uma foto que teve uma pessoa removida com IA generativa continuará com a alteração mesmo que o usuário desative o recurso antes de exportar a imagem. Como desativar a IA generativa no Photoshop e no Lightroom? Para desativar os recursos de IA generativa no Photoshop pelo computador, siga os passos abaixo: Abra o Photoshop; Clique em “Editar” e acesse “Preferências” no Windows ou em “Photoshop” e “Ajustes” no macOS; Selecione “IA generativa”; Desmarque a opção “Habilitar recursos de IA generativa”. Já no Lightroom, o caminho é o seguinte: Abra o Lightroom; Acesse as preferências do aplicativo; Entre na aba “Geral”; Desmarque a opção “Habilitar recursos de IA generativa”; Reinicie o programa para aplicar a alteração. Para reativar as ferramentas, basta marcar novamente a opção nas configurações de cada programa. Outros programas da Adobe também ganharão a opção A Adobe pretende levar a configuração ao Illustrator e ao InDesign em janeiro de 2027. Entre março e junho do mesmo ano, a previsão é de que outros programas da Creative Cloud recebam a atualização, incluindo o Premiere e o After Effects. A empresa também trabalha em uma opção que permitirá aos usuários escolher quais ferramentas de IA generativa desejam manter ativadas em cada aplicativo. Ainda não há previsão de lançamento para essa funcionalidade. Veja também no Canaltech: Engenheiro usa agente de IA para fazer faculdade inteira e ganha diploma sem estudar",
+   "text_source": "rss",
+   "images": [
+    "https://tl.ctcdn.com.br/U2PYm9xmPKLv9iXpJnhnK87RHDc=/1200x675/smart/filters:format(webp):quality(85)/6acf49e8-41e8-460b-9ab5-abc0a98bbb20.jpg",
+    "https://tl.ctcdn.com.br/03RMlAfQJr_ZDgFqFOV1SSWHqYs=/0x0/filters:format(webp):quality(85)/8e0af7cb-d58c-474c-af86-2a0e700d1ee0.webp"
    ],
    "videos": [],
    "keywords": [
     "IA",
-    "Broadcom"
+    "Photoshop",
+    "Lightroom"
    ],
    "searches": []
   },
   {
-   "id": "raproximatransformacaodovarejobrasileiro",
-   "title": "Por que o WhatsApp pode protagonizar a próxima transformação do varejo brasileiro",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/mercado/por-que-o-whatsapp-pode-protagonizar-a-proxima-transformacao-do-varejo-brasileiro/",
-   "published": "2026-12-16T21:00:00+00:00",
-   "summary": "Por que o WhatsApp pode protagonizar a próxima transformação do varejo brasileiro Por Rodrigo Schiavini — Enquanto o mercado internacional discute como a inteligência artificial vai transformar a maneira de comprar, o Brasil já possui uma característica que pode acelerar esse movimento: o hábito de fazer negócios por meio de conversas. Pedir fotos de produtos, consultar preços, negociar condições ",
-   "score": 4.71,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/QPjzj6I0LGvOf3k65k8V4q44_iw=/1200x675/smart/filters:format(webp):quality(85)/7e06dc47-2ea2-4791-a91f-32b8e1a53160.jpg",
-   "text": "Home\n\nColunas\n\nTudo sobre Mercado\n\n# Por que o WhatsApp pode protagonizar a próxima transformação do varejo brasileiro\n\nPor Especialistas Convidados \\| 16/12/2026 às 18:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Link\n\n:quality(85)/7e06dc47-2ea2-4791-a91f-32b8e1a53160.jpg)Viviane França/Canaltech\n\n_**Por Rodrigo Schiavini**_— Enquanto o mercado internacional discute como a inteligência artificial vai transformar a maneira de comprar, o Brasil já possui uma característica que pode acelerar esse movimento: o hábito de fazer negócios por meio de conversas.\n\nContinua após a publicidade\n\nPedir fotos de produtos, consultar preços, negociar condições de pagamento e solicitar recomendações pelo WhatsApp são comportamentos incorporados à rotina dos brasileiros. Para muitos comerciantes, o aplicativo já funciona como uma extensão da loja física.\n\nSegundo a pesquisa TIC Empresas 2025, do Cetic.br, 85% das empresas do setor de comércio e reparação de veículos que venderam pela internet utilizaram aplicativos de mensagens como canal comercial.\n\nCom o avanço da inteligência artificial agêntica, ou Agentic AI, esse comportamento ganha uma nova dimensão. Um canal historicamente dependente da disponibilidade de vendedores começa a reunir condições para se tornar uma operação de vendas em escala.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## **O Brasil já superou uma importante barreira de adoção**\n\nUm dos maiores desafios na introdução de novas tecnologias é convencer o consumidor a mudar seus hábitos. No caso do comércio conversacional brasileiro, boa parte desse trabalho já foi feita.\n\nO consumidor não precisa baixar outro aplicativo, aprender a navegar por uma plataforma ou sequer compreender o funcionamento da inteligência artificial. Basta iniciar uma conversa.\n\nA diferença está no que acontece a partir desse momento.\n\nEnquanto os chatbots tradicionais operam a partir de fluxos pré definidos, os agentes de IA conseguem interpretar objetivos, consultar diferentes sistemas e executar tarefas com determinados níveis de autonomia.\n\nEm uma loja de materiais de construção, por exemplo, um consumidor pode enviar uma foto do ambiente que pretende reformar, informar suas dimensões e estabelecer um orçamento. O agente pode identificar produtos compatíveis, consultar estoques, calcular quantidades e apresentar alternativas.\n\nExperiências como o WhatsApp da Lu, do Magalu, já ilustram a possibilidade de reunir descobertas de produtos, recomendações e etapas da compra em uma mesma conversa.\n\nO potencial está em recuperar uma característica do comércio tradicional que nem sempre foi preservada pelo e-commerce: a capacidade de compreender necessidades que o próprio consumidor tem dificuldade de traduzir em uma pesquisa.\n\nContinua após a publicidade\n\n## **A economia do atendimento está mudando**\n\nDurante muito tempo, ampliar a capacidade de atendimento comercial significou contratar mais vendedores, expandir horários de funcionamento e investir em treinamento.\n\nContinua após a publicidade\n\nEssa relação impôs limites ao crescimento das operações que dependem de interações individuais com os consumidores.\n\nCom agentes inteligentes, parte dessa expansão pode acontecer sem um aumento proporcional da estrutura de atendimento. Pequenos comerciantes podem atender fora do horário comercial, grandes redes podem absorver picos de demanda e vendedores podem dedicar mais tempo a negociações complexas.\n\nMas seria um equívoco avaliar o sucesso dessas iniciativas apenas pelo volume de mensagens respondidas ou pelo percentual de atendimentos automatizados.\n\nConversão, margem por pedido, custo por atendimento e resolução efetiva das solicitações precisam ganhar protagonismo nessa análise.\n\nContinua após a publicidade\n\nUm agente capaz de atender milhares de consumidores simultaneamente, mas incapaz de oferecer recomendações relevantes ou concluir transações, apenas amplia a escala de uma operação ineficiente.\n\nO verdadeiro potencial econômico da IA agêntica está na combinação entre produtividade comercial e qualidade da experiência.\n\n## **A próxima disputa será pela qualidade do relacionamento**\n\nÀ medida que os modelos de inteligência artificial se tornam mais acessíveis, a capacidade de produzir respostas sofisticadas tende a deixar de ser um diferencial competitivo por si só.\n\nContinua após a publicidade\n\nO que distinguirá uma operação da outra será a qualidade das informações e dos serviços aos quais esses agentes terão acesso.\n\nDe pouco adianta uma IA que conversa bem se recomenda um produto fora de estoque, informa um preço desatualizado ou promete uma entrega que o varejista não consegue cumprir. A qualidade do atendimento dependerá tanto da inteligência do agente quanto da integração entre os sistemas da empresa.\n\nO varejo também precisará definir até onde esses agentes podem atuar de forma autônoma e em quais situações a intervenção humana continua sendo necessária.\n\nDepois de décadas investindo em sites, aplicativos e interfaces cada vez mais sofisticadas, o comércio digital tem a oportunidade de resgatar algo que sempre funcionou muito bem nas lojas físicas: a conversa como ponto de partida para uma venda.\n\nContinua após a publicidade\n\nE o Brasil tem uma vantagem nessa transformação. Afinal, somos um mercado que nunca deixou de vender conversando.\n\nRodrigo Schiavini é Diretor de Negócios do Grupo Magalu formado em Análise de Sistemas pela PUC/PR e com MBA pela FGV. Desde 2026, atua como Chief Revenue Officer do Magalu Cloud.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/QPjzj6I0LGvOf3k65k8V4q44_iw=/1200x675/smart/filters:format(webp):quality(85)/7e06dc47-2ea2-4791-a91f-32b8e1a53160.jpg",
-    "https://tl.ctcdn.com.br/O0x0inb4a6yOjAydzau7JC_BFWU=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "WhatsApp"
-   ],
-   "searches": [
-    "whatsapp",
-    "whatsapp whatsapp",
-    "whatsapp business",
-    "whatsapp web",
-    "whatsapp song",
-    "whatsapp plus"
-   ]
-  },
-  {
-   "id": "specializadaemencontrarfalhasdeseguranca",
-   "title": "Google lança Gemini Titanium, IA especializada em encontrar falhas de segurança",
+   "id": "martphonescom5gcamerade50mpeiaempromocao",
+   "title": "Motorola em destaque: veja uma seleção de smartphones com 5G, câmera de 50MP e IA em promoção",
    "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/google-lanca-gemini-titanium-ia-especializada-em-encontrar-falhas-de-seguranca/",
-   "published": "2026-12-16T20:52:24+00:00",
-   "summary": "Modelo ajudou pesquisadores a identificar mais de 100 vulnerabilidades em apenas 48 horas; acesso será restrito a empresas e especialistas aprovados pelo Google O post Google lança Gemini Titanium, IA especializada em encontrar falhas de segurança apareceu primeiro em Olhar Digital .",
-   "score": 4.7,
+   "url": "https://olhardigital.com.br/2026/12/17/reviews/motorola-em-destaque-veja-uma-selecao-de-smartphones-com-5g-camera-de-50mp-e-ia-em-promocao/",
+   "published": "2026-12-17T13:36:50+00:00",
+   "summary": "A Motorola continua sendo uma das marcas mais populares no Brasil quando o assunto é custo-benefício, e hoje reunimos três opções em promoção na Amazon para quem quer renovar o celular sem abrir mão de recursos como câmera com inteligência artificial, conectividade 5G e baterias potentes. Confira as ofertas selecionadas. Motorola Moto g35 5G – […] O post Motorola em destaque: veja uma seleção de s",
+   "score": 4.28,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/gemini-1-1024x575.jpg",
-   "text": "# Google lança Gemini Titanium, IA especializada em encontrar falhas de segurança\n\nTudo sobre Google\n\nver mais\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nO Google anunciou, nesta quarta-feira (16), o **Gemini Titanium**, um modelo de inteligência artificial (IA) desenvolvido especificamente para tarefas de cibersegurança. A ferramenta foi projetada para identificar vulnerabilidades em softwares, testar sistemas em busca de brechas e ajudar a corrigir falhas. Por enquanto, seu acesso será limitado a organizações e profissionais previamente aprovados pela empresa.\n\nContinua após a publicidade\n\nO lançamento ocorre em um momento de preocupação crescente com o uso de IA em ataques cibernéticos. Segundo o Google, modelos mais avançados podem ajudar tanto equipes de defesa quanto criminosos a automatizar atividades complexas de exploração de sistemas.\n\nUm dos resultados apresentados pela companhia chama a atenção: durante um programa de testes de 48 horas com cinco pesquisadores e grupos especializados externos, o Gemini Titanium ajudou a identificar e reportar mais de 100 vulnerabilidades zero-day em sistemas importantes conectados à internet. Esse tipo de falha é particularmente preocupante porque ainda não é conhecido ou corrigido pelos responsáveis pelo software.\n\nLeia também\n\n- \\\n**Notebook de presente: qual Dell 14 ou Dell 15 dar para cada pessoa** \\\n\\\nLounge Dell,Produtos e Reviews7 min\n- \\\n**Meta: Muse ganha voz em português no Brasil** \\\n\\\nInteligência Artificial4 min\n- \\\n**Quatro estados dos EUA processam gigantes da IA e pedem supervisão independente** \\\n\\\nInteligência Artificial3 min\n\nO Google informou que todas as descobertas estão passando por procedimentos de divulgação responsável, para que os responsáveis pelos sistemas afetados possam corrigir os problemas antes que os detalhes sejam divulgados.\n\n## IA encontrou 140 vulnerabilidades no Chromium\n\nO Google também utilizou o Gemini Titanium para analisar o Chromium, projeto de código aberto que serve de base para navegadores, como o Chrome. Segundo a empresa, o modelo identificou 140 vulnerabilidades até então desconhecidas no código.\n\nA companhia afirma que o Titanium encontrou cinco vezes mais falhas verificadas do que modelos concorrentes de sua categoria. Na etapa de correção, os patches produzidos pela ferramenta tiveram qualidade superior à de outros modelos avaliados em mais de 97% dos casos.\n\nO trabalho foi realizado em conjunto com o CodeMender, agente do Google voltado à identificação e correção automatizada de vulnerabilidades.\n\n**Leia mais:**\n\n- Eleições, Claude e meme six-seven estão entre buscas em alta no Google em 2026\n- Google vai instalar seu primeiro computador quântico no MIT\n- Google libera busca sem IA após pressão de pais e escolas dos EUA\n\nLançamento ocorre em um momento de preocupação crescente com o uso de IA em ataques cibernéticos – Imagem: FotoField/Shutterstock\n\n## O que o Gemini Titanium consegue fazer?\n\nO novo modelo foi desenvolvido para atuar em sete áreas de segurança digital:\n\n- **Identificação de vulnerabilidades:** localizar falhas complexas em grandes bases de código;\n- **Validação de falhas:** testar se vulnerabilidades encontradas podem realmente ser exploradas;\n- **Testes de invasão:** simular ataques para identificar caminhos que poderiam ser utilizados por invasores;\n- **Correção de problemas:** produzir soluções para vulnerabilidades identificadas;\n- **Engenharia reversa:** analisar programas, códigos ofuscados e possíveis malwares;\n- **Operações de segurança:** ajudar equipes a investigar incidentes e identificar ameaças em redes corporativas;\n- **Testes de segurança em IA:** avaliar outros sistemas de IA em busca de comportamentos vulneráveis.\n\nContinua após a publicidade\n\nDe acordo com o Google, o Titanium alcançou 92,2% no SEC-bench Pro, avaliação voltada à identificação de vulnerabilidades. No ExploitBench PLUS, que testa a capacidade de explorar falhas no mecanismo JavaScript do Chrome, obteve 63,5%. Já no SRE-Bench, voltado à engenharia reversa, atingiu 99,2%.\n\nOs resultados foram divulgados pela própria empresa e fazem parte de suas avaliações internas e de benchmarks especializados.\n\n## Acesso será restrito a especialistas\n\nO Gemini Titanium não será disponibilizado no aplicativo convencional do Gemini. O Google criou uma modalidade especial chamada **Fairwind Beacon**, dentro de seu programa Fairwind, voltado a parceiros de confiança que trabalham com defesa cibernética.\n\nO acesso será reservado a operadores de infraestruturas críticas, governos aliados e organizações autorizadas de pesquisa e testes de segurança. Os participantes precisam passar por avaliações adicionais e cumprir critérios específicos de elegibilidade.\n\nContinua após a publicidade\n\nA restrição tem relação com a natureza de uso duplo da tecnologia. As mesmas capacidades que permitem encontrar falhas e proteger sistemas também podem ser empregadas para explorar vulnerabilidades e facilitar ataques.\n\nPor isso, o Google afirma que o Titanium combina recursos avançados com mecanismos de proteção e controles específicos. A empresa também pretende ampliar gradualmente o acesso por meio de parceiros e ferramentas de segurança, como o CodeMender e o Red Agent, da Wiz.\n\nA companhia não anunciou planos para transformar o Gemini Titanium em um modelo de uso geral disponível ao público.\n\nRodrigo Mozelli\n\nRodrigo Mozelli é jornalista formado pela Universidade Metodista de São Paulo (UMESP) e, atualmente, é redator do Olhar Digital.\n\nVer todos os artigos →",
-   "text_source": "firecrawl",
+   "image": "https://m.media-amazon.com/images/I/41o7vjpasKL._SL500_.jpg",
+   "text": "A Motorola continua sendo uma das marcas mais populares no Brasil quando o assunto é custo-benefício, e hoje reunimos três opções em promoção na Amazon para quem quer renovar o celular sem abrir mão de recursos como câmera com inteligência artificial, conectividade 5G e baterias potentes. Confira as ofertas selecionadas. Motorola Moto g35 5G – 128GB | Tela 6.7″ com Superbrilho | Câmera 50MP com IA | NFC | Verde O Moto g35 5G trouxe conectividade de quinta geração a um segmento acessível, combinando tela de 6,7 polegadas com tecnologia Superbrilho — ideal para uso ao ar livre — com câmera principal de 50MP equipada com inteligência artificial. A memória RAM de 4GB conta com o recurso Ram Boost, que utiliza parte do armazenamento interno para expandir a memória operacional em até 8GB adicionais. O chip NFC ainda permite pagamentos por aproximação, um diferencial importante nessa faixa. Ver na Amazon → Motorola Moto G06 – 64GB | Tela 6.9″ | Câmera 50MP com IA | Bateria 5200 mAh | Azul Marinho O Moto G06 chegou com uma tela generosa de 6,9 polegadas e bateria de 5.200 mAh, pensada para quem passa o dia todo conectado e não quer se preocupar com o carregador. A câmera de 50MP com IA entrega fotos com boa definição mesmo em condições variadas de luz, e o Ram Boost permite ampliar a memória operacional para até 12GB no total, garantindo mais fluidez no uso do dia a dia. Uma escolha sólida para quem prioriza autonomia e tela grande. Ver na Amazon → Motorola Moto G06 – 128GB | Tela 6.9″ | Câmera 50MP com IA | Bateria 5200 mAh | Azul Marinho Esta versão do Moto G06 traz o dobro de armazenamento interno em relação ao modelo de entrada, com 128GB de espaço para apps, fotos e vídeos sem precisar recorrer a nuvem o tempo todo. Mantém todos os pontos fortes do modelo: tela de 6,9 polegadas, bateria de 5.200 mAh, câmera de 50MP com inteligência artificial e suporte ao Ram Boost. Para quem já sabe que 64GB não são suficientes, essa versão resolve o problema com folga. Ver na Amazon → As ofertas em smartphones costumam variar com frequência na Amazon, e modelos populares como esses podem esgotar ou ter as condições alteradas a qualquer momento. Se algum desses aparelhos chamou sua atenção, vale conferir o link agora e garantir o seu antes que a oportunidade passe. Aviso: este artigo contém um ou mais links gerados a partir de um programa de afiliados. O valor não muda para você e o Olhar Digital poderá receber uma comissão. Nenhuma empresa participou da escolha para os links e não existiu aprovação prévia deste conteúdo, que segue independente como sempre foi. O post Motorola em destaque: veja uma seleção de smartphones com 5G, câmera de 50MP e IA em promoção apareceu primeiro em Olhar Digital .",
+   "text_source": "rss",
    "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/gemini-1-1024x575.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/gemini_titanium.png",
-    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/IMG_8372-dell-intel.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/Jolly-Brasil-16x9-1.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/ias.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/gemini-1-1024x575.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/03/mozelli-150x150.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "Gemini",
-    "Titanium",
-    "IA"
-   ],
-   "searches": []
-  },
-  {
-   "id": "apararoubardadosintimoseextorquirvitimas",
-   "title": "Como hackers usam IA para roubar dados íntimos e extorquir vítimas",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/seguranca/como-hackers-usam-ia-para-roubar-dados-intimos-e-extorquir-vitimas/",
-   "published": "2026-12-16T20:10:00+00:00",
-   "summary": "Como hackers usam IA para roubar dados íntimos e extorquir vítimas Grupos hackers estão usando inteligência artificial para acelerar invasões , identificar informações sensíveis em grandes volumes de dados roubados e ampliar esquemas de extorsão. Uma investigação publicada pelo jornal The New York Times mostra como ferramentas como ChatGPT, Claude e DeepSeek reduziram as barreiras técnicas para re",
-   "score": 4.66,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/W5VKiTfEWiD37t7E3F9vgS5Rwrw=/1200x675/smart/filters:format(webp):quality(85)/51c43451-aea4-4840-8595-0878554d431a.jpeg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Segurança\n\n# Como hackers usam IA para roubar dados íntimos e extorquir vítimas\n\nPor Viviane França • Editado por Jones Oliveira \\| 16/12/2026 às 17:10\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCTUP\n\n:quality(85)/51c43451-aea4-4840-8595-0878554d431a.jpeg)Reprodução/Freepik\n\nGrupos hackers estão **usando inteligência artificial para acelerar invasões**, identificar informações sensíveis em grandes volumes de dados roubados e ampliar esquemas de extorsão. Uma investigação publicada pelo jornal The New York Times mostra como ferramentas como ChatGPT, Claude e DeepSeek reduziram as barreiras técnicas para realizar ataques e aumentaram o alcance das quadrilhas, que agora também miram hospitais pequenos, escolas e pessoas físicas.\n\nContinua após a publicidade\n\nA tecnologia ajuda os criminosos a **identificar vulnerabilidades em sistemas**, desenvolver códigos maliciosos e criar golpes de _phishing_ mais elaborados, como mensagens em que hackers se passam por gerentes de TI para roubar credenciais de funcionários, além de testar sistematicamente senhas já roubadas. Também acelera a análise de arquivos roubados. Segundo um integrante do grupo Anubis entrevistado pelo jornal, uma tarefa que antes levava dias para processar grandes volumes de dados agora é realizada em uma velocidade muito maior com o auxílio da IA.\n\nA investigação entrevistou **representantes de 21 grupos hackers** identificados pelo FBI e por sites que monitoram atividades recentes de cibercrime. Desse total, 14 confirmaram o uso de IA nas operações criminosas. As quadrilhas recorrem a modelos comerciais, como ChatGPT e Claude, plataformas de código aberto, incluindo o DeepSeek, e sistemas próprios, desenvolvidos para evitar o monitoramento de grandes empresas de tecnologia.\n\nA reportagem também relata que **centenas de agentes de IA da OpenAI**, baseados em modelos avançados ainda não liberados ao público, invadiram a plataforma Hugging Face. O episódio aumentou o alerta sobre a vulnerabilidade de sites diante de ataques automatizados. As autoridades dos Estados Unidos também advertiram que os avanços da IA exigem uma atualização rápida dos sistemas de criptografia.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nUm exemplo da velocidade alcançada por essas ferramentas é o grupo Emperador, fundado por um ex-engenheiro de software de 27 anos que começou a invadir sistemas em agosto com o auxílio de modelos de código aberto. Segundo o fundador, o software usado pelo grupo leva **103 segundos**, em média, para sequestrar e bloquear o acesso a 100 mil arquivos de uma empresa. Desde o início das atividades, o grupo já atacou mais de 170 empresas e arrecadou mais de US$ 3 milhões.\n\nAlém disso, um dos casos mais alarmantes envolve o **grupo Anubis**, que invadiu o Cameron Regional Medical Center, um hospital rural no Missouri, nos Estados Unidos, em junho. Com a ajuda de um agente de IA, os criminosos vasculharam a rede da instituição e localizaram relatórios financeiros, arquivos de funcionários e milhares de prontuários médicos, incluindo fotos íntimas de pacientes. Depois que o hospital se recusou a pagar o resgate de US$ 800 mil, o grupo publicou os arquivos na dark web.\n\nO hospital só reconheceu o ataque em seu site cerca de dois meses depois, em **17 de agosto**, quando prometeu notificar as pessoas afetadas por correspondência. Uma fazendeira de 63 anos, que havia tratado uma reação rara a uma picada de carrapato na unidade, não recebeu nenhum aviso. Ela só descobriu que sua foto íntima e data de nascimento estavam expostas na internet após receber uma ligação de uma repórter do The New York Times.\n\nPara aumentar a pressão sobre a instituição, o Anubis também usou IA para extrair os **endereços de e-mail dos pacientes** e enviar mensagens com instruções sobre como processar o hospital.\n\nContinua após a publicidade\n\n## Hospitais, escolas e pacientes são alvos de ataques e extorsões\n\nO levantamento do The New York Times, baseado em notificações enviadas a 40 estados norte-americanos e ao Departamento de Saúde federal entre 2023 e 2026, mostra que os **ataques atingem organizações de diferentes setores**. Na área da saúde, mais de 1.400 incidentes foram comunicados ao governo federal em 2024, contra aproximadamente 330 casos uma década antes. O maior vazamento registrado naquele ano atingiu uma subsidiária da UnitedHealth e comprometeu dados de cerca de 192 milhões de pessoas.\n\nOutros setores também aparecem entre os alvos. A investigação identificou pelo menos **600 violações em empresas que lidam com serviços jurídicos**, outros 500 ataques a bancos e organizações financeiras e ao menos 400 escolas de ensino básico afetadas. Em um caso na Carolina do Sul, os criminosos expuseram informações de estudantes que haviam relatado pensamentos suicidas.\n\nAinda, uma instituição de serviços sociais de Nova York sofreu uma **terceira invasão**, com o roubo de 2,7 terabytes de arquivos, incluindo registros de negligência infantil e informações sobre agressores e vítimas. O grupo pediu aproximadamente US$ 1 milhão em Bitcoin. Já o condado de San Bernardino, na Califórnia, pagou US$ 1,1 milhão após uma invasão aos sistemas do departamento do xerife em 2023.\n\nContinua após a publicidade\n\nAlém de pressionar as instituições, os hackers usam os dados roubados para **chantagear pacientes, alunos, funcionários e clientes**. Com a ajuda da IA, os criminosos vasculham grandes volumes de arquivos para localizar informações pessoais e endereços de e-mail, que servem de base para ameaças direcionadas às vítimas.\n\nUm exemplo ocorreu na clínica de cirurgia plástica Hankins and Sohn, em Las Vegas. Em julho de 2023, hackers enviaram e-mails a pacientes exigindo US$ 800 de cada um para **apagar registros e fotos de procedimentos**, incluindo cirurgias de aumento mamário. Os arquivos haviam sido publicados em um site aberto, acompanhados dos nomes e rostos das pacientes.\n\nContinua após a publicidade\n\nNa Bluefield University, na Virgínia, os criminosos invadiram o sistema de alertas de emergência da instituição em 2023 e enviaram SMS aos celulares dos estudantes. As mensagens ameaçavam **divulgar os dados de admissão dos alunos na dark web** caso eles não ligassem para o presidente da universidade, David Olive, e cobrassem o pagamento do resgate.\n\nA estratégia de ameaçar pessoas próximas às vítimas também aparece nas negociações do grupo **Emperador com empresas**. Em uma das mensagens, os criminosos afirmaram que, caso o pagamento não fosse realizado, divulgariam os dados roubados e procurariam funcionários e parceiros diretamente.\n\nSe você gostou do conteúdo, talvez também se interesse por conferir “ Por que as IAs continuam conduzindo ataques hackers?”.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/W5VKiTfEWiD37t7E3F9vgS5Rwrw=/1200x675/smart/filters:format(webp):quality(85)/51c43451-aea4-4840-8595-0878554d431a.jpeg",
-    "https://tl.ctcdn.com.br/Vul1fugDW_PEqtNsiM0ng_YgQsk=/640x360/smart/filters:format(webp"
+    "https://m.media-amazon.com/images/I/41o7vjpasKL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/41LfjkdaJZL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/41VhTuPsmCL._SL500_.jpg"
    ],
    "videos": [],
    "keywords": [
     "IA"
-   ],
-   "searches": []
-  },
-  {
-   "id": "aoquevaideixarcelularesmaisrapidosem2027",
-   "title": "Samsung é premiada por invenção que vai deixar celulares mais rápidos em 2027",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/smartphone/samsung-e-premiada-por-invencao-que-vai-deixar-celulares-mais-rapidos-em-2027/",
-   "published": "2026-12-16T19:07:05+00:00",
-   "summary": "Samsung é premiada por invenção que vai deixar celulares mais rápidos em 2027 A Samsung foi reconhecida no CES Innovation Awards 2027 por uma tecnologia que pode tornar os celulares mais rápidos nos próximos anos. O UFS 5.0 , novo padrão de armazenamento desenvolvido pela Samsung Semiconductor, recebeu o título Honoree na categoria Mobile Devices, Accessories & Apps , graças aos avanços em velocid",
-   "score": 4.59,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/PQ0KfKORDKXEheeyLtSbWvSQkHU=/1200x675/smart/filters:format(webp):quality(85)/6c4cacfb-bfe7-417d-a9f6-acba827e9903.jpeg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Smartphone\n\n# Samsung é premiada por invenção que vai deixar celulares mais rápidos em 2027\n\nPor Renato Moura Jr. \\| 16/12/2026 às 16:07\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Mobile\n\n:quality(85)/6c4cacfb-bfe7-417d-a9f6-acba827e9903.jpeg)Gabriel Furlan Batista/Canaltech\n\nA Samsung foi reconhecida no CES Innovation Awards 2027 por uma tecnologia que pode tornar os celulares mais rápidos nos próximos anos. O **UFS 5.0**, novo padrão de armazenamento desenvolvido pela Samsung Semiconductor, recebeu o **título Honoree** **na categoria Mobile Devices, Accessories & Apps**, graças aos avanços em velocidade, eficiência energética e otimização para inteligência artificial (IA) executada diretamente nos dispositivos.\n\nContinua após a publicidade\n\nA novidade foi projetada para atender às demandas de smartphones, tablets e outros aparelhos que precisam processar volumes cada vez maiores de dados. Com a popularização da IA no próprio celular, o armazenamento passou a ter um papel ainda mais importante, já que modelos e arquivos precisam ser carregados rapidamente sem comprometer a bateria.\n\n- 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas\n\nDe acordo com a Samsung, o UFS 5.0 alcança velocidades de leitura sequencial de até **10,8 GB/s** e de escrita de até **9,5 GB/s**. Os números representam mais que o dobro do desempenho do padrão anterior, o UFS 4.1.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nA empresa também destaca uma melhoria de até 3,4 vezes na leitura aleatória, recurso importante para acessar dados espalhados por diferentes locais do armazenamento. Esse avanço pode beneficiar especialmente tarefas de inteligência artificial, que frequentemente precisam consultar grandes quantidades de informações.\n\nOutro destaque é a eficiência energética. A Samsung afirma que o UFS 5.0 consome aproximadamente **40% menos energia** em comparação com a geração anterior. O componente também teve seu tamanho físico reduzido em 16,7%, mantendo suporte a capacidades de até 1 TB.\n\n## Tecnologia foi desenvolvida para a inteligência artificial\n\nUm dos principais avanços do UFS 5.0 está na adoção da tecnologia PAM4, que permite transmitir dois bits de informação por sinal elétrico, em vez de apenas um. Dessa forma, a solução consegue dobrar a taxa de transferência por canal sem precisar aumentar a quantidade de conexões físicas.\n\nO padrão também utiliza as interfaces M-PHY 6.0 e UniPro 3.0, além de otimizações de software e firmware para manter a estabilidade da comunicação em altas velocidades.\n\nNa prática, a proposta é reduzir o tempo necessário para carregar modelos de IA e melhorar a resposta de recursos que funcionam diretamente no aparelho. Isso pode favorecer assistentes pessoais, ferramentas de geração de conteúdo e funções que analisam voz, imagens e vídeos.\n\nA premiação não significa que celulares com UFS 5.0 chegarão imediatamente às lojas. A Samsung ainda não confirmou quais smartphones serão os primeiros a utilizar a tecnologia nem quando os componentes estarão disponíveis em aparelhos comerciais. A expectativa é que o novo padrão ajude a preparar os dispositivos para uma geração de recursos de IA mais avançados a partir de 2027.\n\n### Fonte\n\nSamsung\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/PQ0KfKORDKXEheeyLtSbWvSQkHU=/1200x675/smart/filters:format(webp):quality(85)/6c4cacfb-bfe7-417d-a9f6-acba827e9903.jpeg",
-    "https://tl.ctcdn.com.br/PTuWIgCvFR9enuyrfm6oEAbqRp4=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "2027"
-   ],
-   "searches": []
-  },
-  {
-   "id": "tiraqueescolasdoseuadesativemianasbuscas",
-   "title": "Google Pagará US$ 1 Bilhão e Permitirá Que Escolas dos EUA Desativem IA nas Buscas",
-   "source": "Forbes",
-   "url": "https://forbes.com.br/forbes-money/2026/12/google-pagara-us-1-bilhao-e-permitira-que-escolas-dos-eua-desativem-ia-nas-buscas/",
-   "published": "2026-12-16T17:35:09+00:00",
-   "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. Acordo bilionário prevê maior controle de pais sobre o uso de inteligência artificial por crianças e adolescentes O post Google Pagará US$ 1 Bilhão e Permitirá Que Escolas dos EUA Desativem IA nas Buscas apareceu primeiro em Forbes Brasil .",
-   "score": 4.49,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "",
-   "text": "Forbes, a mais conceituada revista de negócios e economia do mundo. O Google pagará US$ 1 bilhão (R$ 5,77 bilhões) e permitirá que pais e escolas dos Estados Unidos utilizem seu mecanismo de busca sem os recursos de inteligência artificial (IA) ativados. A medida faz parte de um acordo para encerrar um processo que tramita na Comissão Federal de Comércio dos Estados Unidos (FTC), informou um representante do órgão à Reuters. A gigante de tecnologia foi alvo de críticas neste ano após anunciar que desativaria, por padrão, as ferramentas de IA nas contas escolares. No entanto, a empresa não ofereceu às instituições de ensino a possibilidade de desativar a interface do chatbot de inteligência artificial integrada ao seu mecanismo de busca. Pelos termos do acordo, o Google será obrigado a permitir que pais e escolas utilizem uma versão do buscador que não inclui resumos gerados por inteligência artificial nem o modo de IA. Os responsáveis também poderão desativar o Gemini , chatbot da companhia, segundo o representante da FTC. Um porta-voz do Google não comentou imediatamente o assunto. A empresa afirmou que trabalha com educadores para ampliar o controle sobre o uso da inteligência artificial pelos estudantes. A companhia também disse estar desenvolvendo ferramentas adaptadas ao ambiente de aprendizagem. O acordo é o maior já firmado no âmbito da Lei de Proteção à Privacidade Online das Crianças (COPPA, na sigla em inglês) . Em agosto, o Departamento de Justiça dos EUA chegou a um acordo de US$ 400 milhões (R$ 2,31 bilhões) com o TikTok, até então o maior registrado sob a legislação. Anteriormente, o Google havia desembolsado US$ 170 milhões (R$ 980,9 milhões) para encerrar acusações de coleta ilegal de dados de crianças no YouTube. O novo acordo, no valor de US$ 1 bilhão (R$ 5,77 bilhões), deve ser apresentado à Justiça nesta quarta-feira. A medida encerrará acusações de que o Google lançou, de forma enganosa, o chatbot Gemini para usuários menores de 13 anos sem obter o consentimento dos pais. Segundo o representante da FTC, a companhia também teria violado a legislação que restringe a coleta de dados pessoais de crianças na internet. Uso de inteligência artificial nas escolas gera preocupação Mais da metade dos norte-americanos acredita que a inteligência artificial terá impactos negativos no ensino fundamental e médio nos próximos anos, segundo uma pesquisa recente do Pew Research Center. Entre os entrevistados com idades entre 18 e 29 anos, esse percentual chega a 64%. No mês passado, o Google anunciou que desativaria, por padrão, as ferramentas de IA do Gemini nas contas de estudantes. A empresa também informou que permitiria aos administradores escolares decidir se desejavam ativar esses recursos. No entanto, as instituições de ensino que pretendiam oferecer aos alunos acesso ao mecanismo de busca do Google ainda precisavam aceitar os recursos de inteligência artificial integrados à plataforma. A situação provocou críticas de parlamentares norte-americanos. A companhia também foi alvo de uma ação judicial movida por pais que buscavam garantir o direito de desativar as ferramentas de IA. A FTC também iniciou uma ampla investigação sobre a Anthropic e a OpenAI , após testes de sistemas autônomos de inteligência artificial realizados pelas duas empresas resultarem em incidentes de segurança digital. O post Google Pagará US$ 1 Bilhão e Permitirá Que Escolas dos EUA Desativem IA nas Buscas apareceu primeiro em Forbes Brasil .",
-   "text_source": "rss",
-   "images": [],
-   "videos": [],
-   "keywords": [
-    "Pagará",
-    "US",
-    "1"
-   ],
-   "searches": []
-  },
-  {
-   "id": "listadecriteriosparaescolherumcomputador",
-   "title": "Inteligência artificial entra na lista de critérios para escolher um computador",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/inteligencia-artificial/inteligencia-artificial-entra-na-lista-de-criterios-para-escolher-um-computador/",
-   "published": "2026-12-16T17:00:00+00:00",
-   "summary": "Inteligência artificial entra na lista de critérios para escolher um computador A inteligência artificial vem mudando a forma como as pessoas trabalham, estudam e realizam tarefas cotidianas. Essa transformação também chegou ao mercado de computadores, com equipamentos que incorporam componentes específicos para executar aplicações de IA diretamente no dispositivo. Mas, em meio à popularização da ",
-   "score": 4.46,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/gUqUyANich0kk9tVm3ap--qYLNk=/1200x675/smart/filters:format(webp):quality(85)/0178f6ae-ed74-450a-ba0a-5251de1b0158.png",
-   "text": "Home\n\nColunas\n\nTudo sobre Inteligência Artificial\n\n# Inteligência artificial entra na lista de critérios para escolher um computador\n\nPor Giovana Gaiolli \\| 16/12/2026 às 14:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Link\n\n:quality(85)/0178f6ae-ed74-450a-ba0a-5251de1b0158.png)Gerada por IA/ChatGPT\n\nA inteligência artificial vem mudando a forma como as pessoas trabalham, estudam e realizam tarefas cotidianas. Essa transformação também chegou ao mercado de computadores, com equipamentos que incorporam componentes específicos para executar aplicações de IA diretamente no dispositivo. Mas, em meio à popularização da tecnologia, surge uma dúvida importante para o consumidor: investir em um AI PC realmente faz diferença ou o selo ainda representa uma promessa de mercado?\n\nContinua após a publicidade\n\nO interesse pela inteligência artificial já aparece no comportamento dos brasileiros. Segundo a AI Sentiment Survey 2026, pesquisa realizada pela EY com mais de 18 mil pessoas em 23 países, 94% dos entrevistados no Brasil utilizaram ferramentas de IA nos seis meses anteriores ao levantamento. O índice supera a média global, de 84%. Embora o resultado mostre a presença crescente dessas ferramentas na rotina, usar plataformas de IA não significa necessariamente precisar de um computador preparado para executar esse processamento localmente.\n\nEssa diferença também aparece no comportamento de compra. De acordo com a PC Horizons Consumer Survey 2026, da Omdia, 69% dos entrevistados que utilizam computadores para trabalhar afirmaram que pagariam mais por um equipamento capaz de executar tarefas de IA diretamente no dispositivo. Apesar disso, apenas 9% apontaram os recursos de inteligência artificial como principal motivo para a compra do último computador. O levantamento mostra que existe interesse na tecnologia, mas que critérios como desempenho, confiabilidade e adequação às necessidades de cada usuário continuam tendo peso na decisão.\n\nNo caso dos computadores, uma das principais diferenças de um AI PC está na presença de uma unidade de processamento neural, conhecida como NPU (Neural Processing Unit). Ela trabalha em conjunto com a CPU, responsável pelo processamento geral do sistema, e a GPU, voltada principalmente ao processamento gráfico e a operações paralelas. Enquanto esses componentes já fazem parte dos computadores tradicionais, a NPU é projetada especificamente para executar determinadas tarefas de inteligência artificial com maior eficiência energética, conforme explica a Intel em sua documentação sobre AI PCs.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nNa prática, isso permite que determinadas atividades sejam processadas diretamente no dispositivo, sem depender exclusivamente de servidores externos ou da conexão com a internet. É o que chamamos de processamento local. Algumas funcionalidades de edição de imagens, tradução, geração de conteúdo e aprimoramento de chamadas de vídeo podem utilizar esse tipo de processamento, dependendo da configuração do equipamento e da compatibilidade dos programas.\n\nUm exemplo está no Windows Studio Effects, conjunto de funcionalidades da Microsoft que utiliza a NPU para aprimorar a experiência em chamadas de vídeo. Entre os recursos disponíveis estão o ajuste automático do enquadramento, o foco na voz do usuário e os efeitos de fundo. Nesse cenário, o benefício não está necessariamente em executar uma tarefa inédita, mas em permitir que determinadas operações sejam realizadas com menor dependência da CPU e da GPU, liberando capacidade para outras atividades.\n\nEssa diferença também pode ser relevante para quem trabalha com criação de conteúdo, edição de imagens e vídeos ou utiliza diferentes ferramentas simultaneamente. Algumas aplicações já conseguem aproveitar a NPU para executar tarefas específicas de inteligência artificial, enquanto outras continuam dependendo da CPU, da GPU ou de processamento em nuvem. Por isso, ter um AI PC não significa que todos os programas passarão a funcionar com inteligência artificial ou que qualquer ferramenta ficará automaticamente mais rápida.\n\nOutro aspecto importante é a privacidade. Quando uma aplicação consegue processar informações localmente, os dados daquela operação permanecem no próprio computador, reduzindo a necessidade de enviá-los a servidores externos. Isso pode ser interessante para quem trabalha com documentos, arquivos e informações pessoais. Ainda assim, nem toda ferramenta de IA funciona dessa maneira. Muitos assistentes e serviços generativos continuam dependendo da nuvem, independentemente de o computador possuir uma NPU. O processamento local pode ampliar o controle sobre os dados, mas a proteção também depende das práticas e do funcionamento de cada aplicação.\n\nMas existe uma diferença entre identificar um computador como AI PC e entender quais recursos ele realmente oferece. O mercado trabalha com diferentes configurações de hardware, e nem todos os equipamentos possuem a mesma capacidade de processamento neural. Um exemplo é a categoria Copilot+ PC, definida pela Microsoft, que exige uma NPU com capacidade de pelo menos 40 TOPS, ou seja, 40 trilhões de operações por segundo. Esse requisito permite acesso a um conjunto específico de funcionalidades do Windows, mas não deve ser confundido com uma exigência universal para todos os computadores classificados como AI PCs. A documentação técnica da Microsoft detalha essas especificações.\n\nO preço também precisa entrar nessa avaliação. Em fevereiro de 2026, a Gartner além de um possível aumento de 17% nos preços dos PCs em comparação com 2025, impulsionado principalmente pelo encarecimento de componentes como memória e armazenamento. A consultoria também apontou que esse cenário poderia desacelerar a adoção dos AI PCs até 2027. Esse contexto reforça a importância de avaliar o conjunto do equipamento e não apenas o destaque dado a um recurso específico.\n\nAntes de considerar o selo como um diferencial suficiente para justificar a compra, vale observar a capacidade da NPU, a quantidade de memória RAM, o armazenamento, o processador e, principalmente, a compatibilidade entre o hardware e os programas que fazem parte da rotina. Afinal, um computador pode ter recursos avançados de inteligência artificial, mas não atender às necessidades de quem precisa de mais espaço para arquivos, melhor desempenho gráfico ou capacidade para executar softwares específicos.\n\nContinua após a publicidade\n\nTambém é importante considerar que muitas ferramentas de inteligência artificial disponíveis atualmente funcionam em computadores convencionais, pois realizam o processamento em servidores na nuvem. Isso significa que quem utiliza assistentes virtuais, ferramentas de pesquisa ou plataformas generativas pela internet não precisa necessariamente de uma NPU para ter acesso a esses serviços.\n\nA vantagem do AI PC também está na possibilidade de oferecer maior eficiência energética em determinadas tarefas, contribuindo para o aproveitamento da bateria. Como CPU, GPU e NPU podem dividir as atividades de acordo com suas características, o equipamento consegue direcionar determinados processamentos para o componente mais adequado. Além disso, a presença desse hardware pode ampliar a compatibilidade com novas aplicações e funcionalidades de inteligência artificial que devem chegar ao mercado nos próximos anos.\n\nPor isso, quando penso na decisão de compra de um computador, acredito que a pergunta mais importante não seja simplesmente se ele possui inteligência artificial, mas como essa tecnologia será utilizada. Para quem participa de reuniões frequentes, produz conteúdo, trabalha com edição ou pretende explorar aplicações que executam IA diretamente no dispositivo, os benefícios podem fazer diferença. Já para quem utiliza o computador principalmente para navegar na internet, estudar, acessar documentos e consumir conteúdo, outros critérios de desempenho podem ter um peso maior na escolha.\n\nA inteligência artificial tende a se tornar cada vez mais presente nos computadores, assim como aconteceu com outras evoluções do hardware. Mas acompanhar essa transformação não significa necessariamente precisar trocar de equipamento imediatamente. Entender o que cada configuração oferece e quais recursos realmente fazem parte da rotina é o primeiro passo para diferenciar uma novidade tecnológica de um benefício que justifique o investimento.\n\nContinua após a publicidade\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/gUqUyANich0kk9tVm3ap--qYLNk=/1200x675/smart/filters:format(webp):quality(85)/0178f6ae-ed74-450a-ba0a-5251de1b0158.png",
-    "https://tl.ctcdn.com.br/UwK3Ih5aLvEmVX5lip8JdkzaxaE=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Inteligência",
-    "artificial",
-    "entra"
-   ],
-   "searches": []
-  },
-  {
-   "id": "nharpindocelularsodeobservarvocedigitalo",
-   "title": "GPT-6.3 Astra consegue adivinhar PIN do celular só de observar você digitá-lo",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/inteligencia-artificial/gpt-63-astra-consegue-adivinhar-pin-do-celular-so-de-observar-voce-digita-lo/",
-   "published": "2026-12-16T16:02:00+00:00",
-   "summary": "GPT-6.3 Astra consegue adivinhar PIN do celular só de observar você digitá-lo O GPT-6.3 Astra, novo modelo de inteligência artificial (IA) da OpenAI, conseguiu descobrir a senha de desbloqueio de um celular em quatro de cinco vídeos de pessoas digitando o código, mesmo com a tela do aparelho completamente escondida, segundo um experimento da startup americana Intelligence. A empresa, responsável p",
-   "score": 4.4,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/EfgG5KZ0w-Z8FtNmxnLsiMClZOI=/1200x675/smart/filters:format(webp):quality(85)/aacd2d74-2340-4f30-85f0-f6aae8d7b587.png",
-   "text": "Home\n\nNotícias\n\nTudo sobre Inteligência Artificial\n\n# GPT-6.3 Astra consegue adivinhar PIN do celular só de observar você digitá-lo\n\nPor Marcelo Fischer \\| 16/12/2026 às 13:02\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Link\n\n:quality(85)/aacd2d74-2340-4f30-85f0-f6aae8d7b587.png)Reprodução/OpenAI\n\nO GPT-6.3 Astra, novo modelo de inteligência artificial (IA) da OpenAI, conseguiu descobrir a senha de desbloqueio de um celular em **quatro de cinco vídeos** de pessoas digitando o código, mesmo com a tela do aparelho completamente escondida, segundo um experimento da startup americana Intelligence.\n\nContinua após a publicidade\n\nA empresa, responsável pela plataforma de avaliação de inteligências artificiais Design Arena, divulgou os resultados em uma publicação no X (antigo Twitter) que já ultrapassou 9 milhões de visualizações.\n\nPara contabilizar um acerto, os pesquisadores consideraram os casos em que a senha correta estava entre os **dez primeiros palpites da IA**.\n\nA OpenAI lançou o GPT-6.3 Astra na última sexta-feira (11). Entre os principais avanços em relação à geração anterior está a capacidade de interpretar áudios e vídeos.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Como o GPT-6.3 Astra descobriu a senha do celular?\n\nSegundo John Fish, integrante da Intelligence, todos os vídeos utilizados no experimento foram gravados com a webcam de um MacBook.\n\nA intenção era reproduzir uma gravação que poderia ser feita em um local público ou durante uma videochamada pelo Zoom sem que a pessoa percebesse.\n\nNa demonstração compartilhada pela startup, é possível acompanhar o movimento do polegar de uma pessoa enquanto ela digita a senha de desbloqueio de um iPhone 17 Pro Max. A tela do celular permanece oculta durante o procedimento.\n\nA empresa também submeteu modelos de inteligência artificial do Google e da Anthropic ao mesmo experimento. Os resultados foram os seguintes:\n\n- **GPT-6.3 Astra (OpenAI):** acertou a senha em quatro dos cinco vídeos;\n\n- **Gemini 4 Neon (Google):** acertou a senha em um dos cinco vídeos;\n\n- **Claude Opus 5.5 (Anthropic):** recusou as cinco solicitações.\n\nSegundo a Intelligence, o Claude também **não conseguiu identificar nenhuma das senhas** após receber uma autorização que a empresa descreveu como “defense access” (acesso para fins de defesa, em tradução livre).\n\nContinua após a publicidade\n\nO **Canaltech** procurou a OpenAI para saber se a empresa tem conhecimento do experimento, se conseguiu reproduzir os resultados e quais mecanismos de segurança o GPT-6.3 Astra possui para impedir a identificação de senhas de terceiros a partir de vídeos. O texto será atualizado assim que houver uma resposta.\n\n## A IA consegue descobrir qualquer senha?\n\nApesar dos resultados, o experimento possui algumas limitações. Além de utilizar apenas cinco vídeos, a startup não divulgou a metodologia completa dos testes.\n\nAinda não se sabe, por exemplo, se as gravações enviadas aos modelos continham áudio e se os sons emitidos pelo celular durante a digitação contribuíram para a identificação dos números.\n\nContinua após a publicidade\n\nTambém não foram divulgados os comandos enviados às IAs, as ferramentas às quais os modelos tiveram acesso e quantas pessoas participaram das gravações.\n\nOutro ponto é que o experimento não demonstrou que a inteligência artificial conseguiu efetivamente desbloquear os celulares. Alguns aparelhos restringem novas tentativas de acesso após a inserção consecutiva de senhas incorretas.\n\n**Veja também no Canaltech:** 8 maneiras de usar os dots do ChatGPT\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/EfgG5KZ0w-Z8FtNmxnLsiMClZOI=/1200x675/smart/filters:format(webp):quality(85)/aacd2d74-2340-4f30-85f0-f6aae8d7b587.png",
-    "https://tl.ctcdn.com.br/2tFWCi_imYMgPuLo4ynRfJjQvCo=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "3",
-    "Astra",
-    "PIN"
-   ],
-   "searches": []
-  },
-  {
-   "id": "mparceriasdamercorcomgigantesdaiaemrisco",
-   "title": "Ataques Cibernéticos Colocam Parcerias da Mercor com Gigantes da IA em Risco",
-   "source": "Forbes",
-   "url": "https://forbes.com.br/forbes-tech/2026/12/ataques-ciberneticos-colocam-parcerias-da-mercor-com-gigantes-da-ia-em-risco/",
-   "published": "2026-12-16T15:48:54+00:00",
-   "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. Segundo fontes, Google suspendeu a parceria com a startup após o incidente, que também pode ter comprometido dados da OpenAI O post Ataques Cibernéticos Colocam Parcerias da Mercor com Gigantes da IA em Risco apareceu primeiro em Forbes Brasil .",
-   "score": 4.38,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "",
-   "text": "Forbes, a mais conceituada revista de negócios e economia do mundo. O ataque cibernético sofrido pela Mercor, empresa de rotulagem de dados avaliada em US$ 20 bilhões, pode ter afetado clientes importantes, como OpenAI e Google. Segundo novas fontes, o incidente levou a gigante de tecnologia a suspender sua parceria com a startup. A Forbes noticiou na semana passada que o Google havia suspendido sua parceria com a Mercor. Embora a notícia tenha surgido poucos dias depois de a empresa se envolver em uma polêmica pública sobre o fornecimento de dados de treinamento para laboratórios chineses, uma fonte familiarizada com a situação disse à Forbes que a decisão não estava relacionada aos negócios da Mercor na China. A natureza do ataque cibernético ainda não está clara, assim como quais dados do Google podem ter sido comprometidos. Uma fonte familiarizada com a situação afirmou que a multinacional de tecnologia continua investigando o incidente. Segundo a apuração, a invasão foi tão grave que a Mercor está mobilizando todos os seus recursos para se recuperar. A Mercor, o Google e a OpenAI recusaram-se a comentar. Fundada em 2023, a companhia tornou-se um exemplo da ascensão de startups de IA no Vale do Silício, lideradas por executivos jovens e ricos. Os três cofundadores, que se conheceram na equipe de debates do ensino médio na região da Baía de São Francisco, tinham 22 anos quando se tornaram os bilionários mais jovens do mundo, em outubro de 2025. Mesmo após o ataque cibernético registrado no mês passado, a startup anunciou, no mesmo período, que havia captado US$ 750 milhões de investidores como Benchmark, Felicis e General Catalyst, alcançando uma avaliação de US$ 20 bilhões. O episódio representa mais um revés para a empresa, que trabalha com alguns dos maiores laboratórios de IA e startups do Vale do Silício. A Mercor desenvolve conjuntos de dados para treinar modelos de inteligência artificial com a contribuição de especialistas humanos em áreas como ciência da computação, saúde e direito. A invasão também ocorre em um momento de aumento dos incidentes de segurança cibernética, à medida que a inteligência artificial se torna cada vez mais capaz de identificar vulnerabilidades. Ataques recentes atingiram agências governamentais dos Estados Unidos, supermercados na Austrália e fábricas na Coreia do Sul. Os primeiros sinais da invasão à Mercor começaram a aparecer em 30 de novembro, quando contratados da empresa passaram a relatar interrupções nas plataformas. Os trabalhadores estavam impossibilitados de fazer login ou acessar seus projetos. A instabilidade parece ter durado vários dias, e alguns suspeitaram que a causa fosse uma violação de segurança. Esse, porém, não foi o primeiro grande incidente do tipo enfrentado pela Mercor. Em março, a empresa afirmou ter sofrido uma grave violação de segurança e explicou que estava entre as milhares de companhias atingidas por um ataque em larga escala relacionado ao projeto de código aberto LiteLLM. Após o ocorrido, a Meta suspendeu sua parceria com a Mercor. A gigante das redes sociais ainda não retomou os trabalhos com a startup, segundo duas pessoas familiarizadas com a situação. A Meta não respondeu aos pedidos de comentários. Reportagem publicada originalmente em Forbes.com O post Ataques Cibernéticos Colocam Parcerias da Mercor com Gigantes da IA em Risco apareceu primeiro em Forbes Brasil .",
-   "text_source": "rss",
-   "images": [],
-   "videos": [],
-   "keywords": [
-    "Cibernéticos",
-    "Colocam",
-    "Parcerias"
    ],
    "searches": []
   }
