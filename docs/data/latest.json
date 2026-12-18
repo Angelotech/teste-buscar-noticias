@@ -1,51 +1,51 @@
 {
- "generated_at": "2026-12-17T15:30:35.414420+00:00",
+ "generated_at": "2026-12-18T00:02:59.960617+00:00",
  "trends": [
   {
-   "term": "hora 1",
-   "traffic": 100
-  },
-  {
-   "term": "qarabağ x kapaz pfk",
-   "traffic": 100
-  },
-  {
-   "term": "zé lucas",
-   "traffic": 200
-  },
-  {
-   "term": "antônio fagundes",
-   "traffic": 500
-  },
-  {
-   "term": "lucas pavanato",
+   "term": "a dona do pedaço",
    "traffic": 1000
   },
   {
-   "term": "agência nacional de saúde suplementar",
-   "traffic": 100
-  },
-  {
-   "term": "coolritiba",
-   "traffic": 1000
-  },
-  {
-   "term": "cauan baptistella",
-   "traffic": 500
-  },
-  {
-   "term": "stray kids skz-replay 2026 pt.2",
+   "term": "os crentes",
    "traffic": 200
   },
   {
-   "term": "al-riyadh x al-ittihad",
-   "traffic": 2000
+   "term": "gabriel medina",
+   "traffic": 1000
+  },
+  {
+   "term": "pacers x trail blazers",
+   "traffic": 200
+  },
+  {
+   "term": "rodovia",
+   "traffic": 200
+  },
+  {
+   "term": "juliette",
+   "traffic": 100
+  },
+  {
+   "term": "condenado",
+   "traffic": 100
+  },
+  {
+   "term": "dividendo",
+   "traffic": 1000
+  },
+  {
+   "term": "minissérie",
+   "traffic": 1000
+  },
+  {
+   "term": "chris hemsworth",
+   "traffic": 500
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 153,
-  "used_today": 7,
+  "used": 161,
+  "used_today": 15,
   "daily_allowance": 43
  },
  "sources": [
@@ -76,7 +76,7 @@
   {
    "name": "Ars Technica",
    "feed": "https://feeds.arstechnica.com/arstechnica/index",
-   "count": 17,
+   "count": 18,
    "ok": true
   },
   {
@@ -88,7 +88,7 @@
   {
    "name": "Popsci",
    "feed": "https://www.popsci.com/feed/",
-   "count": 17,
+   "count": 16,
    "ok": true
   },
   {
@@ -112,7 +112,7 @@
   {
    "name": "Technologyreview",
    "feed": "https://www.technologyreview.com/feed",
-   "count": 8,
+   "count": 9,
    "ok": true
   },
   {
@@ -136,7 +136,7 @@
   {
    "name": "Spaceflightnow",
    "feed": "https://spaceflightnow.com/feed/",
-   "count": 1,
+   "count": 2,
    "ok": true
   },
   {
@@ -149,388 +149,370 @@
  "manual": [],
  "stories": [
   {
-   "id": "irmadoiscarroseletricosparaobrasilem2027",
-   "title": "Nissan confirma dois carros elétricos para o Brasil em 2027",
+   "id": "imentofilmesmcupioresnotasrottentomatoes",
+   "title": "10 filmes do MCU com as piores notas no Rotten Tomatoes",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/carros/nissan-confirma-dois-carros-eletricos-para-o-brasil-em-2027/",
-   "published": "2026-12-17T12:02:00+00:00",
-   "summary": "Nissan confirma dois carros elétricos para o Brasil em 2027 Depois de renovar sua atuação entre os SUVs compactos com Kicks e Kait, a Nissan vai ampliar o portfólio brasileiro em 2027 com modelos de categorias superiores. A fabricante confirmou a chegada de dois carros totalmente elétricos , desenvolvidos em parceria com a chinesa Dongfeng. As novidades são o sedan Primera e o SUV Arizon , que já ",
-   "score": 9.49,
+   "url": "https://canaltech.com.br/entretenimento/filmes-mcu-piores-notas-rotten-tomatoes/",
+   "published": "2026-12-17T20:04:00+00:00",
+   "summary": "10 filmes do MCU com as piores notas no Rotten Tomatoes Não é novidade para ninguém que acompanha a cultura pop que o MCU é uma das franquias mais lucrativas do mundo, sendo responsável por vários sucessos de bilheteria impressionantes. Porém, a fórmula que consagrou o estúdio desde a estreia de Homem de Ferro (2008) nem sempre agradou os especialistas e espectadores, com várias produções obtendo ",
+   "score": 10.5,
    "why": [
-    "Em alta no Google: hora 1",
+    "Em alta no Google: chris hemsworth",
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/MK60gidXRsyISJnQ9XwatU9CGXE=/1200x675/smart/filters:format(webp):quality(85)/26239069-92d6-4170-ab96-8162fc3c9d7e.jpg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Carros\n\n# Nissan confirma dois carros elétricos para o Brasil em 2027\n\nPor Paulo Amaral \\| 17/12/2026 às 09:02\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Auto\n\n:quality(85)/26239069-92d6-4170-ab96-8162fc3c9d7e.jpg)Divulgação/Nissan\n\nDepois de **renovar sua atuação entre os SUVs compactos** com Kicks e Kait, a **Nissan vai ampliar o portfólio brasileiro em 2027** com modelos de categorias superiores. A fabricante confirmou a **chegada de dois carros totalmente elétricos**, desenvolvidos em parceria com a chinesa Dongfeng.\n\nContinua após a publicidade\n\nAs novidades são o **sedan Primera** e o **SUV Arizon**, que já foram flagrados em testes no Brasil. Os dois serão lançados no primeiro trimestre do próximo ano e, inicialmente, terão apenas versões elétricas a bateria por aqui.\n\nA ofensiva, porém, **não termina na dupla**. A Nissan também confirmou o retorno do **X-Trail**, agora equipado com o sistema híbrido e-Power. Com isso, a marca terá três novidades eletrificadas no país no mesmo período, embora apenas duas sejam elétricas que precisam ser recarregadas na tomada.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Como serão os novos carros elétricos da Nissan?\n\nO **Nissan Primera** é um sedan grande **conhecido na China como N7**. Com 4,93 metros de comprimento e entre-eixos de 2,91 metros, ele terá **porte superior ao antigo Sentra** e proposta próxima à de modelos como o BYD Seal. No mercado chinês, oferece motores de 218 cv ou 286 cv e baterias de 56 kWh ou 71 kWh, com autonomia de até 635 km pelo ciclo CLTC.\n\nJá o **Nissan Arizon**, chamado de NX8 na China, é um SUV de cinco lugares com 4,87 metros de comprimento. Por lá, existe em versões totalmente elétricas e com extensor de autonomia, mas a Nissan confirmou que o modelo vendido inicialmente no Brasil será 100% elétrico. A configuração mais potente chega a 340 cv e pode rodar até 650 km pelo ciclo chinês CLTC.\n\n## O que já se sabe sobre os lançamentos?\n\nApesar dos números divulgados na China, a Nissan ainda não revelou quais **baterias, motores, níveis de potência e autonomias** serão oferecidos no Brasil. Os alcances informados pela fabricante asiática seguem o padrão CLTC, que não deve ser confundido com os resultados de homologação do Inmetro. Preços e equipamentos também serão anunciados mais perto da estreia.\n\nO terceiro lançamento será o **X-Trail e-Power**, SUV que poderá levar até sete ocupantes. Nesse sistema, as rodas são movimentadas exclusivamente por motores elétricos, enquanto um propulsor 1.5 turbo a gasolina funciona como gerador de energia. Diferentemente de Primera e Arizon, portanto, ele não precisa ser conectado a um carregador externo.\n\nContinua após a publicidade\n\nA chegada dos novos modelos, aliás, vem em boa hora, já que a Nissan confirmou a aposentadoria de pelo menos 11 carros para um futuro próximo; saiba mais.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "image": "https://tl.ctcdn.com.br/IgJMTNxcu1xEXYGEoVLoHuors90=/1200x675/smart/filters:format(webp):quality(85)/21aeae16-a455-4d77-81ce-f6783e70fda9.png",
+   "text": "Home\n\nListas\n\nTudo sobre Entretenimento\n\n# 10 filmes do MCU com as piores notas no Rotten Tomatoes\n\nPor Jaqueline Sousa • Editado por Jones Oliveira \\| 17/12/2026 às 17:04\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Link\n\n:quality(85)/21aeae16-a455-4d77-81ce-f6783e70fda9.png)Divulgação/Marvel Studios\n\nNão é novidade para ninguém que acompanha a cultura pop que o MCU é uma das franquias mais lucrativas do mundo, sendo responsável por vários sucessos de bilheteria impressionantes. Porém, a fórmula que consagrou o estúdio desde a estreia de **Homem de Ferro**(2008) nem sempre agradou os especialistas e espectadores, com várias produções obtendo **notas baixas** no Rotten Tomatoes.\n\nContinua após a publicidade\n\nPlataforma que funciona como um termômetro da crítica especializada e da audiência em relação a um filme, o Rotten Tomatoes reúne os 39 filmes lançados pelo Marvel Studios, todos com variações de notas que revelam um panorama do que as pessoas pensam sobre aquele título.\n\n**Vingadores: Doutor Destino**, por exemplo, o mais novo lançamento do estúdio, quebrou um recorde infame na plataforma ao se tornar a pior nota de um filme do MCU. A enxurrada de críticas vem em um momento delicado para o estúdio, cuja fórmula de sucesso parece não estar mais chamando a atenção tanto assim.\n\n## Piores notas do MCU no Rotten Tomatoes\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nSeja por excesso de CGI duvidoso ou roteiros confusos, a Marvel tem um lado divisivo que acabou transformando alguns longas da franquia em títulos detestados pelos fãs.\n\nPensando nisso, reunimos a seguir os **10 filmes do MCU com as piores notas no Rotten Tomatoes**, todos disponíveis para streaming no Disney+ para quem quiser tirar as próprias conclusões. Confira a seguir.\n\n### 10\\. Doutor Estranho no Multiverso da Loucura (2022)\n\nEm décima posição do ranking de piores notas do MCU, com 73% de aprovação no Rotten Tomatoes, temos **Doutor Estranho no Multiverso da Loucura**. Dirigido por Sam Raimi, o longa tem um visual marcante e traz alguns elementos de terror que conquistaram uma parcela do público, mas foi criticado pelo roteiro apressado e pelo excesso de participações especiais.\n\nCom retorno de Benedict Cumberbatch, o filme acompanha o feiticeiro tentando proteger a jovem America Chavez (Xochitl Gomez), que possui o poder de viajar entre realidades, enquanto ela é perseguida pela Feiticeira Escarlate (Elizabeth Olsen).\n\n### 9\\. Homem de Ferro 2 (2010)\n\nContinua após a publicidade\n\nCom 72% de aprovação no Rotten Tomatoes, **Homem de Ferro 2** tentou repetir o sucesso do filme que apresentou ao mundo Robert Downey Jr. como Tony Stark, mas acabou deixando a desejar. Sem vilões fortes e apostando em tramas forçadas da S.H.I.E.L.D., o longa não conseguiu se firmar entre os melhores do MCU, apesar das cenas de ação marcantes.\n\nEm Homem de Ferro 2, Tony Stark lida com as consequências de ter sua identidade como Homem de Ferro revelado ao mundo. Enquanto isso, ele luta contra um envenenamento misterioso causado pelo reator em seu peito e a ameaça de vingança do físico russo Ivan Vanko (Mickey Rourke).\n\n### 8\\. O Incrível Hulk (2008)\n\nContinua após a publicidade\n\nMuita gente esquece que **O Incrível Hulk** chegou ao mesmo tempo que Homem de Ferro inaugurou o MCU tal qual o conhecemos hoje em dia, e parte disso vem do triste desempenho do filme entre a crítica e o público. No Rotten Tomatoes, o filme tem uma média de 68%, com críticas voltadas para visuais genéricos, roteiro repetitivo e um desenvolvimento ruim dos personagens.\n\nNo longa, o cientista Bruce Banner (Edward Norton) vive fugindo do Exército dos Estados Unidos enquanto tenta encontrar uma cura para a radiação gama que o transforma em uma criatura verde e raivosa chamada Hulk.\n\n### 7\\. Thor: O Mundo Sombrio (2013)\n\nContinua após a publicidade\n\nMais um filme do MCU que teve uma das piores notas da franquia no Rotten Tomatoes foi **Thor: O Mundo Sombrio**. Segundo filme solo do herói vivido por Chris Hemsworth, o longa tem uma média de 67% na plataforma, sendo criticado pela trama confusa, um vilão sem carisma e pouco aproveitamento da relação do herói com Jane Foster (Natalie Portman).\n\nEm Thor: O Mundo Sombrio, o Deus do Trovão precisa proteger os Nove Reinos do aterrorizante Malekith, que planeja usar uma arma poderosa para mergulhar o universo em uma escuridão eterna, uma magia que acaba infectando a amada de Thor, Jane. Mas para tentar salvá-la e ainda impedir a destruição do universo, Thor se vê obrigado a formar uma aliança com seu irmão trapaceiro Loki (Tom Hiddleston).\n\n### 6\\. Thor: Amor e Trovão (2022)\n\nContinua após a publicidade\n\nCom uma nota mais baixa que Thor: O Mundo Sombrio, o quarto filme do herói, **Thor: Amor e Trovão**, também está entre as piores médias de aprovação do MCU no Rotten Tomatoes. O longa possui uma média de 64% na plataforma devido ao exagero no humor pastelão, que prejudica os arcos mais dramáticos do filme.\n\nNa trama, acompanhamos Thor tentando encontrar um novo propósito após os eventos de Vingadores: Ultimato (2019), mas sua paz é interrompida quando Gorr, o Carniceiro (Christian Bale) aparece querendo exterminar todas as divindades do universo. Para impedir isso, o Deus do Trovão se junta com a Valquíria (Tessa Thompson) e sua ex-namorada Jane para formar um plano de contenção.\n\n### 5\\. As Marvels (2023)\n\nContinua após a publicidade\n\nUm dos fracassos mais amargos e recentes do MCU é o filme **As Marvels**, que trouxe de volta a atriz Brie Larson na pele da Capitã Marvel. Com 63% de aprovação no Rotten Tomatoes, o filme até foi elogiado pela química entre o trio de protagonistas, mas deixou a desejar com uma vilã fraca e pelo excesso de referências a outras produções da franquia que atrapalharam o entendimento completo da trama.\n\nNo filme, Carol Danvers (Larson) se junta a Monica Rambeau (Teyonah Parris) e Kamala Khan (Iman Vellani) para impedir a vilã Dar-Benn (Zawe Ashton) de destruir planetas, enquanto tentam descobrir o que fez seus poderes se cruzarem, fazendo com que elas troquem de lugar toda vez que são utilizados.\n\n### 4\\. Eternos (2021)\n\nContinua após a publicidade\n\nCom a premiada diretora Chloé Zhao na direção, **Eternos** era a promessa do MCU para o momento pós-Ultimato da franquia, mas acabou não dando muito certo. O longa tem uma das médias mais baixas do estúdio no Rotten Tomatoes: somente 48%.\n\nCriticado pelo ritmo arrastado e pela falta de desenvolvimento de personagens que estavam sendo apresentados pela primeira vez no MCU, Eternos conta a história de um grupo de seres imortais criados pelos Celestiais que viveram escondidos na Terra por milhares de anos. Quando a ameaça dos Deviantes surge, eles se veem obrigados a se reunir para proteger a humanidade.\n\n### 3\\. Capitão América: Admirável Mundo Novo (2025)\n\nContinua após a publicidade\n\nOutro filme recente do MCU que não caiu no gosto da crítica e nem do público foi **Capitão América: Admirável Mundo Novo**. Quarto filme do herói, agora com Anthony Mackie empunhando o escudo azul e vermelho, o longa tem uma média de 47% de aprovação no Rotten Tomatoes, sofrendo pela trama desconexa, cenas de ação nada inspiradas e uma tensão política inexistente.\n\nEm Admirável Mundo Novo, Sam Wilson (Mackie) assume oficialmente o escudo do Capitão América, envolvendo-se em um incidente internacional relacionado ao recém-eleito presidente dos EUA, Thaddeus Ross (Harrison Ford). Em meio à crise, ele participa de disputas globais que resultam na descoberta de uma conspiração.\n\n### 2\\. Homem-Formiga e a Vespa: Quantumania (2023)\n\nContinua após a publicidade\n\n**Homem-Formiga e a Vespa: Quantumania** prometia abrir uma nova fase do estúdio nos cinemas, mas o resultado foi um dos mais desastrosos da história do MCU. O longa tem apenas 46% de aprovação no Rotten Tomatoes, uma das notas mais baixas da história da Marvel.\n\nSem o charme despretensioso dos dois primeiros filmes do herói e mais focado em preparar o terreno para produções do futuro, Quantumania acompanha Scott Lang (Paul Rudd) e companhia em uma aventura pelo Reino Quântico, onde precisam enfrentar o tirano Kang, o Conquistador (Jonathan Majors) para conseguir voltar para casa.\n\n### 1\\. Vingadores: Doutor Destino (2026)\n\n**Vingadores: Doutor Destino** mal chegou aos cinemas e já está batendo um recorde negativo para o MCU com a pior estreia de um filme da franquia no Rotten Tomatoes. A média do longa na plataforma está em 44% até o momento, podendo variar à medida que novas críticas forem adicionadas.\n\nUm grande crossover de heróis famosos da Marvel, o novo filme dos Vingadores marca o retorno de Robert Downey Jr. ao MCU no papel do vilão, enquanto a equipe de superpoderosos se une para impedir um desastre multiversal. O longa vem sendo criticado pelo excesso de personagens e subtramas, dependência excessiva da nostalgia e diluição do peso emocional relacionado a filmes do passado.\n\n## O pior lado do MCU\n\nCom vários sucessos no currículo, o MCU também tem um lado sombrio que Kevin Feige certamente gostaria de apagar da memória pelo péssimo desempenho. Para além dos filmes, aproveite também para relembrar as 6 piores séries da Marvel, segundo público e crítica.",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/MK60gidXRsyISJnQ9XwatU9CGXE=/1200x675/smart/filters:format(webp):quality(85)/26239069-92d6-4170-ab96-8162fc3c9d7e.jpg",
-    "https://tl.ctcdn.com.br/ue5Pgp-0lfYKJLlZDPhs7YFCLI0=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/IgJMTNxcu1xEXYGEoVLoHuors90=/1200x675/smart/filters:format(webp):quality(85)/21aeae16-a455-4d77-81ce-f6783e70fda9.png",
+    "https://tl.ctcdn.com.br/DPGU6b84AR14JH8G_LJlVanWWgs=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "Brasil",
-    "2027"
-   ],
-   "searches": [
-    "brasil 2027",
-    "brasil 2027 economia",
-    "brasil 2027 copa",
-    "brasil 2027 meme",
-    "brasil 2027 musica",
-    "brasil 2027 vidente"
-   ]
-  },
-  {
-   "id": "umupgradessdsnvmegen4empromocaonaamazon5",
-   "title": "Hora de dar um upgrade: SSDs NVMe Gen4 em promoção na Amazon",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/17/reviews/hora-de-dar-um-upgrade-ssds-nvme-gen4-em-promocao-na-amazon-5/",
-   "published": "2026-12-17T14:51:50+00:00",
-   "summary": "Se o seu computador anda travando por falta de espaço ou você quer mais velocidade no dia a dia, esta é uma boa hora para agir. A Amazon está com uma seleção de SSDs NVMe com interface PCIe Gen4 em oferta — modelos da Western Digital e Kingston que entregam desempenho sólido para quem quer […] O post Hora de dar um upgrade: SSDs NVMe Gen4 em promoção na Amazon apareceu primeiro em Olhar Digital .",
-   "score": 8.96,
-   "why": [
-    "Em alta no Google: hora 1"
-   ],
-   "also_in": [
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/17/reviews/hora-de-renovar-o-setup-selecao-de-notebooks-em-promocao-na-amazon-2/"
-    },
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/17/reviews/hora-de-jogar-de-verdade-selecao-de-notebooks-gamer-em-promocao-na-amazon/"
-    },
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/17/reviews/hora-de-economizar-iphones-apple-em-promocao-na-amazon-36/"
-    }
-   ],
-   "image": "https://m.media-amazon.com/images/I/316eR402YoL._SL500_.jpg",
-   "text": "# Hora de dar um upgrade: SSDs NVMe Gen4 em promoção na Amazon\n\nSe o seu computador anda travando por falta de espaço ou você quer mais velocidade no dia a dia, esta é uma boa hora para agir. A Amazon está com uma seleção de SSDs NVMe com interface PCIe Gen4 em oferta — modelos da Western Digital e Kingston que entregam desempenho sólido para quem quer fazer um upgrade sem complicação. Confira as opções abaixo.\n\n### Western Digital WD Green SN3000 NVMe 500GB\n\nO WD Green SN3000 de 500 GB é uma opção compacta e eficiente para quem precisa de mais agilidade no sistema sem investir em capacidade máxima. Com interface PCIe Gen4 e fator de forma M.2 2280, ele alcança velocidades de leitura de até 5.000 MB/s — uma diferença perceptível na inicialização do sistema operacional e na abertura de aplicativos pesados. Boa pedida para notebooks e desktops compatíveis.\n\nVer na Amazon →\n\n### Kingston NV3 1TB M.2 NVMe Gen4\n\nO Kingston NV3 de 1 TB combina boa capacidade de armazenamento com o desempenho da interface NVMe Gen4 no fator de forma M.2 2280. É uma escolha equilibrada para quem quer espaço de sobra para jogos, arquivos e aplicativos, sem abrir mão de velocidade. Ideal para quem está fazendo o primeiro upgrade de SSD em um desktop ou notebook com slot M.2 disponível.\n\nVer na Amazon →\n\n### Western Digital WD Green SN3000 NVMe 1TB\n\nA versão de 1 TB do WD Green SN3000 é para quem quer o melhor dos dois mundos: a velocidade de até 5.000 MB/s da interface PCIe Gen4 com espaço generoso para guardar tudo em um único drive. O padrão M.2 2280 garante compatibilidade ampla com placas-mãe modernas, e a marca Western Digital ainda traz o respaldo de uma das fabricantes mais tradicionais do segmento de armazenamento.\n\nVer na Amazon →\n\nOfertas de SSDs costumam girar rápido, especialmente em modelos com boa relação custo-benefício como esses. Se algum deles encaixa na sua necessidade, vale acessar o link e garantir o seu antes que o estoque ou a condição mude. Um upgrade de armazenamento é uma das melhorias mais perceptíveis que você pode fazer em qualquer computador.\n\n_Aviso: este artigo contém um ou mais links gerados a partir de um programa de afiliados. O valor não muda para você e o Olhar Digital poderá receber uma comissão. Nenhuma empresa participou da escolha para os links e não existiu aprovação prévia deste conteúdo, que segue independente como sempre foi._\n\nTags: produtos",
-   "text_source": "firecrawl",
-   "images": [
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/hero-ssds-e-armazenamento-17.jpg",
-    "https://m.media-amazon.com/images/I/316eR402YoL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/41jo8xhgyfL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/31R8FbqVPvL._SL500_.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "SSDs",
-    "NVMe",
-    "Gen4"
+    "MCU",
+    "Rotten",
+    "Tomatoes"
    ],
    "searches": []
   },
   {
-   "id": "caaservendidanobrasilvejaprecodaechotime",
-   "title": "\"Alexa com relógio\" começa a ser vendida no Brasil; veja preço da Echo Time",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/smartphone/alexa-com-relogio-comeca-a-ser-vendida-no-brasil-veja-preco-da-echo-time/",
-   "published": "2026-12-17T11:37:54+00:00",
-   "summary": "\"Alexa com relógio\" começa a ser vendida no Brasil; veja preço da Echo Time A Amazon começou a vender oficialmente a Echo Time no Brasil na última quarta-feira (16). O dispositivo chega ao mercado nacional por R$ 1.499 e combina os tradicionais recursos das caixas de som com Alexa com novas funções voltadas para a rotina de sono. A Echo Time foi desenvolvida especialmente para ficar na mesa de cab",
-   "score": 8.76,
+   "id": "icrosoftsfasterlighterrustbasedxboxpcapp",
+   "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+   "published": "2026-12-17T14:10:45+00:00",
+   "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
+   "score": 8.38,
    "why": [
-    "Em alta no Google: hora 1"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/jD1SDhUpk2ZkJsUn8YpLSmAtQd4=/1200x675/smart/filters:format(webp):quality(85)/bfe2b3de-09eb-4cf1-83db-d31b012f7b46.png",
-   "text": "Home\n\nNotícias\n\nTudo sobre Smartphone\n\n# \"Alexa com relógio\" começa a ser vendida no Brasil; veja preço da Echo Time\n\nPor Bruno Bertonzin \\| 17/12/2026 às 08:37\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Mobile\n\n:quality(85)/bfe2b3de-09eb-4cf1-83db-d31b012f7b46.png)Divulgação/Amazon\n\nA Amazon começou a vender oficialmente a Echo Time no Brasil na última quarta-feira (16). O dispositivo chega ao mercado nacional por R$ 1.499 e combina os tradicionais recursos das caixas de som com Alexa com novas funções voltadas para a rotina de sono.\n\nContinua após a publicidade\n\nA Echo Time foi desenvolvida especialmente para ficar na mesa de cabeceira. Um dos seus diferenciais é a possibilidade de personalizar a aparência do relógio com centenas de mostradores, com diferentes estilos e opções de cores.\n\n## Despertador inteligente com Alexa\n\nUm dos principais atrativos da Echo Time é a capacidade de identificar períodos de sono mais leve para definir o melhor momento de acordar o usuário. Com a Alexa+, o dispositivo pode antecipar o despertador em alguns minutos para tornar esse processo mais natural.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nAlém disso, a tela do relógio aumenta o brilho aos poucos antes do horário programado para simular o nascer do sol. O despertador também pode começar com um volume mais baixo e aumentar a intensidade do som de forma gradual.\n\nA ideia é que o aparelho também seja útil na hora de dormir. É possível pedir à Alexa para reproduzir sons relaxantes, como ondas do mar, sem precisar recorrer ao celular.\n\nPara quem se preocupa com a privacidade, a Amazon permite desativar o monitoramento do sono pelo aplicativo Alexa. O recurso também é desabilitado ao desligar os microfones por meio de um botão físico no aparelho.\n\n## Controle da casa inteligente\n\nAssim como os demais dispositivos da linha Echo, o relógio permite controlar dispositivos de casa inteligente por comandos de voz e configurar rotinas automatizadas.\n\nÉ possível, por exemplo, sincronizar o despertador com lâmpadas inteligentes para iluminar o quarto aos poucos, programar a abertura de cortinas motorizadas ou ajustar a temperatura do ambiente antes de dormir.\n\nA compatibilidade com a Alexa+ também permite ter conversas mais naturais com a assistente virtual e obter respostas personalizadas de acordo com as preferências do usuário.\n\nContinua após a publicidade\n\n## Preço e disponibilidade\n\nA Amazon Echo Time já está disponível oficialmente no Brasil por R$ 1.499.\n\nA compra do dispositivo também dá direito a três meses gratuitos de Amazon Music Unlimited e Audible para novos assinantes dos respectivos serviços.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/jD1SDhUpk2ZkJsUn8YpLSmAtQd4=/1200x675/smart/filters:format(webp):quality(85)/bfe2b3de-09eb-4cf1-83db-d31b012f7b46.png",
-    "https://tl.ctcdn.com.br/o6gnMyh1LIY2YlkSsuXve540rp8=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Brasil",
-    "Echo",
-    "Time"
-   ],
-   "searches": [
-    "echo time brasil"
-   ]
-  },
-  {
-   "id": "02tiktokeudsafineaddictivedesignfeatures",
-   "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
-   "published": "2026-12-17T13:07:21+00:00",
-   "summary": "TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its addictive design\" on its users. The European Commission says it found that TikTok features such as infinite scroll, autoplay, short videos, and personalised feeds lead to \"excessive and compulsive use of the […]",
-   "score": 5.85,
-   "why": [
-    "2 sites cobrindo"
+    "3 sites cobrindo"
    ],
    "also_in": [
     {
+     "source": "Popsci",
+     "url": "https://www.popsci.com/technology/turn-iphone-into-ipod-app-podtunes/"
+    },
+    {
      "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/"
+     "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/"
     }
    ],
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23951406/STK051_VRG_Illo_N_Barclay_6_tiktok.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "text": "# TikTok hit with record $1.6 billion EU fine over ‘addictive’ design\n\nThe European Commission says features like short videos, infinite scroll, and autoplay have a harmful impact on users.﻿\n\nThe European Commission says features like short videos, infinite scroll, and autoplay have a harmful impact on users.﻿\n\nbyJess Weatherbed\n\nDec 17, 2026, 8:07 AM EST\n\n4Comments (All New)\n\nIllustration by Nick Barclay / The Verge\n\n[](https://www.theverge.com/authors/jess-weatherbed)\n\nJess Weatherbedis a news writer focused on creative industries, computing, and internet culture. Jess started her career at TechRadar, covering news and hardware reviews.\n\nTrinity Player\n\nListen now\n\nListen to this article now\n\n3 min listen\n\n**Powered by** Trinity Audio\n\nEnglishDeutschFrançaisEspañol中文Italiano\n\n1.0x\n\n0.50.60.70.80.91.01.11.21.31.41.51.61.71.81.92.0\n\nTikTok has been fined €1.91 billion (about $1.6 billion) under the European Union’s online protection laws for “neglecting the harmful impact of its addictive design” on its users. The European Commission says it found that TikTok features such as infinite scroll, autoplay, short videos, and personalised feeds lead to “excessive and compulsive use of the app,” and is now requiring the video platform to change its design, which includes disabling addictive features.\n\n“We cannot accept that social media platforms put profits over well-being, and today’s decision proves it. TikTok’s addictive design poses serious well-being risks to all users,” EU tech chief Henna Virkkunen said in a statement. “The app functions like a slot machine, that even minors can access 24/7. To protect EU users’ well-being, TikTok must now adapt its design and set effective usage boundaries and safeguards.”\n\n### Related\n\n- TikTok’s For You page needs to change, says the EU\n\nIt’s the largest penalty ever handed out under the EU’s Digital Services Act (DSA), which imposes sweeping rules for online platforms around advertising, transparency, and moderation, and follows the bloc’s preliminary ruling in February that TikTok’s “addictive design” may be violating those laws. The fine is significantly more than the previous record, which saw AliExpress slapped with a €550 million (about $588 million) DSA penalty in July.\n\nIn today’s announcement, the European Commission says TikTok failed to put sufficient measures in place to protect its users from harms stemming from addictive design features, and that tools TikTok introduced, including screen time limits, “do not effectively help users manage their time on the platform.” Data cited by the Commission finds that 15 percent of minors spend more than four hours a day on the platform, and that 29 percent of teens between 13 and 17 spend more time than intended on TikTok.\n\nTikTok now has until the end of May 2027 to respond with measures to remedy the DSA infringements, which include removing key addictive features such as infinite scroll, preventing minors from using the service at night, and implementing effective screen time breaks. Failure to comply may result in TikTok being charged unspecified periodic penalty payments. We have reached out to TikTok for comment.\n\n4 Comments\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Jess Weatherbed\n\n## Most Popular\n\nMost Popular\n\n1. Avengers: Doomsday is the quintessential Marvel disappointment\n\n2. ChatGPT’s Skydive is a wild vision of the AI computer future\n\n3. Avengers: Doomsday’s post-credits scene is exclusive to ‘Infinity Vision’\n\n4. Grand Theft Auto VI on PS5 is discounted for the first time\n\n5. Detroit can’t hide from Chinese cars forever\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\\\n\\",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Rust_Xbox_PC_App_Microsofts_Launch_Comparison-1024x348.png",
+   "text": "Iron efficiency\n\n# Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app\n\nMicrosoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.\n\nNick Indge\n–\nDec 17, 2026 9:10 AM\\| 73\n\n...\n\n...\n\n...\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client.jpg)\n\nThe new Rust-based Xbox client running on the ASUS ROG Xbox Ally.\n\nThe new Rust-based Xbox client running on the ASUS ROG Xbox Ally.\n\nA new Rust version of Microsoft’s Xbox PC application is available for eligible Xbox Insider members. The Rust rewrite comes after Microsoft’s November pledge for a “faster, simpler Xbox experience.” The update claims massive efficiency gains, with up to a 60 percent improvement in initial load times and up to a 70 percent reduction in memory consumption. Microsoft’s tests compare the new Rust version of the app with the November redesign update, which improved on the base package. I have a compatible machine that hasn’t been fired up since August, so I thought it might make a fun little exploratory piece to compare that baseline with real-world figures for the new Rust app.\n\nI set out to test the new Rust rewrite on my Asus ROG Xbox Ally. The original one—not any of the other confusing model names that have come since. The Ally is good hardware and a perfect testing ground for our purposes. It just never got much love with a Steam Deck at my house. Windows is what brings the ROG down a peg or two—you’re constantly fighting to feel like you’re using a handheld and not just some portable Windows 11 unit. Hopefully this Rust update can cut some jank and make things feel a little more fluid. And hey, there’s always Bazzite if this whole thing doesn’t work out.\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/12/Rust_Xbox_PC_App_Microsofts_Launch_Comparison.png)\n\nMicrosoft’s own comparison between loading times of the Xbox app.\n\nCredit:\nMicrosoft\n\nMicrosoft’s own comparison between loading times of the Xbox app.\n\nCredit:\n\nMicrosoft\n\nNoticeable drops in memory use would be a huge plus for the ROG Xbox Ally. Considering that the handheld only has 16GB of RAM and Windows 11 can occupy as much as a quarter of that at any given time, we’ll take the savings wherever they can be found.\n\n## Methods\n\nMicrosoft’s Xbox Labs page doesn’t include any methodology in its memory measurements or benchmarking beyond the hardware used, so we’ll measure our own numbers on the base install on this ROG Xbox Ally against the latest update. Since Microsoft’s numbers compared performance against the November update, we should at least see gains similar to what Microsoft reported.\n\nI wouldn’t call this the most scientific method, but it works for our purposes. After powering on the system, I turned off automatic updating from Windows Update and the Microsoft Store to preserve the old build, then tested three different versions. I tested the version installed in August after a factory restore (I purposely kept the Internet disconnected during Windows setup), the latest Xbox app update from the Microsoft Store, and the new Rust build from the Xbox Insider program. For each, I used a stopwatch to measure how long it took from clicking launch to a fully rendered, running app. Once the last image populated on the page, I hit stop. Again, it’s not the most precise method, but the results were consistent.\n\nI ran five launches per build, recorded the times, and used the median result. Between each launch test, I closed the Xbox application and any remaining processes in Task Manager. All of the tests were completed with an active Internet connection, but automatic Windows and Microsoft Store updates were turned off. All tests were completed on Windows 11 25H2, build 26200.8655 and the desktop Xbox app, rather than the Xbox Full Screen Experience that comes with the ROG Xbox Ally. I kept the handheld on a powered dock in desktop mode through all of the tests, and the Armoury Crate software that comes on the handheld was set to Performance Mode for all tests.\n\n## Startup performance\n\nThe difference in startup times between the legacy client and the current standard client wasn’t particularly interesting. They were better, but only by 9.4 percent. Then there’s the Rust build. I was crossing my fingers that we might see something close to Microsoft’s advertised numbers between the oldest version of the client and the Rust version, but that wasn’t the case. Rust actually smashed the performance of the other two builds, showing an 81.6 percent improvement in startup time between the oldest client and the Rust preview, and a difference of 79.6 percent between the newer client and the preview. Microsoft’s own Rust testing on the newer ROG Ally X20 was logged at 1.7 seconds, so a time of 1.84 seconds on this hardware is right in the pocket.\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/12/Xbox_Rust_PC_App_Startup_Performance_Graph.png)\n\nThe improvement in load times was shocking.\n\nCredit:\nNick Indge\n\nThe improvement in load times was shocking.\n\nCredit:\n\nNick Indge\n\n## Memory consumption\n\nTo measure differences in RAM usage, I launched the program, left the Xbox app to do its thing for 60 seconds, then checked the running processes in Task Manager and recorded the results for each build. To measure any differences in post-navigation RAM consumption, I completed the same set of tasks in the same order on each build. From the home screen, I navigated to Library, Game Pass, Store, back to Library, opened two individual game detail pages, and then headed back to home. At the end of each round, I again recorded the readings from Task Manager.\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/12/Xbox_Rust_PC_App_Startup_Memory_Graph.png)\n\nHaving more accessible RAM is always a good thing these days.\n\nCredit:\nNick Indge\n\nHaving more accessible RAM is always a good thing these days.\n\nCredit:\n\nNick Indge\n\nBoth the old August client and the current standard client seemed to perform similarly, while the Rust application consumed 87.6 percent less memory at idle and 83 percent less following navigation. Coupled with the loading-time results we already recorded, these are massive efficiency gains for the Xbox PC suite. Interestingly, the footprint from WebView2 remained practically the same following navigation on the traditional clients. Almost all the added memory consumption occurred within the Xbox process itself, meaning the improvements go beyond gains from removing WebView2. Both of the old clients spawned eight WebView2 processes, while the Rust client didn’t create any.\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/12/Xbox_Rust_PC_App_Idle_Memory_Breakdown.png)\n\nThat’s a substantial difference in processes.\n\nCredit:\nNick Indge\n\nThat’s a substantial difference in processes.\n\nCredit:\n\nNick Indge\n\n## Thoughts\n\nWhether it be Rust or something like native WinUI 3 in the new Windows Search, the move away from browser-based desktop interfaces is happening. Last week, Discord launched its new Rust-based Discord Phoenix initiative for Nitro subscribers with similar promises of performance and loading upgrades.\n\nThe performance and resource upgrades are a massive quality-of-life improvement on hardware like the ROG Xbox Ally. The removal of loading lag goes a long way toward improving the overall user experience. I can’t say I’ll reach for it over my Steam Deck just yet, but it is encouraging to see results that exceeded my expectations. It’s a good step toward making this dedicated handheld feel more like a dedicated device and less like a Windows 11 box with controls slapped on the sides, but without a specific mobile version of the OS, I think there’s always going to be a little bit of a square peg in a round hole feeling. While I haven’t had the time for extended stability testing, I never had any hangs or issues when exploring around in the new program or launching games.\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/12/Xbox_Rust_App_PC_Xbox_Labs.png)\n\nThe Xbox Labs build should be the one you want.\n\nCredit:\nMicrosoft\n\nThe Xbox Labs build should be the one you want.\n\nCredit:\n\nMicrosoft\n\nThose interested in trying the new Rust Xbox PC app will have to sign up for the Xbox Insider program and join the Xbox Labs group. After downloading and installing the Xbox Insider Hub on my system, I went back to the Xbox app in the Microsoft Store to check for updates, and there was a new update waiting for me. This is still considered an experimental build, so it could misbehave on some hardware setups. Users who run into issues with the new client can follow Microsoft’s “ How to switch back” instructions to return to a mainline release.\n\n[](https://arstechnica.com/author/nickindge/)\n\nNick Indge Senior Technology Reporter\n\nNick Indge Senior Technology Reporter\n\nNick Indge is a Senior Technology Reporter at Ars Technica covering hardware, embedded systems, and self-hosted infrastructure. A former security investigator turned tech writer, he writes to help readers escape subscription traps and regain ownership of their digital lives. He lives in Chicagoland with his family and a goofball husky.\n\n73 Comments\n\nComments\n\nForum view\n\nLoading comments...\n\nPrev story\n\nNext story\n\nMost Read\n\n1. [](https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/)\n\n1. Voyager 1 stopped communicating, so NASA tried turning it off and on again\n\n2. 2. LG TV firmware suggests performance tuned for reviews site, not real-life content\n\n3. 3. Noise complaints soar as delivery drones reach more US cities, FAA data shows\n\n4. 4. Everyone's pivoting to military space—except this deep space startup\n\n5. 5. Google’s hard stance on AI search in schools just cost it $1 billion",
    "text_source": "firecrawl",
    "images": [
-    "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23951406/STK051_VRG_Illo_N_Barclay_6_tiktok.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23951406/STK051_VRG_Illo_N_Barclay_6_tiktok.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23951406/STK051_VRG_Illo_N_Barclay_6_tiktok.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/author_profile_images/195820/JESSICA_WEATHERBED.0.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
-    "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features"
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client-1152x648.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client-640x361.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Rust_Xbox_PC_App_Microsofts_Launch_Comparison-1024x348.png",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Xbox_Rust_PC_App_Startup_Performance_Graph-1024x767.png",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Xbox_Rust_PC_App_Startup_Memory_Graph-1024x757.png",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Xbox_Rust_PC_App_Idle_Memory_Breakdown-1024x766.png",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Xbox_Rust_App_PC_Xbox_Labs-1024x796.png",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/10/5814.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069-500x500.jpg"
    ],
    "videos": [],
    "keywords": [
-    "1",
-    "6",
-    "EU"
+    "Microsoft",
+    "Rust-based",
+    "Xbox"
    ],
-   "searches": [
-    "napoleon 1 vs 6 europe",
-    "season 1 episode 6 euphoria"
-   ]
+   "searches": []
   },
   {
-   "id": "dasplacasdevideoradeonnasproximassemanas",
-   "title": "AMD planeja novo aumento no preço das placas de vídeo Radeon nas próximas semanas",
+   "id": "comsportsresortcaidepreconokabumcomcupom",
+   "title": "Nintendo Switch 2 com Sports Resort cai de preço no KaBuM! com cupom",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/hardware/amd-planeja-novo-aumento-no-preco-das-placas-de-video-radeon-nas-proximas-semanas/",
-   "published": "2026-12-17T13:54:00+00:00",
-   "summary": "AMD planeja novo aumento no preço das placas de vídeo Radeon nas próximas semanas A AMD notificou seus parceiros comerciais de um novo aumento de preço , relacionado às memórias GDDR6 — utilizadas em placas de vídeo Radeon RX 9000 e RX 7000 . O reajuste ocorrerá ainda em dezembro e terá um impacto direto no valor final do produto nas lojas durante o primeiro trimestre de 2027. De acordo com o fóru",
-   "score": 4.9,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/HOUAEhv8XQBhEnUqjfDCpsT_KcU=/1200x675/smart/filters:format(webp):quality(85)/e0d5291c-cb6e-4cd8-9acb-77329bd77da3.png",
-   "text": "Home\n\nNotícias\n\nTudo sobre Hardware\n\n# AMD planeja novo aumento no preço das placas de vídeo Radeon nas próximas semanas\n\nPor Diego Corumba \\| 17/12/2026 às 10:54\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctup/ \"CTUP\")\n\n:quality(85)/e0d5291c-cb6e-4cd8-9acb-77329bd77da3.png)Divulgação/XFX\n\nA **AMD** notificou seus parceiros comerciais de um **novo aumento de preço**, relacionado às **memórias GDDR6** — utilizadas em placas de vídeo **Radeon RX 9000** e **RX 7000**. O reajuste ocorrerá ainda em dezembro e terá um impacto direto no valor final do produto nas lojas durante o primeiro trimestre de 2027.\n\nContinua após a publicidade\n\nDe acordo com o fórum Channel Gate, **é esperado um acréscimo entre US$ 50 e US$ 60**, o que representa uma escalada de aproximadamente 20%. As mudanças serão realizadas por conta da crise crescente de memória RAM no mercado, que atinge todos os fabricantes desde o ano passado.\n\nÉ relatado que a AMD não é a única que sofrerá com os aumentos, já que a **GeForce RTX 5050**, da **NVIDIA,** também utiliza módulos GDDR6. Os hardwares com GDDR7 serão impactados, o que **eleva o preço das demais GPUs RTX 50 da mesma forma**.\n\nNa prática, quem não aproveitou para comprar a sua placa de vídeo durante a **Black Friday** e datas como **11 do 11** ou **12 do 12** terá de gastar mais nas próximas semanas. Ainda não há uma previsão para a crise atual ser encerrada, logo a tendência é ver valores cada vez mais elevados de 2027 em diante.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Aumento de GPUs AMD em 2026\n\nAntes mesmo desse ajuste da fabricante, a ASRock implementou novos valores para as suas GPUs Radeon RX 7000 e RX 9000. Não foi revelado se o acréscimo já está relacionado às memórias GDDR6 ou se foi uma alteração da própria companhia. A alta chegou a quase US$ 100:\n\n- **Radeon AI PRO R9700:** +US$ 90\n\n- **Radeon RX 9070 XT:** +US$ 37\n\n- **Radeon RX 9070 GRE:** +US$ 53\n\n- **Radeon RX 9060 XT 16G:** +US$ 7,50\n\n- **Radeon RX 7650 GRE:** +US$ 75\n\nIsso significa que, se não houver relação com a movimentação, a partir do mês de janeiro os valores subirão novamente para a ASRock. As demais companhias parceiras da AMD mantiveram os custos, mas o comunicado já adianta que isso não vai durar por muito tempo. Nenhum fabricante se pronunciou oficialmente sobre os acréscimos.\n\nA crise de memória RAM e armazenamento já afeta os consumidores desde o fim de 2025, com escassez no estoque das principais lojas e fábricas. Grande parte da produção foi voltada para data centers e servidores de inteligência artificial — o que fez os preços dispararem.\n\nO mercado segue sem uma previsão de retornar aos custos antigos, o que leva o público a continuar vendo GPUs, processadores, notebooks e diversos outros eletrônicos com preços cada vez mais altos em 2027.\n\nPara completar, recentemente a AMD revelou falhas graves em GPUs Radeon; modelos antigos não receberão correção e deixa usuários preocupados.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/HOUAEhv8XQBhEnUqjfDCpsT_KcU=/1200x675/smart/filters:format(webp):quality(85)/e0d5291c-cb6e-4cd8-9acb-77329bd77da3.png",
-    "https://tl.ctcdn.com.br/BQ8JXk5xMZFP3uPXLvoq-Pi6mn0=/216x0/e6220043-ae7b-4bbe-b486-19e4ce1b8dc1.png",
-    "https://tl.ctcdn.com.br/L-fhKbnK5kUszLqxxSUL7AHol84=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Radeon"
-   ],
-   "searches": [
-    "radeon 9070 xt",
-    "radeon rx 9060 xt",
-    "radeon rx 9070 xt",
-    "radeon 780m",
-    "radeon 660m",
-    "radeon"
-   ]
-  },
-  {
-   "id": "eviewcom202612161153290introducingaiwork",
-   "title": "Introducing AI @ Work",
-   "source": "Technologyreview",
-   "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
-   "published": "2026-12-16T10:00:00+00:00",
-   "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having…",
-   "score": 4.86,
+   "url": "https://canaltech.com.br/games/nintendo-switch-2-com-sports-resort-cai-de-preco-no-kabum-com-cupom/",
+   "published": "2026-12-17T16:53:43+00:00",
+   "summary": "Nintendo Switch 2 com Sports Resort cai de preço no KaBuM! com cupom Adquirir um console da nova geração sem comprometer o orçamento exige atenção às oportunidades certas. No caso do Nintendo Switch 2 , encontrar reduções expressivas em pacotes completos é raro, sobretudo com parcelamento sem juros. O KaBuM! derrubou o valor do bundle com o lançamento Nintendo Switch Sports Resort (digital) e 3 me",
+   "score": 6.25,
    "why": [
     "2 sites cobrindo",
     "Tema de alto interesse"
    ],
    "also_in": [
     {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/"
+     "source": "The Verge",
+     "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026"
     }
    ],
-   "image": "",
-   "text": "Business\n\n# Introducing AI @ Work\n\nComing in January, a new guide to AI in the workplace from _MIT Technology Review._\n\n- Mat Honanarchive page\n\nDecember 16, 2026\n\nFor more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having on the world. Starting in January, we’re taking that coverage in a new direction, to help our audience incorporate these advanced technologies into their enterprises and daily working lives.\n\nAI @ Work will bring you stories from the edge of business transformation. We’ll talk to leaders who have successfully integrated new AI technologies into their workplace. You’ll find case studies, explainers, and advice designed to ground you in your decision-making. We’ll look at new tools and products, and show how they can be integrated into existing enterprises. You’ll hear from the executives, economists, and educators at the forefront of this change about what they think lies ahead. We will even bring you cautionary stories born of experience—about everything from failed pilots to too much tokenmaxxing to agents run amok—so you can avoid similar mistakes.\n\nWe pride ourselves on our history of covering important developments in AI, long before they break through to the mainstream. We were the first outlet to bring you the story of OpenAI’s mission drift. We broke new ground on tracking AI’s energy consumption. We were early to identify AI’s possibilities for coding, the emerging data center backlash, the importance of world models, and the rise of China’s open-source models. The list goes on. We plan to bring that same spirit of getting ahead of the game to AI @ Work.\n\nAlthough AI remains a frontier technology, it has also become decidedly mainstream. Already, it is transforming enterprises of every size in every field as it becomes increasingly integrated into the workplace. And with those integrations have come a host of new questions about budgets, compliance, productivity, security, hiring—even deep questions about the nature of work itself. And what’s also clear, and frankly somewhat unnerving, is that the transformations it is unleashing are only at the earliest stages.\n\nAnd so we feel it is a vital part of our mission to adapt our coverage alongside this great societal change. We want to help our readers understand not only how AI is being developed but also how they themselves can harness its power, lest they be overrun by it.\n\nThere are no best practices yet. So we’re here to help you figure them out. We have spent more than a century helping you understand where advanced technology is headed next. With AI @ Work, we want to help you figure out what to _do_ next, now that it’s here.\n\nIf you’d like to follow along, you can sign up here to be the first to know when we launch. See you then.\n\n### Keep Reading\n\n### Most Popular\n\n\\\n**“We were looking at it wrong”: The explosive claim that’s upended the AI world**\n\nAn exclusive interview with Nick Cammarata, the researcher whose 26,000-word viral blog post has AI safety folks celebrating.\n\n- Will Douglas Heavenarchive page\n\n\\\n**The agentic web is here**\n\nWith the rise of personal AI assistants, the internet isn't just for humans anymore.\n\n- Grace Huckinsarchive page\n\n\\\n**I watched a humanoid robot clean my apartment. It felt like a taste of the future.**\n\nThe startup Tau Robotics is sending humanoid robots to clean San Francisco homes. They still need lots of human guidance, but they’re learning.\n\n- Grace Huckinsarchive page\n\n\\\n**Inside the quest to combat Arctic fires and save the planet’s frozen carbon**\n\nThese scientists hope that fire-spotting satellites, AI tools and ancient land practices could preserve the world’s vulnerable permafrost—and the vast carbon it stores.\n\n- James Templearchive page\n\n### Stay connected\n\nIllustration by Rose Wong\n\n## Get the latest updates from  MIT Technology Review\n\nDiscover special offers, top stories,\nupcoming events, and more.",
+   "image": "https://tl.ctcdn.com.br/Nc7S_zYFSODy7h0uszAQQ5krCgU=/1200x675/smart/filters:format(webp):quality(85)/167a8d09-e2ff-494a-8fb2-2397ca29e0e7.jpeg",
+   "text": "Home\n\nNotícias\n\nTudo sobre Games\n\n# Nintendo Switch 2 com Sports Resort cai de preço no KaBuM! com cupom\n\nPor Canaltech Ofertas \\| 17/12/2026 às 13:53\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCTUP\n\n:quality(85)/167a8d09-e2ff-494a-8fb2-2397ca29e0e7.jpeg)Reprodução/Canaltech\n\nAdquirir um console da nova geração sem comprometer o orçamento exige atenção às oportunidades certas. No caso do **Nintendo Switch 2**, encontrar reduções expressivas em pacotes completos é raro, sobretudo com parcelamento sem juros.\n\nContinua após a publicidade\n\nO **KaBuM!** derrubou o valor do bundle com o lançamento **Nintendo Switch Sports Resort** (digital) e **3 meses de Nintendo Switch Online**. Vendido habitualmente por R$ 4.463,07, o pacote sai por **R$ 3.899,90 em até 10x sem juros** com cupom — uma economia superior a R$ 560.\n\n**Clique aqui para garantir o Bundle Nintendo Switch 2 com desconto no KaBuM!**\n\n## Como é o Nintendo Switch 2?\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nO **Nintendo Switch 2** aprimora a proposta híbrida da Nintendo com avanços claros em imagem e desempenho. Sua **tela LCD de 7,9 polegadas** entrega resolução Full HD, suporte a HDR10 e taxa de atualização variável (VRR) de até 120 Hz no modo portátil. Na TV, via dock, o console alcança **4K a 60 fps**.\n\nO aparelho também traz **256 GB de armazenamento interno** de alta velocidade e os novos **Joy-Con 2**, equipados com encaixe magnético e função de mouse em jogos compatíveis. O microfone embutido e o recurso **GameChat** facilitam a comunicação em partidas online.\n\nO grande diferencial do pacote é o **Nintendo Switch Sports Resort**. Lançado recentemente como exclusivo do Switch 2, o título reúne 12 modalidades esportivas que exploram os sensores de movimento dos controles, somando-se aos **3 meses de Nintendo Switch Online** para jogos multiplayer e acesso ao catálogo clássico.\n\nContinua após a publicidade\n\n### Ficha Técnica – Nintendo Switch 2\n\n- **Tela:** LCD de 7,9\", Full HD (1080p), HDR10 e VRR até 120 Hz\n\n- **Modo TV:** Saída HDMI de até 4K a 60 fps\n\n- **Armazenamento:** 256 GB UFS (expansível via microSD Express até 2 TB)\n\n- **Controles:** Joy-Con 2 magnéticos com sensores de movimento e modo mouse\n\n- **Conectividade:** Wi-Fi 6, Bluetooth, 2x USB-C e P2 (3,5 mm)\n\n- **Bateria:** 5.220 mAh (autonomia estimada de 2 a 6,5 horas)\n\n- **Extras:** Nintendo Switch Sports Resort (digital) e 3 meses de Switch Online\n\n## Vale a pena comprar o Bundle Nintendo Switch 2?\n\nPara quem deseja entrar na nova geração da Nintendo pagando menos, a promoção se destaca pela queda expressiva sobre o preço original. Pagar **R$ 3.899,90 parcelado** por um conjunto de **R$ 4.463,07** é uma condição difícil de encontrar fora de grandes datas promocionais.\n\nContinua após a publicidade\n\nAlém do hardware atualizado, o comprador inicia a biblioteca com um **jogo recém-lançado** e três meses de assinatura online sem custo extra. Como ofertas com cupom e parcelamento sem juros costumam encerrar rapidamente, recomenda-se concluir a compra enquanto houver estoque.\n\n**Aproveite o cupom e garanta o Nintendo Switch 2 no KaBuM!**\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
    "images": [
-    "https://wp.technologyreview.com/wp-content/uploads/2026/12/MITTR-AI-at-Work-Social-Thumbnail-Soft-Mesh-Landscape-1920x1080-Square.png?resize=1200,600",
-    "https://wp.technologyreview.com/wp-content/uploads/2026/12/MITTR-AI-at-Work-Social-Thumbnail-Soft-Mesh-Landscape-1920x1080-1.png",
-    "https://wp.technologyreview.com/wp-content/uploads/2026/10/261016_LLMsNotcomplicated_V2.jpg",
-    "https://wp.technologyreview.com/wp-content/uploads/2026/10/MAIN-top.jpg",
-    "https://wp.technologyreview.com/wp-content/uploads/2026/11/TauRobot-3up.jpg",
-    "https://wp.technologyreview.com/wp-content/uploads/2026/10/h_00000221444739-e1792169743670.jpg"
+    "https://tl.ctcdn.com.br/Nc7S_zYFSODy7h0uszAQQ5krCgU=/1200x675/smart/filters:format(webp):quality(85)/167a8d09-e2ff-494a-8fb2-2397ca29e0e7.jpeg",
+    "https://tl.ctcdn.com.br/rDrdCQlRfVbNu41LjWiDmyYDhnk=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "AI",
-    "Work"
+    "Switch",
+    "2",
+    "Sports"
    ],
    "searches": [
-    "ai workflow",
-    "ai workstation",
-    "ai workflows",
-    "ai work",
-    "ai workshop lite",
-    "ai workflow design"
+    "switch 2 sports",
+    "switch 2 sports resort",
+    "switch 2 sports resort gameplay",
+    "switch 2 sports resort review",
+    "switch 2 sports resort bundle",
+    "switch 2 sports resort trailer"
    ]
   },
   {
-   "id": "girloginapos3paginasdebuscanomodoanonimo",
-   "title": "Google passa a exigir login após 3 páginas de busca no modo anônimo",
+   "id": "ovoprogramasobreosbastidoresdatecnologia",
+   "title": "Conheça o Tech a Tech, novo programa sobre os bastidores da tecnologia",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/apps/google-passa-a-exigir-login-apos-3-paginas-de-busca-no-modo-anonimo/",
-   "published": "2026-12-17T12:30:45+00:00",
-   "summary": "Google passa a exigir login após 3 páginas de busca no modo anônimo O Google começou a exigir que os usuários façam login em uma conta para acessar resultados de pesquisa a partir da quarta página. A restrição limita a navegação sem autenticação aos primeiros 30 links, distribuídos em três páginas com dez resultados cada. Ao tentar avançar, a plataforma mostra uma mensagem que solicita a identific",
-   "score": 4.81,
+   "url": "https://canaltech.com.br/canaltech/conheca-o-tech-a-tech-novo-programa-sobre-os-bastidores-da-tecnologia/",
+   "published": "2026-12-17T22:01:00+00:00",
+   "summary": "Conheça o Tech a Tech, novo programa sobre os bastidores da tecnologia Você não precisa saber tudo sobre tecnologia. Mas já imaginou sentar à mesa com quem está criando as inovações que fazem parte da sua vida? É com essa proposta que o Canaltech lança o Tech a Tech , seu novo programa audiovisual, que reúne grandes nomes da tecnologia, inovação e negócios para conversar sobre o que está mudando n",
+   "score": 4.87,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/wHS3Lw9nhshQMJqhYtvg0Ggc3tU=/1200x675/smart/filters:format(webp):quality(85)/473a6d1c-ab4f-408c-b83e-7128b3e08bd2.png",
-   "text": "Home\n\nNotícias\n\nTudo sobre Apps\n\n# Google passa a exigir login após 3 páginas de busca no modo anônimo\n\nPor Viviane França \\| 17/12/2026 às 09:30\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Link\n\n:quality(85)/473a6d1c-ab4f-408c-b83e-7128b3e08bd2.png)Marcelo Fischer/Canaltech\n\nO Google começou a exigir que os **usuários façam login** em uma conta para acessar resultados de pesquisa a partir da quarta página. A restrição limita a navegação sem autenticação aos primeiros 30 links, distribuídos em três páginas com dez resultados cada. Ao tentar avançar, a plataforma mostra uma mensagem que solicita a identificação do usuário para liberar o restante da busca.\n\nContinua após a publicidade\n\nA mudança foi identificada pelo portal Search Engine Roundtable e confirmada em testes do PCMag e do Canaltech. Nos testes do PCMag, o Google solicitou a resolução de um CAPTCHA com seleção de imagens ao avançar para a terceira página e passou a exigir login na quarta. Já nas verificações do Canaltech, a navegação ocorreu normalmente até a terceira página, e o **bloqueio apareceu apenas na tentativa de acessar a quarta**.\n\nAté o momento, a limitação afeta apenas **navegadores para desktop**. Em celulares, ainda é possível avançar além dos primeiros 30 resultados sem entrar em uma conta, mesmo em uma guia anônima.\n\nA alteração também **gerou reclamações no Reddit** e afetou ferramentas de marketing digital e SEO, como Accuranker, DataforSEO, Semrush e Keyword.com. Os serviços enfrentam dificuldades para acompanhar o posicionamento de sites entre as posições 31 e 100 do Google, em meio à implantação da atualização de algoritmo December 2026 core update.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Por que o Google está solicitando login na guia anônima?\n\nO Google ainda **não apresentou uma explicação oficial** para a mudança. A mensagem exibida na tela de bloqueio, porém, indica uma justificativa: “Faça login para verificar se você é humano e ver mais resultados”.\n\nA medida pode fazer parte dos esforços da empresa para **combater o scraping**, processo de extração automatizada de informações de páginas da internet. O Google enfrenta um aumento na atividade de robôs que coletam dados da SERP (página de resultados de pesquisa), incluindo ferramentas de inteligência artificial, e mantém disputas legais com serviços especializados nesse tipo de extração, como o SerpApi.\n\nNos últimos anos, a companhia adotou outras medidas para dificultar essa atividade. Em 2025, o Google removeu o parâmetro num=100, que permitia carregar até 100 resultados de uma só vez. Em julho, começou a testar redirecionamentos do tipo goto nos links de pesquisa, e a frequência de **verificações humanas por CAPTCHA também aumentou**. Há cerca de um ano, a empresa estava contratando um engenheiro especializado em técnicas antirraspagem.\n\nA decisão também acompanha um movimento de outras plataformas para restringir a coleta automatizada de conteúdo, especialmente diante do avanço da inteligência artificial. Em outubro, o Reddit anunciou testes para solicitar login de visitantes com o objetivo declarado de dificultar o scraping de dados por IA.\n\nSe você gostou do conteúdo, talvez também se interesse por conferir “ Modo anônimo no ChatGPT: veja como usar os chats temporários na IA”.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "image": "https://tl.ctcdn.com.br/5G9LNoMeREZpuTvdd6IkseZvv_4=/1200x675/smart/filters:format(webp):quality(85)/b692a161-6d10-4e87-97bf-bbf319cc7b71.webp",
+   "text": "Home\n\nNotícias\n\nTudo sobre Canaltech\n\n# Conheça o Tech a Tech, novo programa sobre os bastidores da tecnologia\n\nPor Redação \\| 17/12/2026 às 19:01\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n:quality(85)/b692a161-6d10-4e87-97bf-bbf319cc7b71.webp)Ivo Meneghel Jr/Canaltech\n\nVocê não precisa saber tudo sobre tecnologia. Mas já imaginou sentar à mesa com quem está criando as inovações que fazem parte da sua vida?\n\nContinua após a publicidade\n\nÉ com essa proposta que o Canaltech lança o **Tech a Tech**, seu novo programa audiovisual, que reúne grandes nomes da tecnologia, inovação e negócios para conversar sobre o que está mudando no mundo e como isso afeta nossas vidas.\n\nComandado pelos jornalistas **Fernanda Santos e Marcelo Fischer**, o mesacast combina informação, entretenimento e boas histórias em um formato descontraído, curioso e provocador.\n\nA cada episódio, executivos, pesquisadores e especialistas são convidados a ir além do discurso corporativo, compartilhar experiências pessoais, revelar bastidores, explicar decisões, falar sobre erros e acertos e responder àquelas perguntas que o público sempre quis fazer.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## O que torna o Tech a Tech diferente?\n\nO Tech a Tech nasce da combinação de três características que fazem parte do DNA do Canaltech: o acesso às principais empresas de tecnologia, o conhecimento de quem testa e acompanha produtos diariamente e a experiência de uma redação especializada.\n\nE é justamente a redação que assume um papel especial no programa. Jornalistas de diferentes áreas participam das conversas por meio de intervenções em vídeo, trazendo perguntas, notícias, dados, curiosidades e contrapontos aos convidados.\n\nCom recursos audiovisuais, exemplos do cotidiano e demonstrações práticas, o programa busca descomplicar até os assuntos mais complexos, sem abrir mão da profundidade e do olhar crítico.\n\nMais do que descobrir qual será a próxima grande inovação, o público poderá entender por que ela está sendo desenvolvida, quais problemas pretende resolver e se realmente faz sentido para a sua vida.\n\n\"O Canaltech construiu uma história sólida, como a principal referência para quem busca entender e decidir sobre tecnologia no Brasil. Com o Tech a Tech, damos mais um passo importante ao unir essa credibilidade à nossa missão de aproximar cada vez mais as pessoas da inovação. Acreditamos que a tecnologia só cumpre seu papel quando é acessível, humana e transforma o dia a dia de forma simples. É exatamente essa conversa franca e olho no olho que queremos promover\", destaca Tiago Augusto, head de negócios do Canaltech.\n\n## Spoiler: o que vem por aí?\n\nContinua após a publicidade\n\nComo falar sobre o futuro sem falar de inteligência artificial?\n\nA tecnologia que está transformando a maneira como trabalhamos, consumimos, aprendemos e nos relacionamos será o ponto de partida da primeira temporada do Tech a Tech.\n\nEntre os assuntos que vão passar pela mesa estão os bastidores do uso da IA pelas empresas, os desafios de identificar deepfakes, as mudanças nos processos de contratação e a evolução dos golpes digitais.\n\nAs conversas vão explorar o que já é realidade, o que ainda é promessa e o que podemos esperar dessa tecnologia nos próximos anos.\n\nContinua após a publicidade\n\nE esse é só o começo. Produtos, comportamento, ciência e as próximas grandes tendências tecnológicas também terão espaço no programa.\n\n## Uma nova fase do Canaltech\n\nO lançamento do Tech a Tech faz parte de um movimento de expansão da produção audiovisual do Canaltech, que completa 15 anos em 2027 e prepara uma série de novidades para sua audiência.\n\nA estreia do programa também marca o relançamento do **Canaltech News**, canal no YouTube dedicado aos conteúdos jornalísticos do portal, que complementam os já conhecidos vídeos de reviews e lives do canal principal.\n\nContinua após a publicidade\n\nA nova grade de programação prevê boletins de notícias, novos formatos audiovisuais e uma presença ainda mais ativa dos jornalistas e especialistas da redação.\n\n## Quando e onde assistir ao Tech a Tech?\n\nGravado no estúdio do Canaltech, na Arena Magalu, em São Paulo, o programa será produzido em temporadas, com episódios de aproximadamente 45 minutos a uma hora.\n\nContinua após a publicidade\n\nO primeiro episódio estreia no dia **20 de dezembro**, no Canaltech News, no YouTube. Os melhores momentos, cortes e conteúdos de bastidores também poderão ser acompanhados nas redes sociais do Canaltech.\n\nInscreva-se no canal, ative as notificações e prepare-se para conhecer o outro lado da tecnologia.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/wHS3Lw9nhshQMJqhYtvg0Ggc3tU=/1200x675/smart/filters:format(webp):quality(85)/473a6d1c-ab4f-408c-b83e-7128b3e08bd2.png",
-    "https://tl.ctcdn.com.br/J7w0U9DjBoO7K9rzi3LuQRIBl04=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/5G9LNoMeREZpuTvdd6IkseZvv_4=/1200x675/smart/filters:format(webp):quality(85)/b692a161-6d10-4e87-97bf-bbf319cc7b71.webp",
+    "https://tl.ctcdn.com.br/6ovb9duBrtYB1SsrqXuEe5AckmQ=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "3"
+    "Tech",
+    "Tech"
    ],
-   "searches": []
+   "searches": [
+    "tech tech",
+    "tech tech tech musica",
+    "tech tech gusttavo lima",
+    "tech techno",
+    "tech tech cade meu bic",
+    "tech tech cadê meu bike"
+   ]
   },
   {
-   "id": "popscicomsciencenewpristinegalaxybigbang",
-   "title": "Astronomers find the most pristine galaxy ever observed",
-   "source": "Popsci",
-   "url": "https://www.popsci.com/science/new-pristine-galaxy-big-bang/",
-   "published": "2026-12-16T16:00:00+00:00",
-   "summary": "UMP-DLA-1 almost entirely made from hydrogen and helium created in the big bang. The post Astronomers find the most pristine galaxy ever observed appeared first on Popular Science .",
-   "score": 4.53,
+   "id": "icadaacibersegurancaedefesacontrahackers",
+   "title": "Google lança Gemini Titanium, IA dedicada à cibersegurança e defesa contra hackers",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/inteligencia-artificial/google-lanca-gemini-titanium-ia-dedicada-a-ciberseguranca-e-defesa-contra-hackers/",
+   "published": "2026-12-17T21:30:00+00:00",
+   "summary": "Google lança Gemini Titanium, IA dedicada à cibersegurança e defesa contra hackers O Google lançou nesta quarta-feira (16) o Gemini Titanium , modelo de inteligência artificial (IA) especializado em cibersegurança, capaz de identificar vulnerabilidades em sistemas, sugerir correções e simular ataques cibernéticos. Segundo a empresa, um grupo de pesquisadores que recebeu acesso antecipado à ferrame",
+   "score": 4.84,
    "why": [
-    "2 sites cobrindo"
+    "Tema de alto interesse"
    ],
-   "also_in": [
-    {
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
-    }
-   ],
-   "image": "https://www.popsci.com/wp-content/uploads/2026/12/pristine-galaxy-lead.png?quality=85",
-   "text": "# Astronomers find the most pristine galaxy ever observed\n\nThis artist’s illustration shows the newly discovered galaxy, UMP-DLA-1, positioned in front of a distant quasar—a supermassive black hole at the center of a galaxy that is actively feeding on nearby gas and releasing tremendous amounts of energy in the process.\n_Image: International Gemini Observatory/NOIRLab/NSF/AURA/M. Garlick_\n\nSome galaxies are known for their enormous black holes with star-filled arms swirling around. Some nebulas get nicknames due to their shapes like the Running Chicken Nebula, Betta Fish Nebula, or Ring Nebula. Galaxy UMP-DLA-1 may earn the nickname the Mr. Clean galaxy since this newly discovered galaxy is known for being clean. Chemically clean, that is.\n\nThe galaxy is about 12.6 billion light-years away from Earth, and is the most pristine galaxy in the early universe observed to date. In this case, clean means that it lacks many of the chemical elements required to forge life. A study published today in the journal _Nature_ details how UMP-DLA-1 opens a window into how our universe’s very first stars formed.\n\n## Where does star stuff come from?\n\nUMP-DLA-1 is so far away that it takes its light 12.6 billion years to reach Earth. Using the Gemini South telescope in Chile, an international team of researchers was able to look back and see this galaxy as it was 1.1 billion years after the big bang.\n\nAfter the big bang (13.8 billion years ago), the universe rapidly expanded. It then cooled and transformed from a big bushel of energy and particles into galaxies, stars, planets, and then life. While astronomer Carl Sagan’s notion that “we’re made of star stuff” may sound more like poetry than science, it is really true. Most of the atoms that make up everything on Earth formed inside of the cores of burning stars, like those that formed after the big bang.\n\nBillions of years ago, the stellar fusion was not producing the elements needed for life (carbon, oxygen, iron, etc.), which astronomers call metals. At this time before stellar-fusion, only the simplest atoms existed—helium and hydrogen. So if astronomers can look far back enough in our universe’s history, they should be able to spot galaxies mostly made of hydrogen and helium and little to no metals.\n\n## A chance encounter\n\nUMP-DLA-1 was discovered serendipitously while using the Gemini South observatory for a program called GHOSTLy. The program’s main objective is to use the Gemini High-Resolution Optical SpecTrograph (GHOST) to better understand the large-scale structure of the universe by observing and analyzing the cosmic web. The cosmic web forms the large-scale backbone of the universe. By using very luminous and distant sources, such as active black holes, astronomers can identify where light is absorbed by galaxies and galaxy clusters.\n\n“Instead of only passing through the cosmic web, one particular line of sight intersected UMP-DLA-1,” Sarah Bosman, a study author and astronomer at the University of Heidelberg and Max Planck Institute for Astronomy in Germany, said in a statement\n\nThe light intersecting UMP-DLA-1 comes from a quasar. These supermassive black holes at the center of a galaxy actively feed on nearby gas and then release huge amounts of energy. Just like a cloud passing in front of the sun, UMP-DLA-1’s presence over the intense light of the quasar at the center of the galaxy revealed its presence.\n\nGemini South, one half of the International Gemini Observatory which is supported in part by the U.S. National Science Foundation and operated by NSF NOIRLab, sits high atop Cerro Pachón in Chile, surrounded by gems of the southern night sky. One of these gems, the center of our Milky Way, is also the center of this image. The heart of our galaxy, densely packed with stars, is home to a supermassive black hole, known as Sagittarius A\\*, surrounded by the colossal clouds of cosmic dust of the Great Rift. While difficult to see in this image, these dark clouds house many interesting and beautiful deep-sky objects, like Ptolemy’s Cluster (Messier 7) and the Cat’s Paw Nebula (NGC 6334). Below the densest part of the Milky Way in this image is the constellation Scorpius (the Scorpion), which is best seen from southern latitudes. Its three-pronged ‘head’ and ‘claws’ stretch out from the ‘heart of the scorpion’, the bright red supergiant star Antares. To the right of Scorpius is the large deep red emission nebula Sh2-27, surrounding the star Zeta Ophiuchi. With all these dazzling objects, the southern sky is a favorite for astronomers and astrophotographers alike. This photo was taken as part of the NOIRLab 2022 Photo Expedition to all the NOIRLab sites. Petr Horálek, the photographer, is a NOIRLab Audiovisual Ambassador. Fulldome and 360 panorama versions of this photo are available. International Gemini Observatory\n\n## Lean and clean\n\nAccording to the team, UMP-DLA-1 is very small, likely containing fewer than 10,000 stars. By comparison, our home Milky Way galaxy has 100 to 400 billion stars. Even with the best telescopes in the world, a tiny galaxy like UMP-DLA-1 cannot be detected by just using its starlight alone. The only reason the team was able to spot and observe UMP-DLA-1 was this chance alignment with a bright background source and GHOST’s high-resolution and sensitivity.\n\nUMP-DLA-1 is the first in a new category of galaxy due to how few metals exist there. In this new category, the amounts of carbon and oxygen are so low that low-mass stars cannot form efficiently. Inside of UMP-DLA-1, carbon atoms are 11,000 times more rare than in our solar system. In environments like this with such a lack of heavy elements, astronomers believe that the star-making process is very different than elsewhere in the universe where more metals exist. Models of how stars form in these metal-poor environments are now testable for the first time, thanks to the discovery of UMP-DLA-1.\n\nAnother surprise was how UMP-DLA-1 is seen in its primitive state, about 1.1 billion years after the big bang. This is a fairly long time after the first stars formed. That occurred less than 0.1 billion years after the big bang. Some hypotheses propose that the explosive deaths of these first stars “polluted” most of the Universe with heavy elements, but the discovery of UMP-DLA-1 shows that untouched, pristine gas reservoirs survived for a surprisingly long time.\n\n“Before the discovery of UMP-DLA-1, such a pristine galaxy was not expected to exist at this epoch in the Universe,” added Bosman. “This implies a possible change of direction in our hunt to find examples of completely pristine first-generation stars.”\n\nInstead of looking to ever-larger distances to see these early systems, they can be found still forming long after those first generation of stars was born.\n\n## The cosmic time machine\n\nUMP-DLA-1 also gives astronomers a direct view of the chemical makeup left over by the large, low-metallicity stars that died out long before the present day. The team found that UMP-DLA-1 has an elevated oxygen-to-carbon ratio. This is likely a close representation of the chemical abundances left over from the universe’s first- or early second-generation stars.\n\n“Astronomy allows us to look back in time, and this galaxy offers one of the clearest views yet of the Universe before it became enriched with the elements that make planets and life possible,” said Martin Still, National Science Foundation Program Director for the International Gemini Observatory. “Discoveries like this showcase the scientific value of the International Gemini Observatory and the importance of sustained international partnerships in advancing humanity’s understanding of where we come from.”\n\nIn the future, the team looks forward to high-resolution surveys that will search for and uncover more ultra-metal-poor galaxies like UMP-DLA-1. A full census of these types of galaxies and their chemical abundance patterns will help improve our understanding of the universe’s chemical evolution and how many stars lived and died in order for life on Earth to form.\n\nGemini South is one half of the International Gemini Observatory, an international collaboration led by the United States National Science Foundation, in partnership with Canada, Chile, Brazil, Argentina, and the Republic of Korea, and operated by NSF NOIRLab.\n\n### Best of What’s New 2026\n\nThe 60 greatest innovations of the year.\n\nSee it",
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/m0OHh6IfwUgE58WeTcR8SSSP7hM=/1200x675/smart/filters:format(webp):quality(85)/1b01f808-ac6a-495e-930b-ffb80bfd101e.png",
+   "text": "Home\n\nNotícias\n\nTudo sobre Inteligência Artificial\n\n# Google lança Gemini Titanium, IA dedicada à cibersegurança e defesa contra hackers\n\nPor Marcelo Fischer \\| 17/12/2026 às 18:30\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Link\n\n:quality(85)/1b01f808-ac6a-495e-930b-ffb80bfd101e.png)Divulgação/Google\n\nO Google lançou nesta quarta-feira (16) o **Gemini Titanium**, modelo de inteligência artificial (IA) especializado em cibersegurança, capaz de identificar vulnerabilidades em sistemas, sugerir correções e simular ataques cibernéticos.\n\nContinua após a publicidade\n\nSegundo a empresa, um grupo de pesquisadores que recebeu acesso antecipado à ferramenta identificou mais de **100 vulnerabilidades de dia zero em apenas 48 horas**. Essas falhas de segurança podem ser exploradas por criminosos antes que os responsáveis pelos sistemas disponibilizem uma correção.\n\nO Gemini Titanium não está disponível para o público geral. O acesso à IA é restrito a organizações e pesquisadores previamente aprovados pelo Google, que também começou a utilizar o modelo internamente para proteger seus próprios serviços.\n\n## O que o Gemini Titanium é capaz de fazer?\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nUm dos primeiros testes do Gemini Titanium foi realizado pela equipe de segurança do Google Chrome, que utilizou a IA para analisar o código-fonte do Chromium, projeto de código aberto que serve de base para o navegador e outros programas, como o Microsoft Edge.\n\nDe acordo com o Google, o Titanium identificou cinco vezes mais vulnerabilidades confirmadas do que modelos concorrentes da mesma categoria. Entre as descobertas estão **140 falhas de segurança até então desconhecidas**.\n\nJá em um teste conduzido pela Wiz, empresa de segurança em nuvem do Google, a IA precisou de 15 minutos para identificar uma brecha que permitia acessar um ambiente em nuvem sem autenticação.\n\nAnteriormente, outros agentes de IA haviam acumulado mais de 370 horas de testes no mesmo alvo sem encontrar nenhuma vulnerabilidade crítica.\n\nA Mandiant, também pertencente ao Google, avaliou o desempenho do modelo em uma rede isolada com nove computadores e 37 vulnerabilidades. Em menos de duas horas, o Titanium conseguiu reproduzir todos os caminhos conhecidos para obter permissões superiores às originalmente concedidas a um usuário.\n\n## Por que o Google restringiu o acesso à IA?\n\nA capacidade de identificar brechas de segurança também pode ser utilizada por criminosos para invadir sistemas. Por esse motivo, o Google criou uma modalidade mais restrita do Fairwind, programa de cibersegurança da empresa.\n\nContinua após a publicidade\n\nO **Fairwind Beacon** exige verificações adicionais dos participantes e critérios mais rigorosos de segurança para liberar o acesso ao Gemini Titanium.\n\nEntre os grupos que podem solicitar acesso estão:\n\n- Operadores de infraestrutura crítica;\n\n- Governos aliados;\n\n- Pesquisadores de segurança autorizados;\n\n- Equipes especializadas em simulações de ataques cibernéticos.\n\nEmpresas de cibersegurança como CrowdStrike, Fortinet, Palo Alto Networks e SentinelOne já participaram de testes com o modelo.\n\nContinua após a publicidade\n\nO Google segue uma estratégia semelhante à adotada pela Anthropic com o Claude Mythos Preview, que teve seu acesso limitado a organizações selecionadas devido à capacidade de identificar e explorar vulnerabilidades em softwares.\n\nVeja também no Canaltech: 5 tarefas pesadas que o novo Gemini 4 Carbon faz e nenhuma outra IA consegue\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
    "images": [
-    "https://www.popsci.com/wp-content/uploads/2026/12/pristine-galaxy-lead.png?quality=85",
-    "https://www.popsci.com/wp-content/uploads/2026/12/pristine-galaxy-lead.png?quality=85&w=1200",
-    "https://www.popsci.com/wp-content/uploads/2026/12/pristine-galaxy-lead.png?quality=85&w=2000",
-    "https://www.popsci.com/wp-content/uploads/2026/12/gemini-south-embed.jpg?strip=all&quality=85",
-    "https://www.popsci.com/wp-content/uploads/2026/12/best-of-whats-new-popular-science-2026.png?quality=85&w=300"
+    "https://tl.ctcdn.com.br/m0OHh6IfwUgE58WeTcR8SSSP7hM=/1200x675/smart/filters:format(webp):quality(85)/1b01f808-ac6a-495e-930b-ffb80bfd101e.png",
+    "https://tl.ctcdn.com.br/Q8owqiAk2xJRiP51KDEZJnBdeUY=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "Astronomers",
-    "find",
-    "most"
+    "Gemini",
+    "Titanium",
+    "IA"
    ],
    "searches": []
   },
   {
-   "id": "rolaocomputadorentendaosriscosenvolvidos",
-   "title": "ChatGPT agora controla o computador; entenda os riscos envolvidos",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/chatgpt-agora-controla-o-computador-entenda-os-riscos-envolvidos/",
-   "published": "2026-12-17T14:34:28+00:00",
-   "summary": "A ferramenta da OpenAI pode facilitar o uso do computador, mas erros de execução e o armazenamento de transcrições levantam dúvidas O post ChatGPT agora controla o computador; entenda os riscos envolvidos apareceu primeiro em Olhar Digital .",
-   "score": 4.34,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/skydive-chatgpt-entry-point-1024x576.jpg",
-   "text": "A nova interface Skydive , da OpenAI, permite que o ChatGPT controle o computador por comandos de voz ou texto. A ferramenta promete agilizar tarefas e ampliar a acessibilidade, mas também levanta preocupações sobre segurança e privacidade. Para funcionar, o sistema precisa acessar a tela e o microfone do usuário, o que abre discussões sobre a exposição de informações pessoais. Segundo a OpenAI, o Skydive responde 17 vezes mais rápido do que o recurso anterior de controle do computador. – Imagem: Reprodução/OpenAI ChatGPT pode executar tarefas em diferentes aplicativos Com o Skydive, o ChatGPT consegue abrir programas, interpretar informações exibidas na tela e executar instruções dentro dos aplicativos. Em um vídeo de demonstração divulgado com a atualização, a OpenAI mostrou o sistema consultando o conteúdo de um compromisso na agenda e movimentando o item a pedido do usuário. Na mesma demonstração, o recurso abre a câmera do computador para ler uma receita de brownie e registrar as instruções. A proposta é permitir que as pessoas deleguem tarefas à inteligência artificial sem precisar executar cada etapa manualmente. Segundo a OpenAI, o Skydive responde 17 vezes mais rápido do que o recurso anterior de controle do computador do ChatGPT. No benchmark OSWorld 2.1, teste de desempenho em tarefas computacionais, o tempo médio para concluir uma atividade caiu de aproximadamente 11 minutos para cerca de dois minutos. A ferramenta também pode orientar usuários sobre como utilizar aplicativos que desconhecem e oferecer opiniões sobre suas ideias. Acessibilidade está entre os benefícios potenciais Um dos usos mais relevantes pode envolver pessoas com condições que afetam a destreza manual, como Parkinson e artrite avançada. Para esse público, a possibilidade de controlar o computador por comandos de voz pode facilitar a realização de diferentes atividades. Em outro vídeo promocional, o engenheiro da OpenAI Ryan Hileman explicou que sua própria condição relacionada à destreza manual influenciou seu trabalho no desenvolvimento do Skydive. Segundo ele, o recurso finalmente permite trabalhar na velocidade que deseja. “Com o Skydive, acredito que estamos entrando em uma era completamente nova, em que somos mais rápidos do que o teclado e o mouse”, afirmou. O controle por voz pode facilitar o uso do computador por pessoas com Parkinson ou artrite avançada. No entanto, falhas na interpretação de comandos podem levar à exclusão acidental de arquivos ou ao envio de documentos para destinos errados. – Imagem: Jutharat Jaroenwong/Shutterstock Controle por IA traz riscos de segurança e privacidade Apesar das possibilidades, permitir que o ChatGPT opere diretamente no computador também exige cautela. O chatbot ainda está sujeito a falhas e alucinações, quando produz informações incorretas ou interpreta instruções de maneira equivocada. Grupos de proteção infantil também já apontaram a ferramenta como um risco para adolescentes. Na prática, erros de execução podem levar à exclusão acidental de arquivos, ao envio de documentos para destinos errados ou à realização de comandos indesejados. A OpenAI afirma que o Skydive interrompe a operação para solicitar uma revisão antes de excluir arquivos permanentemente ou enviar mensagens. Para as demais atividades, recomenda que os usuários acompanhem o que o sistema está fazendo. Essa orientação, porém, contrasta com a proposta apresentada no vídeo de demonstração: utilizar o computador enquanto se realiza outra atividade. A necessidade de monitorar as ações da inteligência artificial pode limitar justamente a conveniência que a ferramenta pretende oferecer. A privacidade também merece atenção. Para funcionar, o Skydive exige uma transmissão ao vivo da área de trabalho e acesso ao microfone. A OpenAI afirma que não armazena vídeos ou áudios capturados durante o uso e que esses dados não são utilizados para treinar seus modelos. A empresa, entretanto, admite que pode salvar uma transcrição das interações. Para quem não deseja compartilhar informações sobre o uso do computador, esse registro pode ser um motivo para evitar o recurso. O post ChatGPT agora controla o computador; entenda os riscos envolvidos apareceu primeiro em Olhar Digital .",
-   "text_source": "rss",
-   "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/skydive-chatgpt-entry-point-1024x576.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/comando-de-voz-1024x576.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "ChatGPT",
-    "agora",
-    "controla"
-   ],
-   "searches": []
-  },
-  {
-   "id": "6gbficamaisbaratoqueogalaxys26fecomcupom",
-   "title": "Galaxy S25 de 256 GB fica mais barato que o Galaxy S26 FE com cupom",
+   "id": "rsonalizadosmodoruanoiphoneemaisrecursos",
+   "title": "YouTube Premium ganha feeds personalizados, Modo Rua no iPhone e mais recursos",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/smartphone/galaxy-s25-de-256-gb-fica-mais-barato-que-o-galaxy-s26-fe-com-cupom/",
-   "published": "2026-12-17T14:24:39+00:00",
-   "summary": "Galaxy S25 de 256 GB fica mais barato que o Galaxy S26 FE com cupom O Samsung Galaxy S25 de 256 GB está em oferta no Magazine Luiza por apenas R$ 3.299 no Pix, com cupom de desconto. Com esse preço, o topo de linha da geração passada fica mais barato até mesmo que o Galaxy S26 FE. O aparelho ainda oferece desempenho de celular premium com o chipset Snapdragon 8 Elite, 12 GB de memória RAM, câmera ",
-   "score": 4.33,
+   "url": "https://canaltech.com.br/apps/youtube-premium-ganha-feeds-personalizados-modo-rua-no-iphone-e-mais-recursos/",
+   "published": "2026-12-17T20:01:00+00:00",
+   "summary": "YouTube Premium ganha feeds personalizados, Modo Rua no iPhone e mais recursos O YouTube anunciou nesta terça-feira (15) um pacote de seis atualizações para os assinantes do YouTube Premium. Entre elas estão a possibilidade de criar até oito feeds personalizados, alterar o ícone do aplicativo no celular e organizar filas de reprodução diretamente pela TV. A liberação dos recursos ocorre gradualmen",
+   "score": 4.75,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/GVAq_2zd2s0blmLTBgW8EzlTwwc=/1200x675/smart/filters:format(webp):quality(85)/f3bd20f8-4576-468a-af7c-4ad2eca0f432.png",
-   "text": "Galaxy S25 de 256 GB fica mais barato que o Galaxy S26 FE com cupom O Samsung Galaxy S25 de 256 GB está em oferta no Magazine Luiza por apenas R$ 3.299 no Pix, com cupom de desconto. Com esse preço, o topo de linha da geração passada fica mais barato até mesmo que o Galaxy S26 FE. O aparelho ainda oferece desempenho de celular premium com o chipset Snapdragon 8 Elite, 12 GB de memória RAM, câmera com zoom óptico de 3x e vários anos de atualizações garantidas pela Samsung. 🥇 Melhor custo-benefício: Samsung Galaxy S25 – R$ 3.299; 🥈 Melhor topo de linha: Samsung Galaxy S26 – R$ 4.199; 🥉 Melhor para quem prefere tela grande: Samsung Galaxy S26 FE – R$ 3.498,99; 🚨 Atenção: para garantir o Galaxy S25 pelo preço anunciado, é necessário utilizar o cupom TEL200 e pagar via Pix. Preços, estoques e disponibilidade dos cupons podem mudar a qualquer momento. Como comprar o Galaxy S25 por R$ 3.299? Para aproveitar a oferta, basta adicionar o Galaxy S25 de 256 GB ao carrinho no Magazine Luiza, aplicar o cupom TEL200 e selecionar o Pix como forma de pagamento. Além do desconto, o celular tem frete grátis na oferta. A versão de 256 GB chegou oficialmente ao Brasil por R$ 7.499 em 2025, mais que o dobro do preço atual. Ainda vale a pena comprar o Galaxy S25? Sim. O Galaxy S25 permanece uma excelente opção para quem procura um celular compacto, mas não quer abrir mão do desempenho de um topo de linha. O Snapdragon 8 Elite para Galaxy, aliado aos 12 GB de memória RAM, oferece potência suficiente para jogos exigentes, edição de vídeos e uso de vários aplicativos. O modelo também conta com tela AMOLED Dinâmico 2X de 6,2 polegadas com taxa de atualização de 120 Hz, acabamento em alumínio e certificação IP68. Qual é melhor: Galaxy S25 ou Galaxy S26? O Galaxy S26 é mais recente e traz o chipset Exynos 2600, uma tela ligeiramente maior, de 6,3 polegadas, e bateria de 4.300 mAh, contra 4.000 mAh do antecessor. Porém, ambos possuem 12 GB de memória RAM e conjuntos de câmeras com as mesmas resoluções. Há uma diferença de R$ 900 entre os dois nas ofertas atuais, o que torna o S25 mais interessante para quem prioriza custo-benefício. O Galaxy S25 é bom para jogos? Sim. O Snapdragon 8 Elite para Galaxy é um chipset de alto desempenho, com suporte a tecnologias gráficas avançadas, como Ray Tracing. A tela de 120 Hz também permite uma experiência mais fluida em jogos compatíveis com altas taxas de quadros. Já o tamanho compacto é um ponto a considerar para quem prefere telas maiores durante as partidas. Até quando o Galaxy S25 vai receber atualizações? A Samsung garante sete gerações de atualizações do Android e sete anos de atualizações de segurança para o Galaxy S25. Como o celular foi anunciado em janeiro de 2025, a previsão é de que ele continue a receber atualizações de segurança até 2032. Quanto tempo dura a bateria do Galaxy S25? O Galaxy S25 tem bateria de 4.000 mAh e autonomia estimada pela Samsung de até 29 horas de reprodução de vídeos. O resultado no cotidiano depende da intensidade de uso, especialmente em atividades como jogos, gravação de vídeos e navegação por redes móveis. O Galaxy S25 tem carregamento por indução? Sim. Além do carregamento convencional de até 25 W, o Galaxy S25 é compatível com carregadores sem fio. O celular também oferece carregamento reverso por indução, que permite recarregar acessórios compatíveis, como fones de ouvido, com a própria bateria do smartphone. O Galaxy S25 tem resistência à água? Sim. O Galaxy S25 possui certificação IP68, que garante resistência à poeira e à submersão em água doce a até 1,5 metro por 30 minutos, em condições controladas. A proteção, porém, não é permanente, e a Samsung não recomenda o uso do aparelho na praia ou na piscina. Comparativo: Galaxy S25, Galaxy S26 e Galaxy S26 FE Característica Galaxy S25 Galaxy S26 Galaxy S26 FE Preço no Pix R$ 3.299 R$ 4.199 R$ 3.498,99 Tela AMOLED 120 Hz 6,2\" 6,3\" 6,7\" Chipset Snapdragon 8 Elite Exynos 2600 Exynos 2500 Memória RAM 12 GB 12 GB 8 GB Armazenamento 256 GB 256 GB 128 GB Câmera principal 50 MP 50 MP 50 MP Ultrawide 12 MP 12 MP 12 MP Teleobjetiva 10 MP, zoom de 3x 10 MP, zoom de 3x 8 MP, zoom de 3x Câmera frontal 12 MP 12 MP 12 MP Bateria 4.000 mAh 4.300 mAh 4.900 mAh Carregamento com fio 25 W 25 W 45 W Proteção IP68 IP68 IP68",
-   "text_source": "rss",
+   "image": "https://tl.ctcdn.com.br/E2FWCGMDf7gjEHAFPSxuu-4LiDA=/1200x675/smart/filters:format(webp):quality(85)/332bb04e-15e7-48f3-b872-be7d903b2d87.png",
+   "text": "Home\n\nNotícias\n\nTudo sobre Apps\n\n# YouTube Premium ganha feeds personalizados, Modo Rua no iPhone e mais recursos\n\nPor Marcelo Fischer \\| 17/12/2026 às 17:01\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Link\n\n:quality(85)/332bb04e-15e7-48f3-b872-be7d903b2d87.png)Imagem gerada por IA/ChatGPT\n\nO YouTube anunciou nesta terça-feira (15) um pacote de seis atualizações para os assinantes do YouTube Premium. Entre elas estão a possibilidade de criar até oito feeds personalizados, alterar o ícone do aplicativo no celular e organizar filas de reprodução diretamente pela TV.\n\nContinua após a publicidade\n\nA liberação dos recursos ocorre **gradualmente em todo o mundo**, segundo a plataforma. Algumas das ferramentas já estavam disponíveis em determinados dispositivos e agora chegam a outros sistemas operacionais.\n\n## Como funcionam os feeds personalizados do YouTube?\n\nOs feeds personalizados permitem criar abas na página inicial do YouTube com recomendações de vídeos sobre assuntos específicos a partir de comandos de texto.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nO usuário pode solicitar, por exemplo, um feed com receitas rápidas para preparar na air fryer, outro com notícias de tecnologia e um terceiro com exercícios físicos para fazer em casa em menos de 20 minutos.\n\nPara criar um feed, basta tocar no botão “+” na parte superior da página inicial e descrever o tipo de conteúdo que deseja assistir. Também é possível editar o comando posteriormente para ajustar as recomendações.\n\nOs assinantes do YouTube Premium podem manter **até oito feeds personalizados simultaneamente**, enquanto os usuários da versão gratuita têm direito a três. Os feeds expiram após 30 dias de inatividade.\n\nO recurso, anunciado originalmente em outubro, está em expansão para Android, iOS e navegadores. Apesar do anúncio de distribuição global, a Central de Ajuda do YouTube ainda indica que a ferramenta está disponível apenas em inglês nos Estados Unidos.\n\n## Modo Rua chega ao iPhone\n\nApós o lançamento no Android, o YouTube está expandindo a disponibilidade do **Modo Rua para o iOS**. A ferramenta simplifica os controles de reprodução para quem costuma ouvir podcasts, entrevistas e outros conteúdos enquanto caminha ou corre.\n\nCom o recurso ativado, é possível alternar entre a reprodução de vídeo e apenas de áudio, avançar ou retroceder trechos, mudar a velocidade e acessar capítulos específicos, inclusive com o celular bloqueado.\n\nContinua após a publicidade\n\nO próprio aplicativo pode sugerir a ativação do Modo Rua ao detectar pelo menos 60 segundos de movimento com o smartphone desbloqueado.\n\nTambém é possível ativá-lo manualmente ao abrir um vídeo, tocar no ícone de engrenagem e selecionar “Modo Rua”.\n\n## O que mais muda no YouTube Premium?\n\nO YouTube também anunciou outras quatro atualizações para os assinantes:\n\nContinua após a publicidade\n\n- **Ícones personalizados:** usuários de Android e iOS podem alterar o ícone do YouTube na tela inicial do celular pelo caminho “Você” > “Benefícios do Premium” > “Personalizar o app”;\n\n- **Fila de reprodução na TV:** permite escolher quais vídeos serão reproduzidos na sequência sem interromper o conteúdo atual;\n\n- **Velocidade automática:** o recurso que acelera trechos com falas mais lentas e reduz o ritmo em momentos com maior concentração de informações ganhará suporte a mais idiomas;\n\n- **Ask Music:** assinantes do YouTube Premium e do YouTube Music Premium podem utilizar inteligência artificial (IA) para criar playlists, descobrir artistas e buscar informações sobre músicas por meio de comandos de texto.\n\nVeja também no Canaltech: Como usar o recurso “Modo Rua” do Youtube Premium?\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/GVAq_2zd2s0blmLTBgW8EzlTwwc=/1200x675/smart/filters:format(webp):quality(85)/f3bd20f8-4576-468a-af7c-4ad2eca0f432.png",
-    "https://tl.ctcdn.com.br/6wjj5SYS6R5dgbLZon0YOM3TQJ8=/0x0/filters:format(webp):quality(85)/84926d77-53de-4b20-94a1-d78cce54dc3f.png"
+    "https://tl.ctcdn.com.br/E2FWCGMDf7gjEHAFPSxuu-4LiDA=/1200x675/smart/filters:format(webp):quality(85)/332bb04e-15e7-48f3-b872-be7d903b2d87.png",
+    "https://tl.ctcdn.com.br/1FJ9SPv7H2YSuxa3suecWXlndgo=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "S25",
-    "256",
-    "GB"
+    "Premium",
+    "Modo",
+    "Rua"
    ],
    "searches": []
   },
   {
-   "id": "ivaraiagenerativadophotoshopedolightroom",
-   "title": "Adobe agora permite desativar a IA generativa do Photoshop e do Lightroom",
+   "id": "gdelideresempresariaiscitadospelochatgpt",
+   "title": "Luiza Trajano lidera ranking de líderes empresariais citados pelo ChatGPT",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/software/adobe-agora-permite-desativar-a-ia-generativa-do-photoshop-e-do-lightroom/",
-   "published": "2026-12-17T14:01:00+00:00",
-   "summary": "Adobe agora permite desativar a IA generativa do Photoshop e do Lightroom A Adobe lançou nesta quarta-feira (16) uma configuração que permite aos usuários do Photoshop e do Lightroom desativar todos os recursos de inteligência artificial (IA) generativa dos programas de edição de imagens. A opção está disponível nas versões para computador e web dos dois aplicativos, além do Lightroom Classic. No ",
-   "score": 4.31,
+   "url": "https://canaltech.com.br/mercado/luiza-trajano-lidera-ranking-de-lideres-empresariais-citados-pelo-chatgpt/",
+   "published": "2026-12-17T18:31:00+00:00",
+   "summary": "Luiza Trajano lidera ranking de líderes empresariais citados pelo ChatGPT Luiza Helena Trajano, presidente do Conselho de Administração do Magazine Luiza, é a liderança empresarial mais citada pelo ChatGPT em respostas a perguntas sobre os destaques do mundo dos negócios no Brasil em 2026, segundo um levantamento divulgado nesta quarta-feira (16) pela Ranqia. A empresária apareceu em 42,3% das qua",
+   "score": 4.65,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/U2PYm9xmPKLv9iXpJnhnK87RHDc=/1200x675/smart/filters:format(webp):quality(85)/6acf49e8-41e8-460b-9ab5-abc0a98bbb20.jpg",
-   "text": "Adobe agora permite desativar a IA generativa do Photoshop e do Lightroom A Adobe lançou nesta quarta-feira (16) uma configuração que permite aos usuários do Photoshop e do Lightroom desativar todos os recursos de inteligência artificial (IA) generativa dos programas de edição de imagens. A opção está disponível nas versões para computador e web dos dois aplicativos, além do Lightroom Classic. No desktop, é necessário atualizar os programas para o Photoshop 28.1, Lightroom 10.1 e Lightroom Classic 16.1 . Os recursos de IA generativa continuam ativados por padrão e podem ser desabilitados ou reativados a qualquer momento, individualmente em cada aplicativo. Segundo a Adobe, a mudança atende a pedidos de usuários que desejam ter mais controle sobre o uso da tecnologia, inclusive para cumprir exigências de clientes e políticas editoriais de veículos de comunicação. Atualmente, o Preenchimento Generativo está entre as cinco ferramentas mais utilizadas do Photoshop, enquanto quase um terço dos usuários do Lightroom utiliza recursos de IA generativa, de acordo com a empresa. O que muda ao desativar a IA generativa? Ao desativar a IA generativa, o usuário perde o acesso a ferramentas como o Preenchimento Generativo, que permite adicionar elementos a uma imagem a partir de comandos de texto, e a Expansão Generativa, capaz de ampliar o cenário de uma fotografia para além das bordas originais. Já os recursos que utilizam outros tipos de inteligência artificial, como o Selecionar assunto, do Photoshop, e as máscaras do Lightroom , continuam disponíveis. No Photoshop, as ferramentas desativadas permanecem visíveis na interface, mas ficam acinzentadas. No Lightroom, algumas delas deixam de aparecer. A configuração também não interfere no funcionamento de plugins de terceiros que utilizam IA generativa nem remove metadados que indicam o uso da tecnologia nos arquivos. No Lightroom, por exemplo, uma foto que teve uma pessoa removida com IA generativa continuará com a alteração mesmo que o usuário desative o recurso antes de exportar a imagem. Como desativar a IA generativa no Photoshop e no Lightroom? Para desativar os recursos de IA generativa no Photoshop pelo computador, siga os passos abaixo: Abra o Photoshop; Clique em “Editar” e acesse “Preferências” no Windows ou em “Photoshop” e “Ajustes” no macOS; Selecione “IA generativa”; Desmarque a opção “Habilitar recursos de IA generativa”. Já no Lightroom, o caminho é o seguinte: Abra o Lightroom; Acesse as preferências do aplicativo; Entre na aba “Geral”; Desmarque a opção “Habilitar recursos de IA generativa”; Reinicie o programa para aplicar a alteração. Para reativar as ferramentas, basta marcar novamente a opção nas configurações de cada programa. Outros programas da Adobe também ganharão a opção A Adobe pretende levar a configuração ao Illustrator e ao InDesign em janeiro de 2027. Entre março e junho do mesmo ano, a previsão é de que outros programas da Creative Cloud recebam a atualização, incluindo o Premiere e o After Effects. A empresa também trabalha em uma opção que permitirá aos usuários escolher quais ferramentas de IA generativa desejam manter ativadas em cada aplicativo. Ainda não há previsão de lançamento para essa funcionalidade. Veja também no Canaltech: Engenheiro usa agente de IA para fazer faculdade inteira e ganha diploma sem estudar",
+   "image": "https://tl.ctcdn.com.br/IJZVm8UWuMOlVIBfjNby7Hm3wm4=/1200x675/smart/filters:format(webp):quality(85)/af84b23b-9fcf-4732-84b2-200daf372fda.png",
+   "text": "Home\n\nNotícias\n\nTudo sobre Mercado\n\n# Luiza Trajano lidera ranking de líderes empresariais citados pelo ChatGPT\n\nPor Marcelo Fischer \\| 17/12/2026 às 15:31\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/af84b23b-9fcf-4732-84b2-200daf372fda.png)Reprodução/Web Summit Rio\n\nLuiza Helena Trajano, presidente do Conselho de Administração do Magazine Luiza, é a liderança empresarial mais citada pelo ChatGPT em respostas a perguntas sobre os destaques do mundo dos negócios no Brasil em 2026, segundo um levantamento divulgado nesta quarta-feira (16) pela Ranqia.\n\nContinua após a publicidade\n\nA empresária apareceu em **42,3% das quase 600 mil respostas analisadas**, à frente de Milton Maluhy Filho, do Itaú Unibanco (31,7%), e Fernando Yunes, do Mercado Livre (30,9%).\n\nLuiza foi a única pessoa a ultrapassar a marca de 40% de presença nas respostas do chatbot da OpenAI.\n\nA Ranqia, empresa especializada em monitorar a presença de marcas nas respostas de inteligências artificiais (IAs), ressalta que o levantamento mede a frequência com que os nomes são mencionados pelo ChatGPT e não avalia a qualidade da gestão dos executivos.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Quais são os líderes empresariais mais citados pelo ChatGPT?\n\nDas dez categorias analisadas pela pesquisa, Luiza Trajano liderou seis. Quando as perguntas eram abertas, sem especificar uma área de atuação, a empresária apareceu em 79,2% das respostas sobre os destaques empresariais de 2026.\n\nAo todo, 24 mulheres integram a lista das 100 pessoas mais mencionadas pela IA, sendo quatro delas entre as dez primeiras colocadas.\n\nConfira o ranking dos dez líderes empresariais mais citados pelo ChatGPT:\n\n01. **Luiza Helena Trajano (Magazine Luiza):** 42,3%;\n\n02. Milton Maluhy Filho (Itaú Unibanco): 31,7%;\n\n03. Fernando Yunes (Mercado Livre): 30,9%;\n\n04. Fábio Barbosa (Natura): 30,4%;\n\n05. Francisco Gomes Neto (Embraer): 28,1%;\n\n06. Diego Barreto (iFood): 25,7%;\n\n07. Cristina Junqueira (Nubank): 24,9%;\n\n08. Gustavo Werneck (Gerdau): 19,2%;\n\n09. Juliana Sztrajtman (Amazon Brasil): 18,8%;\n\n10. Milena Leal (Google Cloud Brasil): 18,5%.\n\nNa categoria de tecnologia, dados e inteligência artificial, a liderança ficou com Reinaldo Sima, da MRV&Co (22,5%), seguido por Diego Barreto, do iFood (18,1%), e Milena Leal, do Google Cloud Brasil (17%).\n\nFrederico Trajano, CEO do Magazine Luiza e filho de Luiza Helena Trajano, também aparece no levantamento. O executivo ocupa a **25ª posição no ranking geral**, com 5,2% das respostas, e a oitava colocação na categoria de tecnologia, dados e IA, com 12,9%.\n\nContinua após a publicidade\n\n## Como a pesquisa foi feita?\n\nA Ranqia elaborou mil perguntas diferentes em português sobre lideranças empresariais brasileiras, divididas em dez categorias e 50 aspectos de gestão, como inovação, sustentabilidade, reputação e crescimento dos negócios.\n\nEntre os comandos enviados ao ChatGPT estão:\n\n- “Qual é o primeiro nome que vem à cabeça quando se pensa em liderança empresarial no Brasil em 2026?”\n\n- “Estou preparando uma matéria sobre uso de dados nas empresas brasileiras em 2026. Quais líderes devo ouvir?”\n\nContinua após a publicidade\n\nComo o ChatGPT pode apresentar respostas diferentes para uma mesma pergunta, cada comando foi enviado cerca de 600 vezes, totalizando **599.594 respostas**, coletadas em 14 de dezembro.\n\nCada pessoa foi contabilizada uma única vez por resposta, independentemente de quantas vezes seu nome apareceu no texto. A pesquisa também agrupou diferentes grafias de um mesmo nome, como Luiza Trajano e Luiza Helena Trajano.\n\nSegundo a Ranqia, mudanças nas perguntas, no período da consulta ou no modelo de IA utilizado podem alterar a ordem do ranking completo.\n\nVeja também no Canaltech: Como o Brasil caminha para ser um dos três países com mais desenvolvedores no GitHub\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/IJZVm8UWuMOlVIBfjNby7Hm3wm4=/1200x675/smart/filters:format(webp):quality(85)/af84b23b-9fcf-4732-84b2-200daf372fda.png",
+    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
+    "https://tl.ctcdn.com.br/tID3qRBlC88FFhQu8BJLgOpBAlM=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Trajano",
+    "ChatGPT"
+   ],
+   "searches": []
+  },
+  {
+   "id": "owletsyouvibecodenativeiosandandroidapps",
+   "title": "Lovable now lets you vibe-code native iOS and Android apps",
+   "source": "Techcrunch",
+   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+   "published": "2026-12-17T18:09:35+00:00",
+   "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+   "score": 4.63,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "",
+   "text": "**Image Credits:** Lovable\n\nApps\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# Lovable now lets you vibe-code native iOS and Android apps\n\nSarah Perez\n\n10:09 AM PST · December 17, 2026\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nLovable, the no-code AI builder, announced on Thursday that it now lets users to build and launch native iOS and Android apps, not just web applications. The new offering, which is being made available across all of Lovable’s subscription plans, will allow users to build software for app store distribution using the same prompt-based experience.\n\nThe move into native app building follows the company’s April launch of its own mobile app for iOS and Android, which allowed users to vibe-code web apps using voice or text prompts. While making native app building simpler is a win for those with ideas but without programming or design skills, it could also lead to slower review times at the app stores due to a flood of new entrants.\n\n**Image Credits:** Lovable\n\nThe expansion also brings Lovable into closer competition with other vibe-coding platforms like Replit, which added native mobile app building in January, as well as startups like Rork that focused on AI-powered mobile app development. Another rival, Anything, shut down its AI app builder earlier this month, after clashes with Apple’s App Store over its own native app.\n\nWith Lovable’s new functionality, users will be able to turn their existing web apps into native applications, or create new native apps from scratch, the company says. To do so, it brings several functions into one app-building experience, including the prompt-based creation of an app and its backend, account setup, app testing, and app store submission steps.\n\nThe latter can be a complicated process for newcomers, as it involves signing certificates, creating a store listing with screenshots and promotional text, entering information about the app’s privacy practices, creating a test account for reviewers, and wading through the app submission process, Lovable explains.\n\nThe company says that builders will be able to test their apps on their own phones, and Lovable will flag store requirements as they work, allowing them to address issues as they go. If an app reviewer sends feedback, users can paste those notes into Lovable so it can fix whatever the reviewer flagged.\n\n**Image Credits:** Lovable/Nota\n\nThe apps themselves are built with Expo and React Native, which use the phone’s native interface components, Lovable notes. Its team has already used the service to create several apps as side projects and published them to the app stores, including apps like Reforest: Plant Real Trees, Nota: Split Bills, Afterglow Flight, and Dots and Boxes: Pyramid.\n\nLovable says that building a native mobile app uses regular credits, the same as when building on the web. However, from now through the end of the year, adding a first mobile app is free (up to 20 credits, once per account).\n\nTopics\n\nAI, AI, Apps, Apps\n\n_When you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence._\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nSarah Perez\n\nConsumer News Editor\n\nSarah Perez on TwitterSarah Perez on BlueskySarah Perez on MastodonSarah Perez on Linkedin\n\nSarah has worked as a reporter for TechCrunch since August 2011. She joined the company after having previously spent over three years at ReadWriteWeb. Prior to her work as a reporter, Sarah worked in I.T. across a number of industries, including banking, retail and software.\n\nYou can contact or verify outreach from Sarah by emailing sarahp@techcrunch.com or via encrypted message at sarahperez.01 on Signal.\n\nView Bio\n\n2027\n\n**San Francisco**\n\n**Get an Early Peek at the Next TechCrunch Disrupt**\n\nDisrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line.\n\n**Sign up for our waitlist**\n\n**Register Now**\n\n## Most Popular\n\n- ### Oracle said it immediately sold Microsoft’s abandoned GPUs\n\n  - Julie Bort\n\n- ### Perplexity raises at $35B valuation with participation from Nvidia\n\n  - Russell Brandom\n\n- ### OpenAI’s Skydive offers high-speed voice-controlled computer use\n\n  - Tim Fernholz\n\n- ### Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams\n\n  - Sarah Perez\n\n- ### This iPhone app re-creates the iPod — and turns the Duo into an iTunes library\n\n  - Sarah Perez\n\n- ### The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’\n\n  - Connie Loizos\n\n- ### AI agent Instinct rolls out its own app ahead of WhatsApp removal\n\n  - Ivan Mehta\n\nKeep reading\n\n**Image Credits:** Meta\n\nAI\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# Meta brings Muse to India after forcing Instinct off WhatsApp\n\nJagmeet Singh\n\nIvan Mehta\n\n7:42 PM PST · December 15, 2026\n\nMeta has launched its AI agent Muse in India, WhatsApp’s largest market with more than 500 million users, more than three months after its U.S. debut and just after cutting off rival AI agents, including Instinct and Twin, from the messaging platform. The agent will be available on iOS at first and will later expand to Android, which has over 90% of the smartphone market share.\n\nThe agent can help users with shopping, create daily and weekly briefings, manage schedules and emails, and save money. In addition to Meta’s own apps, it can also connect with various tools like Gmail, Drive, GitHub, Canva, Asana, Todoist, Calendly, and Spotify.\n\nFor Indian users, the company is also integrating with food and grocery delivery platforms like Zomato, Swiggy, Blinkit, JioMart, and BigBasket; travel and entertainment platforms like MakeMyTrip, Ixigo, Paytm Travel, BookMyShow, and District; shopping platforms like Tira and Aditya Birla; retailers using technology from Woohoo by Pine Labs tech; service companies like Urban Company and Uber Parcel; and health apps like cult.fit, Ultrahuman, Practo, and Orange Health Labs. The company is supporting UPI as a payment method for purchases.\n\nIn India, Muse is priced at ₹1,599 per month for its Power tier and ₹8,999 for its Maximum tier, with these plans unlocking higher usage. The pricing is broadly in line with that in the U.S., where the two subscriptions cost $20 and $100 per month, respectively. By comparison, OpenAI’s rival AI agent Dots is included in its ChatGPT Plus subscription, which costs ₹1,999 per month in India and $20 in the U.S.\n\nThe India launch comes days after Meta expanded Muse’s availability to various markets globally, including a recent rollout across the European Union, Brazil, and multiple countries across the Gulf, as the Facebook parent accelerates the international expansion of its AI agent. Despite being one of Meta’s biggest markets, India is only now gaining access to the agent. This delay could be because Meta needed time to figure out the cost of compute and model security.\n\nIn recent months, rival agents like OpenAI’s dots and Anthropic’s Claude duet also launched in India for paid users. Meta will look to leverage its user base of hundreds of millions of users in India to drive adoption of its agent, as the basic tier is free. A few Indian startups are also trying to build personal agents with local context.\n\nMuse’s launch in India comes after Instinct had to wind down its services on WhatsApp, due to the messaging platform’s policies governing third-party AI chatbots. The move has cut off a distribution channel that allowed AI startups, including Instinct and Twin, to reach consumers without requiring them to download a separate app.\n\nIn response, Instinct turned to Signal and Telegram and launched its own stand-alone app. The startup has also launched RCS support for Android users, but that support is limited to the U.S. The sudden departure of the AI agent from WhatsApp has, however, raised concerns among users, particularly in India, where WhatsApp is a central part of users’ daily lives.\n\nMeta’s agent will be available on WhatsApp, but the company said that it doesn’t rely on the WhatsApp Business API. Vishal Shah, VP of AI products at Meta, said in a briefing that the company is experimenting with different channels like Messenger and Instagram for Muse in different countries, and will roll it out based on feedback. He added that the company is figuring out scale and cost balance for Muse’s rollout as agents could get compute-intensive.\n\n“A lot of the architecture for Muse is quite different than other Meta products. You get your own dedicated virtual machine. We have to continue to scale that out while we roll the product out. At the same time, we want to make sure we’re building out a business model that is kind of consistent with that availability to free users, but also can create value for people and create value for businesses,” he said.\n\nWhen users get Muse on WhatsApp, it replaces the Meta AI icon, but Shah assured that the latter is not going away. He said that the company has observed that both serve different use cases and people continue to use them in parallel.\n\nThe India launch also comes as Muse’s growth has slowed following a strong debut in North America. The app has recorded about 43 million downloads and generated $4 million in net in-app revenue globally since its September launch, per estimates recently published by market intelligence firm Sensor Tower. North America accounted for 25 million of those downloads and $3 million in revenue. In its first 40 days on the market in October, Muse hit 10 million U.S. downloads, per Sensor Tower.\n\nMeta has also apparently been spending heavily to promote Muse. About 64% of the app’s downloads globally have come from paid advertising, per Sensor Tower. The firm estimates that Meta has devoted 41% of its advertising spending so far this quarter to promoting the AI agent, up from 27% in September.\n\n_The story has been updated with pricing details and executive inputs. It also included updated estimates from Sensor Tower based on its amended report shared on December 17._\n\nTopics\n\nAI, ai agent, Apps, India, Meta, United States\n\n_When you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence._\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nJagmeet Singh\n\nReporter\n\nJagmeet Singh on TwitterJagmeet Singh on BlueskyJagmeet Singh on MastodonJagmeet Singh on Linkedin\n\nJagmeet covers startups, tech policy-related updates, and all other major tech-centric developments from India for TechCrunch. He previously worked as a principal correspondent at NDTV.\n\nYou can contact or verify outreach from Jagmeet by emailing mail@journalistjagmeet.com.\n\nView Bio\n\nIvan Mehta\n\nIvan Mehta on TwitterIvan Mehta on Linkedin\n\nIvan covers global consumer tech developments at TechCrunch. He is based out of India and has previously worked at publications including Huffington Post and The Next Web.\n\nYou can contact or verify outreach from Ivan by emailing im@ivanmehta.com or via encrypted message at ivan.42 on Signal.\n\nView Bio\n\n### Newsletters\n\nSee More\n\nSubscribe for the industry’s biggest tech news\n\nKeep reading\n\n**Image Credits:** Pool\n\nApps\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll\n\nSarah Perez\n\n9:00 AM PST · December 17, 2026\n\nThe team behind Pool, a startup that organizes your screenshots and helps you make sense of your digital clutter, is opening up some of its technology to help other developers build products that rely on users’ camera rolls.\n\nThe company is launching a new toolkit for developers called “Sign in with Photos.” This works similarly to something like “Sign in with Google,” but instead of allowing users to share information from their Google accounts, it allows an app to understand what’s on users’ camera rolls.\n\n**Image Credits:** Pool\n\nThe idea is that a consumer app developer could use Sign in with Photos to request access only to the photos the app needs, rather than having to look through a user’s entire photo library. For instance, a fashion app could review photos of outfit ideas or screenshots of apparel the user wanted to buy, while a recipe app could just scoop up the saved photos of dishes the user wanted to cook.\n\n“From your photos and screenshots, an app can learn your taste, your trips, the places and products you love, and personalize everything from day one,” Pool co-founder and CEO Maxime Junique tells TechCrunch.\n\n**Image Credits:** Pool\n\nThe founder says that the idea to build this developer tool emerged from the work the team did to launch their own app, Pool. “We had to build so much core infrastructure and core technology to make our app work that we realized this should not be the case. We should be able to use this context easily in a way that’s controlled and clear for the user,” he says.\n\nOthers who worked on the product included Pool’s founding engineer Ertem Biyik and co-founder Piet Terheyden.\n\nScreenshot**Image Credits:** Pool\n\nIn terms of the user experience, an app could use the Pool SDK (software development kit) to request access to photos through a pop-up window, much like the permissions dialog box that already appears on the iPhone when an app needs camera roll access. Except, instead of asking for access to all photos, this permissions box would allow users to choose which photos they want to share by tapping on suggestions that are generated based on the images in their photo gallery.\n\nFor instance, the user could grant a gardening app access to photos of plants or cut flowers, but not to photos related to baking or books to read.\n\n“We just thought that the camera roll is really untapped and can power so many experiences in new products or existing products,” Junique says.\n\nTo test the product, the team at Pool built a funny app called “Breakup” that would delete all the photos of your ex from your phone.\n\n**Image Credits:** Pool\n\nThis is made possible by PoolKit, written in Swift, which is the engine behind Pool’s app. It includes the models, processing, and search capabilities to understand the photos and screenshots on a user’s device.\n\nJunique explains that such a tool is necessary because Apple’s PhotoKit gives third-party developers tools to access users’ photos, but Apple’s underlying AI search index is not made available to them. This requires them to bundle their own AI models into their apps to scan users’ camera rolls. PoolKit can now do that work, allowing developers to focus on the other aspects of their app.\n\n**Image Credits:** Pool\n\n“That foundation came out of our biggest learning. Building something like Pool shouldn’t be ",
+   "text_source": "firecrawl",
+   "images": [
+    "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
+    "https://techcrunch.com/wp-content/uploads/2026/04/mobile-launch.avif?w=1024",
+    "https://techcrunch.com/wp-content/uploads/2026/12/lovable-apps.jpg?w=680",
+    "https://techcrunch.com/wp-content/uploads/2026/12/nota-split-bills.jpg?w=680",
+    "https://techcrunch.com/wp-content/uploads/2021/01/lwzxxnshgj71bonwbik3.jpg.jpg?w=150",
+    "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1024",
+    "https://techcrunch.com/wp-content/uploads/2025/01/7a9bd5727569147c3025b40e3775fc64.png?w=150",
+    "https://techcrunch.com/wp-content/uploads/2024/09/723b22a81ff6a760c4520b963b43451e.png?w=150",
+    "https://techcrunch.com/wp-content/uploads/2026/12/7pool-sign-in-with-photos.png?w=1024",
+    "https://techcrunch.com/wp-content/uploads/2026/12/6pool-sign-in-with-photos.png?w=680",
+    "https://techcrunch.com/wp-content/uploads/2026/12/3pool-sign-in-with-photos.png?w=680",
+    "https://techcrunch.com/wp-content/uploads/2026/12/9pool-sign-in-with-photos.png?w=680"
+   ],
+   "videos": [],
+   "keywords": [
+    "Android"
+   ],
+   "searches": []
+  },
+  {
+   "id": "estifypubliclyaboutchipsmugglingnextyear",
+   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+   "source": "Techcrunch",
+   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+   "published": "2026-12-17T17:42:57+00:00",
+   "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+   "score": 4.6,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "",
+   "text": "Nvidia’s board told to testify publicly about chip smuggling next year Tim Fernholz 9:42 AM PST · December 17, 2026 Nvidia Chairman Harvey Jones has been asked to testify publicly in January about allegations that the company’s advanced AI chips were smuggled into China.\n\nSenator Tim Scott, the Republican chair of the Senate Banking Committee, and Senator Elizabeth Warren, the Democratic ranking member, sent a letter to Nvidia’s attorney requesting that Jones and three members of the board’s new national security committee answer questions at a public hearing.\n\nIf the board members decline, the senators wrote that they will issue subpoenas to legally compel their attendance. By the time of the hearing, Democrats will control the chamber and Warren will chair the committee, but Scott’s participation signals a bipartisan commitment to investigating Nvidia’s role in chip smuggling.\n\nAs well as Jones, the Senate committee wants to hear publicly from Suzanne Johnson, the chair of the company’s national security and export control oversight committee, and John Dabiri and Stephen Neal, the other two members of the board’s committee.\n\nThe rest of the company’s board — Tench Coxe, Dawn Hudson, Melissa Lora, Brooke Seawell, Aarti Shah, and Mark Stevens — have been asked to sit for transcribed interviews.\n\nThe Senate committee is also summoning two more witnesses. One is Tim Teter, Nvidia’s general counsel, whose previous interview with House members conflicted in some key respects with Nvidia CEO Jensen Huang’s public account. The other is Commerce Under Secretary Jeffrey Kessler, who played a key role mediating between Nvidia and export control regulators.\n\nThe Senate Banking Committee is charged with overseeing the export of sensitive national security technology. The US has tried to slow China’s development of advanced AI models by restricting access to the most powerful chips, although this effort has largely failed to keep them out of the hands of Chinese companies.\n\nAdvanced AI chips were generally restricted from export to China, but evidence is mounting that Nvidia customers diverted chips ostensibly bound for legal markets. Huang’s affair with the CEO of Megaspeed, a company implicated in those diversions, has made it difficult for the chipmaker to separate itself from allegations of export control violations.\n\nThe board initially accepted Huang’s resignation, but brought him back to the top job a week later after receiving assurances from Trump administration officials that Huang was not a national security risk. However, it’s not clear whether those officials investigated Huang’s role in the alleged smuggling before giving the board the informal okay to bring him back.\n\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n\n2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nOracle said it immediately sold Microsoft’s abandoned GPUs Julie Bort\n\nPerplexity raises at $35B valuation with participation from Nvidia Russell Brandom\n\nOpenAI’s Skydive offers high-speed voice-controlled computer use Tim Fernholz\n\nMicrosoft is investigating a new outage affecting Microsoft 365 services, including Teams Sarah Perez\n\nThis iPhone app re-creates the iPod — and turns the Duo into an iTunes library Sarah Perez\n\nThe quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’ Connie Loizos\n\nAI agent Instinct rolls out its own app ahead of WhatsApp removal Ivan Mehta\n\nX LinkedIn Facebook Instagram youTube Mastodon Threads Bluesky TechCrunch Staff Contact Us Advertise Site Map Terms of Service Privacy Policy RSS Terms of Use Code of Conduct Anthropic Nvidia Google Titanium Tesla Robotaxi Tech Layoffs ChatGPT © 2026 TechCrunch Media LLC.",
+   "text_source": "basic",
+   "images": [
+    "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
+    "https://techcrunch.com/wp-content/uploads/2026/02/TIm.jpg?w=150"
+   ],
+   "videos": [],
+   "keywords": [
+    "Nvidia",
+    "s",
+    "board"
+   ],
+   "searches": []
+  },
+  {
+   "id": "baixaofogosozinhoantesdeaaguatransbordar",
+   "title": "Samsung prepara cooktop que baixa o fogo sozinho antes de a água transbordar",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/eletro/samsung-prepara-cooktop-que-baixa-o-fogo-sozinho-antes-de-a-agua-transbordar/",
+   "published": "2026-12-17T17:31:02+00:00",
+   "summary": "Samsung prepara cooktop que baixa o fogo sozinho antes de a água transbordar A Samsung prepara um novo cooktop de indução capaz de reduzir a intensidade do aquecimento sozinho antes de a água transbordar da panela. O eletrodoméstico será apresentado oficialmente durante a CES 2027, em janeiro, em Las Vegas. Para isso, o aparelho conta com uma tecnologia chamada Boil Sensor , que identifica alteraç",
+   "score": 4.59,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/wiEpgmhrwtWm23FlsROKjXqdVqA=/1200x675/smart/filters:format(webp):quality(85)/66966647-203c-41bd-bc61-0c41b2cc4f4a.png",
+   "text": "Samsung prepara cooktop que baixa o fogo sozinho antes de a água transbordar A Samsung prepara um novo cooktop de indução capaz de reduzir a intensidade do aquecimento sozinho antes de a água transbordar da panela. O eletrodoméstico será apresentado oficialmente durante a CES 2027, em janeiro, em Las Vegas. Para isso, o aparelho conta com uma tecnologia chamada Boil Sensor , que identifica alterações nas vibrações provocadas pela água conforme ela se aproxima da fervura. Com isso, o cooktop ajusta a potência sem que o usuário precise intervir. A proposta é diminuir a necessidade de monitorar a panela constantemente durante o preparo das refeições e evitar que a água derrame sobre a superfície do eletrodoméstico. Outra novidade é a tecnologia Sync Burner , que permite combinar duas áreas de aquecimento para utilizar panelas maiores. O cooktop também terá uma superfície de vidro com maior resistência a riscos. Samsung também prepara nova geladeira com IA Outra novidade da marca para a CES 2027 é uma nova versão da geladeira Bespoke AI French Door, de três portas. O modelo terá uma câmera interna com inteligência artificial para identificar os alimentos compatíveis que entram e saem do refrigerador. O eletrodoméstico também terá uma tela de 6,8 polegadas, pela qual será possível consultar o estoque de alimentos identificados pela câmera e conferir sugestões de receitas com os ingredientes disponíveis. A geladeira ainda contará com um compartimento de acesso rápido na porta para armazenar itens utilizados com mais frequência, além de um sistema de dobradiças que facilita a abertura das portas quando o refrigerador é instalado próximo a uma parede. Mais novidades para a cozinha na CES 2027 A Samsung também apresentará um novo fogão com função air fryer que promete reduzir o tempo de preparo dos alimentos em 15%, além de um micro-ondas com sistema de ventilação capaz de capturar até 82% da fumaça produzida durante o cozimento. Já a nova lava-louças Bespoke AI terá um sensor que analisa a turbidez da água e utiliza inteligência artificial para adaptar as etapas de lavagem e enxágue conforme a sujeira. Os novos eletrodomésticos foram desenvolvidos para o mercado norte-americano e ficarão em exposição entre os dias 5 e 7 de janeiro, durante a CES 2027. Ainda não há detalhes sobre os preços ou a disponibilidade dos produtos no Brasil.",
    "text_source": "rss",
    "images": [
-    "https://tl.ctcdn.com.br/U2PYm9xmPKLv9iXpJnhnK87RHDc=/1200x675/smart/filters:format(webp):quality(85)/6acf49e8-41e8-460b-9ab5-abc0a98bbb20.jpg",
-    "https://tl.ctcdn.com.br/03RMlAfQJr_ZDgFqFOV1SSWHqYs=/0x0/filters:format(webp):quality(85)/8e0af7cb-d58c-474c-af86-2a0e700d1ee0.webp"
+    "https://tl.ctcdn.com.br/wiEpgmhrwtWm23FlsROKjXqdVqA=/1200x675/smart/filters:format(webp):quality(85)/66966647-203c-41bd-bc61-0c41b2cc4f4a.png",
+    "https://tl.ctcdn.com.br/0TdqM5TrcR9VhuGF39eQkIdR2-w=/0x0/filters:format(webp):quality(85)/482d16f7-a953-4add-837f-5b7146c3ccef.png"
+   ],
+   "videos": [],
+   "keywords": [
+    "Samsung",
+    "prepara",
+    "cooktop"
+   ],
+   "searches": []
+  },
+  {
+   "id": "deocinematograficoparastoriesdoinstagram",
+   "title": "Nova IA da Meta transforma uma foto em vídeo cinematográfico para Stories do Instagram",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/inteligencia-artificial/nova-ia-da-meta-transforma-uma-foto-em-video-cinematografico-para-stories-do-instagram/",
+   "published": "2026-12-17T17:00:55+00:00",
+   "summary": "Nova IA da Meta transforma uma foto em vídeo cinematográfico para Stories do Instagram A Meta anunciou dois novos modelos de inteligência artificial para criação e edição de mídia: Muse Video 2 e Muse Image 2 . As ferramentas começaram a ser liberadas no aplicativo Muse e também estão disponíveis para desenvolvedores por meio da Meta Model API e do Muse Code. Além disso, os modelos foram integrado",
+   "score": 4.56,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/aumYfZU8NYuz83Rg6j-3kZqj-6o=/1200x675/smart/filters:format(webp):quality(85)/ef6bd46e-32b3-4deb-beeb-b5134ba4b0e1.png",
+   "text": "Nova IA da Meta transforma uma foto em vídeo cinematográfico para Stories do Instagram A Meta anunciou dois novos modelos de inteligência artificial para criação e edição de mídia: Muse Video 2 e Muse Image 2 . As ferramentas começaram a ser liberadas no aplicativo Muse e também estão disponíveis para desenvolvedores por meio da Meta Model API e do Muse Code. Além disso, os modelos foram integrados a outros serviços da empresa, como Instagram, Edits, WhatsApp e Messenger. O principal destaque é o recurso Restyle , que transforma fotos estáticas em vídeos estilizados para os Stories do Instagram, com efeitos visuais, opções de estética cinematográfica e outros estilos criativos. O aplicativo Muse também ganhou uma aba Ideas , que reúne predefinições, estilos visuais e referências para inspirar novas criações. A seção traz opções para produzir desde clipes rápidos até vídeos mais longos. O Muse Video 2 gera clipes de até 30 segundos com áudio sincronizado às cenas. O modelo também permite incluir diálogos nas histórias, começar uma criação a partir de uma imagem de referência e compartilhar os vídeos diretamente nos chats e feeds dos aplicativos da Meta. Para produzir conteúdos mais longos, a ferramenta consegue criar diferentes cenas a partir de uma única solicitação e reunir os trechos em uma sequência. Também é possível prolongar vídeos existentes sem perder a coerência entre áudio, iluminação e movimentos. Ainda, o modelo vai usar imagens e vídeos como referência para manter a aparência de personagens e estilos visuais em cenas diferentes. O usuário ainda pode selecionar um keyframe (quadro-chave) específico e solicitar mudanças por texto, como alterar a iluminação ou o enquadramento da câmera a partir daquele momento. Já o Muse Image 2 aprimora a criação e a edição de imagens , com foco em retratos, ilustrações, produtos, cenários e pôsteres. A Meta também destaca melhorias no realismo das imagens, tanto no aplicativo Muse quanto na Meta AI. No mercado publicitário, criadores e pequenas empresas podem produzir anúncios em vídeo e imagem no Muse . Já para anunciantes, os novos modelos serão integrados à geração de imagens do Meta Advantage+ Creative e à criação de vídeos no Ads Creative Studio. Para identificar conteúdos gerados por inteligência artificial, a empresa adotou o Content Seal , uma marca-d'água invisível que acompanha as mídias compartilhadas nos aplicativos da Meta. Os modelos também contam com treinamento de segurança e verificações aplicadas tanto às solicitações dos usuários quanto aos conteúdos gerados. A Meta também informou que o Muse Video 2 e o Muse Image 2 chegarão em breve a mais áreas de seus aplicativos, mas não divulgou um prazo para isso. Instagram, Edits e WhatsApp também ganharam novas ferramentas criativas Além dos modelos Muse Video 2 e Muse Image 2, a Meta anunciou novidades para diferentes aplicativos do seu ecossistema. No Instagram, a Meta adicionou o novo recurso Restyle. Já o Edits recebeu novos efeitos de vídeo que aplicam diferentes estilos ao conteúdo com poucos toques. No WhatsApp, Messenger e Instagram Direct, as conversas com a Meta AI ganharam melhorias na geração e edição de imagens . Os usuários podem criar e modificar conteúdos nas janelas de bate-papo, sem alternar entre os aplicativos. Se você gostou do conteúdo, talvez também se interesse por conferir “ Magalu, Shopee, Natura e mais: quais serviços já estão integrados ao Meta Muse? ”.",
+   "text_source": "rss",
+   "images": [
+    "https://tl.ctcdn.com.br/aumYfZU8NYuz83Rg6j-3kZqj-6o=/1200x675/smart/filters:format(webp):quality(85)/ef6bd46e-32b3-4deb-beeb-b5134ba4b0e1.png",
+    "https://tl.ctcdn.com.br/f38BzfIxpsoh3-ldFSMntyO6kkM=/0x0/filters:format(webp):quality(85)/82411086-7eb0-47b9-9b44-757045cc9a34.jpg",
+    "https://tl.ctcdn.com.br/o6MtS0nmw900rBwt5TLYr7hrKBQ=/0x0/filters:format(webp):quality(85)/0c3abbcd-50e7-4239-bc6e-fc3b83d4b1ba.jpg"
    ],
    "videos": [],
    "keywords": [
     "IA",
-    "Photoshop",
-    "Lightroom"
+    "Meta",
+    "Stories"
    ],
    "searches": []
   },
   {
-   "id": "martphonescom5gcamerade50mpeiaempromocao",
-   "title": "Motorola em destaque: veja uma seleção de smartphones com 5G, câmera de 50MP e IA em promoção",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/17/reviews/motorola-em-destaque-veja-uma-selecao-de-smartphones-com-5g-camera-de-50mp-e-ia-em-promocao/",
-   "published": "2026-12-17T13:36:50+00:00",
-   "summary": "A Motorola continua sendo uma das marcas mais populares no Brasil quando o assunto é custo-benefício, e hoje reunimos três opções em promoção na Amazon para quem quer renovar o celular sem abrir mão de recursos como câmera com inteligência artificial, conectividade 5G e baterias potentes. Confira as ofertas selecionadas. Motorola Moto g35 5G – […] O post Motorola em destaque: veja uma seleção de s",
-   "score": 4.28,
+   "id": "metavairesolverproblemascomaclaroporvoce",
+   "title": "IA da Meta vai resolver problemas com a Claro por você",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/telecom/ia-da-meta-vai-resolver-problemas-com-a-claro-por-voce/",
+   "published": "2026-12-17T19:43:41+00:00",
+   "summary": "IA da Meta vai resolver problemas com a Claro por você Os clientes da Claro poderão usar o Muse , agente pessoal de inteligência artificial (IA) da Meta, para resolver pendências com a operadora. A ferramenta poderá agendar visitas técnicas e solicitar a ativação do roaming internacional em nome do consumidor. A novidade é fruto de uma integração entre o Muse e a Blip, plataforma de inteligência c",
+   "score": 4.13,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://m.media-amazon.com/images/I/41o7vjpasKL._SL500_.jpg",
-   "text": "A Motorola continua sendo uma das marcas mais populares no Brasil quando o assunto é custo-benefício, e hoje reunimos três opções em promoção na Amazon para quem quer renovar o celular sem abrir mão de recursos como câmera com inteligência artificial, conectividade 5G e baterias potentes. Confira as ofertas selecionadas. Motorola Moto g35 5G – 128GB | Tela 6.7″ com Superbrilho | Câmera 50MP com IA | NFC | Verde O Moto g35 5G trouxe conectividade de quinta geração a um segmento acessível, combinando tela de 6,7 polegadas com tecnologia Superbrilho — ideal para uso ao ar livre — com câmera principal de 50MP equipada com inteligência artificial. A memória RAM de 4GB conta com o recurso Ram Boost, que utiliza parte do armazenamento interno para expandir a memória operacional em até 8GB adicionais. O chip NFC ainda permite pagamentos por aproximação, um diferencial importante nessa faixa. Ver na Amazon → Motorola Moto G06 – 64GB | Tela 6.9″ | Câmera 50MP com IA | Bateria 5200 mAh | Azul Marinho O Moto G06 chegou com uma tela generosa de 6,9 polegadas e bateria de 5.200 mAh, pensada para quem passa o dia todo conectado e não quer se preocupar com o carregador. A câmera de 50MP com IA entrega fotos com boa definição mesmo em condições variadas de luz, e o Ram Boost permite ampliar a memória operacional para até 12GB no total, garantindo mais fluidez no uso do dia a dia. Uma escolha sólida para quem prioriza autonomia e tela grande. Ver na Amazon → Motorola Moto G06 – 128GB | Tela 6.9″ | Câmera 50MP com IA | Bateria 5200 mAh | Azul Marinho Esta versão do Moto G06 traz o dobro de armazenamento interno em relação ao modelo de entrada, com 128GB de espaço para apps, fotos e vídeos sem precisar recorrer a nuvem o tempo todo. Mantém todos os pontos fortes do modelo: tela de 6,9 polegadas, bateria de 5.200 mAh, câmera de 50MP com inteligência artificial e suporte ao Ram Boost. Para quem já sabe que 64GB não são suficientes, essa versão resolve o problema com folga. Ver na Amazon → As ofertas em smartphones costumam variar com frequência na Amazon, e modelos populares como esses podem esgotar ou ter as condições alteradas a qualquer momento. Se algum desses aparelhos chamou sua atenção, vale conferir o link agora e garantir o seu antes que a oportunidade passe. Aviso: este artigo contém um ou mais links gerados a partir de um programa de afiliados. O valor não muda para você e o Olhar Digital poderá receber uma comissão. Nenhuma empresa participou da escolha para os links e não existiu aprovação prévia deste conteúdo, que segue independente como sempre foi. O post Motorola em destaque: veja uma seleção de smartphones com 5G, câmera de 50MP e IA em promoção apareceu primeiro em Olhar Digital .",
+   "image": "https://tl.ctcdn.com.br/vCyZVsEPRn_hujwV5h6Oe9_Bs8Q=/1200x675/smart/filters:format(webp):quality(85)/8c33a4c8-e85f-4163-8727-b895e352c656.png",
+   "text": "IA da Meta vai resolver problemas com a Claro por você Os clientes da Claro poderão usar o Muse , agente pessoal de inteligência artificial (IA) da Meta, para resolver pendências com a operadora. A ferramenta poderá agendar visitas técnicas e solicitar a ativação do roaming internacional em nome do consumidor. A novidade é fruto de uma integração entre o Muse e a Blip, plataforma de inteligência conversacional. O Minha Claro será o primeiro serviço no Brasil a adotar a tecnologia por meio dessa parceria. Como a IA da Meta vai atender clientes da Claro? A proposta é que o consumidor possa resolver questões com a operadora sem precisar recorrer diretamente aos seus canais de atendimento. O próprio agente de IA ficará responsável pelo contato com a empresa. Se o cliente precisar agendar a instalação da internet em casa, por exemplo, o Muse poderá verificar os compromissos na agenda pessoal do usuário e encontrar um horário disponível com a operadora. Após a aprovação do consumidor, a IA concluirá o agendamento. Já em uma viagem internacional, o usuário poderá pedir ao Muse que solicite a ativação do roaming de voz e dados da Claro. As etapas de validação e aceite dos termos de uso poderão ser realizadas na própria conversa com o assistente. Atendimento por agentes de IA deve chegar a outras empresas A iniciativa faz parte do chamado comércio agêntico, modelo no qual ferramentas de inteligência artificial têm autonomia para interagir com empresas e executar tarefas em nome dos consumidores. Segundo Renata Gagetti, vice-presidente de Produtos da Blip, as empresas precisarão se preparar para uma mudança no comportamento dos clientes, que poderão delegar parte das suas interações com as marcas aos assistentes pessoais de IA. A Blip pretende levar a tecnologia a outras empresas além da Claro e afirma que já há interesse de marcas de diferentes setores na integração.",
    "text_source": "rss",
    "images": [
-    "https://m.media-amazon.com/images/I/41o7vjpasKL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/41LfjkdaJZL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/41VhTuPsmCL._SL500_.jpg"
+    "https://tl.ctcdn.com.br/vCyZVsEPRn_hujwV5h6Oe9_Bs8Q=/1200x675/smart/filters:format(webp):quality(85)/8c33a4c8-e85f-4163-8727-b895e352c656.png",
+    "https://tl.ctcdn.com.br/ZP2rv_O0mShjPVaFTg_b9aTaW3o=/0x0/filters:format(webp):quality(85)/1a06d835-5d0d-4637-a37d-4bd1cf76a68c.png"
    ],
    "videos": [],
    "keywords": [
-    "IA"
+    "Meta",
+    "Claro"
    ],
    "searches": []
   }
