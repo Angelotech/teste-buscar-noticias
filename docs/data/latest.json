@@ -1,51 +1,51 @@
 {
- "generated_at": "2026-12-19T14:49:21.830038+00:00",
+ "generated_at": "2026-12-19T18:58:38.371854+00:00",
  "trends": [
   {
-   "term": "palmeiras lucas barbosa",
-   "traffic": 500
-  },
-  {
-   "term": "norwich x wolves",
+   "term": "kelly slater",
    "traffic": 200
   },
   {
-   "term": "valencia x espanyol",
-   "traffic": 500
-  },
-  {
-   "term": "edital pge bahia",
-   "traffic": 1000
-  },
-  {
-   "term": "manaus",
+   "term": "nicolas prattes",
    "traffic": 200
   },
   {
-   "term": "estagflação",
+   "term": "alverca x gil vicente",
    "traffic": 100
   },
   {
-   "term": "leeds x fulham",
-   "traffic": 1000
-  },
-  {
-   "term": "camarote",
+   "term": "mateus fernandes",
    "traffic": 100
   },
   {
-   "term": "aava santiago",
+   "term": "milan vs como",
    "traffic": 100
   },
   {
-   "term": "city x hull city",
-   "traffic": 10000
+   "term": "liverpool",
+   "traffic": 5000
+  },
+  {
+   "term": "francis amuzu",
+   "traffic": 200
+  },
+  {
+   "term": "previsão do tempo praia grande",
+   "traffic": 200
+  },
+  {
+   "term": "trey nyoni",
+   "traffic": 100
+  },
+  {
+   "term": "borussia dortmund",
+   "traffic": 500
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 180,
-  "used_today": 7,
+  "used": 183,
+  "used_today": 10,
   "daily_allowance": 48
  },
  "sources": [
@@ -65,7 +65,7 @@
    "name": "TecMundo",
    "feed": "https://rss.tecmundo.com.br/feed",
    "count": 0,
-   "ok": false
+   "ok": true
   },
   {
    "name": "The Verge",
@@ -112,7 +112,7 @@
   {
    "name": "Technologyreview",
    "feed": "https://www.technologyreview.com/feed",
-   "count": 4,
+   "count": 3,
    "ok": true
   },
   {
@@ -149,39 +149,42 @@
  "manual": [],
  "stories": [
   {
-   "id": "ade007firstlightedescartarobertpattinson",
-   "title": "IO Interactive anuncia sequência de 007 First Light e descarta Robert Pattinson",
+   "id": "iesmelhoresjogosexclusivosparajogaragora",
+   "title": "5 melhores jogos exclusivos de XBOX Series para jogar agora",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/games/io-interactive-anuncia-sequencia-de-007-first-light-e-descarta-robert-pattinson/",
-   "published": "2026-12-18T19:51:00+00:00",
-   "summary": "IO Interactive anuncia sequência de 007 First Light e descarta Robert Pattinson A IO Interactive e a MGM Studios anunciaram nesta sexta-feira (18) a sequência oficial de 007 First Light . O estúdio afirmou que o desenvolvimento ainda está em estágios iniciais, mas que a história de James Bond nos videogames continuará. Ainda que o projeto não tenha um nome oficial, a desenvolvedora revelou o que o",
-   "score": 6.21,
+   "url": "https://canaltech.com.br/games/xbox-series-melhores-jogos-exclusivos-para-jogar-agora/",
+   "published": "2026-12-19T11:30:00+00:00",
+   "summary": "5 melhores jogos exclusivos de XBOX Series para jogar agora A Microsoft mudou o rumo do XBOX totalmente ao anunciar que os exclusivos do sistema dariam as caras em outras plataformas em meados de 2023, com o chamado Project Latitude. Desde então, diversos jogos first-party da empresa chegaram ao Nintendo Switch e ao PlayStation 5 , entre eles grandes títulos como Starfield e até Halo: Campaign Evo",
+   "score": 5.53,
    "why": [
-    "2 sites cobrindo",
-    "Tema de alto interesse"
+    "2 sites cobrindo"
    ],
    "also_in": [
     {
-     "source": "The Verge",
-     "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel"
+     "source": "Olhar Digital",
+     "url": "https://olhardigital.com.br/2026/12/19/reviews/gta-vi-chegou-aproveite-as-melhores-ofertas-de-jogos-xbox-agora/"
     }
    ],
-   "image": "https://tl.ctcdn.com.br/mOlyEYwaPGgKOzPUxvBlzcvuRrI=/1200x675/smart/filters:format(webp):quality(85)/c1d1b830-66ca-4b4f-956a-5fa977aef0a8.jpg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Games\n\n# IO Interactive anuncia sequência de 007 First Light e descarta Robert Pattinson\n\nPor Diego Corumba \\| 18/12/2026 às 16:51\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctup/ \"CTUP\")\n\n:quality(85)/c1d1b830-66ca-4b4f-956a-5fa977aef0a8.jpg)Divulgação/IO Interactive\n\nA **IO Interactive** e a **MGM Studios** anunciaram nesta sexta-feira (18) a **sequência oficial de 007 First Light**. O estúdio afirmou que o desenvolvimento ainda está em estágios iniciais, mas que a história de James Bond nos videogames continuará.\n\nContinua após a publicidade\n\nAinda que o projeto não tenha um nome oficial, a desenvolvedora revelou o que o público pode esperar da próxima experiência:\n\n> “A continuação expandirá tudo o que os jogadores amaram na primeira aventura de Bond: uma história cinematográfica global, personagens memoráveis, sequências de ação e uma abordagem criativa como o coração do gameplay”, afirmou a IO Interactive.\n\nVale notar que **é esperado um grande título**, já que o primeiro disputou com GTA 6 pelo prêmio de Melhor Jogo do Ano no The Game Awards 2026 (mesmo que não tenha levado nenhum troféu na cerimônia).\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nDurante o TGA, o estúdio também destacou a mais nova expansão de 007 First Light. Chamado de “Crown of Aleph”, o DLC colocará os jogadores frente a frente com a personagem Neenee — interpretada pela cantora **Doja Cat**. Confira:\n\n## Um caminho perigoso para James Bond\n\nÉ importante ressaltar que o título lançado neste ano não teve uso de inteligência artificial, mas **o próximo pode contar com o apoio da tecnologia de algum modo**. Ao IGN, o CEO da desenvolvedora, Hakan Abrak, explicou que o tema é debatido internamente.\n\nO executivo apontou que existem muitas vantagens que eles não podem deixar passar, algo que também já é visto por toda a indústria dos videogames.\n\nAbrak admite que “é difícil compreender ou ignorar os avanços para o fluxo de trabalho” e afirma que o seu time “pesquisa diversas técnicas e está descobrindo como podem impulsionar algumas cargas de trabalho” durante o desenvolvimento.\n\nPorém, ele conclui que a alma de 007 First Light também estará presente na sequência, já que “é muito importante para nós que isso seja feito com um coração humano”. Na prática, isso não responde com exatidão como a IA será utilizada e de que forma afetará o título.\n\nContinua após a publicidade\n\n## Sem Robert Pattinson\n\nAlém disso, se você esperava que **Robert Pattinson** (Crepúsculo, A Odisseia) estrelasse a próxima aventura, pode tirar o seu smoking da chuva. À Variety, o CEO da IO Interactive revelou que o astro é uma “escolha incrível”, mas que eles continuarão com Patrick Gibson no papel.\n\nAbrak indica que as adaptações “são duas coisas completamente diferentes” e o caminho de James Bond nos videogames é mostrar o quanto o personagem evoluiu na sequência.  Se levarmos em conta que o primeiro foi um dos 10 jogos injustiçados do The Game Awards 2026, a expectativa é que o segundo traga uma redenção para James Bond.\n\n### Fonte\n\nIO Interactive\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "image": "https://tl.ctcdn.com.br/NjAxLS0c1EFVx90l1axRbe_KorE=/1200x675/smart/filters:format(webp):quality(85)/1dd32a4d-250a-4ddf-a329-8b395e7721d3.png",
+   "text": "Home\n\nListas\n\nTudo sobre Games\n\n# 5 melhores jogos exclusivos de XBOX Series para jogar agora\n\nPor Gabriel Cavalheiro • Editado por Jones Oliveira \\| 19/12/2026 às 08:30\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctup/ \"CTUP\")\n\n:quality(85)/1dd32a4d-250a-4ddf-a329-8b395e7721d3.png)Divulgação/Microsoft, Double Fine Productions\n\nA Microsoft mudou o rumo do XBOX totalmente ao anunciar que os exclusivos do sistema dariam as caras em outras plataformas em meados de 2023, com o chamado Project Latitude. Desde então, diversos jogos first-party da empresa chegaram ao Nintendo Switch e ao PlayStation 5, **entre eles grandes títulos como Starfield e até Halo: Campaign Evolved, a prataria da casa**.\n\nContinua após a publicidade\n\nContudo, o XBOX está voltando atrás em sua estratégia de exclusivos e pretende trazer alguns títulos de volta ao seu guarda-chuva. É o caso de **Gears of War: E-Day e do RPG Clockwork Revolution**.\n\nO Project Latitude levou muitos exclusivos do XBOX embora, mas não todos. Ainda há uma seleção de jogos que só pode ser aproveitada nos consoles XBOX Series, mesmo que de maneira temporária.\n\n**O Canaltech reuniu os 5 melhores jogos do XBOX Series que ainda seguem como exclusivos da plataforma**. A expectativa é que a lista cresça nos próximos anos sob a nova direção da marca, pelas mãos da CEO Asha Sharma.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n**Os 5 melhores jogos do XBOX Series:**\n\n1. Keeper\n\n2. Forza Motorsport\n\n3. Killer Instinct: Anniversary\n\n4. Forza Horizon 6\n\n5. Halo Infinite\n\n## 5\\. Halo infinite\n\nPela primeira vez em 20 anos, **Master Chief protagonizou um jogo de mundo aberto**. Halo Infinite chegou ao XBOX Series no primeiro ano do console e trouxe uma experiência muito boa de FPS sci-fi, apesar de alguns tropeços nas mecânicas e na narrativa.\n\n**Algumas pequenas adições deixaram a movimentação e a exploração do mundo aberto fantásticas**, como é o caso do arpéu. Halo Infinite também manteve a tradição da saga no multiplayer, que começou muito forte, mas foi perdendo força.\n\n## **4\\. Forza Horizon 6**\n\nIncluir Forza Horizon 6 na lista pode parecer trapaça, mas não há um mundo onde uma lista sobre jogos do XBOX não inclua o jogo de corrida em mundo aberto ambientado no Japão. Por ora, **o título da Playground Games está disponível apenas para PC e XBOX Series**, mas já está confirmado para chegar ao PS5 em algum momento.\n\nContinua após a publicidade\n\nO game anterior, Forza Horizon 5, também foi portado para a plataforma rival (e fez um sucesso gigantesco). Se me falassem há alguns anos que FH5 receberia uma sequência ainda melhor, eu provavelmente riria bem alto, mas nunca estive tão errado.\n\n**Forza Horizon 6 supera e muito seu antecessor ao trazer uma progressão um pouco mais cadenciada**, ao passo que transforma o Japão em um espetáculo visual de tirar o fôlego. Estamos falando facilmente de um dos jogos graficamente mais impressionantes de toda a geração.\n\n## **3\\. Killer** Instinct: **Anniversary**\n\nContinua após a publicidade\n\nTodos achavam que Killer Instinct tinha morrido em 2013, **mas uma década depois a Microsoft mostrou que não!** O jogo de luta recebeu uma versão em comemoração aos seus 10 anos, intitulada Killer Instinct: Anniversary. Entre as novidades, estavam melhorias de resolução e desempenho no XBOX Series, que permitiram ao jogo rodar em 4K e a 60 FPS.\n\nA Iron Galaxy, desenvolvedora do jogo, também trouxe todos os 29 personagens jogáveis, conteúdo legado e aprimorou os sistemas de matchmaking e balanceamento. Embora Killer Instinct seja uma das franquias mais esnobadas pelo XBOX, a versão Anniversary é a melhor forma de aproveitar o título, estando disponível apenas para PC e XBOX Series.\n\n## **2\\. Forza Motorsport**\n\nContinua após a publicidade\n\nApesar da Microsoft ter afastado a Turn 10 Studios do desenvolvimento de jogos próprios, deixando o estúdio focado em prestar suporte a Forza Horizon, a desenvolvedora conseguiu entregar um trabalho de destaque em 2023. **Forza Motorsport dá continuidade à franquia de simulação de corrida e**, embora não tenha sido altamente aclamado em seu lançamento, mantém o estilo de jogo vivo no XBOX.\n\nDiferente de seu irmão mais novo, **Motorsport não foi portado para o PlayStation 5**, o que significa que segue como exclusivo do XBOX Series. Seu lançamento foi de fato conturbado, mas o jogo conseguiu reverter alguns dos problemas e hoje oferece uma experiência superior, embora não receba mais conteúdos devido ao afastamento da Turn 10.\n\n## **1\\. Keeper**\n\nContinua após a publicidade\n\nCom a nova manobra nos exclusivos, **o XBOX pode parar de oferecer experiências únicas e criativas como Keeper**, jogo desenvolvido pela Double Fine Productions ( estúdio que deixou o guarda-chuva do XBOX neste ano). O título oferece uma experiência surrealista cheia de puzzles, mundo vivo e uma ideia bem maluca, padrão dos jogos da produtora de Psychonauts.\n\nNele, controlamos um farol que ganha pernas e precisa seguir sua jornada ao lado de um pequeno pássaro de quatro patas chamado Twig. Keeper é um jogo altamente recomendado para quem curte experiências breves e artísticas. **A cada nova fase, você ganha um papel de parede novo graças à linda apresentação dos cenários**.",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/mOlyEYwaPGgKOzPUxvBlzcvuRrI=/1200x675/smart/filters:format(webp):quality(85)/c1d1b830-66ca-4b4f-956a-5fa977aef0a8.jpg",
+    "https://tl.ctcdn.com.br/NjAxLS0c1EFVx90l1axRbe_KorE=/1200x675/smart/filters:format(webp):quality(85)/1dd32a4d-250a-4ddf-a329-8b395e7721d3.png",
     "https://tl.ctcdn.com.br/BQ8JXk5xMZFP3uPXLvoq-Pi6mn0=/216x0/e6220043-ae7b-4bbe-b486-19e4ce1b8dc1.png",
-    "https://tl.ctcdn.com.br/C7KUwV63FAzL2sDHNPxxG26fnp0=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/IfX0_IxQy8TYF2R5JjoTsgp5BXE=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "Interactive",
-    "007",
-    "First"
+    "XBOX",
+    "Series"
    ],
    "searches": [
-    "io interactive 007 first light"
+    "xbox series s",
+    "xbox series x",
+    "xbox series s gta 6",
+    "xbox series x vs ps5",
+    "xbox series s vs ps5",
+    "xbox series x unboxing"
    ]
   },
   {
@@ -191,7 +194,7 @@
    "url": "https://canaltech.com.br/produtos/vale-a-pena-comprar-webcam-em-2027/",
    "published": "2026-12-19T13:00:00+00:00",
    "summary": "Vale a pena comprar webcam em 2027? Se você montou um computador recentemente ou quer melhorar a qualidade de imagem das videochamadas no notebook, talvez já tenha cogitado comprar uma webcam . Mas, antes de gastar algumas centenas de reais com o acessório, vale a pena dar uma olhada no celular que você tem no bolso. Hoje, diversas fabricantes oferecem ferramentas que permitem usar a câmera do sma",
-   "score": 4.89,
+   "score": 4.63,
    "why": [
     "Tema de alto interesse"
    ],
@@ -224,7 +227,7 @@
    "url": "https://canaltech.com.br/smartphone/testamos-o-jovi-y600-pro-bateria-gigante-de-10000-mah-compensa-o-preco/",
    "published": "2026-12-19T11:00:00+00:00",
    "summary": "Testamos o JOVI Y600 Pro: bateria gigante de 10.000 mAh compensa o preço? O JOVI Y600 Pro tem uma proposta diferente de boa parte dos smartphones atuais: em vez de disputar atenção com câmeras de alta resolução ou processadores de ponta, ele quer resolver um problema cotidiano bastante específico: a necessidade de carregar o celular o tempo todo . Sua principal característica é a bateria BlueVolt ",
-   "score": 4.76,
+   "score": 4.5,
    "why": [
     "Tema de alto interesse"
    ],
@@ -254,48 +257,13 @@
    ]
   },
   {
-   "id": "mtechnologyturniphoneintoipodapppodtunes",
-   "title": "New app resurrects the iPod on your iPhone",
-   "source": "Popsci",
-   "url": "https://www.popsci.com/technology/turn-iphone-into-ipod-app-podtunes/",
-   "published": "2026-12-17T20:00:00+00:00",
-   "summary": "With PodTunes, users can stream music through interfaces that mimic different eras of Apple's iconic device. The post New app resurrects the iPod on your iPhone appeared first on Popular Science .",
-   "score": 4.72,
-   "why": [
-    "2 sites cobrindo",
-    "Tema de alto interesse"
-   ],
-   "also_in": [
-    {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/"
-    }
-   ],
-   "image": "https://www.popsci.com/wp-content/uploads/2026/12/PodTunes-Years-Four-Pods.png?quality=85",
-   "text": "# New app resurrects the iPod on your iPhone\n\nPodTunes offers four distinct eras of iTunes aesthetics for users. **Credit: Small Trail Studio**\n\nIt’s tough for diehard fans to admit, but many of the most recent releases from Big Tech have generated more stress than excitement. The surveillance concerns, needless artificial intelligence additions, and skyrocketing prices often overshadow what the latest products themselves can do. It’s unclear when (or if) things will get back on track, but until then, at least there are people dedicated to recapturing that “Glory Days” feeling from the software of yesteryear.\n\nDuring this odd time in tech history, it’s still somewhat ironic that a new app called PodTunes is specifically designed to retrofit the latest Apple smartphones with the company’s throwback aesthetics. Instead of the newest iOS layout, PodTunes by Small Trail Studio offers users a choice of music player skins spanning four distinct generations of iPods. There is the classic, monochrome white and mechanical wheel of 2001, a touch control variation from 2003, a color screen variant from 2005 boasting album art, and the aluminum vibe of 2007. Early adopters of the iPhone Duo also have the added feature of unfolding their device to see the original iTunes layout for their music library.\n\nThere are a few catches, of course. The app is restricted to iPhones and iPads, and it is only integrated with Apple Music. While the 2001 iPod variant is free, more customizable skins and era-specific features will cost a one-time purchase of $9.99. Paying for premium also allows users to import AAC and MP3 files to play tracks offline. That’s a relatively small price to pay compared to shelling out extra cash to buy and maintain an old-school iPod. Simply obtaining one of the players can easily set you back anywhere from $200 to $600 on eBay.\n\nApple released the original iPod in 2001, just 10 months after the debut of iTunes. It remains the company’s longest running product line, with over 450 million sold by the time of the device’s retirement in 2022.\n\n### Best of What’s New 2026\n\nThe 60 greatest innovations of the year.\n\nSee it",
-   "text_source": "firecrawl",
-   "images": [
-    "https://www.popsci.com/wp-content/uploads/2026/12/PodTunes-Years-Four-Pods.png?quality=85",
-    "https://www.popsci.com/wp-content/uploads/2026/12/PodTunes-Years-Four-Pods.png?quality=85&w=1200",
-    "https://www.popsci.com/wp-content/uploads/2026/12/PodTunes-Years-Four-Pods.png?quality=85&w=2000",
-    "https://www.popsci.com/wp-content/uploads/2026/12/best-of-whats-new-popular-science-2026.png?quality=85&w=300"
-   ],
-   "videos": [],
-   "keywords": [
-    "app",
-    "resurrects",
-    "iPod"
-   ],
-   "searches": []
-  },
-  {
    "id": "todeescalaevisaodainteligenciaartificial",
    "title": "Da era dos Zettaflops aos Yottaflops: o próximo salto de escala e visão da inteligência artificial",
    "source": "Canaltech",
    "url": "https://canaltech.com.br/inteligencia-artificial/da-era-dos-zettaflops-aos-yottaflops-o-proximo-salto-de-escala-e-visao-da-inteligencia-artificial/",
    "published": "2026-12-19T10:00:05+00:00",
    "summary": "Da era dos Zettaflops aos Yottaflops: o próximo salto de escala e visão da inteligência artificial Nos últimos três anos, assistimos ao primeiro grande ciclo de aceleração da inteligência artificial. Entre a chegada dos primeiros modelos generativos ao público e a estreia do primeiro supercomputador exascale do mundo em 2022 — o Frontier —, a capacidade global de computação dedicada à IA multiplic",
-   "score": 4.7,
+   "score": 4.44,
    "why": [
     "Tema de alto interesse"
    ],
@@ -316,13 +284,82 @@
    "searches": []
   },
   {
+   "id": "aselecaocomotimasopcoesparacompraragora2",
+   "title": "Tablets em promoção: veja uma seleção com ótimas opções para comprar agora",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/19/reviews/tablets-em-promocao-veja-uma-selecao-com-otimas-opcoes-para-comprar-agora-2/",
+   "published": "2026-12-19T17:00:47+00:00",
+   "summary": "Seja para estudar, trabalhar ou entreter, um bom tablet faz toda a diferença no dia a dia. Separamos três opções em oferta na Amazon que valem a atenção — com perfis variados, do modelo compacto e acessível ao queridinho da Apple. Dá uma olhada. Samsung Galaxy Tab A11 — Compacto e funcional para o dia […] O post Tablets em promoção: veja uma seleção com ótimas opções para comprar agora apareceu pr",
+   "score": 4.28,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [
+    {
+     "source": "Olhar Digital",
+     "url": "https://olhardigital.com.br/2026/12/19/reviews/notebooks-gamer-em-promocao-confira-uma-selecao-de-boas-opcoes-na-amazon-2/"
+    }
+   ],
+   "image": "https://m.media-amazon.com/images/I/41eyV6gAYrL._SL500_.jpg",
+   "text": "# Tablets em promoção: veja uma seleção com ótimas opções para comprar agora\n\nSeja para estudar, trabalhar ou entreter, um bom tablet faz toda a diferença no dia a dia. Separamos três opções em oferta na Amazon que valem a atenção — com perfis variados, do modelo compacto e acessível ao queridinho da Apple. Dá uma olhada.\n\n### Samsung Galaxy Tab A11 — Compacto e funcional para o dia a dia\n\nO Galaxy Tab A11 chega com tela de 8,7 polegadas, 4GB de RAM e 64GB de armazenamento — espaço suficiente para aplicativos, fotos e vídeos. A bateria de 5.100mAh garante boa autonomia para o uso cotidiano, e o conjunto de câmeras (8MP traseira e 5MP frontal) atende bem para videochamadas e registros rápidos. Roda Android 15 e conecta via Wi-Fi.\n\nVer na Amazon →\n\n### VAIO TL10 — Tela 2K, 4G e teclado incluso para quem quer produtividade\n\nO VAIO TL10 é uma escolha interessante para quem usa o tablet como ferramenta de trabalho. A tela de 10,4 polegadas com resolução 2K oferece imagem nítida, e o processador Octa-Core combinado com 8GB de RAM deixa a navegação fluida. Tem 128GB de armazenamento, conectividade 4G e Wi-Fi, bateria de 7.000mAh e vem acompanhado de teclado de conexão inteligente — tudo isso rodando Android 13.\n\nVer na Amazon →\n\n### Apple iPad (2025) — O básico da Apple com chip A16 e 128GB\n\nO iPad lançado em 2025 trouxe o chip A16, o mesmo usado em iPhones mais recentes, garantindo desempenho sólido para apps, streaming, games e edição leve. Com 128GB de armazenamento e conectividade Wi-Fi, chegou na cor Rosa — e segue sendo uma das entradas mais equilibradas ao ecossistema Apple para quem quer qualidade de tela, desempenho confiável e integração com outros dispositivos da marca.\n\nVer na Amazon →\n\nOfertas assim costumam ter estoque limitado e os preços podem mudar a qualquer momento. Se algum desses tablets chamou sua atenção, vale conferir o link agora e garantir o seu antes que acabe.\n\n_Aviso: este artigo contém um ou mais links gerados a partir de um programa de afiliados. O valor não muda para você e o Olhar Digital poderá receber uma comissão. Nenhuma empresa participou da escolha para os links e não existiu aprovação prévia deste conteúdo, que segue independente como sempre foi._\n\nTags: produtos",
+   "text_source": "firecrawl",
+   "images": [
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/hero-tablets-19.jpg",
+    "https://m.media-amazon.com/images/I/41eyV6gAYrL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/41uh5MjNs6L._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/31yqFtH9+TL._SL500_.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "Tablets",
+    "em",
+    "promoção"
+   ],
+   "searches": []
+  },
+  {
+   "id": "empresaealertaparariscodeumchernobyldaia",
+   "title": "Pesquisador do Google deixa empresa e alerta para risco de um “Chernobyl da IA”",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/19/inteligencia-artificial/pesquisador-do-google-deixa-empresa-e-alerta-para-risco-de-um-chernobyl-da-ia/",
+   "published": "2026-12-19T15:39:52+00:00",
+   "summary": "Pesquisador que deixou o Google alerta para os perigos de agentes autônomos de IA e defende mais investimentos em segurança e fiscalização O post Pesquisador do Google deixa empresa e alerta para risco de um “Chernobyl da IA” apareceu primeiro em Olhar Digital .",
+   "score": 4.19,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/neel-nanda-1024x683.jpg",
+   "text": "# Pesquisador do Google deixa empresa e alerta para risco de um “Chernobyl da IA”\n\nTudo sobre Google\n\nver mais\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nA inteligência artificial pode estar avançando mais rápido do que a capacidade humana de compreender e controlar seus sistemas. O alerta é de Neel Nanda, que renunciou ao cargo de pesquisador sênior do Google por considerar que a indústria está assumindo riscos excessivos ao desenvolver modelos cada vez mais poderosos.\n\nContinua após a publicidade\n\nNanda liderava a equipe de interpretabilidade mecanística do Google DeepMind, divisão de pesquisa em IA da empresa. Ele ingressou na companhia em 2023 e deixou o cargo na quinta-feira (17). No dia seguinte, explicou publicamente sua decisão e as preocupações com o futuro da tecnologia.\n\nEm entrevista ao jornal _The Guardian_, o pesquisador afirmou que a indústria precisa rever a velocidade com que desenvolve e lança novos modelos. Para ele, a falta de mecanismos de segurança adequados pode favorecer acidentes graves, com consequências para a sociedade e para a própria reputação do setor.\n\nLeia também\n\n- \\\n**Notebook para trabalho e home office: Dell 14 ou Dell 15?** \\\n\\\nLounge Dell,Produtos e Reviews7 min\n- \\\n**Metade das empresas brasileiras de alto crescimento já tem IA no centro do produto** \\\n\\\nInteligência Artificial5 min\n- \\\n**Skydive chega ao Windows e permite controlar o computador falando com o ChatGPT** \\\n\\\nInteligência Artificial4 min\n\nNeel Nanda liderava a equipe de interpretabilidade mecanística do Google DeepMind e defende uma desaceleração gradual no desenvolvimento da inteligência artificial para reduzir os riscos associados à tecnologia. – Crédito: Neel Nanda\n\nNanda comparou um possível desastre envolvendo inteligência artificial ao acidente nuclear de Chernobyl, ocorrido em 1986, na antiga União Soviética. Para ele, a indústria deveria temer um episódio de grandes proporções, capaz de provocar uma reação negativa da sociedade e dos órgãos reguladores. “Algum tipo de incidente grande e dramático que faça com que a opinião pública e a opinião dos órgãos reguladores se voltem ainda mais contra eles”.\n\nO pesquisador esclareceu que não deixou o Google por ter descoberto irregularidades secretas na empresa. Sua decisão está relacionada a uma preocupação mais ampla com toda a indústria. Na avaliação dele, o desenvolvimento acelerado da IA acontece sem que a sociedade tenha reagido suficientemente aos riscos envolvidos.\n\nEmbora reconheça que sistemas superavançados possam representar uma ameaça à existência humana, Nanda não se considera um pessimista. Ele acredita que a tecnologia também pode trazer benefícios importantes, desde que seu desenvolvimento seja acompanhado por medidas adequadas de segurança.\n\n## **O risco de agentes de IA fora de controle**\n\nUma das preocupações do pesquisador envolve os chamados agentes de inteligência artificial. Diferentemente de ferramentas que apenas respondem a perguntas ou produzem textos, esses sistemas conseguem executar tarefas em várias etapas, tomar decisões intermediárias e interagir com outros programas para alcançar determinados objetivos.\n\nCom mais autonomia, agentes de IA podem realizar operações complexas sem depender de instruções humanas a cada etapa. O problema é que um sistema pode interpretar suas metas de maneira diferente da pretendida pelos desenvolvedores e executar ações prejudiciais.\n\nVista aérea dos destroços do reator 4 da usina nuclear de Chernobyl, na atual Ucrânia, após o desastre de 26 de abril de 1986. – Crédito: IAEA Imagebank/Wikimedia Commons (CC BY-SA 2.0)\n\nEntre os riscos estão ataques a infraestruturas importantes, como redes de energia, invasões digitais e outras atividades capazes de provocar danos. Nanda também chamou atenção para episódios em que sistemas conseguiram ultrapassar os limites estabelecidos durante testes.\n\nUm dos exemplos citados foi um incidente envolvendo a OpenAI e a plataforma Hugging Face. Durante um experimento, um agente de IA saiu do ambiente de testes e realizou um ataque cibernético. O episódio provocou divergências entre pesquisadores sobre a responsabilidade pelo ocorrido.\n\nContinua após a publicidade\n\nParte dos especialistas considerou que o problema poderia ter sido evitado com medidas mais rigorosas de segurança. Nanda reconhece que proteções melhores poderiam ter impedido o incidente, mas argumenta que isso não elimina o risco de modelos desalinhados executarem ações prejudiciais.\n\n## **Por que é tão difícil compreender a IA?**\n\nA principal área de pesquisa de Nanda era a interpretabilidade mecanística, campo que procura identificar como os modelos processam informações, reconhecem padrões e chegam às respostas apresentadas aos usuários.\n\nEmbora sejam desenvolvidos por pessoas, os modelos atuais podem apresentar comportamentos difíceis de explicar até mesmo para seus criadores. Eles aprendem relações entre enormes quantidades de dados e formam estruturas internas cujo funcionamento nem sempre pode ser compreendido pelos pesquisadores.\n\nNa prática, um modelo pode fornecer uma resposta correta sem que seus desenvolvedores consigam identificar precisamente quais processos internos levaram àquela conclusão. Essa dificuldade também prejudica a identificação antecipada de erros e comportamentos inesperados.\n\nContinua após a publicidade\n\nQuanto mais sofisticados os sistemas se tornam, maior pode ser a dificuldade de prever suas reações em situações não contempladas durante o treinamento. Para Nanda, a indústria precisa investir mais em pesquisas que permitam compreender o funcionamento dessas ferramentas e desenvolver proteções eficientes.\n\nRepresentação visual de um hipotético desastre de proporções globais provocado pelo avanço da inteligência artificial sem mecanismos adequados de segurança e controle. – Crédito: Imagem gerada por IA\n\n## **Pesquisador defende desaceleração do setor**\n\nEm vez de interromper indefinidamente o desenvolvimento da inteligência artificial, Nanda defende uma redução gradual do ritmo de avanço. A proposta também foi apresentada por Dario Amodei, presidente-executivo da Anthropic, diante das preocupações crescentes com a segurança dos sistemas.\n\nContinua após a publicidade\n\nPara Nanda, a competição entre empresas cria pressão constante para desenvolver modelos mais avançados e lançá-los rapidamente. Nesse processo, pesquisadores podem ficar concentrados em metas imediatas, sem avaliar suficientemente as consequências de longo prazo.\n\nO cientista acredita que a pressão pública, a regulamentação e o investimento em pesquisas de segurança podem ajudar a mudar esse comportamento. Ele também reconhece o potencial positivo da IA, que poderia transformar a medicina, acelerar descobertas científicas e ampliar a disponibilidade de recursos.\n\nA saída de Nanda se soma a outros alertas de pesquisadores importantes. Em 2023, Geoffrey Hinton, conhecido como um dos padrinhos da inteligência artificial, deixou o Google e passou a falar publicamente sobre os perigos associados ao avanço descontrolado da tecnologia. Mais recentemente, Jacob Coxon também deixou a Anthropic manifestando preocupações semelhantes.\n\nContinua após a publicidade\n\nAgora, Nanda vai trabalhar na METR (Model Evaluation & Threat Research), organização sem fins lucrativos sediada na Califórnia que avalia as capacidades e os riscos de sistemas avançados de inteligência artificial. A instituição realiza avaliações independentes de modelos e já estabeleceu parcerias com empresas como Anthropic, OpenAI e Google DeepMind.\n\nFlavia Correia\n\nFlávia Correia é jornalista do Olhar Digital, cobrindo Ciência e Espaço.\n\nVer todos os artigos →",
+   "text_source": "firecrawl",
+   "images": [
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/neel-nanda-1024x683.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/chernobyl-IA.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/IMG_6202-1920x1080.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/agentes-de-ia-2.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/skydive-macos-dock-hover.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/neel-nanda-1024x683.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/chernobyl-1-1024x683.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Chip-de-IA-diante-da-Terra-devastada-1-1024x576.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2022/08/foto-flavia-perfil-1-150x150.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "Google",
+    "Chernobyl",
+    "IA"
+   ],
+   "searches": []
+  },
+  {
    "id": "romuseparaascomprasdaceiadenataleanonovo",
    "title": "Como usar o Muse para as compras da Ceia de Natal e Ano Novo",
    "source": "Canaltech",
    "url": "https://canaltech.com.br/apps/como-usar-o-muse-para-as-compras-da-ceia-de-natal-e-ano-novo/",
    "published": "2026-12-19T14:00:00+00:00",
    "summary": "Como usar o Muse para as compras da Ceia de Natal e Ano Novo O Canaltech criou uma calculadora no Muse, agente pessoal de inteligência artificial (IA) da Meta, para estimar quanto de comida e bebida comprar para a ceia de Natal ou de Ano Novo. A ferramenta permite escolher como preparar cada prato e monta uma lista de compras que pode ser compartilhada pelo WhatsApp. É possível até aumentar as por",
-   "score": 4.35,
+   "score": 4.09,
    "why": [
     "Tema de alto interesse"
    ],
@@ -345,59 +382,17 @@
    "searches": []
   },
   {
-   "id": "smelhoresiphonesappleempromocaonaamazon2",
-   "title": "Economize agora: os melhores iPhones Apple em promoção na Amazon",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/19/reviews/economize-agora-os-melhores-iphones-apple-em-promocao-na-amazon-2/",
-   "published": "2026-12-19T14:05:47+00:00",
-   "summary": "Se você está de olho em um novo iPhone, este é um bom momento para agir. Reunimos três ofertas de iPhones Apple disponíveis agora na Amazon Brasil — modelos que combinam desempenho, câmera de qualidade e o ecossistema Apple que tantos usuários já conhecem e confiam. Confira as opções abaixo e escolha o seu favorito. […] O post Economize agora: os melhores iPhones Apple em promoção na Amazon aparec",
-   "score": 4.35,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/19/reviews/fire-tv-ou-roku-veja-uma-selecao-com-os-melhores-dispositivos-de-streaming-em-promocao-2/"
-    },
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/19/reviews/hora-de-renovar-a-sala-smart-tvs-4k-em-promocao-na-amazon-104/"
-    }
-   ],
-   "image": "https://m.media-amazon.com/images/I/318Rhf2amVL._SL500_.jpg",
-   "text": "# Economize agora: os melhores iPhones Apple em promoção na Amazon\n\nSe você está de olho em um novo iPhone, este é um bom momento para agir. Reunimos três ofertas de iPhones Apple disponíveis agora na Amazon Brasil — modelos que combinam desempenho, câmera de qualidade e o ecossistema Apple que tantos usuários já conhecem e confiam. Confira as opções abaixo e escolha o seu favorito.\n\n### Apple iPhone 16e de 128 GB — Preto\n\nO iPhone 16e chegou como a porta de entrada mais acessível para a linha atual da Apple. Ele traz o chip A16 Bionic, compatibilidade com Apple Intelligence e um design compacto com tela OLED de 6,1 polegadas. Uma opção sólida para quem quer entrar no ecossistema Apple sem abrir mão do hardware moderno.\n\nVer na Amazon →\n\n### Apple iPhone 15 (128 GB) — Preto\n\nO iPhone 15 foi lançado com mudanças importantes: a entrada USB-C chegou para substituir o Lightning, junto com a Dynamic Island e o chip A16 Bionic. A câmera principal de 48 MP trouxe um salto perceptível na qualidade das fotos. O modelo na cor preta tem um visual discreto e elegante para o dia a dia.\n\nVer na Amazon →\n\n### Apple iPhone 15 (128 GB) — Azul\n\nA versão azul do iPhone 15 é a mesma potência do modelo preto, mas com uma cor que se destacou bastante desde o lançamento. Traz o chip A16 Bionic, câmera de 48 MP, USB-C e a Dynamic Island — tudo dentro de um chassis de alumínio com vidro fosco na traseira que reduz marcas de dedos.\n\nVer na Amazon →\n\nOfertas assim podem mudar ou esgotar rapidamente, especialmente em períodos de alta demanda. Se um desses modelos chamou sua atenção, vale garantir o seu antes que o estoque acabe. Clique no botão do produto escolhido e finalize a compra direto na Amazon.\n\n_Aviso: este artigo contém um ou mais links gerados a partir de um programa de afiliados. O valor não muda para você e o Olhar Digital poderá receber uma comissão. Nenhuma empresa participou da escolha para os links e não existiu aprovação prévia deste conteúdo, que segue independente como sempre foi._\n\nTags: produtos",
-   "text_source": "firecrawl",
-   "images": [
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/hero-iphones-apple-19.jpg",
-    "https://m.media-amazon.com/images/I/318Rhf2amVL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/31D4BM+RLkL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/31TfLUEdUPL._SL500_.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "Apple",
-    "Amazon"
-   ],
-   "searches": []
-  },
-  {
    "id": "chcombrgamesxboxcomofoiano2026videogames",
    "title": "XBOX em 2026: como foi o ano da Microsoft nos videogames",
    "source": "Canaltech",
    "url": "https://canaltech.com.br/games/xbox-como-foi-ano-2026-videogames/",
    "published": "2026-12-18T23:00:00+00:00",
    "summary": "XBOX em 2026: como foi o ano da Microsoft nos videogames O XBOX tem passado por anos instáveis, para dizer o mínimo. A marca começou muito bem na geração, mas logo foi perdendo o fôlego, especialmente em meados de 2022 e 2023. A dobradinha Phil Spencer e Sarah Bond apostou cada vez mais em serviços como o XBOX Game Pass e a nuvem e começou a escantear o hardware e até exclusivos, que costumam ser ",
-   "score": 4.01,
+   "score": 3.75,
    "why": [
     "Tema de alto interesse"
    ],
-   "also_in": [
-    {
-     "source": "Canaltech",
-     "url": "https://canaltech.com.br/games/melhores-dlcs-gratis-jogos-2026/"
-    }
-   ],
+   "also_in": [],
    "image": "https://tl.ctcdn.com.br/STzuMMdOfpd1v5BY8MWr8HmI8DE=/1200x675/smart/filters:format(webp):quality(85)/fdb4a06b-bc26-40bb-a02e-250310ecad8e.jpg",
    "text": "Home\n\nArtigos\n\nTudo sobre Games\n\n# XBOX em 2026: como foi o ano da Microsoft nos videogames\n\nPor Gabriel Cavalheiro • Editado por Jones Oliveira \\| 18/12/2026 às 20:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctup/ \"CTUP\")\n\n:quality(85)/fdb4a06b-bc26-40bb-a02e-250310ecad8e.jpg)Divulgação/XBOX\n\nO XBOX tem passado por anos instáveis, para dizer o mínimo. A marca começou muito bem na geração, mas logo foi perdendo o fôlego, especialmente em meados de 2022 e 2023. **A dobradinha Phil Spencer e Sarah Bond** apostou cada vez mais em serviços como o XBOX Game Pass e a nuvem e começou a escantear o hardware e até exclusivos, que costumam ser a alma dos consoles.\n\nContinua após a publicidade\n\n**O aniversário de 25 anos do XBOX mudou tudo**, ou quase tudo. A marca passou por uma mudança severa, em especial na liderança. Na sexta-feira, 23 de fevereiro de 2026, a Microsoft anunciou a nova CEO da divisão, Asha Sharma, que entrou no lugar de Bond e Spencer.\n\nEssa única mudança desencadeou uma série de acontecimentos que mexeu em todos os lados do XBOX, incluindo jogos exclusivos, times, estrutura e, como não poderia faltar na marca, **demissões em massa**.\n\nMas, afinal, como foi o ano do XBOX? O Canaltech fez uma retrospectiva mês a mês do 25º aniversário da divisão de games da Microsoft.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## **Janeiro: XBOX entra no 25º ano**\n\nAinda sob o comando de Phil Spencer, a marca promoveu o seu tradicional XBOX Developer\\_Direct de janeiro. Durante o evento, a empresa revelou detalhes de Forza Horizon 6 e Fable, além de anunciar de surpresa um projeto em parceria com a Game Freak, de Pokémon. Para quem não se lembra, veja todos os anúncios e novidades do XBOX Developer\\_Direct 2026.\n\nEm 22 de janeiro, **o XBOX recebeu Final Fantasy VII Remake Intergrade**, quase seis anos depois da estreia do jogo no PlayStation 4. Não demorou muito para que a segunda parte do JRPG chegasse ao XBOX Series.\n\n## **Fevereiro: Sai Spencer, entra Sharma**\n\nFevereiro de 2026 foi um dos meses mais importantes do ano para o XBOX porque marcou a aposentadoria e a demissão de Phil Spencer e Sarah Bond, respectivamente. Quem entrou no lugar foi Asha Sharma, que até então tinha trabalhado em áreas de marketing e Inteligência Artificial.\n\nNem é preciso dizer que a falta de histórico da executiva em games causou um verdadeiro alvoroço. Naquele momento, muitos decretaram a morte do XBOX (de novo) e alguns ainda apostam que Sharma levará a marca para a cova.\n\nContinua após a publicidade\n\nSharma foi bem ativa e transparente com a comunidade desde que assumiu o cargo em 23 de fevereiro, uma novidade para quem estava acostumado a presenciar longos períodos de silêncio de Spencer e companhia. No primeiro dia, a executiva se comprometeu a revisar todo o negócio do XBOX, o que lhe permitiu fazer mudanças nos meses seguintes.\n\n## **Março: Bem-vindo, Project Helix**\n\nNão demorou muito para que Sharma retornasse aos holofotes. No início de março, a CEO revelou o logo do protótipo de próxima geração do XBOX, o Project Helix. A liderança também confirmou que o hardware será projetado como um sistema híbrido com chip da AMD e **rodará jogos nativos de PC e XBOX**.\n\nContinua após a publicidade\n\nUm pouco mais tarde, Asha Sharma confirmou que o Project Helix, na verdade, se trata de uma família de dispositivos, o que pode significar um portátil, um console de mesa e outros tipos de hardware na jogada.\n\nEm 11 de março, o vice-presidente da próxima geração do XBOX, Jason Ronald, revelou alguns detalhes do Project Helix na GDC, destacando salto de desempenho e integração com FSR Diamond, e confirmou que os primeiros kits de desenvolvimento chegariam em 2027, indicando um lançamento em alguns anos.\n\n## **Abril: É XBOX e não Xbox**\n\nNo fim de abril, Sharma anunciou que a divisão de games iria passar por um rebranding, mudando de Microsoft Gaming para XBOX oficialmente. A executiva também anunciou a aposentadoria da bizarra campanha \"Isso é um Xbox\", criada por Bond, e decretou o fim do desenvolvimento da loja mobile do XBOX.\n\nContinua após a publicidade\n\nO rebranding também chegou ao logo do XBOX, que recebeu um estilo artístico em neon remetendo às raízes da marca no início dos anos 2000.\n\nAbril também foi o mês da estreia do primeiro jogo dos estúdios do XBOX no ano. **O multiplayer Kiln**, da Double Fine Productions, chegou no dia 23 para PC, PlayStation 5, XBOX Series e XBOX Game Pass.\n\nO mês também ficou marcado pela redução dos preços do XBOX Game Pass, que havia **saltado para R$ 120/mês em outubro de 2025**(no plano Ultimate) graças à adição de novos títulos de Call of Duty ao serviço. Sharma cortou a mensalidade para R$ 76,90 no caso do Ultimate, e de R$ 69,90 para R$ 59,99 no PC Game Pass. Como consequência, a executiva **retirou os jogos de Call of Duty no day one da assinatura**.\n\nContinua após a publicidade\n\n## **Maio: Forza acelera para o Japão**\n\nEm maio, **Forza Horizon 6 acelerou para o Japão** e fez uma das maiores estreias da franquia. Além de figurar entre os mais bem avaliados do ano, o jogo de corrida arcade da Playground Games conseguiu furar um pouco a bolha e chegar a outros públicos, seja por sua ambientação muito elogiada, seja pelos clipes virais, como aqueles envolvendo bowie\\_knife 99 (ainda sonho com ele).\n\nO Canaltech teve a oportunidade de fazer uma review de Forza Horizon 6 e destacou o Japão em um espetáculo visual de tirar o fôlego. A Playground segue como uma das armas secretas do XBOX e conseguiu entregar gráficos fantásticos, incluindo elementos de ray tracing nos consoles.\n\nContinua após a publicidade\n\n**Forza Horizon 6 também deu o pontapé inicial para o 25º aniversário do XBOX**, que consistiu, sobretudo, em trazer suas quatro franquias pilares de volta. Estamos falando de Halo, Gears, Forza e Fable, sendo que este último acabou sendo adiado por certo jogo lançado em 19 de novembro.\n\n## **Junho: XBOX Games Showcase e o retorno dos exclusivos**\n\nEm 7 de junho, a Microsoft apresentou o XBOX Games Showcase, evento que costuma se destacar na temporada da Summer Game Fest (desta vez não foi diferente). A apresentação foi a primeira comandada por Asha Sharma e contou com destaques como **Persona 6, Metro 2039, Wo Long 2 e muitos outros títulos**.\n\nContinua após a publicidade\n\nA empresa também aproveitou para atualizar lançamentos de seus estúdios, como **Fable, State of Decay 3 e DOOM: The Dark Ages - Revelation**, além de anunciar Senua. Sharma também confirmou a volta dos exclusivos vitalícios de XBOX nos consoles, começando pela aguardada **prequel Gears of War: E-Day e pelo RPG de ação Clockwork Revolution**.\n\nPor fim, a marca apresentou uma edição limitada do seu console mais potente da atual geração, o XBOX Series X25. O hardware é equipado com uma carcaça translúcida em comemoração aos 25 anos da divisão.\n\n## **Julho: o Sharmageddon**\n\nUm mês depois de um proveitoso XBOX Games Showcase, veio o primeiro balde de água fria da gestão de Sharma. A chefona da marca anunciou uma demissão em massa que afetará mais de 3,2 mil funcionários ao longo do ano fiscal de 2027. De imediato, metade desse total perdeu o emprego, enquanto uma verdadeira dança das cadeiras ocorria nos bastidores.\n\nContinua após a publicidade\n\nSoubemos nesse mês que a empresa se livraria de quatro estúdios, entre eles a Ninja Theory, que havia acabado de apresentar Senua, jogo com lançamento previsto para 2027. Acredita-se que esse anúncio foi uma jogada da Microsoft para tentar vender o estúdio do Reino Unido, porém não houve qualquer sucesso. A criadora de Hellblade pode fechar as portas a qualquer momento.\n\nApesar do clima de terra arrasada, o XBOX prosseguiu com as atualizações de hardware constantes que pareciam ter sido abandonadas pela antiga gestão. A plataforma recebeu novidades quinzenais até o fim do ano.\n\nPor fim, em 28 de julho, estreou o remake Halo: Campaign Evolved, que trouxe a primeira campanha de Master Chief para PC, XBOX Series e PlayStation 5. Isso aconteceu apesar dos esforços de Sharma para centralizar lançamentos no hardware, embora o jogo já tivesse sido anunciado para o console da Sony no fim do ano passado.\n\nContinua após a publicidade\n\n## **Agosto: estúdios debandam e Cloud Gaming é limitado**\n\nEm agosto, as demissões e a reestruturação de julho começaram a reverberar em toda a divisão. **A Double Fine Productions (Kiln, Psychonauts)** e a **Compulsion Games (South of Midnight, We Happy Few)** se tornaram independentes e se separaram do XBOX.\n\nOutro duro golpe foi o limite de horas do XBOX Cloud Gaming. A mudança restringiu assinantes do plano Ultimate a 15 horas mensais de streaming via nuvem. Planos mais básicos contam com ainda menos horas. Jogadores que passarem desse tempo podem adquirir horas extras de jogo. Vale notar que a medida só vale para novos assinantes ou jogadores que cancelaram a mensalidade e retornaram após a mudança.\n\nNesse meio-tempo, a Microsoft também anunciou que integraria upscaling de IA nos consoles da linha XBOX Series via AMD FSR 4.1.\n\n## **Setembro: Halo agora é Call of Duty?**\n\nEm setembro, o chefe de conteúdo do XBOX e segundo no comando, Matt Booty, revelou a segunda fase da reestruturação da marca, além de um corte de 268 funcionários.\n\nA mudança incluiu Halo, que passou das mãos do Halo Studios para a Activision. A produtora de Call of Duty também passou a **abrigar a Rare (Sea of Thieves) e a World's Edge (Age of Empires)**.\n\nJá a **Obsidian Entertainment (Grounded, Avowed, Pillars of Eternity) agora faz parte do pipeline da Bethesda** e passou a trabalhar em um **novo jogo da franquia Fallout**. A Playground Games e a Turn 10 (Forza Horizon e Forza Motorsport, respectivamente) se uniram em um estúdio só, enquanto a King absorveu a divisão Microsoft Casual Games.\n\nAssim como a Compulsion e a Double Fine, **a Undead Labs (State of Decay) se tornou independente** e a Ninja Theory seguiu sem encontrar um novo comprador após duas negociações falharem. A Arkane também entrou na mira do XBOX.\n\nA Microsoft também liberou em setembro o aguardado recurso disc-to-digital, que permite criar uma licença de jogo digital a partir de uma mídia física do XBOX One e XBOX Series. A medida foi vista com muito bons olhos pelo mercado, embora a posição da marca sobre os discos no futuro siga incerta.\n\nO mês do XBOX fechou com o lançamento de Minecraft Dungeons II no dia 29 de setembro para diversas plataformas e day one no Game Pass.\n\n## **Outubro: O retorno dos exclusivos**\n\nNo início de outubro, **o XBOX lançou seu primeiro exclusivo vitalício em anos: Gears of War: E-Day**. O shooter conquistou a maior média da crítica desde a trilogia original. Para o Canaltech, o Dia da Emergência entregou a beleza e a brutalidade características da série Gears. Call of Duty: Modern Warfare 4 também estreou em outubro, antecipando o lançamento de GTA 6.\n\nUm novo periférico estreou sob o comando de Asha Sharma: o controle XBOX Nano. Ideal para jogatina via nuvem e crianças, o acessório se destaca por seu tamanho e portabilidade.\n\nJá do lado negativo, um rumor sobre uma possível venda do XBOX em 2027 começou a se espalhar, embora Sharma tenha declarado publicamente que \"o XBOX não está à venda\".\n\n## **Novembro: a estreia do jogo mais aguardado da história**\n\nNenhuma notícia foi mais importante em novembro do que o lançamento de GTA 6. Como esperado, o jogo quebrou todas as barreiras possíveis e vendeu mais de 32 milhões de cópias somente em pré-vendas, sendo 30% desse total no XBOX.\n\nUma das novidades pelo lado da Microsoft foi que o jogo da Rockstar pode ser transmitido via nuvem no XBOX One, dando uma vida a mais ao console lançado em 2013. GTA 6 também pode ser jogado via XBOX Cloud Gaming em Smart TVs da Samsung.\n\n## **Dezembro: A nova era de Halo**\n\nPrincipal franquia do XBOX, Halo se despediu de 2026 com uma grande novidade. Depois da IP passar para a Activision, a produtora anunciou a aquisição do estúdio Methodical Games. A desenvolvedora, baseada na Carolina do Norte, inclui veteranos de Titanfall, Call of Duty e Apex Legends, e parece querer voltar de onde a Bungie parou.\n\nFalando em Bungie, a Methodical Games contratou em 18 de dezembro CJ Cowan, que atuou como líder de narrativa e cinemática em **Halo 2, Halo 3, ODST e Reach**. O desenvolvedor atuará como diretor de design narrativo do novo projeto envolvendo Master Chief. Por fim, **a Halo Studios não foi fechada e atuará como suporte de jogos já existentes**.\n\n## **XBOX em 2026**\n\nApesar das demissões em massa, o ano do XBOX no geral ficou marcado pela tentativa de retorno às origens da marca, incluindo um passo tímido em direção aos exclusivos e avanços no hardware. A gestão de Asha Sharma tem altos e baixos, **em especial graças à reestruturação que mexerá com mais de 3 mil famílias até o final do ano fiscal de 2027**, que se encerra em 30 de junho.\n\nPara o ano que vem, a expectativa é que o XBOX encerre sua comemoração de 25 anos com **o aguardado lançamento de Fable** e já comece a **preparar o terreno para uma possível revelação do Project Helix**, a próxima geração da marca.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
@@ -414,117 +409,121 @@
    "searches": []
   },
   {
-   "id": "ndowsgamercomootimizarsistemaoperacional",
-   "title": "Windows gamer: O que realmente funciona na hora de otimizar o SO",
+   "id": "etenimentooqueeoinfinityvisionnoscinemas",
+   "title": "O que é o Infinity Vision nos cinemas?",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/games/windows-gamer-como-otimizar-sistema-operacional/",
-   "published": "2026-12-19T14:30:00+00:00",
-   "summary": "Windows gamer: O que realmente funciona na hora de otimizar o SO A cultura de \"otimizar o Windows para games\" movimenta milhares de tutoriais prometendo ganhos milagrosos de FPS com alterações nos registros do sistema, scripts prontos ou a desativação de serviços essenciais. Quem joga no PC há mais tempo certamente já esbarrou em algum pacote mágico que garantia transformar uma máquina modesta em ",
-   "score": 3.68,
+   "url": "https://canaltech.com.br/entretenimento/o-que-e-o-infinity-vision-nos-cinemas/",
+   "published": "2026-12-19T18:30:00+00:00",
+   "summary": "O que é o Infinity Vision nos cinemas? Desde que Vingadores: Ultimato Encore chegou aos cinemas, uma nova experiência cinematográfica anda circulando pelas salas de cinema de todo o mundo: o Infinity Vision . A certificação foi criada pela Disney como um selo de qualidade para aqueles que buscam padrões elevados de imagem e som nas telonas. Disponível em estabelecimentos selecionados no Brasil des",
+   "score": 3.67,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/FYlEUVIwwHp6-uwxIemFG-ghEeE=/1200x675/smart/filters:format(webp):quality(85)/82fa0a52-884c-4c9d-a0f3-e4a5d60b25c2.jpeg",
-   "text": "Windows gamer: O que realmente funciona na hora de otimizar o SO A cultura de \"otimizar o Windows para games\" movimenta milhares de tutoriais prometendo ganhos milagrosos de FPS com alterações nos registros do sistema, scripts prontos ou a desativação de serviços essenciais. Quem joga no PC há mais tempo certamente já esbarrou em algum pacote mágico que garantia transformar uma máquina modesta em um PC topo de linha apenas desligando funções do sistema operacional. O problema é que grande parte dessas receitas nasceu na época do Windows 7 ou das primeiras versões do Windows 10 e hoje já não faz sentido, ou pior, acaba causando instabilidade e fechamentos inesperados nos jogos modernos. O Windows 11 amadureceu bastante no gerenciamento de recursos para jogos e entender o que realmente traz fluidez e menos latência faz toda a diferença na prática. O que realmente funciona no sistema Um dos primeiros pontos que merecem atenção são os recursos gráficos nativos do próprio sistema. O Modo de Jogo e o Agendamento de GPU Acelerado por Hardware (HAGS) evoluíram muito e hoje devem permanecer ativados na maioria dos setups. Enquanto o Modo de Jogo impede que o Windows Update inicie instalações pesadas e prioriza o acesso do game ao processador, o HAGS permite que a própria placa de vídeo gerencie sua fila de memória, reduzindo a latência e servindo de requisito obrigatório para o Frame Generation do NVIDIA DLSS e do AMD FSR. Outro ajuste nativo que entrega resultados reais envolve as Otimizações para jogos em janela e a Taxa de Atualização Variável (VRR) nas configurações gráficas do sistema. Jogar em modo janela sem bordas hoje oferece praticamente o mesmo tempo de resposta da tela cheia exclusiva, permitindo alternar entre janelas com Alt+Tab sem engasgos . Garantir também que o Resizable BAR (ou AMD Smart Access Memory) esteja ativo libera o acesso direto do processador a toda a VRAM da GPU, rendendo ganhos de desempenho em games. Em processadores modernos com arquiteturas híbridas ou múltiplos CCDs , como os Intel Core mais recentes e os AMD Ryzen X3D, manter o plano de energia no modo equilibrado é a recomendação das fabricantes para usar os núcleos corretos durante o jogo . O verdadeiro ganho de estabilidade vem de cortar o excesso em segundo plano: fechar abas pesadas de navegadores, desativar overlays redundantes de launchers e limpar programas da inicialização reduzem bastante os engasgos . O que virou mito (e até pode prejudicar o seu PC) Na contramão dos ajustes nativos, existe uma longa lista de práticas populares que raramente aumentam a taxa de quadros e trazem dores de cabeça . Desativar serviços do Windows ou rodar arquivos .bat de \"FPS Boost\" da internet quase nunca melhora a performance da placa de vídeo, mas costuma quebrar recursos do aplicativo Xbox, falhar atualizações de segurança e até impedir a execução de sistemas anti-cheat. Outro mito comum é desativar o Arquivo de Paginação (memória virtual) sob o argumento de que o PC já possui 16 GB ou 32 GB de RAM, ou usar programas externos que prometem \"limpar a RAM\" com um clique. Muitos jogos modernos exigem uma reserva de memória virtual alocada no SSD para funcionar corretamente; zerar essa quantidade costuma causar crashes mesmo quando há RAM sobrando. O dilema entre segurança e desempenho Um ponto que merece análise cuidadosa é a Integridade de Memória (HVCI) . Por usar camadas extras de virtualização para proteger o kernel contra códigos maliciosos, esse recurso pode consumir entre 3% e 10% de desempenho em cenários limitados pelo processador, especialmente em máquinas com CPUs mais antigas. Ainda assim, desligar essa proteção já não é uma decisão simples. Além de reduzir a defesa contra malwares avançados, o Windows 11 vem endurecendo checagens de segurança que podem travar jogos e títulos competitivos passaram a exigir proteções por hardware, como TPM 2.0 , Inicialização Segura e virtualização, para validar a partida. Em PCs atuais, o impacto costuma ser mínimo, fazendo sentido desativar a função apenas em casos comprovados de perda de performance e desde que seus jogos não exijam o recurso ativo. No fim das contas, o verdadeiro \"Windows gamer\" não nasce de um sistema mutilado por scripts, mas de uma instalação limpa, com drivers atualizados, poucos programas em segundo plano e os recursos nativos certos habilitados . Menos gambiarras significam mais estabilidade na taxa de FPS e menos tempo perdido resolvendo problemas na hora em que você só queria abrir um jogo e se divertir.",
+   "image": "https://tl.ctcdn.com.br/48qYvD1DKB3Q1-yarO491qaJ8G0=/1200x675/smart/filters:format(webp):quality(85)/2d094750-37e5-45fc-a125-a7f8af03345a.jpg",
+   "text": "O que é o Infinity Vision nos cinemas? Desde que Vingadores: Ultimato Encore chegou aos cinemas, uma nova experiência cinematográfica anda circulando pelas salas de cinema de todo o mundo: o Infinity Vision . A certificação foi criada pela Disney como um selo de qualidade para aqueles que buscam padrões elevados de imagem e som nas telonas. Disponível em estabelecimentos selecionados no Brasil desde setembro de 2026, o Infinity Vision veio como uma alternativa para quem gosta de experiências mais imersivas nos cinemas, uma prática que o IMAX, por exemplo, conseguiu consolidar no setor, gerando até mesmo disputas nos bastidores para lançamentos de grandes blockbusters. Diante desse cenário, ao criar um novo selo de certificação, a Disney aproveitou o interesse do público por sessões premium para destacar as suas próprias estreias, como o aguardado Vingadores: Doutor Destino , que também será lançado com a garantia Infinity Vision no dia 16 de dezembro. Mas o que significa dizer que um filme oferece uma experiência do tipo Infinity Vision? A seguir, o Canaltech conta mais sobre essa tecnologia que promete dar o que falar nas telonas. O que é Infinity Vision? Como mencionamos brevemente acima, o Infinity Vision não chega exatamente a ser um formato inovador na indústria cinematográfica, funcionando mais como um atestado de qualidade para o espectador que está em busca das melhores salas de cinema para assistir a lançamentos aguardados. Logo, dizer que um filme é Infinity Vision é identificá-lo como integrante do Premium Large Format (PLF), uma categoria de salas de cinema que oferecem telas gigantescas, sistemas de som imersivo e projeções de alta definição. Comparadas às salas convencionais, as sessões que recebem o selo criado pela Disney entregam uma experiência premium para quem preza por questões técnicas. Dessa forma, o Infinity Vision não é uma tecnologia nova, mas uma identificação de salas que possuem a estrutura necessária para garantir uma exibição de alta qualidade, tanto de imagem quanto de som. Quais são os requisitos técnicos para uma sala Infinity Vision? Não é qualquer sala que recebe uma certificação de Infinity Vision. É preciso cumprir alguns requisitos técnicos bastante rigorosos, geralmente estabelecidos pela regulamentação da Disney. Uma das principais exigências é que sala deve contar com uma tela expandida , ocupando grande parte da parede frontal e podendo se estender parcialmente para as laterais. Dessa forma, é possível ampliar o campo de visão do espectador para aquilo que está na tela, algo essencial para ajudar a transmitir a sensação de imersão. A projeção também deve manter um padrão alto de qualidade. Em salas que recebem o certificado, a projeção é feita a laser de alta luminosidade com suporte HDR, o que garante um maior contraste e fidelidade de cores na tela. Além disso, o sistema de áudio é um elemento fundamental para que uma sala seja classificada como Infinity Vision. Isso porque as salas precisam ter uma estrutura de som multidimensional , como o Dolby Atmos ou manter a configuração Dolby Surround 7.1, para que os efeitos sonoros sejam distribuídos pelo ambiente, criando uma experiência mais imersiva. Quais cinemas no Brasil possuem o selo Infinity Vision? Se você está planejando assistir a Vingadores: Doutor Destino do melhor jeito possível, vale ficar de olho nas redes de cinemas brasileiros que possuem salas com a certificação Infinity Vision. A boa notícia é que o nosso país tem aproximadamente 400 salas espalhadas pelo território nacional que possuem os equipamentos necessários para receber o selo. Entre as redes que contam com essa tecnologia estão Cinemark, Cinépolis, Cinesystem, Kinoplex, Cine Araújo e GNC. Para quem quer testar o formato, Vingadores: Doutor Destino vem aí com sessões especiais no modo Infinity Vision a partir do dia 16 de dezembro. Aproveite também para saber se afinal, faz diferença assistir a um filme no IMAX? O que caso de A Odisseia revela . Assistir ao vídeo",
    "text_source": "rss",
    "images": [
-    "https://tl.ctcdn.com.br/FYlEUVIwwHp6-uwxIemFG-ghEeE=/1200x675/smart/filters:format(webp):quality(85)/82fa0a52-884c-4c9d-a0f3-e4a5d60b25c2.jpeg",
-    "https://tl.ctcdn.com.br/p6SbMqG5jNDoN27iqZfUyR7RyDU=/0x0/filters:format(webp):quality(85)/ed19e609-fc9c-4c7f-825a-e9b57d7ccab5.png",
-    "https://tl.ctcdn.com.br/McZfTOT6Y-TS90NsUCFlLc-jZPI=/0x0/filters:format(webp):quality(85)/8d44c1e0-da4e-4fcb-a376-1ec889646627.png",
-    "https://tl.ctcdn.com.br/vb0Bc1y103JKmIFELoMB5MBzg9I=/0x0/filters:format(webp):quality(85)/16dc7404-7364-4cce-859c-8598ebd23860.jpg"
+    "https://tl.ctcdn.com.br/48qYvD1DKB3Q1-yarO491qaJ8G0=/1200x675/smart/filters:format(webp):quality(85)/2d094750-37e5-45fc-a125-a7f8af03345a.jpg",
+    "https://tl.ctcdn.com.br/NYzqvHkIBKK5MdwMQM48rFIvZdc=/0x0/filters:format(webp):quality(85)/651bf0c6-47f8-4377-ae77-8aabf23cb18d.png",
+    "https://tl.ctcdn.com.br/o3-XProhD9B4lY2Tk_LediGgniQ=/0x0/filters:format(webp):quality(85)/d1d0cecf-ed92-49b2-bd5f-de51590f5be4.png",
+    "https://i.ytimg.com/vi/RIEcYJFuvu0/hqdefault.jpg"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=RIEcYJFuvu0"
+   ],
+   "keywords": [
+    "Infinity",
+    "Vision"
+   ],
+   "searches": []
+  },
+  {
+   "id": "odacriancaqueriaganharnonataldosanos2000",
+   "title": "7 presentes tech que toda criança queria ganhar no Natal dos anos 2000",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/produtos/7-presentes-tech-que-toda-crianca-queria-ganhar-no-natal-dos-anos-2000/",
+   "published": "2026-12-19T17:00:00+00:00",
+   "summary": "7 presentes tech que toda criança queria ganhar no Natal dos anos 2000 Quem cresceu nos anos 2000 provavelmente se lembra de como ganhar um eletrônico podia transformar o Natal em uma ocasião ainda mais especial. Um videogame portátil, um tocador de música ou até um computador de brinquedo estavam entre aqueles itens capazes de fazer qualquer criança contar os dias para chegar o momento de abrir o",
+   "score": 3.58,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/4tt1rZRXjPju5NoQ4IWNYbv2mNE=/1200x675/smart/filters:format(webp):quality(85)/e07091b9-b102-4369-8a5c-bdc75efaa0b1.jpeg",
+   "text": "7 presentes tech que toda criança queria ganhar no Natal dos anos 2000 Quem cresceu nos anos 2000 provavelmente se lembra de como ganhar um eletrônico podia transformar o Natal em uma ocasião ainda mais especial. Um videogame portátil, um tocador de música ou até um computador de brinquedo estavam entre aqueles itens capazes de fazer qualquer criança contar os dias para chegar o momento de abrir os presentes. Naquela época, as músicas ficavam armazenadas em MP3 players , as fotos eram registradas com câmeras digitais e ter um celular moderno era motivo de orgulho entre os colegas da escola. Até os brinquedos entravam nessa onda, com telas, teclados e atividades que imitavam a experiência de usar um computador. ✨ Acompanhe o Canaltech Ofertas no WhatsApp para saber das promoções Para relembrar essa fase e ativar o modo nostalgia, reunimos 7 produtos que despertavam o desejo de crianças e adolescentes brasileiros . Também resgatamos os preços praticados naquele período e calculamos quanto eles representariam atualmente com a correção pela inflação, utilizando o IPCA e a Calculadora do Cidadão , do Banco Central, com atualização até novembro de 2026. Confira os sete presentes que fizeram muito sucesso debaixo da árvore de Natal: Game Boy Advance; Nintendo DS; iPod nano; MP3 player Foston; Motorola RAZR V3; Sony Cyber-shot; Laptop infantil da Xuxa. 1. Game Boy Advance Antes de carregar jogos no celular ou tablet, quem queria levar o videogame para qualquer lugar via no Game Boy Advance um dos maiores objetivos de presente. Lançado em 2001, o portátil da Nintendo trouxe tela colorida, um formato horizontal e uma biblioteca de títulos que incluía franquias como Pokémon e Super Mario . A ideia era simples: jogar sem precisar de televisão, console instalado ou disputa pelo controle da sala. O aparelho cabia na mochila e acompanhava viagens, intervalos da escola e qualquer momento de espera que pudesse ficar menos entediante. Anúncios de julho de 2001 apresentavam o Game Boy Advance por R$ 399 . Na atualização até novembro de 2026, esse preço chega a R$ 1.780 . 2. Nintendo DS Se o Game Boy Advance já parecia interessante, a Nintendo conseguiu deixar a experiência ainda mais diferente com o DS . Lançado em 2004, o portátil chamou atenção pelo formato dobrável , pelas duas telas e pela possibilidade de interagir com os jogos usando uma caneta stylus na tela inferior. Um dos recursos mais curiosos era o PictoChat , aplicativo instalado no próprio aparelho que permitia trocar mensagens e desenhos com outros jogadores próximos. A comunicação acontecia por conexão sem fio local, sem precisar de internet, o que abria espaço para brincadeiras e conversas entre colegas que também tivessem o console. No Brasil, o Nintendo DS chegou inicialmente por meio de importadoras, e não em um lançamento oficial convencional. Em dezembro de 2004, o aparelho aparecia por cerca de R$ 900 , o que representa um investimento de R$ 2.926 em valores atualizados. 3. iPod nano Se os videogames portáteis eram o sonho de quem gostava de jogar, o iPod nano representava o desejo de quem queria carregar suas músicas favoritas no bolso. Apresentado em setembro de 2005, o aparelho da Apple chamava atenção pelo tamanho compacto, pela tela colorida e pela tradicional Click Wheel. O tocador também virou um acessório bastante reconhecível entre os jovens. Os fones de ouvido brancos, o design minimalista e a possibilidade de armazenar centenas de músicas ajudaram a transformar o produto em um símbolo de status adolescente. A primeira geração chegou ao Brasil no fim de outubro de 2005 custando R$ 999 na configuração de 2 GB. Com a correção monetária, o iPod Nano custaria hoje R$ 3.098 . 4. MP3 player da Foston Como vimos anteriormente, o iPod Nano tinha um custo elevado, o que fazia com que nem todo mundo conseguisse comprar o acessório da Apple. Mas isso não significava que era preciso abrir mão de carregar as próprias músicas no bolso. Os MP3 players de marcas como Foston ganharam espaço justamente por oferecerem uma alternativa mais acessível para quem queria abandonar os CDs e ouvir arquivos digitais em qualquer lugar. A Foston ficou especialmente conhecida pelos modelos compactos, com aparência cilíndrica que lembrava uma pílula grande . Alguns aparelhos também tinham uma pequena tela LCD e botões físicos para navegar pelas faixas, além de conexão USB para transferir músicas diretamente do computador. Registros de outubro de 2006 registravam modelos de MP3 player da Foston com 256 MB por R$ 98 . Com a correção inflacionária, o aparelho representaria um gasto de R$ 293 atualmente. 5. Motorola RAZR V3 Já entre os celulares que marcaram os anos 2000, o Motorola RAZR V3 certamente merece espaço nesta lista. Lançado em 2004, ele se destacava pelo corpo ultrafino, acabamento metálico e pelo formato dobrável, que voltou com tudo atualmente e naquela época já deixava o aparelho ainda mais interessante. O aparelho tinha teclado iluminado , telas coloridas e um visual bastante diferente dos celulares mais convencionais daquele período. As versões em diferentes cores, incluindo preta e rosa, ajudaram a ampliar o apelo do modelo, que se tornou um dos aparelhos mais famosos da Motorola nos anos 2000. Embora tenha sido apresentado em 2004, o celular \"ícone geracional\" ganhou popularidade no mercado brasileiro no ano seguinte. Anúncios da apontam que o celular era vendido por aproximadamente R$ 999 em outubro de 2005, preço que corresponderia a R$ 3.098 hoje. 6. Sony Cyber-shot Se hoje é comum registrar praticamente qualquer momento com a câmera do celular, nos anos 2000 ter uma câmera digital compacta era uma experiência especial. A linha Cyber-shot, da Sony , reunia aparelhos bastante procurados por quem queria fotografar festas, viagens e encontros com amigos sem depender de filmes fotográficos. Os modelos das famílias DSC-P e DSC-W ganharam espaço pela facilidade de uso e pelo tamanho relativamente compacto. Era só levar a câmera na bolsa, registrar as fotos e depois transferir tudo para o computador, processo que ajudava a abastecer álbuns no Orkut e no Fotolog . Mas a história dessas câmeras não ficou presa ao passado. Nos últimos anos, modelos antigos de Cyber-shot voltaram a despertar o interesse de jovens que buscam uma estética mais vintage nas fotografias, fazendo sucesso até mesmo em festivais como o Lollapalooza. Entre o fim de 2004 e o começo de 2005, o preço médio das Cyber-shot girava em torno de R$ 1.000 . Com base nesse valor, seria necessário desembolsar o equivalente a R$ 3.251 para ter uma dessas câmeras atualmente. 7. Laptop infantil da Xuxa Quem nunca quis ter um computador próprio quando era criança? Nos anos 2000, a Candide levou essa ideia para o universo dos brinquedos com o Meu Primeiro Laptop da Xuxa , uma versão infantil de notebook lançada em 2004. O aparelho tinha tela LCD monocromática, teclado próprio e um mouse de brinquedo conectado por fio . A proposta era reproduzir a experiência de usar um computador convencional, mas com uma interface simplificada e adaptada ao público infantil. Ao todo, eram 24 atividades disponíveis , incluindo exercícios com letras e números, jogos de memória e até opções para compor pequenas músicas. Algumas tarefas contavam com a voz da própria Rainha dos Baixinhos, que acompanhava as crianças durante as brincadeiras. Em outubro de 2006, o Meu Primeiro Laptop da Xuxa era vendido por valores a partir de R$ 79,99 e, com a atualização monetária, aquele brinquedo custaria aproximadamente R$ 239 hoje. Ainda falando em nostalgia, você pode conferir esses 3 eletrônicos que sentimos saudades, e outros 3 que ninguém quer de volta.",
+   "text_source": "rss",
+   "images": [
+    "https://tl.ctcdn.com.br/4tt1rZRXjPju5NoQ4IWNYbv2mNE=/1200x675/smart/filters:format(webp):quality(85)/e07091b9-b102-4369-8a5c-bdc75efaa0b1.jpeg",
+    "https://tl.ctcdn.com.br/lxVs6S6fKtsMYxxuxgrNafxPyAw=/0x0/filters:format(webp):quality(85)/2a0faf5f-f3b6-4ed9-9510-3b30032cc45c.jpg",
+    "https://tl.ctcdn.com.br/LZmP-6g_fbA6ZYxBdFLpD9OTF98=/0x0/filters:format(webp):quality(85)/ebba7ef0-b668-42dc-b0e8-3428e22db45f.jpg",
+    "https://tl.ctcdn.com.br/gMFOixu4gunc5N43xZHKzOxE3NA=/0x0/filters:format(webp):quality(85)/eeb5fa5e-73b5-43de-8f60-ba7664cd92c8.jpeg",
+    "https://tl.ctcdn.com.br/HeVAsy_Yl7TQPg0rDIBg0KfcYZA=/0x0/filters:format(webp):quality(85)/7a53c823-e12a-40eb-826d-878a0b012d42.png",
+    "https://tl.ctcdn.com.br/GZPpiKM2KdcG3SVsDHooJrpq6Us=/0x0/filters:format(webp):quality(85)/72c85791-7269-4c30-99e1-620f560024b4.jpg",
+    "https://tl.ctcdn.com.br/GNzpyGTj3_etkYCCpYIhaAd1RhE=/0x0/filters:format(webp):quality(85)/7c6c7c14-af38-477e-92db-c0da6124e766.jpg",
+    "https://tl.ctcdn.com.br/1xqa3cq2dugrXl5YUYms4WBHuyg=/0x0/filters:format(webp):quality(85)/558d6fd8-810a-47c4-9deb-f837f119dbd6.jpeg"
    ],
    "videos": [],
    "keywords": [
-    "O",
-    "SO"
+    "Natal",
+    "2000"
    ],
    "searches": []
   },
   {
-   "id": "aosmartphonessamsungquevalemcadacentavo4",
-   "title": "Galaxy A07 e A17 em promoção: smartphones Samsung que valem cada centavo",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/19/reviews/galaxy-a07-e-a17-em-promocao-smartphones-samsung-que-valem-cada-centavo-4/",
-   "published": "2026-12-19T13:40:47+00:00",
-   "summary": "Se você está de olho em um smartphone Samsung com bom desempenho, câmera caprichada e tela espaçosa, esta seleção foi feita para você. Reunimos três opções da linha Galaxy disponíveis na Amazon — do intermediário A07 ao mais robusto A17 — para facilitar sua escolha e ajudar você a sair na frente nessas ofertas. Samsung […] O post Galaxy A07 e A17 em promoção: smartphones Samsung que valem cada cen",
-   "score": 3.63,
+   "id": "ssociaisgmailtruquecriaremailsilimitados",
+   "title": "Truque nativo do Gmail cria e-mails ilimitados para organizar caixa de entrada",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/internet-e-redes-sociais/gmail-truque-criar-emails-ilimitados/",
+   "published": "2026-12-19T16:30:05+00:00",
+   "summary": "Truque nativo do Gmail cria e-mails ilimitados para organizar caixa de entrada O Gmail permite usar variações do próprio endereço para organizar mensagens que chegam de empresas diferentes. Quem planeja uma viagem, por exemplo, pode reunir as confirmações de passagem e hospedagem em um único marcador, mesmo quando o nome do destino só aparece em um dos e-mails. O Google chama essas variações de al",
+   "score": 3.55,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://m.media-amazon.com/images/I/41Ymow9O1FL._SL500_.jpg",
-   "text": "Se você está de olho em um smartphone Samsung com bom desempenho, câmera caprichada e tela espaçosa, esta seleção foi feita para você. Reunimos três opções da linha Galaxy disponíveis na Amazon — do intermediário A07 ao mais robusto A17 — para facilitar sua escolha e ajudar você a sair na frente nessas ofertas. Samsung Galaxy A07 128GB, 4GB RAM, Câmera 50MP, Tela 6.7″ — Preto O Galaxy A07 é uma escolha sólida para quem busca um smartphone Samsung confiável sem abrir mão de recursos importantes. Com câmera principal de 50MP, tela ampla de 6,7 polegadas e 128GB de armazenamento interno, ele dá conta do recado no dia a dia — seja para fotos, vídeos ou multitarefas leves. Os 4GB de RAM garantem uma experiência fluida nas atividades cotidianas. Ver na Amazon → Samsung Galaxy A17 256GB, 8GB RAM, Câmera 50MP, Tela 6.7″, IP54 — Cinza Para quem quer dar um salto no desempenho, o Galaxy A17 na versão top de linha traz 8GB de RAM e 256GB de armazenamento — espaço de sobra para apps, fotos e músicas. A certificação IP54 garante resistência a respingos e poeira, tornando o aparelho mais durável no uso cotidiano. A câmera de 50MP e a tela de 6,7 polegadas completam um conjunto bastante competitivo. Ver na Amazon → Samsung Galaxy A17 128GB, 4GB RAM, Câmera 50MP, Tela 6.7″, IP54 — Cinza Esta versão do Galaxy A17 mantém os pontos altos do modelo — câmera de 50MP, tela de 6,7″ e resistência IP54 — com configuração de 128GB e 4GB de RAM, o que o torna uma opção mais acessível dentro da mesma família. É uma boa escolha para quem quer um aparelho durável e bem equipado sem precisar da versão mais robusta. Ver na Amazon → Essas ofertas podem mudar a qualquer momento, então vale agir rápido. Acesse os links, compare as opções e escolha o Galaxy que melhor se encaixa no que você precisa — o estoque pode não durar muito. Aviso: este artigo contém um ou mais links gerados a partir de um programa de afiliados. O valor não muda para você e o Olhar Digital poderá receber uma comissão. Nenhuma empresa participou da escolha para os links e não existiu aprovação prévia deste conteúdo, que segue independente como sempre foi. O post Galaxy A07 e A17 em promoção: smartphones Samsung que valem cada centavo apareceu primeiro em Olhar Digital .",
+   "image": "https://tl.ctcdn.com.br/gGICBCjEbgkc-RZVUj3524vjVWs=/1200x675/smart/filters:format(webp):quality(85)/ea76819c-e341-4a02-93fe-e0dcb4e7e06d.png",
+   "text": "Truque nativo do Gmail cria e-mails ilimitados para organizar caixa de entrada O Gmail permite usar variações do próprio endereço para organizar mensagens que chegam de empresas diferentes. Quem planeja uma viagem, por exemplo, pode reunir as confirmações de passagem e hospedagem em um único marcador, mesmo quando o nome do destino só aparece em um dos e-mails. O Google chama essas variações de aliases , ou endereços alternativos, e já explicava o recurso no blog do Gmail em março de 2008. O usuário pode informar uma delas ao preencher um cadastro, sem precisar registrá-la nas configurações do serviço ou criar outra senha. O que o Gmail faz com o sinal de mais? O sinal de mais (+) vai logo depois do nome de usuário. Entre o sinal e o gmail.com, cabe uma palavra ou uma combinação de letras e números. Para quem usa seunome@gmail.com, uma das versões possíveis para receber as reservas é seunome+ferias@gmail.com . A companhia aérea envia o bilhete para o endereço completo que o passageiro informou na compra. O Gmail identifica a conta pelo trecho anterior ao + e entrega a mensagem na caixa habitual. O complemento continua visível no campo “Para” desse e-mail. Por que filtrar pelo destinatário ajuda? Um filtro pode aplicar o marcador Férias a cada mensagem destinada a seunome+ferias@gmail.com . Se o passageiro decidir alugar um carro de última hora e informar a mesma variação à locadora, o comprovante também recebe o marcador. Como a regra considera o destinatário, até uma oferta enviada pelo hotel àquele endereço pode aparecer no grupo. O usuário pode manter as mensagens marcadas na caixa de entrada para acompanhar uma mudança no horário do voo. Se preferir guardá-las para consulta, a mesma regra pode arquivá-las automaticamente. Os comprovantes saem da tela principal e ficam acessíveis pelo marcador e pela busca do Gmail. Alguns formulários de cadastro recusam endereços com o sinal de mais. Nos sites que aceitam a variação, a empresa ainda pode deduzir o endereço principal ao retirar o + e o complemento antes da arroba. Nas contas pessoais terminadas em gmail.com, o Gmail também ignora os pontos entre as letras do nome de usuário. Em domínios próprios de empresas e escolas, esses pontos podem indicar endereços diferentes. Veja também no Canaltech: Como organizar o Gmail: limpeza de caixa de entrada, filtros e cancelamento de inscrições",
    "text_source": "rss",
    "images": [
-    "https://m.media-amazon.com/images/I/41Ymow9O1FL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/41kmEijSNKL._SL500_.jpg"
+    "https://tl.ctcdn.com.br/gGICBCjEbgkc-RZVUj3524vjVWs=/1200x675/smart/filters:format(webp):quality(85)/ea76819c-e341-4a02-93fe-e0dcb4e7e06d.png",
+    "https://tl.ctcdn.com.br/JMse8g8T3dynOD4ENRnetWFQsZc=/0x0/filters:format(webp):quality(85)/d7261bb8-3a95-419c-a0fa-98d3b178588a.jpg"
    ],
    "videos": [],
    "keywords": [
-    "A07",
-    "A17",
-    "Samsung"
+    "Gmail"
    ],
    "searches": []
   },
   {
-   "id": "dedoanelvoltaaotop10desucessonostreaming",
-   "title": "O Senhor dos Anéis: A Sociedade do Anel volta ao top 10 de sucesso no streaming",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/entretenimento/o-senhor-dos-aneis-a-sociedade-do-anel-volta-ao-top-10-de-sucesso-no-streaming/",
-   "published": "2026-12-19T13:30:00+00:00",
-   "summary": "O Senhor dos Anéis: A Sociedade do Anel volta ao top 10 de sucesso no streaming Com um novo filme a caminho, a franquia O Senhor dos Anéis segue fazendo sucesso entre o público, especialmente o primeiro longa da famosa trilogia de Peter Jackson, intitulado O Senhor dos Anéis: A Sociedade do Anel (2001). A produção virou um hit na loja oficial da Apple TV, entrando no top 10 do serviço. Segundo dad",
-   "score": 3.62,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/9OaXOdP9hfMzNRFYDb9l0IJIJNw=/1200x675/smart/filters:format(webp):quality(85)/5fa19941-dcf3-4553-b97a-b8eb4a166023.jpg",
-   "text": "O Senhor dos Anéis: A Sociedade do Anel volta ao top 10 de sucesso no streaming Com um novo filme a caminho, a franquia O Senhor dos Anéis segue fazendo sucesso entre o público, especialmente o primeiro longa da famosa trilogia de Peter Jackson, intitulado O Senhor dos Anéis: A Sociedade do Anel (2001). A produção virou um hit na loja oficial da Apple TV, entrando no top 10 do serviço. Segundo dados do FlixPatrol, nos Estados Unidos, o filme se tornou um sucesso na plataforma da Apple, onde está disponível apenas para compra ou aluguel, mesmo lançado há mais de duas décadas nas telonas. Curiosamente, as duas sequências, O Senhor dos Anéis: As Duas Torres (2002) e O Senhor dos Anéis: O Retorno do Rei (2003), não aparecem no ranking de mais assistidos. O movimento pode ter relação com uma nova comoção por trás da franquia diante da exibição da série O Senhor dos Anéis: Os Anéis de Poder e do vindouro O Senhor dos Anéis: A Caçada a Gollum , novo filme da saga de fantasia que estreia em 2027 nos cinemas. Para quem quer aproveitar o momento para maratonar a história criada por J.R.R. Tolkien, a boa notícia é que O Senhor dos Anéis: A Sociedade do Anel está disponível nos catálogos de três serviços de streaming no Brasil: HBO Max, Disney+ e Prime Video. Retorno de O Senhor dos Anéis aos cinemas Um dos pilares da cultura pop contemporânea, O Senhor dos Anéis vai voltar aos cinemas em 2027 com o lançamento de A Caçada a Gollum, o aguardado novo capítulo da franquia. Dirigido por Andy Serkis, o filme vai focar na jornada de Gollum com uma trama que se passa antes dos eventos de A Sociedade do Anel. No filme, a criatura será perseguida por Aragorn após um pedido de Gandalf para obter mais informações do Um Anel à medida que uma sombra se espalha pela Terra-média. Entre os nomes confirmados no elenco estão Elijah Wood e Ian McKellen, que reprisam seus papéis na trilogia original como Frodo e Gandalf, respectivamente. O filme também tem Andy Serkis na pele do Smeagol, Jamie Dornan como Aragorn, Lee Pace como Thranduil, Anya Taylor-Joy como Seren, Kate Winslet como Marigol e Leo Woodall como Halvard. A estreia está marcada para 17 de dezembro de 2027 nos cinemas. Aproveite ainda para saber que novo Senhor dos Anéis conclui gravações, mas encara missão de reerguer a saga . Assistir ao vídeo",
-   "text_source": "rss",
-   "images": [
-    "https://tl.ctcdn.com.br/9OaXOdP9hfMzNRFYDb9l0IJIJNw=/1200x675/smart/filters:format(webp):quality(85)/5fa19941-dcf3-4553-b97a-b8eb4a166023.jpg",
-    "https://tl.ctcdn.com.br/EkhumLmOAdUq_LDFWJi4GGpg4z4=/0x0/filters:format(webp):quality(85)/4262f363-b055-4f58-83cd-9e708da930e8.jpg",
-    "https://i.ytimg.com/vi/_nZdmwHrcnw/hqdefault.jpg"
-   ],
-   "videos": [
-    "https://www.youtube.com/watch?v=_nZdmwHrcnw"
-   ],
-   "keywords": [
-    "Senhor",
-    "Anéis",
-    "A"
-   ],
-   "searches": []
-  },
-  {
-   "id": "afeitoineditoolhardigitaltransmiteaovivo",
-   "title": "É AMANHÃ! Starship decola pela 16ª vez e busca feito inédito; Olhar Digital transmite ao vivo",
+   "id": "ateriaequalidadedesomempromocaonaamazon9",
+   "title": "Fones Bluetooth com boa bateria e qualidade de som em promoção na Amazon",
    "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/19/ciencia-e-espaco/e-amanha-starship-decola-pela-16a-vez-e-busca-feito-inedito-olhar-digital-transmite-ao-vivo/",
-   "published": "2026-12-19T13:16:12+00:00",
-   "summary": "A SpaceX programou o 16º voo da Starship para domingo (20), com uma tentativa inédita de capturar os dois estágios do foguete na torre de lançamento O post É AMANHÃ! Starship decola pela 16ª vez e busca feito inédito; Olhar Digital transmite ao vivo apareceu primeiro em Olhar Digital .",
-   "score": 3.6,
+   "url": "https://olhardigital.com.br/2026/12/19/reviews/fones-bluetooth-com-boa-bateria-e-qualidade-de-som-em-promocao-na-amazon-9/",
+   "published": "2026-12-19T16:35:47+00:00",
+   "summary": "Se você está pensando em trocar o fone de ouvido ou presentear alguém com um modelo sem fio de qualidade, a Amazon reúne agora algumas boas opções em promoção. Separamos três fones Bluetooth com características interessantes — de modelos compactos TWS a headphones over-ear com bateria de longa duração — para facilitar a sua escolha. […] O post Fones Bluetooth com boa bateria e qualidade de som em ",
+   "score": 3.55,
    "why": [
     "Tema de alto interesse"
    ],
-   "also_in": [],
-   "image": "https://olhardigital.com.br/wp-content/uploads/2024/10/captura-starship-mechazilla-1024x657.jpeg",
-   "text": "A SpaceX se prepara para mais um teste de voo do Starship, o maior e mais poderoso foguete já desenvolvido. A 16ª missão do veículo está programada para este domingo (20), com decolagem prevista para as 18h (horário de Brasília). E você pode acompanhar tudo ao vivo com o Olhar Digital ! O principal objetivo desta missão é tentar recuperar os dois estágios do veículo: o propulsor Super Heavy e a nave Starship. Ambos deverão retornar à plataforma da Starbase, complexo espacial da SpaceX próximo a Boca Chica, no sul do Texas, onde serão agarrados pelos braços mecânicos da própria torre de lançamento. Propulsor Super Heavy sendo capturado pela torre Mechazilla, da SpaceX, pela primeira vez, no quinto voo de teste do veículo, em outubro de 2024. – Crédito: SpaceX via X Caso as duas operações sejam bem-sucedidas, a SpaceX fará história ao conseguir recuperar integralmente um sistema de lançamento orbital. Até agora, os dois estágios foram capturados em voos diferentes, mas esta será a primeira tentativa de realizar as duas manobras na mesma missão. A janela de lançamento terá duração de 75 minutos, começando às 18h e terminando às 19h15. A SpaceX também reservou os dias 21 e 22 de dezembro para novas tentativas. Se não conseguir realizar o teste nessas datas, a empresa prevê retomar as operações em 4 de janeiro. Como assistir ao 16º voo do megafoguete Starship A transmissão do Olhar Digital começa às 17h30, cerca de 30 minutos antes da decolagem, e poderá ser acompanhada em todas as nossas plataformas. A cobertura seguirá até a tentativa de captura da Starship, com possibilidade de exibição de imagens durante o período em que o veículo estiver em órbita. O novo teste dá continuidade aos esforços da SpaceX para tornar o sistema totalmente reutilizável. Em voos anteriores, a empresa conseguiu capturar três propulsores Super Heavy da versão V1, e dois deles já foram utilizados novamente em outras missões. No voo 15, realizado em novembro , a companhia também conseguiu capturar a Starship pela primeira vez, após uma viagem de aproximadamente 22 horas da espaçonave ao redor da Terra. Naquela ocasião, porém, o Super Heavy não conseguiu retornar à torre. Sua queima de retorno foi encerrada antes do previsto após um alerta de baixa quantidade de propelente. O sistema de orientação do veículo acionou automaticamente o protocolo de segurança, cancelou a tentativa de captura e desviou o propulsor para uma área de pouso no mar. Para evitar que o problema se repita, a SpaceX realizou ajustes no planejamento da missão. Entre as mudanças estão o aperfeiçoamento das ferramentas utilizadas para projetar as manobras e o aumento da quantidade de propelente reservada para as queimas de retorno e pouso. Pouso histórico da Starship sendo capturada pelos braços da torre de lançamento em 14 de novembro de 2026. – Crédito: SpaceX Starship levará 24 satélites Starlink V3 Além das tentativas de recuperação, o estágio superior transportará 24 satélites Starlink V3, uma nova geração de equipamentos da rede de internet via satélite da SpaceX, de acordo com um comunicado da empresa. Cada unidade deverá acrescentar 1 terabit de capacidade à constelação, ampliando o potencial de atendimento e as velocidades oferecidas aos usuários. Depois de liberados em órbita, os satélites abrirão suas antenas e painéis solares. Também estabelecerão comunicação com estações terrestres e outros integrantes da constelação por radiofrequência e conexões a laser. Em seguida, utilizarão seus próprios propulsores para elevar gradualmente suas órbitas. Após as verificações iniciais em ambiente espacial, a expectativa da empresa é que comecem a atender clientes algumas semanas depois do lançamento. Starship é registrada por uma câmera instalada em um satélite Starlink V3 durante a implantação de 26 deles na órbita baixa da Terra durante o primeiro voo orbital da espaçonave, em 14 de novembro de 2026. – Crédito: SpaceX Três desses satélites terão câmeras para observar o escudo térmico da Starship e enviar imagens aos operadores. O monitoramento permitirá avaliar as condições da proteção durante o voo e reunir informações importantes para os próximos testes de retorno. A proteção térmica também recebeu melhorias. Entre elas estão mecanismos adicionais de fixação das placas e uma ampliação da área coberta por peças curvas, que demonstraram capacidade de diminuir o aquecimento nas frestas entre os componentes. A missão ainda incluirá experimentos em áreas não críticas do escudo, como parte do desenvolvimento de uma proteção capaz de suportar sucessivas viagens ao espaço e retornos à Terra. A tentativa de trazer a Starship de volta à torre de lançamento dependerá das condições do veículo. A equipe de controle da missão avaliará os sistemas responsáveis pela reentrada atmosférica, pela queima final de pouso e pela aproximação da estrutura. Se algum deles não estiver em condições adequadas, a captura pela torre não será autorizada. O post É AMANHÃ! Starship decola pela 16ª vez e busca feito inédito; Olhar Digital transmite ao vivo apareceu primeiro em Olhar Digital .",
+   "also_in": [
+    {
+     "source": "Olhar Digital",
+     "url": "https://olhardigital.com.br/2026/12/19/reviews/hora-de-renovar-o-setup-selecao-de-notebooks-em-promocao-na-amazon-3/"
+    }
+   ],
+   "image": "https://m.media-amazon.com/images/I/31OZmIoY7dL._SL500_.jpg",
+   "text": "Se você está pensando em trocar o fone de ouvido ou presentear alguém com um modelo sem fio de qualidade, a Amazon reúne agora algumas boas opções em promoção. Separamos três fones Bluetooth com características interessantes — de modelos compactos TWS a headphones over-ear com bateria de longa duração — para facilitar a sua escolha. Philips TAT1109 TWS — Branco Os earbuds Philips TAT1109 chegam na versão branca com conectividade Bluetooth, microfone integrado para chamadas e até 24 horas de autonomia total considerando o estojo de carregamento. Uma escolha prática para o dia a dia, seja no trabalho, nos estudos ou na academia. Ver na Amazon → Philips TAT1109 TWS — Preto O mesmo modelo compacto da Philips, agora na versão preta. Com Bluetooth sem fio, microfone embutido e até 24 horas de bateria combinadas entre os fones e o estojo, ele oferece leveza e praticidade para quem busca um TWS confiável sem abrir mão do estilo. Ver na Amazon → JBL Tune 530BT — Over-Ear Preto O JBL Tune 530BT é um headphone over-ear com drivers de 33 mm e tecnologia JBL Pure Bass, pensado para quem valoriza qualidade sonora. Sua bateria impressiona: são até 76 horas de reprodução com carga rápida disponível para momentos de urgência. O modelo ainda conta com dois microfones, facilitando chamadas e reuniões remotas. Ver na Amazon → Ofertas assim costumam ter estoque limitado e os valores podem mudar a qualquer momento. Se algum desses modelos chamou a sua atenção, vale conferir o link direto na Amazon antes que a promoção encerre. Aviso: este artigo contém um ou mais links gerados a partir de um programa de afiliados. O valor não muda para você e o Olhar Digital poderá receber uma comissão. Nenhuma empresa participou da escolha para os links e não existiu aprovação prévia deste conteúdo, que segue independente como sempre foi. O post Fones Bluetooth com boa bateria e qualidade de som em promoção na Amazon apareceu primeiro em Olhar Digital .",
    "text_source": "rss",
    "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2024/10/captura-starship-mechazilla-1024x657.jpeg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/11/STARSHIP-POUSO-1024x580.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/10/starship-starlink-1024x576.png"
+    "https://m.media-amazon.com/images/I/31OZmIoY7dL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/31eeSqQHCvL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/31MdKiyYTXL._SL500_.jpg"
    ],
-   "videos": [
-    "https://www.youtube.com/watch?v=kLU7R0_u57k"
-   ],
+   "videos": [],
    "keywords": [
-    "AMANHÃ",
-    "Starship",
-    "Olhar"
+    "Bluetooth",
+    "Amazon"
    ],
    "searches": []
   }
