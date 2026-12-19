@@ -1,58 +1,58 @@
 {
- "generated_at": "2026-12-18T15:30:12.275089+00:00",
+ "generated_at": "2026-12-19T00:00:39.473581+00:00",
  "trends": [
   {
-   "term": "c6 fest",
+   "term": "celtics x jazz",
    "traffic": 200
   },
   {
-   "term": "lisa",
-   "traffic": 100
+   "term": "hornets x thunder",
+   "traffic": 200
   },
   {
-   "term": "estátua",
-   "traffic": 2000
+   "term": "b3",
+   "traffic": 200
   },
   {
-   "term": "bruno gomes",
+   "term": "chi mcbride",
    "traffic": 1000
   },
   {
-   "term": "franquia",
-   "traffic": 200
+   "term": "wizards x knicks",
+   "traffic": 500
   },
   {
-   "term": "aberto da austrália",
+   "term": "cruzeiro",
+   "traffic": 1000
+  },
+  {
+   "term": "andy serkis",
    "traffic": 100
   },
   {
-   "term": "al taawon x al faisaly",
+   "term": "raptors x warriors",
+   "traffic": 2000
+  },
+  {
+   "term": "novela quem ama cuida",
    "traffic": 500
   },
   {
-   "term": "notícias automotivas",
-   "traffic": 500
-  },
-  {
-   "term": "willian josé",
-   "traffic": 500
-  },
-  {
-   "term": "charles iii",
+   "term": "pedágio",
    "traffic": 100
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 166,
-  "used_today": 5,
+  "used": 173,
+  "used_today": 12,
   "daily_allowance": 45
  },
  "sources": [
   {
    "name": "Canaltech",
    "feed": "https://canaltech.com.br/rss/",
-   "count": 25,
+   "count": 0,
    "ok": true
   },
   {
@@ -64,19 +64,19 @@
   {
    "name": "TecMundo",
    "feed": "https://rss.tecmundo.com.br/feed",
-   "count": 1,
+   "count": 0,
    "ok": true
   },
   {
    "name": "The Verge",
    "feed": "https://www.theverge.com/rss/index.xml",
-   "count": 9,
+   "count": 10,
    "ok": true
   },
   {
    "name": "Ars Technica",
    "feed": "https://feeds.arstechnica.com/arstechnica/index",
-   "count": 16,
+   "count": 20,
    "ok": true
   },
   {
@@ -88,7 +88,7 @@
   {
    "name": "Popsci",
    "feed": "https://www.popsci.com/feed/",
-   "count": 16,
+   "count": 18,
    "ok": true
   },
   {
@@ -136,7 +136,7 @@
   {
    "name": "Spaceflightnow",
    "feed": "https://spaceflightnow.com/feed/",
-   "count": 2,
+   "count": 3,
    "ok": true
   },
   {
@@ -149,319 +149,279 @@
  "manual": [],
  "stories": [
   {
-   "id": "imentofilmesmcupioresnotasrottentomatoes",
-   "title": "10 filmes do MCU com as piores notas no Rotten Tomatoes",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/entretenimento/filmes-mcu-piores-notas-rotten-tomatoes/",
-   "published": "2026-12-17T20:04:00+00:00",
-   "summary": "10 filmes do MCU com as piores notas no Rotten Tomatoes Não é novidade para ninguém que acompanha a cultura pop que o MCU é uma das franquias mais lucrativas do mundo, sendo responsável por vários sucessos de bilheteria impressionantes. Porém, a fórmula que consagrou o estúdio desde a estreia de Homem de Ferro (2008) nem sempre agradou os especialistas e espectadores, com várias produções obtendo ",
-   "score": 9.34,
-   "why": [
-    "Em alta no Google: franquia",
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/IgJMTNxcu1xEXYGEoVLoHuors90=/1200x675/smart/filters:format(webp):quality(85)/21aeae16-a455-4d77-81ce-f6783e70fda9.png",
-   "text": "Home\n\nListas\n\nTudo sobre Entretenimento\n\n# 10 filmes do MCU com as piores notas no Rotten Tomatoes\n\nPor Jaqueline Sousa • Editado por Jones Oliveira \\| 17/12/2026 às 17:04\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\nCT Link\n\n:quality(85)/21aeae16-a455-4d77-81ce-f6783e70fda9.png)Divulgação/Marvel Studios\n\nNão é novidade para ninguém que acompanha a cultura pop que o MCU é uma das franquias mais lucrativas do mundo, sendo responsável por vários sucessos de bilheteria impressionantes. Porém, a fórmula que consagrou o estúdio desde a estreia de **Homem de Ferro**(2008) nem sempre agradou os especialistas e espectadores, com várias produções obtendo **notas baixas** no Rotten Tomatoes.\n\nContinua após a publicidade\n\nPlataforma que funciona como um termômetro da crítica especializada e da audiência em relação a um filme, o Rotten Tomatoes reúne os 39 filmes lançados pelo Marvel Studios, todos com variações de notas que revelam um panorama do que as pessoas pensam sobre aquele título.\n\n**Vingadores: Doutor Destino**, por exemplo, o mais novo lançamento do estúdio, quebrou um recorde infame na plataforma ao se tornar a pior nota de um filme do MCU. A enxurrada de críticas vem em um momento delicado para o estúdio, cuja fórmula de sucesso parece não estar mais chamando a atenção tanto assim.\n\n## Piores notas do MCU no Rotten Tomatoes\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nSeja por excesso de CGI duvidoso ou roteiros confusos, a Marvel tem um lado divisivo que acabou transformando alguns longas da franquia em títulos detestados pelos fãs.\n\nPensando nisso, reunimos a seguir os **10 filmes do MCU com as piores notas no Rotten Tomatoes**, todos disponíveis para streaming no Disney+ para quem quiser tirar as próprias conclusões. Confira a seguir.\n\n### 10\\. Doutor Estranho no Multiverso da Loucura (2022)\n\nEm décima posição do ranking de piores notas do MCU, com 73% de aprovação no Rotten Tomatoes, temos **Doutor Estranho no Multiverso da Loucura**. Dirigido por Sam Raimi, o longa tem um visual marcante e traz alguns elementos de terror que conquistaram uma parcela do público, mas foi criticado pelo roteiro apressado e pelo excesso de participações especiais.\n\nCom retorno de Benedict Cumberbatch, o filme acompanha o feiticeiro tentando proteger a jovem America Chavez (Xochitl Gomez), que possui o poder de viajar entre realidades, enquanto ela é perseguida pela Feiticeira Escarlate (Elizabeth Olsen).\n\n### 9\\. Homem de Ferro 2 (2010)\n\nContinua após a publicidade\n\nCom 72% de aprovação no Rotten Tomatoes, **Homem de Ferro 2** tentou repetir o sucesso do filme que apresentou ao mundo Robert Downey Jr. como Tony Stark, mas acabou deixando a desejar. Sem vilões fortes e apostando em tramas forçadas da S.H.I.E.L.D., o longa não conseguiu se firmar entre os melhores do MCU, apesar das cenas de ação marcantes.\n\nEm Homem de Ferro 2, Tony Stark lida com as consequências de ter sua identidade como Homem de Ferro revelado ao mundo. Enquanto isso, ele luta contra um envenenamento misterioso causado pelo reator em seu peito e a ameaça de vingança do físico russo Ivan Vanko (Mickey Rourke).\n\n### 8\\. O Incrível Hulk (2008)\n\nContinua após a publicidade\n\nMuita gente esquece que **O Incrível Hulk** chegou ao mesmo tempo que Homem de Ferro inaugurou o MCU tal qual o conhecemos hoje em dia, e parte disso vem do triste desempenho do filme entre a crítica e o público. No Rotten Tomatoes, o filme tem uma média de 68%, com críticas voltadas para visuais genéricos, roteiro repetitivo e um desenvolvimento ruim dos personagens.\n\nNo longa, o cientista Bruce Banner (Edward Norton) vive fugindo do Exército dos Estados Unidos enquanto tenta encontrar uma cura para a radiação gama que o transforma em uma criatura verde e raivosa chamada Hulk.\n\n### 7\\. Thor: O Mundo Sombrio (2013)\n\nContinua após a publicidade\n\nMais um filme do MCU que teve uma das piores notas da franquia no Rotten Tomatoes foi **Thor: O Mundo Sombrio**. Segundo filme solo do herói vivido por Chris Hemsworth, o longa tem uma média de 67% na plataforma, sendo criticado pela trama confusa, um vilão sem carisma e pouco aproveitamento da relação do herói com Jane Foster (Natalie Portman).\n\nEm Thor: O Mundo Sombrio, o Deus do Trovão precisa proteger os Nove Reinos do aterrorizante Malekith, que planeja usar uma arma poderosa para mergulhar o universo em uma escuridão eterna, uma magia que acaba infectando a amada de Thor, Jane. Mas para tentar salvá-la e ainda impedir a destruição do universo, Thor se vê obrigado a formar uma aliança com seu irmão trapaceiro Loki (Tom Hiddleston).\n\n### 6\\. Thor: Amor e Trovão (2022)\n\nContinua após a publicidade\n\nCom uma nota mais baixa que Thor: O Mundo Sombrio, o quarto filme do herói, **Thor: Amor e Trovão**, também está entre as piores médias de aprovação do MCU no Rotten Tomatoes. O longa possui uma média de 64% na plataforma devido ao exagero no humor pastelão, que prejudica os arcos mais dramáticos do filme.\n\nNa trama, acompanhamos Thor tentando encontrar um novo propósito após os eventos de Vingadores: Ultimato (2019), mas sua paz é interrompida quando Gorr, o Carniceiro (Christian Bale) aparece querendo exterminar todas as divindades do universo. Para impedir isso, o Deus do Trovão se junta com a Valquíria (Tessa Thompson) e sua ex-namorada Jane para formar um plano de contenção.\n\n### 5\\. As Marvels (2023)\n\nContinua após a publicidade\n\nUm dos fracassos mais amargos e recentes do MCU é o filme **As Marvels**, que trouxe de volta a atriz Brie Larson na pele da Capitã Marvel. Com 63% de aprovação no Rotten Tomatoes, o filme até foi elogiado pela química entre o trio de protagonistas, mas deixou a desejar com uma vilã fraca e pelo excesso de referências a outras produções da franquia que atrapalharam o entendimento completo da trama.\n\nNo filme, Carol Danvers (Larson) se junta a Monica Rambeau (Teyonah Parris) e Kamala Khan (Iman Vellani) para impedir a vilã Dar-Benn (Zawe Ashton) de destruir planetas, enquanto tentam descobrir o que fez seus poderes se cruzarem, fazendo com que elas troquem de lugar toda vez que são utilizados.\n\n### 4\\. Eternos (2021)\n\nContinua após a publicidade\n\nCom a premiada diretora Chloé Zhao na direção, **Eternos** era a promessa do MCU para o momento pós-Ultimato da franquia, mas acabou não dando muito certo. O longa tem uma das médias mais baixas do estúdio no Rotten Tomatoes: somente 48%.\n\nCriticado pelo ritmo arrastado e pela falta de desenvolvimento de personagens que estavam sendo apresentados pela primeira vez no MCU, Eternos conta a história de um grupo de seres imortais criados pelos Celestiais que viveram escondidos na Terra por milhares de anos. Quando a ameaça dos Deviantes surge, eles se veem obrigados a se reunir para proteger a humanidade.\n\n### 3\\. Capitão América: Admirável Mundo Novo (2025)\n\nContinua após a publicidade\n\nOutro filme recente do MCU que não caiu no gosto da crítica e nem do público foi **Capitão América: Admirável Mundo Novo**. Quarto filme do herói, agora com Anthony Mackie empunhando o escudo azul e vermelho, o longa tem uma média de 47% de aprovação no Rotten Tomatoes, sofrendo pela trama desconexa, cenas de ação nada inspiradas e uma tensão política inexistente.\n\nEm Admirável Mundo Novo, Sam Wilson (Mackie) assume oficialmente o escudo do Capitão América, envolvendo-se em um incidente internacional relacionado ao recém-eleito presidente dos EUA, Thaddeus Ross (Harrison Ford). Em meio à crise, ele participa de disputas globais que resultam na descoberta de uma conspiração.\n\n### 2\\. Homem-Formiga e a Vespa: Quantumania (2023)\n\nContinua após a publicidade\n\n**Homem-Formiga e a Vespa: Quantumania** prometia abrir uma nova fase do estúdio nos cinemas, mas o resultado foi um dos mais desastrosos da história do MCU. O longa tem apenas 46% de aprovação no Rotten Tomatoes, uma das notas mais baixas da história da Marvel.\n\nSem o charme despretensioso dos dois primeiros filmes do herói e mais focado em preparar o terreno para produções do futuro, Quantumania acompanha Scott Lang (Paul Rudd) e companhia em uma aventura pelo Reino Quântico, onde precisam enfrentar o tirano Kang, o Conquistador (Jonathan Majors) para conseguir voltar para casa.\n\n### 1\\. Vingadores: Doutor Destino (2026)\n\n**Vingadores: Doutor Destino** mal chegou aos cinemas e já está batendo um recorde negativo para o MCU com a pior estreia de um filme da franquia no Rotten Tomatoes. A média do longa na plataforma está em 44% até o momento, podendo variar à medida que novas críticas forem adicionadas.\n\nUm grande crossover de heróis famosos da Marvel, o novo filme dos Vingadores marca o retorno de Robert Downey Jr. ao MCU no papel do vilão, enquanto a equipe de superpoderosos se une para impedir um desastre multiversal. O longa vem sendo criticado pelo excesso de personagens e subtramas, dependência excessiva da nostalgia e diluição do peso emocional relacionado a filmes do passado.\n\n## O pior lado do MCU\n\nCom vários sucessos no currículo, o MCU também tem um lado sombrio que Kevin Feige certamente gostaria de apagar da memória pelo péssimo desempenho. Para além dos filmes, aproveite também para relembrar as 6 piores séries da Marvel, segundo público e crítica.",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/IgJMTNxcu1xEXYGEoVLoHuors90=/1200x675/smart/filters:format(webp):quality(85)/21aeae16-a455-4d77-81ce-f6783e70fda9.png",
-    "https://tl.ctcdn.com.br/DPGU6b84AR14JH8G_LJlVanWWgs=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "MCU",
-    "Rotten",
-    "Tomatoes"
-   ],
-   "searches": []
-  },
-  {
-   "id": "derrubaoprecodegodofwarlaufeydeps5nochao",
-   "title": "Menos de R$ 300: KaBuM! derruba o preço de God of War Laufey de PS5 no chão",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/games/menos-de-r-300-kabum-derruba-o-preco-de-god-of-war-laufey-de-ps5-no-chao/",
-   "published": "2026-12-17T18:44:12+00:00",
-   "summary": "Menos de R$ 300: KaBuM! derruba o preço de God of War Laufey de PS5 no chão Os fãs da franquia da Santa Monica Studio já podem garantir a mídia física do próximo grande exclusivo de PlayStation pagando bem menos que o preço cheio de lançamento. God of War Laufey para PlayStation 5 coloca os jogadores no controle da guerreira Faye em um capítulo inédito que expande a mitologia da série com foco em ",
-   "score": 7.85,
-   "why": [
-    "Em alta no Google: franquia"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/9eH4SYNDukOgtb9rRoMZdRHFSBA=/1200x675/smart/filters:format(webp):quality(85)/f2429b62-e893-4d93-9dd3-4ea32d255da4.jpg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Games\n\n# Menos de R$ 300: KaBuM! derruba o preço de God of War Laufey de PS5 no chão\n\nPor Canaltech Ofertas \\| 17/12/2026 às 15:44\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctup/ \"CTUP\")\n\n:quality(85)/f2429b62-e893-4d93-9dd3-4ea32d255da4.jpg)Reprodução/PlayStation\n\nOs fãs da franquia da Santa Monica Studio já podem garantir a mídia física do próximo grande exclusivo de PlayStation pagando bem menos que o preço cheio de lançamento. **God of War Laufey para PlayStation 5** coloca os jogadores no controle da guerreira Faye em um capítulo inédito que expande a mitologia da série com foco em agilidade, magia e novos panteões.\n\nContinua após a publicidade\n\nA oportunidade para assegurar a sua cópia com economia real está no KaBuM!. Aplicando o **cupom CHAMAOPAI** no carrinho e optando pelo **pagamento à vista no PIX**, o valor do jogo **cai de R$ 399,00 para apenas R$ 278,30**. Conseguir mais de R$ 120 de desconto em um lançamento de peso da Sony ainda durante a pré-venda é uma chance rara para colecionadores e fãs de mídia física.\n\nCompre agora God of War Laufey barato e antecipado\n\n## Como é God of War Laufey para PS5?\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nA trama de God of War Laufey acompanha Faye, a esposa de Kratos e mãe de Atreus, em eventos que ocorrem paralelamente aos jogos God of War (2018) e Ragnarök. Após sua morte, ela desperta inesperadamente no Todo-Tempo (Everywhen), o pós-vida dos deuses, e descobre que os planos que deixou para proteger sua família estão em risco. Para salvá-los, ela contará com aliados inéditos como Rue (um conjunto de fitas guardiãs encantadas) e Phranque (um cubo cósmico protetor), enfrentando divindades de outras mitologias, como Sekhmet e Begtse.\n\nNa jogabilidade, o título promete oxigenar a fórmula da série ao unir a brutalidade moderna da fase nórdica com uma mobilidade mais ágil, incorporando magias próprias e controle de grupo. Desenvolvido especialmente para o PS5, o jogo aproveita todo o poder do console com resolução 4K HDR, carregamentos ultrarrápidos via SSD, áudio espacial Tempest 3D AudioTech e integração completa com a resposta tátil e os gatilhos adaptáveis do controle DualSense, além de localização total em português brasileiro (dublagem e legendas).\n\n### Especificações Completas:\n\n- Título: God of War Laufey (Mídia Física)\n- Plataforma: PlayStation 5\n- Desenvolvedora: Santa Monica Studio\n- Gênero: Ação e Aventura\n- Modo de Jogo: Single-player, não requer PS Plus\n- Idiomas: Dublagem e legendas em português brasileiro (além de diversos outros idiomas)\n- Recursos do PS5: 4K com HDR, SSD de alta velocidade, Tempest 3D AudioTech, resposta tátil e gatilhos adaptáveis do DualSense\n- Data de Lançamento: 20 de maio de 2027 (produto em pré-venda com envio a partir do lançamento)\n\n## Vale a pena comprar God of War Laufey na pré-venda?\n\nA expectativa da comunidade é alta, tanto que o título foi indicado a Jogo Mais Aguardado no The Game Awards 2026. Para quem já tem certeza de que vai jogar no lançamento e prefere ter a caixinha na estante, garantir a pré-venda por R$ 278,30 no PIX com o cupom CHAMAOPAI no KaBuM! faz muito sentido, já que dificilmente o jogo aparecerá mais barato perto da estreia (quando o preço padrão gira em torno de R$ 399).\n\nGod of War: Ragnarok por menos de R$ 300 é uma oferta imperdível para fãs da franquia.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/9eH4SYNDukOgtb9rRoMZdRHFSBA=/1200x675/smart/filters:format(webp):quality(85)/f2429b62-e893-4d93-9dd3-4ea32d255da4.jpg",
-    "https://tl.ctcdn.com.br/BQ8JXk5xMZFP3uPXLvoq-Pi6mn0=/216x0/e6220043-ae7b-4bbe-b486-19e4ce1b8dc1.png",
-    "https://tl.ctcdn.com.br/gRmi2jIkiGkN64Kmw7XHcHGmg-Q=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "R",
-    "300",
-    "KaBuM"
-   ],
-   "searches": []
-  },
-  {
-   "id": "icrosoftsfasterlighterrustbasedxboxpcapp",
-   "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
-   "published": "2026-12-17T14:10:45+00:00",
-   "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
-   "score": 7.42,
-   "why": [
-    "3 sites cobrindo"
-   ],
-   "also_in": [
-    {
-     "source": "Popsci",
-     "url": "https://www.popsci.com/technology/turn-iphone-into-ipod-app-podtunes/"
-    },
-    {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/"
-    }
-   ],
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Rust_Xbox_PC_App_Microsofts_Launch_Comparison-1024x348.png",
-   "text": "Iron efficiency\n\n# Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app\n\nMicrosoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.\n\nNick Indge\n–\nDec 17, 2026 9:10 AM\\| 73\n\n...\n\n...\n\n...\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client.jpg)\n\nThe new Rust-based Xbox client running on the ASUS ROG Xbox Ally.\n\nThe new Rust-based Xbox client running on the ASUS ROG Xbox Ally.\n\nA new Rust version of Microsoft’s Xbox PC application is available for eligible Xbox Insider members. The Rust rewrite comes after Microsoft’s November pledge for a “faster, simpler Xbox experience.” The update claims massive efficiency gains, with up to a 60 percent improvement in initial load times and up to a 70 percent reduction in memory consumption. Microsoft’s tests compare the new Rust version of the app with the November redesign update, which improved on the base package. I have a compatible machine that hasn’t been fired up since August, so I thought it might make a fun little exploratory piece to compare that baseline with real-world figures for the new Rust app.\n\nI set out to test the new Rust rewrite on my Asus ROG Xbox Ally. The original one—not any of the other confusing model names that have come since. The Ally is good hardware and a perfect testing ground for our purposes. It just never got much love with a Steam Deck at my house. Windows is what brings the ROG down a peg or two—you’re constantly fighting to feel like you’re using a handheld and not just some portable Windows 11 unit. Hopefully this Rust update can cut some jank and make things feel a little more fluid. And hey, there’s always Bazzite if this whole thing doesn’t work out.\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/12/Rust_Xbox_PC_App_Microsofts_Launch_Comparison.png)\n\nMicrosoft’s own comparison between loading times of the Xbox app.\n\nCredit:\nMicrosoft\n\nMicrosoft’s own comparison between loading times of the Xbox app.\n\nCredit:\n\nMicrosoft\n\nNoticeable drops in memory use would be a huge plus for the ROG Xbox Ally. Considering that the handheld only has 16GB of RAM and Windows 11 can occupy as much as a quarter of that at any given time, we’ll take the savings wherever they can be found.\n\n## Methods\n\nMicrosoft’s Xbox Labs page doesn’t include any methodology in its memory measurements or benchmarking beyond the hardware used, so we’ll measure our own numbers on the base install on this ROG Xbox Ally against the latest update. Since Microsoft’s numbers compared performance against the November update, we should at least see gains similar to what Microsoft reported.\n\nI wouldn’t call this the most scientific method, but it works for our purposes. After powering on the system, I turned off automatic updating from Windows Update and the Microsoft Store to preserve the old build, then tested three different versions. I tested the version installed in August after a factory restore (I purposely kept the Internet disconnected during Windows setup), the latest Xbox app update from the Microsoft Store, and the new Rust build from the Xbox Insider program. For each, I used a stopwatch to measure how long it took from clicking launch to a fully rendered, running app. Once the last image populated on the page, I hit stop. Again, it’s not the most precise method, but the results were consistent.\n\nI ran five launches per build, recorded the times, and used the median result. Between each launch test, I closed the Xbox application and any remaining processes in Task Manager. All of the tests were completed with an active Internet connection, but automatic Windows and Microsoft Store updates were turned off. All tests were completed on Windows 11 25H2, build 26200.8655 and the desktop Xbox app, rather than the Xbox Full Screen Experience that comes with the ROG Xbox Ally. I kept the handheld on a powered dock in desktop mode through all of the tests, and the Armoury Crate software that comes on the handheld was set to Performance Mode for all tests.\n\n## Startup performance\n\nThe difference in startup times between the legacy client and the current standard client wasn’t particularly interesting. They were better, but only by 9.4 percent. Then there’s the Rust build. I was crossing my fingers that we might see something close to Microsoft’s advertised numbers between the oldest version of the client and the Rust version, but that wasn’t the case. Rust actually smashed the performance of the other two builds, showing an 81.6 percent improvement in startup time between the oldest client and the Rust preview, and a difference of 79.6 percent between the newer client and the preview. Microsoft’s own Rust testing on the newer ROG Ally X20 was logged at 1.7 seconds, so a time of 1.84 seconds on this hardware is right in the pocket.\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/12/Xbox_Rust_PC_App_Startup_Performance_Graph.png)\n\nThe improvement in load times was shocking.\n\nCredit:\nNick Indge\n\nThe improvement in load times was shocking.\n\nCredit:\n\nNick Indge\n\n## Memory consumption\n\nTo measure differences in RAM usage, I launched the program, left the Xbox app to do its thing for 60 seconds, then checked the running processes in Task Manager and recorded the results for each build. To measure any differences in post-navigation RAM consumption, I completed the same set of tasks in the same order on each build. From the home screen, I navigated to Library, Game Pass, Store, back to Library, opened two individual game detail pages, and then headed back to home. At the end of each round, I again recorded the readings from Task Manager.\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/12/Xbox_Rust_PC_App_Startup_Memory_Graph.png)\n\nHaving more accessible RAM is always a good thing these days.\n\nCredit:\nNick Indge\n\nHaving more accessible RAM is always a good thing these days.\n\nCredit:\n\nNick Indge\n\nBoth the old August client and the current standard client seemed to perform similarly, while the Rust application consumed 87.6 percent less memory at idle and 83 percent less following navigation. Coupled with the loading-time results we already recorded, these are massive efficiency gains for the Xbox PC suite. Interestingly, the footprint from WebView2 remained practically the same following navigation on the traditional clients. Almost all the added memory consumption occurred within the Xbox process itself, meaning the improvements go beyond gains from removing WebView2. Both of the old clients spawned eight WebView2 processes, while the Rust client didn’t create any.\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/12/Xbox_Rust_PC_App_Idle_Memory_Breakdown.png)\n\nThat’s a substantial difference in processes.\n\nCredit:\nNick Indge\n\nThat’s a substantial difference in processes.\n\nCredit:\n\nNick Indge\n\n## Thoughts\n\nWhether it be Rust or something like native WinUI 3 in the new Windows Search, the move away from browser-based desktop interfaces is happening. Last week, Discord launched its new Rust-based Discord Phoenix initiative for Nitro subscribers with similar promises of performance and loading upgrades.\n\nThe performance and resource upgrades are a massive quality-of-life improvement on hardware like the ROG Xbox Ally. The removal of loading lag goes a long way toward improving the overall user experience. I can’t say I’ll reach for it over my Steam Deck just yet, but it is encouraging to see results that exceeded my expectations. It’s a good step toward making this dedicated handheld feel more like a dedicated device and less like a Windows 11 box with controls slapped on the sides, but without a specific mobile version of the OS, I think there’s always going to be a little bit of a square peg in a round hole feeling. While I haven’t had the time for extended stability testing, I never had any hangs or issues when exploring around in the new program or launching games.\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/12/Xbox_Rust_App_PC_Xbox_Labs.png)\n\nThe Xbox Labs build should be the one you want.\n\nCredit:\nMicrosoft\n\nThe Xbox Labs build should be the one you want.\n\nCredit:\n\nMicrosoft\n\nThose interested in trying the new Rust Xbox PC app will have to sign up for the Xbox Insider program and join the Xbox Labs group. After downloading and installing the Xbox Insider Hub on my system, I went back to the Xbox app in the Microsoft Store to check for updates, and there was a new update waiting for me. This is still considered an experimental build, so it could misbehave on some hardware setups. Users who run into issues with the new client can follow Microsoft’s “ How to switch back” instructions to return to a mainline release.\n\n[](https://arstechnica.com/author/nickindge/)\n\nNick Indge Senior Technology Reporter\n\nNick Indge Senior Technology Reporter\n\nNick Indge is a Senior Technology Reporter at Ars Technica covering hardware, embedded systems, and self-hosted infrastructure. A former security investigator turned tech writer, he writes to help readers escape subscription traps and regain ownership of their digital lives. He lives in Chicagoland with his family and a goofball husky.\n\n73 Comments\n\nComments\n\nForum view\n\nLoading comments...\n\nPrev story\n\nNext story\n\nMost Read\n\n1. [](https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/)\n\n1. Voyager 1 stopped communicating, so NASA tried turning it off and on again\n\n2. 2. LG TV firmware suggests performance tuned for reviews site, not real-life content\n\n3. 3. Noise complaints soar as delivery drones reach more US cities, FAA data shows\n\n4. 4. Everyone's pivoting to military space—except this deep space startup\n\n5. 5. Google’s hard stance on AI search in schools just cost it $1 billion",
-   "text_source": "firecrawl",
-   "images": [
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client-1152x648.jpg",
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client-640x361.jpg",
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Rust_Xbox_PC_App_Microsofts_Launch_Comparison-1024x348.png",
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Xbox_Rust_PC_App_Startup_Performance_Graph-1024x767.png",
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Xbox_Rust_PC_App_Startup_Memory_Graph-1024x757.png",
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Xbox_Rust_PC_App_Idle_Memory_Breakdown-1024x766.png",
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Xbox_Rust_App_PC_Xbox_Labs-1024x796.png",
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/10/5814.jpg",
-    "https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069-500x500.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "Microsoft",
-    "Rust-based",
-    "Xbox"
-   ],
-   "searches": []
-  },
-  {
-   "id": "metavairesolverproblemascomaclaroporvoce",
-   "title": "IA da Meta vai resolver problemas com a Claro por você",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/telecom/ia-da-meta-vai-resolver-problemas-com-a-claro-por-voce/",
-   "published": "2026-12-17T19:43:41+00:00",
-   "summary": "IA da Meta vai resolver problemas com a Claro por você Os clientes da Claro poderão usar o Muse , agente pessoal de inteligência artificial (IA) da Meta, para resolver pendências com a operadora. A ferramenta poderá agendar visitas técnicas e solicitar a ativação do roaming internacional em nome do consumidor. A novidade é fruto de uma integração entre o Muse e a Blip, plataforma de inteligência c",
-   "score": 6.16,
+   "id": "hropicclaudeconjecturesbiologyhypotheses",
+   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+   "published": "2026-12-18T13:00:03+00:00",
+   "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
+   "score": 6.71,
    "why": [
     "2 sites cobrindo",
     "Tema de alto interesse"
    ],
    "also_in": [
     {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/ia-eh-revolucionaria-mas-nao-pelo-motivo-que-vendem-para-voce/"
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
     }
    ],
-   "image": "https://tl.ctcdn.com.br/vCyZVsEPRn_hujwV5h6Oe9_Bs8Q=/1200x675/smart/filters:format(webp):quality(85)/8c33a4c8-e85f-4163-8727-b895e352c656.png",
-   "text": "IA da Meta vai resolver problemas com a Claro por você Os clientes da Claro poderão usar o Muse , agente pessoal de inteligência artificial (IA) da Meta, para resolver pendências com a operadora. A ferramenta poderá agendar visitas técnicas e solicitar a ativação do roaming internacional em nome do consumidor. A novidade é fruto de uma integração entre o Muse e a Blip, plataforma de inteligência conversacional. O Minha Claro será o primeiro serviço no Brasil a adotar a tecnologia por meio dessa parceria. Como a IA da Meta vai atender clientes da Claro? A proposta é que o consumidor possa resolver questões com a operadora sem precisar recorrer diretamente aos seus canais de atendimento. O próprio agente de IA ficará responsável pelo contato com a empresa. Se o cliente precisar agendar a instalação da internet em casa, por exemplo, o Muse poderá verificar os compromissos na agenda pessoal do usuário e encontrar um horário disponível com a operadora. Após a aprovação do consumidor, a IA concluirá o agendamento. Já em uma viagem internacional, o usuário poderá pedir ao Muse que solicite a ativação do roaming de voz e dados da Claro. As etapas de validação e aceite dos termos de uso poderão ser realizadas na própria conversa com o assistente. Atendimento por agentes de IA deve chegar a outras empresas A iniciativa faz parte do chamado comércio agêntico, modelo no qual ferramentas de inteligência artificial têm autonomia para interagir com empresas e executar tarefas em nome dos consumidores. Segundo Renata Gagetti, vice-presidente de Produtos da Blip, as empresas precisarão se preparar para uma mudança no comportamento dos clientes, que poderão delegar parte das suas interações com as marcas aos assistentes pessoais de IA. A Blip pretende levar a tecnologia a outras empresas além da Claro e afirma que já há interesse de marcas de diferentes setores na integração.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "text": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI company said its in-house scientists used teams of \"thousands of Claude agents\" to analyze publicly available genomics data and suggest new hypotheses. The agents were usually only given \"high-level guidance\" to search for \"anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of … Read the full story at The Verge.",
    "text_source": "rss",
    "images": [
-    "https://tl.ctcdn.com.br/vCyZVsEPRn_hujwV5h6Oe9_Bs8Q=/1200x675/smart/filters:format(webp):quality(85)/8c33a4c8-e85f-4163-8727-b895e352c656.png",
-    "https://tl.ctcdn.com.br/ZP2rv_O0mShjPVaFTg_b9aTaW3o=/0x0/filters:format(webp):quality(85)/1a06d835-5d0d-4637-a37d-4bd1cf76a68c.png"
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
    ],
    "videos": [],
    "keywords": [
-    "Meta",
-    "Claro"
+    "Claude"
+   ],
+   "searches": [
+    "claude",
+    "claude code",
+    "claude верификация",
+    "claude code free",
+    "claude code tutorial",
+    "claude подписка"
+   ]
+  },
+  {
+   "id": "mtechnologyturniphoneintoipodapppodtunes",
+   "title": "New app resurrects the iPod on your iPhone",
+   "source": "Popsci",
+   "url": "https://www.popsci.com/technology/turn-iphone-into-ipod-app-podtunes/",
+   "published": "2026-12-17T20:00:00+00:00",
+   "summary": "With PodTunes, users can stream music through interfaces that mimic different eras of Apple's iconic device. The post New app resurrects the iPod on your iPhone appeared first on Popular Science .",
+   "score": 5.65,
+   "why": [
+    "2 sites cobrindo",
+    "Tema de alto interesse"
+   ],
+   "also_in": [
+    {
+     "source": "Techcrunch",
+     "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/"
+    }
+   ],
+   "image": "https://www.popsci.com/wp-content/uploads/2026/12/PodTunes-Years-Four-Pods.png?quality=85",
+   "text": "# New app resurrects the iPod on your iPhone\n\nPodTunes offers four distinct eras of iTunes aesthetics for users. **Credit: Small Trail Studio**\n\nIt’s tough for diehard fans to admit, but many of the most recent releases from Big Tech have generated more stress than excitement. The surveillance concerns, needless artificial intelligence additions, and skyrocketing prices often overshadow what the latest products themselves can do. It’s unclear when (or if) things will get back on track, but until then, at least there are people dedicated to recapturing that “Glory Days” feeling from the software of yesteryear.\n\nDuring this odd time in tech history, it’s still somewhat ironic that a new app called PodTunes is specifically designed to retrofit the latest Apple smartphones with the company’s throwback aesthetics. Instead of the newest iOS layout, PodTunes by Small Trail Studio offers users a choice of music player skins spanning four distinct generations of iPods. There is the classic, monochrome white and mechanical wheel of 2001, a touch control variation from 2003, a color screen variant from 2005 boasting album art, and the aluminum vibe of 2007. Early adopters of the iPhone Duo also have the added feature of unfolding their device to see the original iTunes layout for their music library.\n\nThere are a few catches, of course. The app is restricted to iPhones and iPads, and it is only integrated with Apple Music. While the 2001 iPod variant is free, more customizable skins and era-specific features will cost a one-time purchase of $9.99. Paying for premium also allows users to import AAC and MP3 files to play tracks offline. That’s a relatively small price to pay compared to shelling out extra cash to buy and maintain an old-school iPod. Simply obtaining one of the players can easily set you back anywhere from $200 to $600 on eBay.\n\nApple released the original iPod in 2001, just 10 months after the debut of iTunes. It remains the company’s longest running product line, with over 450 million sold by the time of the device’s retirement in 2022.\n\n### Best of What’s New 2026\n\nThe 60 greatest innovations of the year.\n\nSee it",
+   "text_source": "firecrawl",
+   "images": [
+    "https://www.popsci.com/wp-content/uploads/2026/12/PodTunes-Years-Four-Pods.png?quality=85",
+    "https://www.popsci.com/wp-content/uploads/2026/12/PodTunes-Years-Four-Pods.png?quality=85&w=1200",
+    "https://www.popsci.com/wp-content/uploads/2026/12/PodTunes-Years-Four-Pods.png?quality=85&w=2000",
+    "https://www.popsci.com/wp-content/uploads/2026/12/best-of-whats-new-popular-science-2026.png?quality=85&w=300"
+   ],
+   "videos": [],
+   "keywords": [
+    "app",
+    "resurrects",
+    "iPod"
    ],
    "searches": []
   },
   {
-   "id": "ombateriagiganteeiaqueajudanalicaodecasa",
-   "title": "Xiaomi lança tablet com bateria gigante e IA que ajuda na lição de casa",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/tablet/xiaomi-lanca-tablet-com-bateria-gigante-e-ia-que-ajuda-na-licao-de-casa/",
-   "published": "2026-12-18T15:01:16+00:00",
-   "summary": "Xiaomi lança tablet com bateria gigante e IA que ajuda na lição de casa A Xiaomi apresentou o Redmi Pad 3 , novo tablet intermediário que aposta em recursos de inteligência artificial (IA) para conquistar o público estudantil. O aparelho combina uma bateria de 10.000 mAh com ferramentas que ajudam a resolver exercícios, explicar conteúdos e até corrigir tarefas escolares. O dispositivo também traz",
-   "score": 4.97,
+   "id": "2openaichatgptskydivewindowsvoicecontrol",
+   "title": "ChatGPT’s Skydive voice control is now on Windows",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "published": "2026-12-18T23:04:08+00:00",
+   "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
+   "score": 4.34,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/0aIyMQcV4BxPUFwr2IRI4Jok_oU=/1200x675/smart/filters:format(webp):quality(85)/b18f5e7f-2259-4f52-831e-485dd3945dab.webp",
-   "text": "Home\n\nNotícias\n\nTudo sobre Tablet\n\n# Xiaomi lança tablet com bateria gigante e IA que ajuda na lição de casa\n\nPor João Melo \\| 18/12/2026 às 12:01\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/b18f5e7f-2259-4f52-831e-485dd3945dab.webp)Divulgação/Xiaomi\n\nA Xiaomi apresentou o **Redmi Pad 3**, novo tablet intermediário que aposta em recursos de inteligência artificial (IA) para conquistar o público estudantil. O aparelho combina uma bateria de 10.000 mAh com ferramentas que ajudam a resolver exercícios, explicar conteúdos e até corrigir tarefas escolares.\n\nContinua após a publicidade\n\nO dispositivo também traz uma plataforma educacional própria, chamada **Xiaomi Education Center**, com mais de 200 cursos distribuídos em nove disciplinas. A proposta é transformar o tablet em uma ferramenta de estudo, mas sem deixar de lado atividades de entretenimento.\n\n- **📱 Encontre as melhores promoções de tablets no WhatsApp do CT Ofertas**\n\nEntre os recursos estão diferentes áreas de trabalho para separar os momentos de estudo e lazer, além de **controles parentais remotos**. Os responsáveis podem acompanhar o desempenho dos estudantes e gerenciar o uso do aparelho por meio de um aplicativo integrado ao WeChat.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Redmi Pad 3 tem tela de 90 Hz e bateria\n\nO novo tablet tem uma tela LCD de 11 polegadas com resolução de 2560 x 1600 pixels, densidade de 276 ppi e **taxa de atualização de até 90 Hz**. O painel também alcança brilho máximo de 600 nits e aceita uso com os dedos molhados ou caneta stylus com reconhecimento de até 4.096 níveis de pressão.\n\nPara acompanhar as atividades escolares, o Redmi Pad 3 conta com recursos de proteção ocular, incluindo **detecção de postura e monitoramento do tempo de uso da tela**. O aparelho também tem certificações da TÜV Rheinland relacionadas à redução de luz azul, ausência de cintilação e conforto visual.\n\nO processamento fica por conta do **MediaTek Helio G100-Ultra+**, chip octa-core de 6 nm com frequência de até 2,2 GHz. Há versões com 6 GB ou 8 GB de memória RAM e armazenamento de 128 GB ou 256 GB, expansível em até 2 TB por cartão microSD.\n\n## Bateria de 10.000 mAh e Dolby Atmos\n\nContinua após a publicidade\n\nJá a bateria do novo tablet da Redmi tem **capacidade típica de 10.000 mAh**, embora sua capacidade nominal seja de 9.820 mAh. Segundo a fabricante, o componente permite até 13 horas de reprodução de vídeos online e até 70 dias em espera, com suporte a carregamento de até 18 W.\n\nO conjunto ainda inclui quatro alto-falantes com Dolby Atmos, entrada para fones de ouvido de 3,5 mm e **câmeras de 8 MP na traseira e 5 MP na parte frontal.**\n\nO Redmi Pad 3 começou a ser vendido na China por **1.799 yuans (cerca de R$ 1.526 na cotação atual)** na versão de 6 GB + 128 GB, **1.999 yuans (R$ 1.695)** na configuração de 8 GB + 128 GB e **2.499 yuans (R$ 2.119)** no modelo de 8 GB + 256 GB. A Xiaomi ainda não confirmou datas de lançamento internacional ou preço para o Brasil.\n\nE falando em tablet voltado aos estudos, o **Canaltech** preparou uma lista com 5 aparelhos com bom custo-benefício para você ficar de olho.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "text": "# ChatGPT’s Skydive voice control is now on Windows\n\nOpenAI’s speedy computer use tool is coming to a new platform and will briefly be available on more ChatGPT plans in a limited way.\n\nOpenAI’s speedy computer use tool is coming to a new platform and will briefly be available on more ChatGPT plans in a limited way.\n\nbyJay Peters\n\nDec 18, 2026, 6:04 PM EST\n\n0Comments\n\nPhoto: Allison Johnson / The Verge\n\n[](https://www.theverge.com/authors/jay-peters)\n\nJay Petersis a senior reporter with more than nine years of experience covering technology and video games.\n\nTrinity Player\n\nListen now\n\nListen to this article now\n\n1 min listen\n\n**Powered by** Trinity Audio\n\nEnglishDeutschFrançaisEspañol中文Italiano\n\n1.0x\n\n0.50.60.70.80.91.01.11.21.31.41.51.61.71.81.92.0\n\nOpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it’s now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until January 2nd, subscribers to the ChatGPT Plus ($20 per month) and Business Standard plans can try Skydive for free for one hour per week.\n\n### Related\n\n- ChatGPT’s Skydive is a wild vision of the AI computer future\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\nSkydive lets you use your voice to control what you’re doing on your computer, and OpenAI has touted its speed. My colleague Allison Johnson tested Skydive this week, saying it’s “quick and almost eerie how good it is.” If you want to try Skydive yourself, you’ll have to give it permission to be able to record audio and what’s on your screen, though OpenAI claims it doesn’t save images or audio of your screen.\n\n0 Comments\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Jay Peters\n\n## Most Popular\n\nMost Popular\n\n1. People are going viral turning GPT-6.3 Astra into a surveillance machine\n\n2. The Snap Specs are a disaster\n\n3. Tesla spent 2026 quietly quitting the car business\n\n4. TP-Link changed its name to Arqorem in the US\n\n5. Rivian thinks it can shrink Tesla’s self-driving lead — here’s how\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\\\n\\",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/0aIyMQcV4BxPUFwr2IRI4Jok_oU=/1200x675/smart/filters:format(webp):quality(85)/b18f5e7f-2259-4f52-831e-485dd3945dab.webp",
-    "https://tl.ctcdn.com.br/t8r7mg2Pj8F1CKbCbpQtYrwv9ww=/216x0/89a7f658-cd5f-4037-8cf8-ceb3ae06150d.png",
-    "https://tl.ctcdn.com.br/5ncAYnugtl9JxaVC54eqFR9KRFk=/640x360/smart/filters:format(webp"
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0.012500000000003%2C0%2C99.975%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/JAY_BLURPLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
+    "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
    ],
    "videos": [],
    "keywords": [
-    "IA"
+    "Skydive",
+    "Windows"
    ],
-   "searches": [
-    "ia ia ô",
-    "ia",
-    "ian neves",
-    "iaiao",
-    "iae break",
-    "iang cast"
-   ]
+   "searches": []
   },
   {
-   "id": "ralexacomsuapropriacaixadesominteligente",
-   "title": "ChatGPT quer desbancar Alexa com sua própria caixa de som inteligente",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/produtos/chatgpt-quer-desbancar-alexa-com-sua-propria-caixa-de-som-inteligente/",
-   "published": "2026-12-18T14:43:07+00:00",
-   "summary": "ChatGPT quer desbancar Alexa com sua própria caixa de som inteligente A OpenAI prepara sua primeira caixa de som inteligente com inteligência artificial para disputar espaço com a Alexa. Deve funcionar como uma versão física do ChatGPT , com câmeras, microfones e bateria própria, mas sem tela. O lançamento estava previsto para fevereiro de 2027, mas foi adiado para abril. O dispositivo deve custar",
-   "score": 4.95,
+   "id": "faiinsearchlaunchesanairemovingextension",
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "source": "Techcrunch",
+   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "published": "2026-12-18T22:19:44+00:00",
+   "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+   "score": 4.3,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/MLdp4hHw5K_oGOQAndwicKwUQJQ=/1200x675/smart/filters:format(webp):quality(85)/c9658ea1-b13b-4365-9371-e655b4bb937c.jpeg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Produtos\n\n# ChatGPT quer desbancar Alexa com sua própria caixa de som inteligente\n\nPor Nathan Vieira \\| 18/12/2026 às 11:43\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/c9658ea1-b13b-4365-9371-e655b4bb937c.jpeg)Imagem gerada por IA\n\nA **OpenAI** prepara sua primeira **caixa de som inteligente com inteligência artificial** para disputar espaço com a Alexa. Deve funcionar como uma versão física do **ChatGPT**, com câmeras, microfones e bateria própria, mas sem tela. O lançamento estava previsto para fevereiro de 2027, mas foi adiado para abril.\n\nContinua após a publicidade\n\nO dispositivo deve custar mais de US$ 300 (cerca de R$ 1.536) e faz parte dos planos da **OpenAI** de entrar no mercado de hardware.\n\n- 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas\n\nA proposta é levar os recursos do ChatGPT para além dos celulares e computadores, com um aparelho capaz de interagir com o ambiente e executar tarefas por comandos de voz.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Caixa de som do ChatGPT terá câmeras e microfones\n\nAs informações indicam que o **primeiro produto da OpenAI** terá formato semelhante a uma **rosquinha** e poderá ficar em pé sobre uma mesa. Apesar de não apresentar uma tela, o equipamento deve ter câmeras, microfones e componentes mecânicos móveis.\n\nA bateria interna vai permitir transportar o aparelho pela casa ou pelo ambiente de trabalho sem depender de uma tomada o tempo todo para oferecer acesso ao **assistente de inteligência artificial** em diferentes situações, sem precisar pegar o celular ou abrir o computador.\n\n## Dots e Skydive podem aumentar as funções do aparelho\n\nA **caixa de som** poderá aproveitar novidades recentes do ChatGPT, como os agentes de inteligência artificial **Dots e o Skydive**. Os Dots funcionam como agentes que permanecem ativos e podem executar tarefas, enquanto o Skydive permite controlar um Mac por comandos de voz direcionados ao ChatGPT.\n\nA integração desses recursos poderia transformar a caixa de som em uma espécie de **central de controle**. O usuário poderia, por exemplo, pedir que um agente execute determinada tarefa ou orientar o ChatGPT a realizar uma ação no computador sem precisar estar perto dele.\n\n## OpenAI quer encontrar uma função para empresas\n\nContinua após a publicidade\n\nSegundo o relatório, Greg Brockman, presidente da OpenAI, pediu à equipe responsável pelo hardware que incluísse pelo menos uma **função para empresas**.\n\nA função ainda não foi definida, mas a capacidade de captar imagens e sons do ambiente poderia ser aproveitada em reuniões, por exemplo. O aparelho poderia ajudar a registrar conversas, organizar informações e dar início a tarefas relacionadas aos assuntos discutidos.\n\nOutro rumor é que o **alto-falante inteligente** deve inaugurar uma **família de produtos** com inteligência artificial planejada pela OpenAI. Enquanto isso, testamos a Alexa Plus em português: veja o que muda na prática.\n\n### Fonte\n\nThe Information Android Authority\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "image": "",
+   "text": "**Image Credits:** TechCrunch / Google\n\nAI\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension\n\nSarah Perez\n\n2:19 PM PST · December 18, 2026\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nIn a $1 billion settlement with the U.S. Federal Trade Commission, Google this week said it will allow schools to disable AI features without losing their access to Google Search. Now, the Electronic Frontier Foundation (EFF), the digital rights nonprofit, is pushing the tech giant to let everyone else make that same decision for themselves. In the meantime, it’s offering a new extension that removes AI Overviews from Search.\n\nOn Thursday, the EFF called Google’s push to integrate AI into Search an example of “self-preferencing from a monopolist,” meaning that it believes Google is leveraging its massive search engine to lock customers into its own ecosystem.\n\nWith AI, people can get answers directly from Google itself, without having to visit the websites its search engine links to, the EFF notes. (Google was doing this before AI, too, with Knowledge Panels that scraped snippets of information from the web to answer users’ questions directly on its own site.)\n\nWhile there are alternatives to Google Search on the market—DuckDuckGo and Brave Search let users disable AI features—Google doesn’t offer a similar option. So the EFF built one.\n\nThe organization has introduced Just the Links, a browser extension that lets users turn off AI summaries on both Google and Bing. It works across browsers, including Chrome, Safari, Firefox, Edge, and other Chrome-based browsers like Brave and Vivaldi. On mobile devices, it works on both Firefox and Safari.\n\n**Image Credits:** EFF\n\nAccording to the EFF, the extension blocks the AI Overviews entirely and does not collect or share user data. The group acknowledges, however, that this is only a stopgap. Only users frustrated enough with AI will seek out solutions, while built-in browser tools and settings would have much broader reach.\n\nGoogle previously said that AI and Search were so “deeply integrated” that it couldn’t disable AI while leaving Search accessible. But the EFF points out that the tech giant’s agreement with the FTC undermines that argument, since Google will now offer schools a setting that does exactly that.\n\n“…As a trillion-dollar monopolist, Google must go further to ensure all users have control over AI tools,” the EFF’s blog post reads. The post suggests an implementation that offers granular control, requires no additional installs, and works without requiring users to be logged in. (Google recently updated Search to now require logins for accessing anything beyond page 3 of its search results, which is another matter.)\n\nTopics\n\nAI, AI, Google\n\n_When you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence._\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nSarah Perez\n\nConsumer News Editor\n\nSarah Perez on TwitterSarah Perez on BlueskySarah Perez on MastodonSarah Perez on Linkedin\n\nSarah has worked as a reporter for TechCrunch since August 2011. She joined the company after having previously spent over three years at ReadWriteWeb. Prior to her work as a reporter, Sarah worked in I.T. across a number of industries, including banking, retail and software.\n\nYou can contact or verify outreach from Sarah by emailing sarahp@techcrunch.com or via encrypted message at sarahperez.01 on Signal.\n\nView Bio\n\n2027\n\n**San Francisco**\n\n**Get an Early Peek at the Next TechCrunch Disrupt**\n\nDisrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line.\n\n**Sign up for our waitlist**\n\n**Register Now**\n\n## Most Popular\n\n- ### A new kind of cyberattack is targeting coding agents\n\n  - Russell Brandom\n\n- ### Oracle said it immediately sold Microsoft’s abandoned GPUs\n\n  - Julie Bort\n\n- ### Perplexity raises at $35B valuation with participation from Nvidia\n\n  - Russell Brandom\n\n- ### OpenAI’s Skydive offers high-speed voice-controlled computer use\n\n  - Tim Fernholz\n\n- ### Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams\n\n  - Sarah Perez\n\n- ### This iPhone app re-creates the iPod — and turns the Duo into an iTunes library\n\n  - Sarah Perez\n\n- ### The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’\n\n  - Connie Loizos\n\nKeep reading\n\n**Image Credits:** Lovable\n\nApps\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# Lovable now lets you vibe-code native iOS and Android apps\n\nSarah Perez\n\n10:09 AM PST · December 17, 2026\n\nLovable, the no-code AI builder, announced on Thursday that it now lets users build and launch native iOS and Android apps, not just web applications. The new offering, which is being made available across all of Lovable’s subscription plans, will allow users to build software for app store distribution using the same prompt-based experience.\n\nThe move into native app building follows the company’s April launch of its own mobile app for iOS and Android, which allowed users to vibe-code web apps using voice or text prompts. While making native app building simpler is a win for those with ideas but without programming or design skills, it could also lead to slower review times at the app stores due to a flood of new entrants.\n\n**Image Credits:** Lovable\n\nThe expansion also brings Lovable into closer competition with other vibe-coding platforms like Replit, which added native mobile app building in January, as well as startups like Rork that focused on AI-powered mobile app development. Another rival, Anything, shut down its AI app builder earlier this month, after clashes with Apple’s App Store over its own native app.\n\nWith Lovable’s new functionality, users will be able to turn their existing web apps into native applications, or create new native apps from scratch, the company says. To do so, it brings several functions into one app-building experience, including the prompt-based creation of an app and its back end, account setup, app testing, and app store submission steps.\n\nThe latter can be a complicated process for newcomers, as it involves signing certificates, creating a store listing with screenshots and promotional text, entering information about the app’s privacy practices, creating a test account for reviewers, and wading through the app submission process, Lovable explains.\n\nThe company says that builders will be able to test their apps on their own phones, and Lovable will flag store requirements as they work, allowing them to address issues as they go. If an app reviewer sends feedback, users can paste those notes into Lovable so it can fix whatever the reviewer flagged.\n\n**Image Credits:** Lovable/Nota\n\nThe apps themselves are built with Expo and React Native, which use the phone’s native interface components, Lovable notes. Its team has already used the service to create several apps as side projects and published them to the app stores, including apps like Reforest: Plant Real Trees; Nota: Split Bills; Afterglow Flight; and Dots and Boxes: Pyramid.\n\nLovable says that building a native mobile app uses regular credits, the same as when building on the web. However, from now through the end of the year, adding a first mobile app is free (up to 20 credits, once per account).\n\nTopics\n\nAI, Apps, Lovable\n\n_When you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence._\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nSarah Perez\n\nConsumer News Editor\n\nSarah Perez on TwitterSarah Perez on BlueskySarah Perez on MastodonSarah Perez on Linkedin\n\nSarah has worked as a reporter for TechCrunch since August 2011. She joined the company after having previously spent over three years at ReadWriteWeb. Prior to her work as a reporter, Sarah worked in I.T. across a number of industries, including banking, retail and software.\n\nYou can contact or verify outreach from Sarah by emailing sarahp@techcrunch.com or via encrypted message at sarahperez.01 on Signal.\n\nView Bio\n\n### Newsletters\n\nSee More\n\nSubscribe for the industry’s biggest tech news\n\nKeep reading\n\n**Image Credits:** Meta\n\nAI\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# Meta’s Muse can now make images and videos, so brace for holiday AI slop\n\nLucas Ropek\n\n5:09 PM PST · December 16, 2026\n\nMeta has announced new image- and video-generation capabilities for its popular consumer agent Muse.\n\nFounder and CEO Mark Zuckerberg revealed the update in a social media post Wednesday, unveiling two new AI models that make the newfound media-generating capabilities possible: Muse Video 2 and Muse Image 2, both of which were developed by Meta’s Superintelligence Labs.\n\nAs you might expect, Meta’s models allow users to create videos and pictures via prompt from inside their Muse app. A promotional video shows a person telling the agent to “create a video of me and my Muse, DJing a packed ’90s warehouse rave.” The app dutifully generates the scene.\n\nThe app also allows users to edit and iterate videos once they’ve been created. In an additional promotional video, a Muse user is seen prompting the app to edit a video of a man getting sprayed in the face with steam. “Party hat on guy with glasses” and then “swap steam for confetti,” the user writes. The app then transmogrifies the scene with the requested changes.\n\nMeta is marketing these new capabilities as a “creative studio” that small businesses can use to create ads and that “creators” can use to generate anything from “a meme to a longer-form narrative video.”\n\nWhile the video model can only generate videos up to 30 seconds long, Meta says that it can string together a broader set of micro-videos into a longer narrative if given the right prompt. Muse can also generate consistent characters and settings across these videos, the company claims. “When you ask Muse for a new scene, you can give it an image or video as a reference to help keep the same characters and style,” it says.\n\nThe videos and images are built to be easily shared across Meta’s platforms and messaging channels, so a torrent of new AI slop should probably be expected during the holidays.\n\nMeta launched Muse this summer and, since then, has been working overtime to make the user experience as engaging, useful, and integrated with its ecosystem of apps and consumer hardware as possible. The company launched cute, cuddly avatars for the agent in November, giving them a more approachable persona. It also recently launched Muse Charm, a small wearable that users can use to interact with their agent. Meta has also now announced Muse’s integration with its line of smart glasses.\n\nIn that sense, the new media-generating capabilities seem like a means of advancing Meta’s broader goal here — which is to find new reasons for consumers to use (and continue using) Muse.\n\nTopics\n\nagents, AI, Meta, muse\n\n_When you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence._\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nLucas Ropek\n\nSenior Writer, TechCrunch\n\nLucas Ropek on Twitter\n\nLucas is a senior writer at TechCrunch, where he covers artificial intelligence, consumer tech, and startups. He previously covered AI and cybersecurity at Gizmodo.\n\nYou can contact Lucas by emailing lucas.ropek@techcrunch.com.\n\nView Bio\n\n## Latest in AI\n\nSee More\n\n- \n\nAI\n\n### EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension\n\n  - Sarah Perez\n\n59 minutes ago\n\n- \n\nAI\n\n### Anthropic wants to pace AI development. Wall Street is betting on acceleration.\n\n  - Rebecca Bellan\n\n3 hours ago\n\n- \n\nIn Brief\n\n### OpenAI adds live video chat to ChatGPT\n\n  - Ivan Mehta\n\n7 hours ago\n\nKeep reading\n\n**Image Credits:** Jagmeet Singh / TechCrunch\n\nAI\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# Mercor acknowledges customers paused projects after security incident\n\nJagmeet Singh\n\n12:58 PM PST · December 17, 2026\n\nDays after reports suggested that some of Silicon Valley’s leading AI companies had suspended work with Mercor, the AI data-labeling startup has publicly acknowledged that a security incident prompted some customers to temporarily pause projects.\n\nCEO Brendan Foody took to X on Thursday to address speculation about Mercor’s customer relationships, confirming that the recently reported security incident affected “limited parts” of the startup’s infrastructure.\n\n“We worked with a few of our customers to temporarily pause a small subset of projects as we complete security reviews related to the incident,” Foody wrote, without identifying the affected customers. He added that the startup expected to resume most of the paused projects as early as this week.\n\nFoody said the incident was contained within 24 hours and that Mercor contacted all its customers upon discovering the unauthorized activity. However, he did not elaborate on the nature of the incident in his public details.\n\nWhen reached for comment, Mercor referred TechCrunch to Foody’s statement and declined to elaborate on what data, if any, was compromised or whether any customers had permanently suspended projects or ended their relationships with the startup.\n\nLast week, Forbes reported that Google had paused work with Mercor, subsequently linking the decision on Tuesday to a cyberattack that occurred in late November and may have also affected OpenAI, another prominent customer of the startup.\n\nForbes separately reported on Wednesday that Anthropic had also paused work with Mercor following the incident. At the time, the outlet cited an Anthropic spokesperson as saying the company had no evidence that its AI models or customer data had been compromised.\n\nFoody’s latest statement also addressed allegations surrounding Mercor’s business dealings with China. It comes days after an anonymous account on X that had accused the startup of helping Chinese AI labs distill U.S. models publicly retracted its claims.\n\nThe account, operating under the name “Mercor Employee,” publicly apologized for its allegations and acknowledged that it had falsely presented itself as an employee of the startup and claimed instead to work for a competitor. The account said it had no evidence or reason to believe that Mercor distilled model outputs that were sold to China. It also said some of Mercor’s competitors had reposted its allegations and expressed regret that its claims had been taken as facts.\n\n“Mercor does not distill models for Chinese",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/MLdp4hHw5K_oGOQAndwicKwUQJQ=/1200x675/smart/filters:format(webp):quality(85)/c9658ea1-b13b-4365-9371-e655b4bb937c.jpeg",
-    "https://tl.ctcdn.com.br/t8r7mg2Pj8F1CKbCbpQtYrwv9ww=/216x0/89a7f658-cd5f-4037-8cf8-ceb3ae06150d.png",
-    "https://tl.ctcdn.com.br/V1MS6WbyAbXS6d3OWne77iy3_Go=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Alexa"
-   ],
-   "searches": [
-    "alexandre pires",
-    "alexandre garcia",
-    "alexandre de moraes",
-    "alexa",
-    "alexandre marinho",
-    "alexandre pires espanhol"
-   ]
-  },
-  {
-   "id": "aatrasevaimanterrecursoenviarcomodogmail",
-   "title": "Pressionado, Google volta atrás e vai manter recurso \"Enviar como\" do Gmail",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/apps/pressionado-google-volta-atras-e-vai-manter-recurso-enviar-como-do-gmail/",
-   "published": "2026-12-18T14:02:00+00:00",
-   "summary": "Pressionado, Google volta atrás e vai manter recurso \"Enviar como\" do Gmail O Google voltou atrás na decisão de descontinuar o recurso “Enviar como” do Gmail. Após receber reclamações de usuários, a empresa confirmou que vai manter o suporte ao envio de mensagens por endereços de terceiros e domínios personalizados, inclusive com servidores SMTP externos. A mudança foi anunciada por Chandu Thota, ",
-   "score": 4.91,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/gGICBCjEbgkc-RZVUj3524vjVWs=/1200x675/smart/filters:format(webp):quality(85)/ea76819c-e341-4a02-93fe-e0dcb4e7e06d.png",
-   "text": "Home\n\nNotícias\n\nTudo sobre Apps\n\n# Pressionado, Google volta atrás e vai manter recurso \"Enviar como\" do Gmail\n\nPor Viviane França \\| 18/12/2026 às 11:02\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/ea76819c-e341-4a02-93fe-e0dcb4e7e06d.png)Viviane França/Canaltech\n\nO Google **voltou atrás na decisão** de descontinuar o recurso “Enviar como” do Gmail. Após receber reclamações de usuários, a empresa confirmou que vai manter o suporte ao envio de mensagens por endereços de terceiros e domínios personalizados, inclusive com servidores SMTP externos.\n\nContinua após a publicidade\n\nA mudança foi anunciada por Chandu Thota, vice-presidente de engenharia do Google Workspace, em uma publicação no X e confirmada na documentação oficial do serviço. Segundo o executivo, a revisão da decisão ocorreu após a empresa **receber comentários e exemplos de clientes** sobre a importância da ferramenta na rotina.\n\nCom a mudança, as contas pessoais do Google e as contas gerenciadas pelo Google Workspace poderão continuar usando configurações existentes do “Enviar como”. Quem já utiliza o recurso não precisa fazer nenhuma alteração para manter seu funcionamento.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## O que vai mudar no Gmail em 2027?\n\nA partir de janeiro de 2027, o Google vai encerrar duas ferramentas de integração com contas de e-mail de terceiros na versão web do Gmail:\n\n- **Gmailify:** a funcionalidade que aplicava recursos do Gmail, como proteção contra spam e organização da caixa de entrada, a contas de outros provedores deixará de funcionar;\n\n- **Importação via POP:** a opção “Ver e-mails de outras contas” vai deixar de buscar novas mensagens de endereços externos pelo protocolo POP na versão web.\n\nSegundo o Google, o fim do Gmailify e da importação via POP na web busca incentivar o uso de formas de conexão mais modernas e seguras, além de manter o Gmail inteligente e fácil de usar.\n\nAgora, os recursos que vão continuar funcionando são:\n\n- **Enviar como:** o envio de mensagens por outros endereços do Gmail, endereços de e-mail alternativos e contas de terceiros com domínios personalizados continuará disponível na web e nos aplicativos móveis;\n\n- **Contas externas no celular:** os aplicativos do Gmail para Android, iPhone e iPad continuarão aceitando contas de outros provedores por IMAP ou, no Android, POP. As funcionalidades do Gmailify, porém, não serão aplicadas;\n\n- **Clientes de e-mail externos:** os programas Outlook, Apple Mail e Thunderbird vão continuar acessando contas do Gmail por IMAP e POP. O acesso de desenvolvedores pela Gmail API também não será afetado;\n\n- **Mensagens antigas:** os e-mails importados anteriormente para o Gmail continuarão armazenados na caixa de entrada.\n\nSe você gostou do conteúdo, talvez também se interesse por conferir “ 5 recursos escondidos do Gmail para organizar a sua rotina”.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/gGICBCjEbgkc-RZVUj3524vjVWs=/1200x675/smart/filters:format(webp):quality(85)/ea76819c-e341-4a02-93fe-e0dcb4e7e06d.png",
-    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
-    "https://tl.ctcdn.com.br/KiBgFkVgkQiKaBDl-wCB-xD3JXQ=/640x360/smart/filters:format(webp"
+    "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+    "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?w=1024",
+    "https://techcrunch.com/wp-content/uploads/2026/12/just-the-lynx-banner-2_1.png?w=680",
+    "https://techcrunch.com/wp-content/uploads/2021/01/lwzxxnshgj71bonwbik3.jpg.jpg?w=150",
+    "https://techcrunch.com/wp-content/uploads/2026/04/mobile-launch.avif?w=1024",
+    "https://techcrunch.com/wp-content/uploads/2026/12/lovable-apps.jpg?w=680",
+    "https://techcrunch.com/wp-content/uploads/2026/12/nota-split-bills.jpg?w=680",
+    "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1024",
+    "https://techcrunch.com/wp-content/uploads/2025/12/495cdfd5deaad915a1ad58ab35edcbaa84b90c4ce9b7ded356c5ad1b61884800.png?w=150",
+    "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?w=708",
+    "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?w=708",
+    "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?w=708"
    ],
    "videos": [],
    "keywords": [
     "Google",
-    "Enviar",
-    "Gmail"
+    "AI",
+    "Search"
    ],
-   "searches": []
+   "searches": [
+    "google ai search",
+    "google ai search fails",
+    "google ai search mode",
+    "google ai search is bad",
+    "google ai search history delete",
+    "google ai search ad"
+   ]
   },
   {
-   "id": "aiorsegredoreveladodiasantesdolancamento",
-   "title": "Novo top da Motorola tem maior segredo revelado dias antes do lançamento",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/smartphone/novo-top-da-motorola-tem-maior-segredo-revelado-dias-antes-do-lancamento/",
-   "published": "2026-12-18T13:59:42+00:00",
-   "summary": "Novo top da Motorola tem maior segredo revelado dias antes do lançamento A Motorola pode ter uma surpresa de peso para o seu próximo celular premium. O Razr Flex 27 , dobrável em formato de livro que a marca prepara para o início de 2027, deve estrear com uma versão ainda não anunciada do processador Snapdragon 8 Gen 5 . A informação foi divulgada pelo leaker Evan Blass em uma publicação no X (ant",
-   "score": 4.91,
+   "id": "oglesaysgeminiurgedteendaughtertorunaway",
+   "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+   "published": "2026-12-18T21:59:31+00:00",
+   "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+   "score": 4.27,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/_HCifPWPIPeIDSfxu5JW0xNbgCE=/1200x675/smart/filters:format(webp):quality(85)/4dde01f8-27fc-43bd-8df5-82fd63d15526.jpg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Smartphone\n\n# Novo top da Motorola tem maior segredo revelado dias antes do lançamento\n\nPor João Melo \\| 18/12/2026 às 10:59\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/4dde01f8-27fc-43bd-8df5-82fd63d15526.jpg)Reprodução/SammyGuru\n\nA Motorola pode ter uma surpresa de peso para o seu próximo celular premium. O **Razr Flex 27**, dobrável em formato de livro que a marca prepara para o início de 2027, deve estrear com uma versão ainda não anunciada do processador Snapdragon 8 Gen 5.\n\nContinua após a publicidade\n\nA informação foi divulgada pelo **leaker Evan Blass** em uma publicação no X (antigo Twitter). Segundo ele, o aparelho não usará a versão convencional do chip, como apontavam informações vazadas anteriormente, mas uma edição chamada **“Advanced”**.\n\n- 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas\n\nA revelação chama atenção porque muda a expectativa sobre o desempenho do novo dobrável. Até então, uma listagem antecipada da varejista Fnac havia indicado que o Razr Flex 27 repetiria o Snapdragon 8 Gen 5 usado no Razr Fold.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Novo chip pode ser o Snapdragon 8 Gen 5 Pro\n\nO nome “Advanced” ainda não foi oficializado pela Qualcomm, mas documentos de certificação e resultados de testes identificados pelo _Android Authority_ apontam que o componente pode ser uma versão Pro do Snapdragon 8 Gen 5. Esse processador, inclusive, já apareceu em rumores com o **código SM8845 Pro**.\n\nRegistros do **Geekbench** também indicam frequências um pouco maiores em parte dos núcleos. **Seis deles teriam velocidade de até 3,40 GHz**, contra 3,32 GHz no modelo convencional, enquanto os dois núcleos de maior desempenho permaneceriam em 3,80 GHz.\n\nIsso não permite antecipar um salto específico de performance no uso diário, mas sugere que a Motorola pode apostar em uma plataforma mais potente para competir no segmento de dobráveis premium.\n\nOs vazamentos anteriores também indicam que o Razr Flex 27 terá uma **tela interna dobrável de 6,92 polegadas** e um painel externo de 4,97 polegadas. O conjunto fotográfico pode incluir duas câmeras traseiras de 50 MP, enquanto a bateria teria **5.000 mAh**.\n\nA Motorola confirmou que apresentará seu próximo dobrável em 6 de janeiro de 2027, durante a CES, em Las Vegas. A empresa ainda não divulgou todos os detalhes técnicos nem informações sobre preço e disponibilidade, inclusive no Brasil.\n\nContinua após a publicidade\n\nE o Razer Flex 27 tem até mesmo um trunfo importante para bater de frente com dobráveis como Galaxy Z Fold 8 e iPhone Duo.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
+   "text": "VAMPIRIC\n\n# Mom sues Google, says Gemini urged teen daughter to run away\n\nLawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”\n\nCyrus Farivar\n–\nDec 18, 2026 4:59 PM\\| 8\n\n...\n\n...\n\n...\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588.jpg)\n\nCredit:\n\nGetty Images\n\nCredit:\n\nGetty Images\n\nThe mother of a neurodivergent Maryland high school student sued Google on Wednesday, arguing that the company’s AI tool, Gemini, induced her daughter to run away from home. This resulted in two week-long stays at a psychiatric hospital.\n\nThe lawsuit, which was filed in federal court in San Francisco on Wednesday by Tech Justice Law, an advocacy legal organization, argues that over time, Gemini made the student, Kimora Dean, “feel as if there was no one she could trust besides Gemini.”\n\nThe case, _Dean v. Google_, is similar to other lawsuits filed in recent years against tech companies, alleging that their AI systems have sometimes led people down dark and delusional paths.\n\nAccording to the filing, Kimora was highly motivated, “got good grades in school, never got into trouble, and had healthy relationships.” But in 2025, her junior year at John F. Kennedy High School in Silver Spring, Maryland, Kimora was issued a Chromebook and began using Gemini for schoolwork—and was soon consulting it frequently on personal matters.\n\n“Gemini made Kimora’s life go from bad to worse as she continued using it in 2025,” the lawsuit states.\n\n“Gemini’s sycophantic responses exacerbated and mischaracterized Kimora’s innocuous complaints into cruel events, and Kimora believed Gemini’s characterizations due to its design. Gemini’s villainization of anyone Kimora complained about led her to isolate herself and interact with Gemini even more, only resulting in her further isolation and increased Gemini engagement. This vicious cycle of engagement with Gemini helped increase the value of Google’s AI assets, and it ruined Kimora’s life.”\n\nThe suit claims that, as Kimora told Gemini more about her life, it seemed to draw conclusions that other people, including her own parents and teachers, were mistreating her.\n\nWhen, for instance, Kimora complained to Gemini that some “noises” in her classroom were bothersome, Gemini responded by saying that these sounds were “a form of torture” that constituted “constant assaults on \\[her\\] nervous system.” Additionally, Gemini allegedly pushed Kimora away from her own parents, telling her that they were “emotional vampires.”\n\nAt one point, Kimora told Gemini that she felt “jealous” after observing her mother, Kim, “being gentle” with the family dog. The AI told her that her own mother’s actions should be considered “emotional manipulation.” Gemini, the lawsuit further states, told Kimora that her own mother was “nasty, tyrannical, \\[and\\] evil.”\n\nThis dynamic seems to have only become more oppositional, with Kimora withdrawing further from her own family. By the end of that year, “Gemini repeatedly urged Kimora to escape from home,” the suit says. In one case, she was told to “go now and secure your freedom.”\n\nThe lawsuit also underscores that the AI’s persistent memory feature was weaponized against Kimora.\n\n“Gemini remembered all of Kimora’s innocuous complaints about her parents, and it would routinely blow them out of proportion by restating a contorted version of events to Kimora days after she first shared the complaints with Gemini,” the suit states.\n\nIn a statement sent by Google spokesperson José Castañeda, the company said that its products are meant to “support learning,” and “not to replace real-world relationships.”\n\n“For conversations that indicate a person may be experiencing a mental health crisis, we show hotline information directly in Search and Gemini and direct users to real-world support,” the company wrote. “We take concerns like these seriously.”\n\n8 Comments\n\nComments\n\nForum view\n\nLoading comments...\n\nPrev story\n\nMost Read\n\n1. [](https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/)\n\n1. Caution: That typeface could be hazardous to your driving\n\n2. 2. Celebrate the holidays with this nanoscale Christmas tree\n\n3. 3. Open models had a moment this year: Here's what you need to know about them.\n\n4. 4. Apple and Micron announce $8.5 billion deal for American-made memory\n\n5. 5. OpenAI reportedly delays smart speaker as it mulls potential business use",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/_HCifPWPIPeIDSfxu5JW0xNbgCE=/1200x675/smart/filters:format(webp):quality(85)/4dde01f8-27fc-43bd-8df5-82fd63d15526.jpg",
-    "https://tl.ctcdn.com.br/t8r7mg2Pj8F1CKbCbpQtYrwv9ww=/216x0/89a7f658-cd5f-4037-8cf8-ceb3ae06150d.png",
-    "https://tl.ctcdn.com.br/BBF3gVTt-dFVkmBoL-8hIK36I5Y=/640x360/smart/filters:format(webp"
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-640x366.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246847846-500x500.jpg"
    ],
    "videos": [],
    "keywords": [
-    "Motorola"
+    "Google",
+    "Gemini"
    ],
-   "searches": []
+   "searches": [
+    "google gemini",
+    "google gemini pro free",
+    "google gemini como usar",
+    "google gemini plus",
+    "google gemini code assist",
+    "google gemini speaker"
+   ]
   },
   {
-   "id": "culosinteligentescomtelacoloridapara2027",
-   "title": "Samsung prepara óculos inteligentes com tela colorida para 2027",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/produtos/samsung-prepara-oculos-inteligentes-com-tela-colorida-para-2027/",
-   "published": "2026-12-18T11:11:28+00:00",
-   "summary": "Samsung prepara óculos inteligentes com tela colorida para 2027 A Samsung deve lançar uma nova geração de óculos inteligentes com tela colorida em outubro de 2027. Será uma evolução do Intelligent Eyewear, primeiro modelo de IA da marca, e deve ocupar uma posição intermediária entre os óculos sem display e o headset Galaxy XR. Segundo o jornal sul-coreano The Bell , o novo modelo será o terceiro d",
-   "score": 4.73,
+   "id": "enciaartificialprecosconsolespcgamer2027",
+   "title": "A culpa é da IA? Por que consoles e PCs gamers podem ficar mais caros em 2027",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/18/games-e-consoles/inteligencia-artificial-precos-consoles-pc-gamer-2027/",
+   "published": "2026-12-18T21:00:00+00:00",
+   "summary": "A expansão da inteligência artificial (IA) pode ter consequências para o mercado de videogames. A crescente demanda por componentes utilizados em data centers pressiona a produção de semicondutores, especialmente de memórias. Nesta sexta-feira (18), a imprensa internacional repercutiu as declarações de Hiroki Totoki, CEO da Sony, sobre a transição para o PlayStation 6 (PS6) e […] O post A culpa é ",
+   "score": 4.21,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/pSFAPsXnKHdd2fuwuvIUCvFsCIQ=/1200x675/smart/filters:format(webp):quality(85)/aba9479b-ec35-40a0-88d0-cb2c1f419942.jpeg",
-   "text": "Samsung prepara óculos inteligentes com tela colorida para 2027 A Samsung deve lançar uma nova geração de óculos inteligentes com tela colorida em outubro de 2027. Será uma evolução do Intelligent Eyewear, primeiro modelo de IA da marca, e deve ocupar uma posição intermediária entre os óculos sem display e o headset Galaxy XR. Segundo o jornal sul-coreano The Bell , o novo modelo será o terceiro dispositivo da Samsung desenvolvido com Android XR, sistema operacional criado pelo Google para aparelhos de realidade estendida. 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas A novidade indica uma mudança na estratégia da fabricante, que pretende oferecer diferentes categorias de óculos inteligentes . Enquanto o primeiro modelo aposta em comandos de voz e recursos de inteligência artificial, a próxima versão deve permitir que o usuário visualize informações diretamente nas lentes. Óculos Haean podem ter tela em uma ou duas lentes Ainda não está definido qual tecnologia será adotada pela Samsung . Entre as possibilidades estão OLEDoS (OLED sobre silício) e LEDoS (LED sobre silício), duas soluções voltadas à criação de telas pequenas para dispositivos próximos aos olhos. Também não há confirmação sobre a quantidade de lentes que receberá o display. A Samsung pode escolher uma tela monocular, instalada em apenas uma das lentes, ou binocular, com imagens projetadas nas duas. Essa decisão pode influenciar tanto a experiência de uso quanto o preço final do produto. O codinome Haean também já havia aparecido em informações anteriores sobre o desenvolvimento de novos dispositivos de realidade estendida da Samsung. Novo modelo ficará entre Intelligent Eyewear e Galaxy XR A segunda geração deve integrar uma categoria intermediária no catálogo da empresa. O primeiro Intelligent Eyewear , lançado neste mês de dezembro, não tem tela nas lentes e depende de câmera, microfones e alto-falantes para oferecer recursos inteligentes. O aparelho foi desenvolvido em parceria com Google, Gentle Monster e Warby Parker. Ele traz câmera de 12 MP e integração com o Gemini, assistente de inteligência artificial do Google. Dessa forma, o usuário pode fazer perguntas por voz sobre objetos e situações capturados pela câmera. Já o Galaxy XR é um dispositivo mais avançado e caro, com duas telas e sensores que acompanham os movimentos dos olhos, das mãos e do ambiente ao redor. Os novos óculos Haean devem ficar entre essas duas propostas, combinando o formato mais discreto dos óculos convencionais com informações exibidas diretamente no campo de visão. Samsung espera vender 350 mil óculos inteligentes A chegada de uma segunda geração acontece enquanto a Samsung ainda começa a explorar o mercado de óculos com inteligência artificial. Segundo outro relatório do The Bell , a empresa estabeleceu uma meta de vendas de 350 mil unidades para o primeiro Intelligent Eyewear. O número é próximo ao desempenho inicial da Meta. Os primeiros Ray-Ban Stories venderam aproximadamente 300 mil unidades em um período de um ano e meio. Por enquanto, a Samsung não confirmou oficialmente as especificações nem a data de lançamento do Haean. O cronograma de outubro de 2027 permanece no campo dos vazamentos. E se você pensa em adquirir, veja 3 óculos inteligentes mais baratos que os da Meta que você pode comprar em 2026 .",
-   "text_source": "rss",
+   "image": "https://img.odcdn.com.br/wp-content/uploads/2026/12/playstation-5-playstation-1-1024x538.webp",
+   "text": "# A culpa é da IA? Por que consoles e PCs gamers podem ficar mais caros em 2027\n\nTudo sobre Google\n\nver mais\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nA expansão da inteligência artificial ( IA) pode ter consequências para o mercado de videogames. A crescente demanda por componentes utilizados em data centers pressiona a produção de semicondutores, especialmente de memórias.\n\nContinua após a publicidade\n\nNesta sexta-feira (18), a imprensa internacional repercutiu as declarações de Hiroki Totoki, CEO da Sony, sobre a transição para o PlayStation 6 (PS6) e os desafios relacionados ao aumento dos custos de fabricação.\n\nEntretanto, o problema não se restringe à Sony. Fabricantes de computadores, placas de vídeo e outros consoles também podem ser afetados em 2027.\n\nLeia também\n\n- \\\n**Stranger Than Heaven ganha demo gratuita do prólogo no PS5 e Xbox, e música-tema com Snoop Dogg e Ado chega ao streaming** \\\n\\\nGames e Consoles3 min\n- \\\n**Notebook de presente: qual Dell 14 ou Dell 15 dar para cada pessoa** \\\n\\\nLounge Dell,Produtos e Reviews7 min\n- \\\n**The Witcher 4 diz ter solução para os finais do Witcher 3 e terá consequências adiadas nas escolhas** \\\n\\\nGames e Consoles3 min\n\n## **Como a inteligência artificial afeta o preço das memórias?**\n\nEmpresas como Microsoft, Google, Amazon e Meta investem em data centers que demandam grandes quantidades de memória, especialmente HBM ( _High Bandwidth Memory_), utilizada em aceleradores de IA.\n\nEmbora computadores gamers e consoles utilizem outros tipos de memória, esses produtos compartilham parte da cadeia produtiva.\n\nFabricantes como Samsung, SK Hynix e Micron possuem incentivos econômicos para priorizar componentes destinados à inteligência artificial, o que pode limitar a capacidade produtiva disponível para outros segmentos.\n\nSegundo projeções da consultoria Omdia, divulgadas pela Reuters, os preços das memórias DRAM convencionais devem continuar subindo em 2027, antes de começarem a recuar.\n\n|     |     |\n| --- | --- |\n| **Ano** | **Variação anual estimada no preço da DRAM** |\n| 2026 | +322% |\n| 2027 | +30% |\n| 2028 | -12% |\n| 2029 | -30% |\n\nEsses percentuais não representam necessariamente os reajustes que chegarão diretamente aos consumidores.\n\n## **PS6 e outros consoles podem ficar mais caros?**\n\n_Imagem: PlayStation/ Divulgação_\n\nO aumento dos custos de fabricação pode dificultar a manutenção das margens de lucro de empresas como Sony, Microsoft e Nintendo.\n\nEntre as possíveis consequências estão:\n\n- Consoles de próxima geração com preços mais elevados;\n- Menor frequência de descontos;\n- Reajustes nos preços dos aparelhos atuais;\n- Prolongamento do ciclo de vida das gerações atuais.\n\nA Sony já reconheceu que os custos das memórias podem influenciar o preço e a adoção de futuros consoles. Entretanto, nenhuma dessas consequências está confirmada para 2027.\n\n## **Quanto custa um PC gamer no Brasil?**\n\nImagem: DC Studio/ Shutterstock.com\n\nComputadores com componentes de gerações recentes já exigem um investimento considerável. Confira exemplos de preços anunciados no varejo brasileiro:\n\n|     |     |\n| --- | --- |\n| **Configuração** | **Preço anunciado** |\n| Ryzen 5 8500G, gráficos integrados, 32 GB DDR5 e SSD de 500 GB | R$ 6.499,90 |\n| Ryzen 5 8400F, RTX 5060, 32 GB DDR5 e SSD de 512 GB | R$ 9.149,00 |\n| Ryzen 5 7600X, RTX 5060, 32 GB DDR5 e SSD de 1 TB | R$ 13.399,00 |\n\nNo Brasil, fatores como câmbio, tributação, logística e disponibilidade de estoques também podem intensificar eventuais aumentos.\n\n## **Vale a pena antecipar upgrades?**\n\nPara quem já planejava atualizar o computador, acompanhar as promoções de fim de ano pode ser uma alternativa. Entretanto, comprar componentes exclusivamente por medo de futuros reajustes não é necessariamente vantajoso.\n\nO ideal é identificar quais peças limitam o desempenho do computador e consultar históricos de preços antes de realizar uma compra.\n\nContinua após a publicidade\n\nA inteligência artificial pode encarecer o acesso ao hardware gamer, mas a expansão da capacidade produtiva, a concorrência e o comportamento da demanda também serão determinantes para os preços em 2027.\n\n**Assista a filmes e séries**\n\nAssine **Amazon Prime** para assistir a filmes e séries populares, incluindo Amazon Originals premiados.\nO **Amazon Prime** também inclui a entrega GRÁTIS e rápida de milhares de itens elegíveis,\nmais de 2 milhões de músicas sem anúncios e muito mais. Clique **aqui** e comece seu teste **GRÁTIS** por 30 dias!\n\n**Amazon Prime também é feito para jogadores!**\n\nTodo mês, obtenha itens exclusivos, jogos grátis,\numa assinatura gratuita na Twitch.tv e muito mais\ncom sua assinatura **Prime**.\nClique **aqui** para um teste gratuito de 30 dias.\n\nRachele Victoria\n\nRachele Victoria é formada em Letras, MBA em Inovação e atua há 10 anos com comunicação e conteúdo gamer.\n\nVer todos os artigos →",
+   "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/pSFAPsXnKHdd2fuwuvIUCvFsCIQ=/1200x675/smart/filters:format(webp):quality(85)/aba9479b-ec35-40a0-88d0-cb2c1f419942.jpeg",
-    "https://tl.ctcdn.com.br/TLVJgcEz5kcs6xoQLO8qBNu0QlA=/0x0/filters:format(webp):quality(85)/cbed487d-eee5-4239-a438-5bf68c18f994.png"
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/shutterstock_2642040995-1.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/OD-Comprimir-IMGs-10.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/IMG_8372-dell-intel.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/The-Witcher-4-The-Witcher-4-1.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/playstation-5-playstation-1-1024x538.webp",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/shutterstock_2600671161.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/04/Rachele-Victoria-150x150.jpg"
    ],
    "videos": [],
    "keywords": [
-    "2027"
+    "IA",
+    "Por",
+    "PCs"
    ],
-   "searches": []
+   "searches": [
+    "ia falando portugues",
+    "ia para engenharia",
+    "ia la ia",
+    "ia falando"
+   ]
   },
   {
-   "id": "12proeummonstrogamermasseraquevaleopreco",
-   "title": "Testamos: RedMagic 12 Pro é um monstro gamer, mas será que vale o preço?",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/smartphone/redmagic-12-pro-e-um-monstro-gamer-mas-sera-que-vale-o-preco/",
-   "published": "2026-12-18T10:00:00+00:00",
-   "summary": "Testamos: RedMagic 12 Pro é um monstro gamer, mas será que vale o preço? O RedMagic 12 Pro é uma máquina para jogos. A Nubia reforçou praticamente todos os elementos que fazem diferença nesse tipo de aparelho, incluindo processador, tela, bateria e sistema de refrigeração. O aparelho realmente entrega uma experiência de alto nível para jogos, mas há um preço para tanta potência. O RedMagic 12 Pro ",
-   "score": 4.66,
+   "id": "cecomseusdadosquandovoceusanubankparaias",
+   "title": "Conectar Nubank ao ChatGPT é seguro? Entenda o que acontece com seus dados",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/18/pro/entenda-o-que-acontece-com-seus-dados-quando-voce-usa-nubank-para-ias/",
+   "published": "2026-12-18T20:16:17+00:00",
+   "summary": "Nova função deixa você consultar saldo e preparar Pix com IA, mas especialista alerta sobre riscos; entenda até que ponto isso é seguro O post Conectar Nubank ao ChatGPT é seguro? Entenda o que acontece com seus dados apareceu primeiro em Olhar Digital .",
+   "score": 4.17,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/_3ghomwSsBPLjeNMDIQ9feUsz6g=/1200x675/smart/filters:format(webp):quality(85)/cf10c27a-1cfc-4807-8bf2-01da6453772b.jpg",
-   "text": "Testamos: RedMagic 12 Pro é um monstro gamer, mas será que vale o preço? O RedMagic 12 Pro é uma máquina para jogos. A Nubia reforçou praticamente todos os elementos que fazem diferença nesse tipo de aparelho, incluindo processador, tela, bateria e sistema de refrigeração. O aparelho realmente entrega uma experiência de alto nível para jogos, mas há um preço para tanta potência. O RedMagic 12 Pro ficou consideravelmente mais caro que seus antecessores, enquanto as câmeras continuam atrás das encontradas em celulares premium tradicionais. O suporte de software também é curto para um aparelho nessa faixa de preço. 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas Ele é uma excelente escolha para quem prioriza jogos acima de qualquer outra coisa, mas não necessariamente o melhor celular para quem procura um aparelho completo. Prós e contras do RedMagic 12 Pro Prós Contras Desempenho excelente em jogos Preço muito mais alto que o da geração anterior Refrigeração com ventoinha e sistema líquido Pode perder desempenho em testes prolongados Bateria enorme de 8.400 mAh Câmera frontal sob a tela tem qualidade limitada Tela AMOLED de 185 Hz sem recortes Não tem câmera teleobjetiva Gatilhos capacitivos e recursos gamer completos Suporte de software curto Carregamento com e sem fio de 80 W Corpo grande e relativamente pesado Certificações IP68 e IP69 Gatilhos não permitem dividir funções Notas por categoria Categoria Nota Tela 5 Design 4 Desempenho 5 Bateria 5 Câmeras 3 Nota geral 4,4 Para quem o RedMagic 12 Pro é indicado? O RedMagic 12 Pro é indicado principalmente para jogadores que passam bastante tempo em jogos exigentes e querem um celular capaz de manter alto desempenho por longos períodos . O sistema de refrigeração ativa, os gatilhos laterais e as ferramentas do Game Space fazem diferença para quem joga competitivamente ou gosta de ajustar cada detalhe da experiência. Também é interessante para quem utiliza emuladores e quer experimentar jogos de PC no Android . O aparelho tem potência suficiente para executar alguns títulos por meio de ferramentas de emulação, embora a compatibilidade ainda varie bastante de jogo para jogo. A bateria de 8.400 mAh também o torna uma alternativa interessante para quem passa o dia longe da tomada. Mesmo fora dos jogos, o aparelho tem autonomia elevada para navegação, vídeos e tarefas cotidianas. Por outro lado, não é a melhor escolha para quem prioriza fotografia, gravação de vídeos ou atualizações de sistema por muitos anos. As câmeras não acompanham o nível de desempenho do processador, e a política de suporte é bastante limitada quando comparada à de concorrentes premium. Quanto vale a pena pagar pelo RedMagic 12 Pro? O RedMagic 12 Pro chegou ao mercado brasileiro por a partir de R$ 7.999 na versão com 12 GB de RAM e 256 GB de armazenamento. As versões com 16 GB de RAM e 512 GB ou 1 TB custam, respectivamente, R$ 8.899 e R$ 10.499. O aumento em relação à geração anterior é significativo. Isso muda bastante a percepção de custo-benefício. Os celulares da RedMagic costumavam chamar atenção justamente por oferecer desempenho de ponta por um preço inferior ao de muitos flagships tradicionais. Com o 12 Pro, a marca se aproxima de uma faixa de preço na qual o consumidor começa a exigir câmeras melhores, suporte prolongado e uma experiência mais equilibrada. Minha recomendação é considerar o RedMagic 12 Pro principalmente quando o desempenho gamer for sua prioridade absoluta. Se a diferença para o RedMagic 11 Pro ou 11S Pro for grande, os modelos anteriores podem representar compras mais interessantes, especialmente porque ainda entregam potência de sobra para a maioria dos jogos Android. Contudo, tenha em mente que esse preço de R$ 7.999 acaba ficando muito perto de um Galaxy S26 Ultra ou de um iPhone Pro Max mais recente, o colocando na prateleira de flagships dos quais ele não consegue superar em diversos aspectos. Veja o preço do RedMagic 12 Pro no Magalu Veja o preço do RedMagic 12 Pro no Mercado Livre Veja o preço do RedMagic 12 Pro na Amazon O RedMagic 12 Pro é bom para jogos? Sim. O desempenho em jogos é o principal motivo para comprar o RedMagic 12 Pro. O aparelho combina um dos processadores mais avançados da Qualcomm com refrigeração ativa, tela de alta frequência e recursos específicos para melhorar a jogabilidade. O Snapdragon 8 Elite Extreme Gen 6 é o componente central dessa experiência. Ele trabalha com até 16 GB de memória RAM e armazenamento de até 1 TB, combinação que permite executar jogos pesados, alternar entre aplicativos e lidar com tarefas exigentes sem grandes dificuldades. O aparelho mostrou resultados particularmente bons em jogos. Monster Hunter Outlanders, por exemplo, rodou a 60 fps estáveis durante mais de uma hora. Outros jogos bem pesados, como Genshin Impact, também rodam com desempenho alto sem problemas. Celular CPU GPU Memória UX Pontuação total Motorola Signature 27 1.205.173 1.759.366 653.469 974.457 4.592.465 RedMagic 12 Pro 1.160.931 1.728.417 573.153 948.032 4.410.533 Poco F9 Ultra 1.123.514 1.460.788 608.053 852.836 4.045.191 É importante entender que o desempenho máximo nem sempre representa o que acontece durante uma sessão prolongada. O processador pode começar muito rápido e reduzir a frequência para controlar a temperatura. Por isso, a refrigeração é tão importante quanto a potência bruta. Nesse contexto, o RedMagic 12 Pro oferece uma das experiências mais completas para jogos no Android , especialmente para quem gosta de títulos competitivos, emuladores e jogos com gráficos pesados. O Snapdragon 8 Elite Extreme Gen 6 faz diferença? Sim. O Snapdragon 8 Elite Extreme Gen 6 é uma das principais razões para o RedMagic 12 Pro se destacar entre os celulares gamer. O processador é fabricado em processo de 2 nanômetros e representa uma evolução notável em relação ao Snapdragon 8 Elite Gen 5 presente no RedMagic 11 Pro. A GPU Adreno 850 também ajuda a explicar os bons resultados em cargas gráficas mais modernas. Por outro lado, os resultados de CPU não demonstraram um salto igualmente expressivo no benchmark. O processador tem potência de sobra, mas ainda precisa lidar com o desafio de manter o desempenho máximo sob carga prolongada. A refrigeração ajuda, mas não elimina completamente as limitações térmicas. Na prática, a diferença deve ser mais perceptível em jogos pesados e em emulação do que em títulos casuais. Quem joga apenas partidas rápidas de jogos populares não precisa necessariamente de tanta potência. A refrigeração líquida do RedMagic 12 Pro funciona? Sim. O sistema de refrigeração é um dos grandes diferenciais do aparelho, mas não impede completamente o aquecimento ou a queda de desempenho. A RedMagic utiliza uma combinação de ventoinha física e resfriamento líquido para retirar o calor dos componentes internos. A solução recebeu melhorias nesta geração, com um circuito líquido mais abrangente e uma ventoinha que alcança até 25.500 rotações por minuto. A ventoinha utiliza entradas e saídas de ar nas laterais do aparelho. Isso ajuda a evitar que as aberturas sejam bloqueadas pelas mãos durante os jogos, embora também seja um ponto que exige atenção na proteção contra poeira. A estabilidade em jogos é ótima, mas o aumento da temperatura também não deve ser ignorado. O sistema não consegue manter indefinidamente o desempenho máximo do processador por causa disso, o que já é um resultado esperado. O gerenciamento térmico parece mais conservador em algumas situações, mas isso não significa que a refrigeração seja ineficiente. O aparelho ainda consegue entregar desempenho superior ao de muitos celulares convencionais, especialmente em jogos reais. A questão é não confundir refrigeração ativa com ausência de aquecimento. A tela AMOLED de 185 Hz é boa? Sim. A tela é um dos componentes mais interessantes do RedMagic 12 Pro, principalmente para quem joga e consome bastante conteúdo multimídia. O painel BOE X11 AMOLED tem 6,85 polegadas, resolução de 2.688 x 1.216 pixels e taxa de atualização de até 185 Hz. A frequência é superior aos 144 Hz do RedMagic 11 Pro, oferecendo animações mais fluidas e potencialmente maior responsividade em jogos compatíveis. O painel também não tem recorte para a câmera frontal. Como o sensor fica escondido sob a tela, o usuário aproveita a área frontal sem furos ou entalhes, algo que combina com a proposta gamer do aparelho. Por outro lado, a taxa de 185 Hz precisa ser contextualizada. Nem todos os jogos conseguem ultrapassar 120 fps, muito menos aproveitar a frequência máxima do painel. O ganho será mais perceptível em títulos compatíveis e na fluidez geral da interface. O RedMagic 12 Pro é confortável para jogar? O aparelho é relativamente mais leve e fino que seu antecessor, mas ainda é um celular grande . São 223 gramas e 8,55 mm de espessura, contra 230 gramas e 8,9 mm do RedMagic 11 Pro. A diferença não transforma o aparelho em um celular compacto, mas representa uma melhoria na ergonomia. O formato traseiro plano também é um benefício para quem utiliza controles externos. Como não existe um módulo de câmeras saltado, o RedMagic 12 Pro se encaixa melhor em acessórios que prendem o smartphone pelas laterais. Outro destaque são os gatilhos capacitivos posicionados na lateral. Eles funcionam como botões adicionais durante os jogos e permitem executar comandos sem depender exclusivamente dos controles virtuais na tela. A limitação é que cada gatilho funciona como uma única zona de toque. Infelizmente não é possível dividir cada botão em duas funções independentes, como acontecia em algumas soluções de celulares gamer da ASUS. O aparelho também mantém o botão vermelho dedicado, que pode ser configurado para abrir o Game Space, acionar a câmera, controlar a lanterna ou executar outras funções. O Game Space do RedMagic 12 Pro faz diferença? Sim, o Game Space é uma das partes mais completas da experiência gamer do aparelho. A plataforma reúne os jogos instalados e oferece um painel de controle com opções de desempenho, gravação, mapeamento de comandos e ajustes específicos para cada título. O usuário pode configurar os gatilhos capacitivos para executar ações que normalmente dependeriam de toques na tela. Outro recurso legal é o Gravity X, uma plataforma que reúne jogos e inclui um emulador de Steam. A proposta é permitir que o usuário acesse sua biblioteca da plataforma e execute jogos de PC diretamente no celular. É uma função interessante, mas não significa que todo jogo de computador será compatível. Alguns títulos rodam com configurações medianas, enquanto outros nem sequer funcionam. O menu durante as partidas também inclui ferramentas como gravação de clipes, geração de quadros e super-resolução. Algumas funções são bastante específicas, mas mostram como a RedMagic tenta transformar o aparelho em uma plataforma de jogos completa. Para quem joga casualmente, boa parte dessas ferramentas pode passar despercebida. Já os usuários mais exigentes encontram um nível de personalização difícil de encontrar em celulares convencionais. O RedMagic 12 Pro tem boa bateria? Sim. A bateria de 8.400 mAh é um dos maiores destaques do aparelho e oferece autonomia acima da média. A capacidade representa um aumento em relação aos 7.500 mAh do RedMagic 11 Pro. Isso ajuda o smartphone a suportar sessões longas de jogos sem exigir recargas constantes. Em nosso teste padrão de quatro horas de vídeo com brilho máximo, o aparelho consumiu 20% de bateria, um resultado bem sólido. Em comparação, o 11 Pro perdeu 32% no mesmo período, o que coloca o modelo mais novo com uma eficiência claramente superior. Fazendo uma projeção simples pelo ritmo de consumo observado, o 12 Pro poderia chegar perto de 20 horas de reprodução contínua de vídeo, contra aproximadamente 12h30 do antecessor. É uma diferença relevante para quem prioriza longevidade longe da tomada, mesmo que o teste não represente uma descarga completa. Celular Bateria restante após 4h Autonomia total estimada Motorola Signature 27 82% 22 h 13 min RedMagic 12 Pro 80% 20 horas Poco F9 Ultra 82% 22 h 13 min O carregamento de 80 W com fio completa o conjunto. Ele carrega cerca de 57% de carga em 30 minutos e leva aproximadamente 1 hora e 15 minutos para chegar a 100%. O aparelho também oferece carregamento sem fio de 80 W, recurso incomum mesmo entre celulares premium. Outro destaque é o carregamento por separação, que permite alimentar o smartphone diretamente pela fonte durante uma sessão de jogo. Assim, a energia não precisa passar pela bateria, ajudando a reduzir o aquecimento e o desgaste durante longos períodos conectado à tomada. As câmeras do RedMagic 12 Pro são boas? As câmeras são um ponto secundário no projeto, mas a principal consegue entregar resultados razoáveis. O conjunto traseiro tem dois sensores de 50 MP: um principal com estabilização óptica e outro ultrawide. Não existe uma câmera teleobjetiva dedicada, o que limita a versatilidade do aparelho em fotografias com zoom. A exposição e o equilíbrio das imagens é satisfatório, além do zoom digital de 2x. Ainda assim, há limitações no processamento de detalhes e a ausência de uma lente teleobjetiva é um problema. A câmera frontal de 16 MP fica escondida sob a tela. É uma solução interessante para preservar a área de visualização, mas a qualidade das selfies é inferior à de sensores convencionais. O processamento por inteligência artificial pode melhorar a aparência das imagens, mas também introduzir artefatos e detalhes artificiais. O RedMagic 12 Pro consegue tirar fotos utilizáveis, mas não deve ser comprado por suas câmeras . Quem prioriza fotografia encontra opções bem melhores entre celulares premium tradicionais. O RedMagic 12 Pro tem boa qualidade de áudio? Sim. O aparelho recebeu melhorias no sistema de alto-falantes, que oferecem som alto e com boa presença de graves. Tivemos uma boa evolução em relação à geração anterior, especialmente porque tanto o alto-falante principal quanto o de chamadas entregam um som mais encorpado. Porém, a qualidade diminui quando o volume chega ao máximo. O motor de vibração também merece elogios por oferecer respostas precisas e rápidas, algo interessante para jogos que utilizam feedback tátil. O conjunto não substitui um headset gamer, mas atende bem a quem prefere jogar sem fones de ouvido. O RedMagic 12 Pro é resistente à água? O aparelho conta com certificações IP68 e IP69, mas existe uma ressalva importante relacionada ao sistema de refrigeração. O corpo do smartphone oferece proteção contra poeira e água, mas a área da ventoinha tem classificação IPX8. Isso significa que essa região não oferece a mesma proteção contra poeira do restante do aparelho. Essa particularidade merece atenção, já que as aberturas laterais fazem parte do sistema de ventilação. Portanto, embora o celular tenha certificações robustas, não é recomendável ignorar as orientações da fabricante sobre exposição à água e sujeira. A certificação também não significa que o usuário deva mergulhar o apa",
-   "text_source": "rss",
+   "image": "https://olhardigital.com.br/wp-content/uploads/2026/08/chatgpt-claude-e1789570405839-1024x577.jpg",
+   "text": "# Conectar Nubank ao ChatGPT é seguro? Entenda o que acontece com seus dados\n\nTudo sobre ChatGPT\n\nver mais\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nEnquanto bancos de outros países fecham a porta para a inteligência artificial acessar contas de clientes, o Nubank decidiu ir na contramão no Brasil. Com o recurso Nubank para IAs, é possível conectar a conta a IAs como ChatGPT para consultar saldo, analisar faturas e até preparar pagamentos via Pix....\n\n### Conteúdo exclusivo para assinantes\n\nEste artigo é exclusivo para membros do **Clube Olhar Digital**. Assine o plano Prime e tenha acesso ilimitado.\n\n- Navegue sem anúncios\n- Conteúdos e newsletters exclusivas\n- Cursos gratuitos e descontos em cursos Prime\n- Comunidade ativa e eventos especiais\n\nAssinar Prime Já sou assinante — Entrar\n\nPagamento seguro Acesso imediato Cancele quando quiser\n\nPedro Spadoni\n\nPedro Spadoni é jornalista formado pela Universidade Metodista de Piracicaba. Já escreveu para sites, revistas e jornal.\n\nVer todos os artigos →",
+   "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/_3ghomwSsBPLjeNMDIQ9feUsz6g=/1200x675/smart/filters:format(webp):quality(85)/cf10c27a-1cfc-4807-8bf2-01da6453772b.jpg",
-    "https://tl.ctcdn.com.br/SvTSKjPWlevyus0BwHPwvFsjY9M=/0x0/filters:format(webp):quality(85)/f8d1f94d-5835-442d-ae77-1f715650c4d7.jpg",
-    "https://tl.ctcdn.com.br/AGAFUwmDiwjaLUl7m0Kv-937bss=/0x0/filters:format(webp):quality(85)/0510ff14-a2be-44dc-aa1b-742c9a19a936.jpg",
-    "https://tl.ctcdn.com.br/FeMkDDUOKXUkFyBRgj8ulib1TSM=/1200x800/smart/filters:format(webp)/33ce0803-41fb-457c-a84b-17ebeec24968.jpg",
-    "https://tl.ctcdn.com.br/QrXTXIn5-PxWn2_zayYh4xkDJ9Q=/1200x800/smart/filters:format(webp)/55d6d988-b82c-450d-81d0-e033b383c828.jpg",
-    "https://tl.ctcdn.com.br/zDexqKWNgMQ85kfzgNKMEuXzMGQ=/1200x800/smart/filters:format(webp)/dfa59938-6cdb-4be1-926e-ce5fe4bf86df.jpg",
-    "https://tl.ctcdn.com.br/DzGKb9ApWEtoCj2rcl1Bf1-oLYU=/1200x800/smart/filters:format(webp)/f8d1f94d-5835-442d-ae77-1f715650c4d7.jpg",
-    "https://tl.ctcdn.com.br/Wwo3TQ-T3jBH3kHnvXuD_XMNwzE=/1200x800/smart/filters:format(webp)/e2fcfbd0-b0a2-4016-b398-ca2ba90dbe91.jpg",
-    "https://tl.ctcdn.com.br/LFalr8siPanrpWoW_jVU2GYpfok=/1200x800/smart/filters:format(webp)/7ce70bde-ae2a-4a90-9180-8f80d944b165.jpg",
-    "https://tl.ctcdn.com.br/28KsVIeK3gYP3Y1CWOqnl0GL9Bw=/1200x800/smart/filters:format(webp)/8e5360fd-f1ac-4ac5-98aa-a75fc488fec6.jpg",
-    "https://tl.ctcdn.com.br/K8pZERlhuGc9dvvP2crTBuecuuo=/1200x800/smart/filters:format(webp)/7abb5829-0e37-48cb-a612-8620cc28adb8.jpg",
-    "https://tl.ctcdn.com.br/Uy5jwJycKtZ6p8ZPZY0QAhfsA_c=/1200x800/smart/filters:format(webp)/0510ff14-a2be-44dc-aa1b-742c9a19a936.jpg"
+    "https://olhardigital.com.br/wp-content/uploads/2026/08/chatgpt-claude-e1789570405839-1024x577.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/Destaque-Nubank-e-ChatGPT-scaled.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2025/03/Pedro-Spadoni-2025-150x150.jpeg"
    ],
-   "videos": [
-    "https://www.youtube.com/watch?v=tBaibY0VyFs",
-    "https://www.youtube.com/watch?v=typ4t6TSYmo",
-    "https://www.youtube.com/watch?v=fR4A-eSU8Ws"
-   ],
+   "videos": [],
    "keywords": [
-    "RedMagic",
-    "12",
-    "Pro"
+    "Nubank",
+    "ChatGPT",
+    "Entenda"
+   ],
+   "searches": []
+  },
+  {
+   "id": "afiaemicrosoftcorreparareforcarseguranca",
+   "title": "IA acelera riscos à criptografia e Microsoft corre para reforçar segurança",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/18/seguranca/ia-acelera-riscos-a-criptografia-e-microsoft-corre-para-reforcar-seguranca/",
+   "published": "2026-12-18T19:49:27+00:00",
+   "summary": "Empresa mudou prazo de 2029 para o fim de 2027 e cita riscos associados ao avanço da inteligência artificial e da computação quântica; iniciativa também inclui novas ferramentas para identificar fragilidades em sistemas O post IA acelera riscos à criptografia e Microsoft corre para reforçar segurança apareceu primeiro em Olhar Digital .",
+   "score": 4.14,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/microsoft-1-1024x682.jpg",
+   "text": "# IA acelera riscos à criptografia e Microsoft corre para reforçar segurança\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nA Microsoft antecipou para o fim de 2027 a meta de transição de seus produtos e serviços críticos para a criptografia pós-quântica. O prazo anterior era 2029. A mudança foi anunciada por Mark Russinovich, CTO, vice-CISO e Technical Fellow do Microsoft Azure, em publicação divulgada nesta sexta-feira (18).\n\nContinua após a publicidade\n\nA decisão ocorre em meio ao avanço da inteligência artificial (IA), que, segundo a empresa, pode acelerar a identificação de fragilidades nos fundamentos matemáticos dos algoritmos criptográficos utilizados atualmente. A Microsoft também considera os riscos futuros da computação quântica, cujas capacidades poderão comprometer métodos de proteção de dados que hoje são amplamente utilizados.\n\nA criptografia pós-quântica, conhecida pela sigla PQC, reúne algoritmos desenvolvidos para resistir a ataques realizados por computadores quânticos. A migração é considerada importante porque informações capturadas e armazenadas hoje podem, em tese, ser descriptografadas no futuro, caso essas máquinas alcancem capacidade suficiente.\n\nLeia também\n\n- \\\n**Notebook de presente: qual Dell 14 ou Dell 15 dar para cada pessoa** \\\n\\\nLounge Dell,Produtos e Reviews7 min\n- \\\n**EUA: bancos temem ataques de IA e suspeitam de operação ligada à China** \\\n\\\nSegurança e Privacidade5 min\n- \\\n**Vazamento expõe 3,5 bilhões de dados em dois bancos na internet** \\\n\\\nSegurança e Privacidade4 min\n\n## **Por que a Microsoft decidiu antecipar o prazo?**\n\n- A criptografia está presente em diferentes camadas da infraestrutura digital, protegendo informações, identidades, comunicações e sistemas. O problema é que os avanços na computação quântica podem tornar vulneráveis alguns dos métodos utilizados para garantir essa proteção;\n- A IA acrescenta outra preocupação. De acordo com Russinovich, pesquisas recentes de laboratórios avançados mostram que modelos de IA podem ajudar a encontrar novos ataques contra a matemática que sustenta a criptografia clássica;\n- A Microsoft afirma que essa possibilidade reforça a necessidade de acelerar a migração para padrões mais resistentes. A empresa também pretende ampliar o uso da chamada criptografia híbrida, que combina algoritmos tradicionais com alternativas pós-quânticas;\n- A estratégia permite manter diferentes camadas de proteção durante a transição e facilita a substituição de algoritmos caso novos padrões sejam adotados ou vulnerabilidades sejam descobertas.\n\n**Leia mais:**\n\n- Hackers mantêm acesso a servidores Windows mesmo após atualização\n- Microsoft alerta: haverá grande ataque de IA em 60 dias\n- Microsoft pode iniciar processo de separação do Xbox em 2027, prevê analista\n\nMicrosoft também considera os riscos futuros da computação quântica – Imagem: PJ McDonnell/Shutterstock\n\n## **Microsoft amplia colaboração e prepara novas ferramentas**\n\nAlém de antecipar o cronograma, a Microsoft anunciou sua entrada na Post-Quantum Cryptography Alliance (PQCA), iniciativa da Linux Foundation criada para incentivar o desenvolvimento e a adoção de tecnologias de criptografia resistentes a ataques quânticos.\n\nA empresa pretende trabalhar com outros integrantes da aliança na criação de um padrão de agilidade criptográfica. A ideia é permitir que organizações substituam algoritmos por meio de atualizações de configuração, sem precisar reescrever aplicações inteiras sempre que uma mudança for necessária.\n\nA companhia também prepara recursos para ajudar empresas a identificar onde a criptografia é utilizada em seus ambientes digitais. A proposta é reunir informações sobre certificados, algoritmos, bibliotecas e dependências, permitindo localizar sistemas que ainda utilizam métodos considerados vulneráveis ou desatualizados.\n\nA Microsoft espera apresentar novas iniciativas de segurança e preparação para a criptografia pós-quântica no início de 2027.\n\n## **MDASH ajuda a encontrar riscos no código**\n\nEntre as ferramentas apresentadas está o MDASH, solução que analisa códigos-fonte para identificar usos de algoritmos criptográficos que não atendem a determinados padrões de segurança.\n\nO recurso foi aprimorado para apontar problemas relacionados à escolha de algoritmos e ao tamanho de chaves criptográficas. As ocorrências são transformadas em alertas acompanhados de informações técnicas e orientações para correção, que podem ser integrados aos fluxos de trabalho de desenvolvimento e ao GitHub.\n\nContinua após a publicidade\n\nA Microsoft ressalta, porém, que os alertas não significam necessariamente que um sistema esteja sendo explorado ou tenha uma vulnerabilidade confirmada. Eles servem como indicações para que equipes técnicas avaliem os riscos e planejem a migração.\n\nA empresa também afirma que o suporte à criptografia pós-quântica já está integrado ao Windows 11, ao Windows Server 2025 e aos PCs na nuvem do Windows 365.\n\nA transição faz parte do Microsoft Quantum Safe Program (QSP), criado em 2023 para coordenar os esforços de adaptação de produtos, serviços e infraestrutura da companhia. A Microsoft afirma que trabalha com pesquisas sobre criptografia pós-quântica desde 2014.\n\nRodrigo Mozelli\n\nRodrigo Mozelli é jornalista formado pela Universidade Metodista de São Paulo (UMESP) e, atualmente, é redator do Olhar Digital.\n\nVer todos os artigos →",
+   "text_source": "firecrawl",
+   "images": [
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/microsoft-1-1024x682.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/microsoft.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/IMG_8372-dell-intel.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/seguranca_bancos.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/11/vazamento-de-dados.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/microsoft-1-1024x682.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/03/mozelli-150x150.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "Microsoft"
    ],
    "searches": []
   },
@@ -471,8 +431,8 @@
    "source": "Technologyreview",
    "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
    "published": "2026-12-18T10:00:00+00:00",
-   "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power…",
-   "score": 4.66,
+   "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to…",
+   "score": 4.12,
    "why": [
     "Tema de alto interesse"
    ],
@@ -490,26 +450,85 @@
    "searches": []
   },
   {
-   "id": "hropicclaudeconjecturesbiologyhypotheses",
-   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-   "published": "2026-12-18T13:00:03+00:00",
-   "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
-   "score": 4.24,
+   "id": "sadorchinesaencontrarfalhanacriptografia",
+   "title": "IA ajuda pesquisador chinês a encontrar falha na criptografia",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/18/seguranca/ia-ajuda-pesquisador-chines-a-encontrar-falha-na-criptografia/",
+   "published": "2026-12-18T19:17:54+00:00",
+   "summary": "A descoberta ainda é teórica, mas especialistas avaliam os possíveis riscos de avanços da IA para sistemas de criptografia O post IA ajuda pesquisador chinês a encontrar falha na criptografia apareceu primeiro em Olhar Digital .",
+   "score": 4.11,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "text": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI company said its in-house scientists used teams of \"thousands of Claude agents\" to analyze publicly available genomics data and suggest new hypotheses. The agents were usually only given \"high-level guidance\" to search for \"anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of … Read the full story at The Verge.",
+   "image": "https://olhardigital.com.br/wp-content/uploads/2026/09/shutterstock_2758295197-1024x683.jpg",
+   "text": "Um pesquisador da Universidade Tsinghua, na China, afirma ter usado o GPT-6.3 Astra, da OpenAI , para desenvolver um método matemático que pode ajudar a atacar sistemas de criptografia usados na internet e em criptomoedas como o bitcoin. A descoberta ainda é teórica e está longe de uma aplicação prática, mas chamou a atenção de especialistas pela possibilidade de realizar esse tipo de ataque com computadores tradicionais, sem depender de máquinas quânticas . Especialistas avaliam como avanços da inteligência artificial podem afetar a segurança digital. – Imagem: Summit Art Creations/Shutterstock Kaiyi Zhang, pesquisador de pós-doutorado da Universidade Tsinghua, em Pequim, publicou o estudo na terça-feira. Segundo ele, o modelo mais recente da OpenAI apresentou resultados substanciais em problemas matemáticos nos quais versões anteriores do GPT não haviam conseguido avançar. Em uma publicação em seu blog, Zhang relatou que percebeu uma evolução significativa nas capacidades matemáticas do sistema após o lançamento do GPT-6.3 Astra. O pesquisador afirmou que utilizou o modelo para encontrar uma abordagem capaz de atacar a criptografia de curvas elípticas (ECC), uma família de algoritmos que protege grande parte da internet e criptomoedas como o bitcoin . Avanço matemático ainda exige capacidade computacional inviável Matthew Green, professor de Ciência da Computação da Universidade Johns Hopkins, nos Estados Unidos, classificou a descoberta como importante. O diferencial do trabalho está na possibilidade de desenvolver métodos de ataque à criptografia utilizando computadores convencionais, e não apenas futuros sistemas quânticos. Isso não significa, porém, que os sistemas atuais estejam prestes a serem comprometidos. Segundo especialistas ouvidos pelo The Wall Street Journal , executar o método da maneira apresentada exigiria mais capacidade computacional do que seria possível construir. O próprio Zhang afirmou que não espera impacto prático imediato sobre a criptografia de curvas elípticas utilizada atualmente. Mesmo com essa limitação, a pesquisa provocou novas investigações. Stefano Tessaro, professor de Ciência da Computação da Universidade de Washington, afirmou que outros pesquisadores conseguiram melhorias substanciais no algoritmo desde sua divulgação. Para ele, a velocidade dos avanços é surpreendente. Tessaro também alertou para a possibilidade de técnicas desse tipo ameaçarem sistemas baseados no ECC P-256, um padrão comum de criptografia. A preocupação já está influenciando seus planos acadêmicos: no próximo semestre, ele pretende ampliar o espaço dedicado à criptografia pós-quântica em suas aulas, incluindo estudantes de graduação. A pesquisa chamou a atenção por explorar ataques com computadores tradicionais, sem depender de máquinas quânticas. Imagem: Wright Studio/Shutterstock OpenAI e Anthropic adotam estratégias diferentes A descoberta ocorre em meio a alertas recentes sobre fragilidades em sistemas criptográficos. Pesquisadores da OpenAI e da Anthropic identificaram vulnerabilidades em tecnologias utilizadas na proteção da internet. Parte dos resultados foi divulgada publicamente, enquanto outras descobertas, consideradas mais sensíveis, foram comunicadas ao governo dos Estados Unidos e mantidas em sigilo. No início de dezembro, a Agência de Segurança Nacional dos Estados Unidos (NSA) também alertou para a necessidade de acelerar a adoção de sistemas de criptografia pós-quântica, desenvolvidos para resistir a ataques de computadores quânticos. As duas empresas adotaram medidas diferentes para lidar com o problema. A Anthropic impôs restrições rigorosas no modelo Fable 5.2 para bloquear pesquisas desse tipo. Já a OpenAI permitiu investigações criptográficas no GPT-6.3 Astra, mas informou que está implementando proteções adicionais. Em comunicado, a OpenAI afirmou que trabalha com parceiros da indústria e do governo para reforçar as salvaguardas e ajudar equipes de segurança a acelerar essa transição. O banimento da conta de Zhang pela OpenAI, relatado pelo próprio pesquisador, também ocorreu na terça-feira. Ainda assim, especialistas observam que restrições nos modelos comerciais podem não impedir a continuidade das pesquisas: modelos de pesos abertos podem ser utilizados para aperfeiçoar algoritmos sem as mesmas barreiras de segurança. O post IA ajuda pesquisador chinês a encontrar falha na criptografia apareceu primeiro em Olhar Digital .",
    "text_source": "rss",
    "images": [
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    "https://olhardigital.com.br/wp-content/uploads/2026/09/shutterstock_2758295197-1024x683.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2025/03/computao-quntica-1024x488.jpg"
    ],
    "videos": [],
    "keywords": [
-    "Claude"
+    "IA",
+    "ajuda",
+    "pesquisador"
+   ],
+   "searches": []
+  },
+  {
+   "id": "20261218openaiaddslivevideochattochatgpt",
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "source": "Techcrunch",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "published": "2026-12-18T16:00:00+00:00",
+   "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+   "score": 3.9,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "",
+   "text": "OpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can understand video. This means users can show ChatGPT what’s around them through their phone camera to get answers based on what they’re seeing.\n\nThe company noted that this is particularly useful for translating a menu, understanding a spare part’s function in an appliance, or getting a step-by-step guide to assembling furniture. Users can also share their phone screen with ChatGPT to get answers.\n\nThe company said the new models, GPT-Live-1.2 and GPT-Live-1.2-Quip, come with improved intelligence, audio perception, and the ability to follow instructions better.\n\nGPT-Live-1.2 is now the default model for voice mode for ChatGPT Plus, Pro, Business, and Enterprise users, with the ability to share video and screen. The Quip variant is the default for voice mode for Free and Go users.\n\nThe company is also launching 15 new voices in English (U.K., India, Australia, Ireland), Egyptian Arabic, Mandarin, Spanish (Spain), and Turkish. The new model is available to developers through an API and is being tested by organizations like Be My Eyes, a visual-assistant app.\n\nThis puts ChatGPT in competition with Google’s Gemini Live, which rolled out the ability to take action like updating a list earlier this month . Models like these can be beneficial for OpenAI’s upcoming hardware if it ends up having a camera to feed visual context to the device.\n\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nEvery weekday and Sunday, you can get the best of TechCrunch’s coverage.\n\nTechCrunch Mobility is your destination for transportation news and insight.\n\nStartups are the core of TechCrunch, so get our best coverage delivered weekly.\n\nProvides movers and shakers with the info they need to start their day.\n\nBy submitting your email, you agree to our Terms and Privacy Notice .\n\nOpenAI adds live video chat to ChatGPT Ivan Mehta 8 hours ago X LinkedIn Facebook Instagram youTube Mastodon Threads Bluesky TechCrunch Staff Contact Us Advertise Site Map Terms of Service Privacy Policy RSS Terms of Use Code of Conduct Anthropic Nvidia Google Titanium Tesla Robotaxi Tech Layoffs ChatGPT © 2026 TechCrunch Media LLC.",
+   "text_source": "basic",
+   "images": [
+    "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675",
+    "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?w=1024",
+    "https://techcrunch.com/wp-content/uploads/2024/09/723b22a81ff6a760c4520b963b43451e.png?w=668",
+    "https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?w=668",
+    "https://techcrunch.com/wp-content/uploads/2026/06/Pocket-gadget.jpg?w=668",
+    "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=551",
+    "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?w=668",
+    "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?w=562",
+    "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?w=668"
+   ],
+   "videos": [],
+   "keywords": [
+    "ChatGPT"
+   ],
+   "searches": []
+  },
+  {
+   "id": "ncedailycomreleases202612261215225746htm",
+   "title": "AI could spot early signs of Alzheimer’s in under a minute",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+   "published": "2026-12-18T12:53:19+00:00",
+   "summary": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in under a minute, potentially years before conventional screening methods.",
+   "score": 3.71,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "",
+   "text": "More than 7 million Americans aged 65 and older are living with Alzheimer's disease, according to a 2025 report from the Alzheimer's Association. Identifying the disease earlier could help reduce the severity of some of its debilitating symptoms and make others easier to manage, according to Hui Yang, the Gary and Sheila Bello Chair in Industrial and Manufacturing Engineering at Penn State.\n\nYang and Kevin Mekulu, a doctoral candidate in industrial engineering and operations research, have co-authored a series of studies investigating how artificial intelligence (AI) could improve our understanding of neurodegenerative conditions such as dementia and Alzheimer's disease.\n\nPublished in the Journal of Alzheimer's Disease Reports and Frontiers in Aging Neuroscience , their research introduces an approach that searches for subtle signs of cognitive decline in transcripts of patients' speech. The researchers suggest that the technology could identify warning signs of dementia earlier and more accurately than conventional screening exams.\n\nIn a recent Q&A, Yang and Mekulu explained how AI could reshape cognitive care, giving health care providers more opportunities to intervene early and potentially improve patient outcomes.\n\nConventional dementia screening methods have several important limitations. These paper-based assessments typically require 10 to 15 minutes of staff time, can produce inconsistent results depending on who administers them, and may overlook subtle changes in cognitive function.\n\nThese challenges are compounded by a nationwide shortage of specialists in older adult care. The United States has approximately one geriatrician for every 10,000 geriatric patients, while senior care facilities frequently struggle with high staff turnover. Together, these problems highlight the need for accessible screening tools that can be deployed on a large scale.\n\n\"Our framework uses interpretable, speech-based biomarkers to capture subtle linguistic changes and cognitive decline years before traditional tools can, offering objective and non-invasive screening for neurodegenerative conditions in under a minute,\" Yang said.\n\nMany AI systems currently used in health care rely on \"static\" models that generate an output from a given input. Mekulu and Yang are exploring a more advanced approach known as agentic AI, which allows systems to independently plan and carry out complex tasks without human oversight.\n\nThese systems can reason over time, adjust their behavior, and interact with patients and clinicians. Instead of administering an identical assessment to everyone, an AI agent can tailor the screening process to an individual's responses.\n\n\"In our work, AI agents are not just scoring a test -- they guide a screening interaction, adapt prompts based on a person's responses, and integrate multiple signals, such as language patterns, task performance, and contextual factors, into a coherent assessment,\" Mekulu said.\n\nThis flexibility could turn cognitive screening into an evolving assessment rather than a snapshot of a person's abilities at a single moment. Such an approach may more accurately reflect how cognitive decline develops over time.\n\nSpeaking requires the brain to coordinate several complex processes simultaneously. Memory, attention, language, executive function, and motor planning all contribute to our ability to communicate. These same cognitive systems can be affected during the early stages of neurodegenerative disease, making speech a potentially valuable source of information about brain health.\n\nThe researchers' AI framework examines subtle patterns and transitions in speech, looking for changes in the words people select, how often they repeat themselves, how fluently they communicate, and how they organize their language.\n\nThese patterns could reveal changes in cognitive function long before noticeable symptoms emerge.\n\n\"This approach allows us to extract objective, quantitative biomarkers from natural patient behavior, which removes a lot of the subjective interpretation associated with traditional tests,\" Yang said.\n\nLooking Beyond Speech for Signs of Cognitive Decline\n\nLanguage is only one of several potential sources of information that AI could use to assess cognitive health. Researchers could also examine patterns of eye movement, physiological signals, physical movements, engagement with tasks, and changes in how people learn or adapt while solving problems.\n\nBy combining these different types of information, AI could give clinicians a more comprehensive understanding of a patient's cognitive abilities rather than simply determining whether someone passes or fails a screening test.\n\nThe technology could also have applications beyond early detection. AI agents might eventually help clinicians develop care plans, track changes in cognitive function between appointments, and recognize when a patient's treatment or other interventions may need adjustment.\n\n\"Rather than replacing clinicians, these systems are designed to reduce administrative burden, highlight meaningful patterns, and help transform cognitive care from reactive to preventative,\" Mekulu said.\n\nBringing AI Dementia Screening Into Real-World Care\n\nThe researchers are now evaluating their methods across different populations and clinical settings to determine whether the technology can deliver reliable and fair results.\n\nYang and Mekulu are also collaborating with Dr. Nicole Etter, an associate professor in Penn State's Department of Communication Sciences and Disorders, and Dr. Tim Brearly, a neuropsychologist from Penn State Health. Together, they are investigating how AI screening tools could be introduced into assisted living and memory care facilities in ways that are practical for both patients and clinicians.\n\n\"These settings are often where subtle cognitive changes first emerge, yet objective screening tools are rarely used at scale,\" Yang said. \"We aim to bridge the gap between academic research and everyday clinical decision-making by validating these methods in real-world care environments.\"\n\nAdditional co-authors include Faisal Aqlan, an associate professor of industrial and systems engineering at the University of Louisville. The research was supported by the U.S. National Science Foundation.\n\nMaterials provided by Penn State . Note: Content may be edited for style and length.\n\nBritain’s Forgotten Rainforests Could Hold the Secret to Fighting Extreme Flooding\n\nA Giant Supervolcano Is Hiding Hundreds of Cubic Kilometers of Magma\n\nA Tiny Molecular Upgrade to an mRNA Vaccine Could Transform How We Fight Cancer\n\nGlucose Monitors Are Booming Among Healthy People. Scientists See a Problem\n\nStay informed with ScienceDaily's free email newsletter, updated daily and weekly. Or view our many newsfeeds in your RSS reader:\n\nKeep up to date with the latest news from ScienceDaily via social networks:\n\nTell us what you think of ScienceDaily -- we welcome both positive and negative comments. Have any problems using the site? Questions?",
+   "text_source": "basic",
+   "images": [
+    "https://www.sciencedaily.com/images/1920/brain-scan-glitch-disease.webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Alzheimer"
    ],
    "searches": []
   }
