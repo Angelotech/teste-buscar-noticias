@@ -1,52 +1,52 @@
 {
- "generated_at": "2026-12-19T23:39:39.208826+00:00",
+ "generated_at": "2026-12-20T14:59:12.312063+00:00",
  "trends": [
   {
-   "term": "programação sbt",
-   "traffic": 100
+   "term": "lá na minha terra",
+   "traffic": 500
   },
   {
-   "term": "luan santana sbt",
-   "traffic": 100
+   "term": "cuba donald trump",
+   "traffic": 10000
   },
   {
-   "term": "juan pablo vojvoda",
-   "traffic": 100
-  },
-  {
-   "term": "river plate",
-   "traffic": 2000
-  },
-  {
-   "term": "loteria federal",
-   "traffic": 2000
-  },
-  {
-   "term": "previsão do tempo campos dos goytacazes",
-   "traffic": 200
-  },
-  {
-   "term": "resultado da federal de hoje",
-   "traffic": 2000
-  },
-  {
-   "term": "once caldas x américa de cali",
-   "traffic": 2000
-  },
-  {
-   "term": "baralhas",
-   "traffic": 100
-  },
-  {
-   "term": "river plate x belgrano",
+   "term": "lula brb",
    "traffic": 1000
+  },
+  {
+   "term": "everton",
+   "traffic": 500
+  },
+  {
+   "term": "passagens aereas",
+   "traffic": 500
+  },
+  {
+   "term": "dinamo zagreb",
+   "traffic": 100
+  },
+  {
+   "term": "despedida tevez",
+   "traffic": 100
+  },
+  {
+   "term": "celta de vigo x atlético madrid",
+   "traffic": 5000
+  },
+  {
+   "term": "brighton",
+   "traffic": 1000
+  },
+  {
+   "term": "crystal palace",
+   "traffic": 500
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 185,
-  "used_today": 12,
-  "daily_allowance": 48
+  "used": 192,
+  "used_today": 7,
+  "daily_allowance": 51
  },
  "sources": [
   {
@@ -65,12 +65,12 @@
    "name": "TecMundo",
    "feed": "https://rss.tecmundo.com.br/feed",
    "count": 0,
-   "ok": false
+   "ok": true
   },
   {
    "name": "The Verge",
    "feed": "https://www.theverge.com/rss/index.xml",
-   "count": 10,
+   "count": 9,
    "ok": true
   },
   {
@@ -82,7 +82,7 @@
   {
    "name": "ScienceDaily",
    "feed": "https://www.sciencedaily.com/rss/top/technology.xml",
-   "count": 4,
+   "count": 0,
    "ok": true
   },
   {
@@ -106,13 +106,13 @@
   {
    "name": "Techcrunch",
    "feed": "https://techcrunch.com/feed/",
-   "count": 16,
+   "count": 14,
    "ok": true
   },
   {
    "name": "Technologyreview",
    "feed": "https://www.technologyreview.com/feed",
-   "count": 3,
+   "count": 0,
    "ok": true
   },
   {
@@ -149,42 +149,136 @@
  "manual": [],
  "stories": [
   {
-   "id": "iesmelhoresjogosexclusivosparajogaragora",
-   "title": "5 melhores jogos exclusivos de XBOX Series para jogar agora",
+   "id": "alesecomofuncionaraciociniointernodasias",
+   "title": "O que é neuralese e como funciona o raciocínio interno das IAs",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/games/xbox-series-melhores-jogos-exclusivos-para-jogar-agora/",
-   "published": "2026-12-19T11:30:00+00:00",
-   "summary": "5 melhores jogos exclusivos de XBOX Series para jogar agora A Microsoft mudou o rumo do XBOX totalmente ao anunciar que os exclusivos do sistema dariam as caras em outras plataformas em meados de 2023, com o chamado Project Latitude. Desde então, diversos jogos first-party da empresa chegaram ao Nintendo Switch e ao PlayStation 5 , entre eles grandes títulos como Starfield e até Halo: Campaign Evo",
-   "score": 5.24,
+   "url": "https://canaltech.com.br/inteligencia-artificial/o-que-e-neuralese-como-funciona-raciocinio-interno-das-ias/",
+   "published": "2026-12-20T12:30:04+00:00",
+   "summary": "O que é neuralese e como funciona o raciocínio interno das IAs Neuralese (ou neuralês , em tradução livre) é um termo usado para descrever uma forma de comunicação usada entre duas IAs e que não pode ser interpretada por humanos . Por muito tempo, esse conceito ficou apenas no campo teórico, mas já existem preocupações sobre o uso da linguagem no campo da inteligência artificial. Esse fenômeno aco",
+   "score": 4.84,
    "why": [
-    "2 sites cobrindo"
+    "Tema de alto interesse"
    ],
-   "also_in": [
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/19/reviews/gta-vi-chegou-aproveite-as-melhores-ofertas-de-jogos-xbox-agora/"
-    }
-   ],
-   "image": "https://tl.ctcdn.com.br/NjAxLS0c1EFVx90l1axRbe_KorE=/1200x675/smart/filters:format(webp):quality(85)/1dd32a4d-250a-4ddf-a329-8b395e7721d3.png",
-   "text": "Home\n\nListas\n\nTudo sobre Games\n\n# 5 melhores jogos exclusivos de XBOX Series para jogar agora\n\nPor Gabriel Cavalheiro • Editado por Jones Oliveira \\| 19/12/2026 às 08:30\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctup/ \"CTUP\")\n\n:quality(85)/1dd32a4d-250a-4ddf-a329-8b395e7721d3.png)Divulgação/Microsoft, Double Fine Productions\n\nA Microsoft mudou o rumo do XBOX totalmente ao anunciar que os exclusivos do sistema dariam as caras em outras plataformas em meados de 2023, com o chamado Project Latitude. Desde então, diversos jogos first-party da empresa chegaram ao Nintendo Switch e ao PlayStation 5, **entre eles grandes títulos como Starfield e até Halo: Campaign Evolved, a prataria da casa**.\n\nContinua após a publicidade\n\nContudo, o XBOX está voltando atrás em sua estratégia de exclusivos e pretende trazer alguns títulos de volta ao seu guarda-chuva. É o caso de **Gears of War: E-Day e do RPG Clockwork Revolution**.\n\nO Project Latitude levou muitos exclusivos do XBOX embora, mas não todos. Ainda há uma seleção de jogos que só pode ser aproveitada nos consoles XBOX Series, mesmo que de maneira temporária.\n\n**O Canaltech reuniu os 5 melhores jogos do XBOX Series que ainda seguem como exclusivos da plataforma**. A expectativa é que a lista cresça nos próximos anos sob a nova direção da marca, pelas mãos da CEO Asha Sharma.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n**Os 5 melhores jogos do XBOX Series:**\n\n1. Keeper\n\n2. Forza Motorsport\n\n3. Killer Instinct: Anniversary\n\n4. Forza Horizon 6\n\n5. Halo Infinite\n\n## 5\\. Halo infinite\n\nPela primeira vez em 20 anos, **Master Chief protagonizou um jogo de mundo aberto**. Halo Infinite chegou ao XBOX Series no primeiro ano do console e trouxe uma experiência muito boa de FPS sci-fi, apesar de alguns tropeços nas mecânicas e na narrativa.\n\n**Algumas pequenas adições deixaram a movimentação e a exploração do mundo aberto fantásticas**, como é o caso do arpéu. Halo Infinite também manteve a tradição da saga no multiplayer, que começou muito forte, mas foi perdendo força.\n\n## **4\\. Forza Horizon 6**\n\nIncluir Forza Horizon 6 na lista pode parecer trapaça, mas não há um mundo onde uma lista sobre jogos do XBOX não inclua o jogo de corrida em mundo aberto ambientado no Japão. Por ora, **o título da Playground Games está disponível apenas para PC e XBOX Series**, mas já está confirmado para chegar ao PS5 em algum momento.\n\nContinua após a publicidade\n\nO game anterior, Forza Horizon 5, também foi portado para a plataforma rival (e fez um sucesso gigantesco). Se me falassem há alguns anos que FH5 receberia uma sequência ainda melhor, eu provavelmente riria bem alto, mas nunca estive tão errado.\n\n**Forza Horizon 6 supera e muito seu antecessor ao trazer uma progressão um pouco mais cadenciada**, ao passo que transforma o Japão em um espetáculo visual de tirar o fôlego. Estamos falando facilmente de um dos jogos graficamente mais impressionantes de toda a geração.\n\n## **3\\. Killer** Instinct: **Anniversary**\n\nContinua após a publicidade\n\nTodos achavam que Killer Instinct tinha morrido em 2013, **mas uma década depois a Microsoft mostrou que não!** O jogo de luta recebeu uma versão em comemoração aos seus 10 anos, intitulada Killer Instinct: Anniversary. Entre as novidades, estavam melhorias de resolução e desempenho no XBOX Series, que permitiram ao jogo rodar em 4K e a 60 FPS.\n\nA Iron Galaxy, desenvolvedora do jogo, também trouxe todos os 29 personagens jogáveis, conteúdo legado e aprimorou os sistemas de matchmaking e balanceamento. Embora Killer Instinct seja uma das franquias mais esnobadas pelo XBOX, a versão Anniversary é a melhor forma de aproveitar o título, estando disponível apenas para PC e XBOX Series.\n\n## **2\\. Forza Motorsport**\n\nContinua após a publicidade\n\nApesar da Microsoft ter afastado a Turn 10 Studios do desenvolvimento de jogos próprios, deixando o estúdio focado em prestar suporte a Forza Horizon, a desenvolvedora conseguiu entregar um trabalho de destaque em 2023. **Forza Motorsport dá continuidade à franquia de simulação de corrida e**, embora não tenha sido altamente aclamado em seu lançamento, mantém o estilo de jogo vivo no XBOX.\n\nDiferente de seu irmão mais novo, **Motorsport não foi portado para o PlayStation 5**, o que significa que segue como exclusivo do XBOX Series. Seu lançamento foi de fato conturbado, mas o jogo conseguiu reverter alguns dos problemas e hoje oferece uma experiência superior, embora não receba mais conteúdos devido ao afastamento da Turn 10.\n\n## **1\\. Keeper**\n\nContinua após a publicidade\n\nCom a nova manobra nos exclusivos, **o XBOX pode parar de oferecer experiências únicas e criativas como Keeper**, jogo desenvolvido pela Double Fine Productions ( estúdio que deixou o guarda-chuva do XBOX neste ano). O título oferece uma experiência surrealista cheia de puzzles, mundo vivo e uma ideia bem maluca, padrão dos jogos da produtora de Psychonauts.\n\nNele, controlamos um farol que ganha pernas e precisa seguir sua jornada ao lado de um pequeno pássaro de quatro patas chamado Twig. Keeper é um jogo altamente recomendado para quem curte experiências breves e artísticas. **A cada nova fase, você ganha um papel de parede novo graças à linda apresentação dos cenários**.",
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/7pS152gJZWXGLRVK8Ofjq9it8yU=/1200x675/smart/filters:format(webp):quality(85)/5ebf920b-0c68-423a-9d59-4809e67a0388.png",
+   "text": "Home\n\nArtigos\n\nTudo sobre Inteligência Artificial\n\n# O que é neuralese e como funciona o raciocínio interno das IAs\n\nPor André Lourenti Magalhães • Editado por Jones Oliveira \\| 20/12/2026 às 09:30\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/5ebf920b-0c68-423a-9d59-4809e67a0388.png)Imagem gerada por IA/ChatGPT\n\n**Neuralese**(ou **neuralês**, em tradução livre) é um termo usado para descrever uma **forma de comunicação** **usada entre duas IAs e que não pode ser interpretada por humanos**. Por muito tempo, esse conceito ficou apenas no campo teórico, mas já existem preocupações sobre o uso da linguagem no campo da inteligência artificial.\n\nContinua após a publicidade\n\nEsse fenômeno acontece durante o \"raciocínio\" de uma IA. Ao receber uma grande tarefa, o modelo divide o pedido em todas as etapas necessárias para chegar à resposta final, em processo chamado **“cadeia de pensamento”**.\n\nEm alguns casos, é comum que o modelo de IA mostre todo esse processo em linguagem natural, como inglês ou português, o que permite que o humano consiga monitorar o que está acontecendo. Porém, o neuralês transforma essa cadeia de comunicação em **vetores matemáticos** e dificulta o rastreamento.\n\n## Por que isso é um problema?\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nA comunicação por códigos acende um alerta por escapar do monitoramento humano, normalmente usado no processo de inferência das IAs. Modelos cada vez mais inteligentes podem processar mais dados e conversar entre si, então uma **comunicação em linguagem natural permite identificar possíveis ameaças contra a segurança** ou comportamentos prejudiciais.\n\nQuando os agentes de IA avançam para uma comunicação por código matemático, **o risco de ameaças é maior** justamente por diminuir a chance de intervenção humana.\n\nNem tudo sobre o neuralês é negativo: o conceito tem vantagens **por ser mais rápido e até mais econômico e eficiente**. Converter a cadeia de pensamento em linguagem natural pode levar mais tempo e consumir maior largura de banda, então os códigos matemáticos ajudam na velocidade — desde que existam protocolos de segurança para isso.\n\n### Microsoft já reforçou preocupação\n\nO neuralês é um termo que existe desde antes da existência das IAs generativas, com menção em artigo científico em 2017, cinco anos antes da chegada do ChatGPT, por exemplo.\n\nPorém, uma das primeiras amostras concretas da comunicação foi anunciada pela Microsoft em 2026, em comunicado assinado pelo presidente da empresa, Brad Smith. A Big Tech reforçou que agentes estão começando a dialogar em “linguagem que os humanos não entendem” e reforçou a necessidade de mecanismos de segurança durante o processo de atualização dos modelos.\n\nVocê sabe como funciona o treinamento de uma IA? Entenda as etapas.\n\nContinua após a publicidade\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/NjAxLS0c1EFVx90l1axRbe_KorE=/1200x675/smart/filters:format(webp):quality(85)/1dd32a4d-250a-4ddf-a329-8b395e7721d3.png",
-    "https://tl.ctcdn.com.br/BQ8JXk5xMZFP3uPXLvoq-Pi6mn0=/216x0/e6220043-ae7b-4bbe-b486-19e4ce1b8dc1.png",
-    "https://tl.ctcdn.com.br/IfX0_IxQy8TYF2R5JjoTsgp5BXE=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/7pS152gJZWXGLRVK8Ofjq9it8yU=/1200x675/smart/filters:format(webp):quality(85)/5ebf920b-0c68-423a-9d59-4809e67a0388.png",
+    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
+    "https://tl.ctcdn.com.br/crgeCQSoTXRlhwOYmybPIyZbmT0=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "XBOX",
-    "Series"
+    "IAs"
    ],
    "searches": [
-    "xbox series s",
-    "xbox series x",
-    "xbox series s gta 6",
-    "xbox series x vs ps5",
-    "xbox series s vs ps5",
-    "xbox series x unboxing"
+    "iasd lancaster ao vivo",
+    "iasd boston",
+    "iasd",
+    "iasd waterbury",
+    "iasd atlanta",
+    "iasd botafogo"
+   ]
+  },
+  {
+   "id": "anothermillenniumprizemathematicsproblem",
+   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "published": "2026-12-20T11:59:15+00:00",
+   "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+   "score": 4.21,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "text": "# OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics\n\nOpenAI’s claimed Birch and Swinnerton-Dyer solution comes weeks after Anthropic claimed to crack the Riemann hypothesis.\n\nOpenAI’s claimed Birch and Swinnerton-Dyer solution comes weeks after Anthropic claimed to crack the Riemann hypothesis.\n\nbyRobert Hart\n\nDec 20, 2026, 6:59 AM EST\n\n7Comments (All New)\n\nOpenAI CEO Sam Altman at the G20 Leaders’ banquet.AFP via Getty Images\n\nPart Of\\\n\\\nAll the drama around AI’s takeover of mathematics\\\n\\\nsee all updates\n\n[](https://www.theverge.com/authors/robert-hart)\n\nRobert Hartis a London-based reporter at _The Verge_ covering all things AI and a Senior Tarbell Fellow. Previously, he wrote about health, science and tech for _Forbes_.\n\nTrinity Player\n\nListen now\n\nListen to this article now\n\n4 min listen\n\n**Powered by** Trinity Audio\n\nEnglishDeutschFrançaisEspañol中文Italiano\n\n1.0x\n\n0.50.60.70.80.91.01.11.21.31.41.51.61.71.81.92.0\n\nOpenAI says it has solved one of mathematics’ most fiendish open problems, overcoming a challenge that has eluded some of the world’s best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up.\n\nIn a casually worded X post, OpenAI scientist Dan Roberts said the company had made a “millennial update” to its online repository of mathematics results, claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture. The conjecture is one of seven Millennium Prize problems that are widely considered some of the most formidable open challenges in the field. The Birch and Swinnerton-Dyer conjecture has stood for roughly 60 years and concerns the solutions to equations describing elliptic curves.\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\nAs with many scientific announcements from AI labs, OpenAI’s claimed solution has yet to be independently verified. It includes a 900 page manuscript that credits an unnamed internal OpenAI model and computational proof written in the Lean programming language, which allows results to be checked without following the underlying mathematical reasoning.\n\n### Related\n\n- ‘Pure insanity’: Mathematicians will need years to make sense of OpenAI’s latest drop\n- OpenAI just wants to win\n- The AI takeover of mathematics has begun\n\nThe result has yet to be publicly accepted by the Clay Mathematics Institute, which administers the Millennium Prize and offers a $1 million bounty for each problem solved. Under the institute’s rules, a proposed solution must be published and withstand at least two years of scrutiny before it can be considered for the prize, during which time it must have “received general acceptance in the global mathematics community.”\n\nThe conjecture could be the third Millennium Prize Problem to fall with the help of an unreleased frontier AI model in nearly as many months. In September, OpenAI claimed to have cracked the Navier-Stokes problem, which concerns the flow of fluids. In November, Anthropic mathematician Levent Alpöge claimed to have solved the Riemann hypothesis with the help of Claude. The Riemann hypothesis, which was first proposed in 1859, concerns the distribution of prime numbers, was widely regarded as one of the most important and difficult unsolved problems in mathematics.\n\nThe consensus among mathematicians I’ve spoken to, and those who have weighed in publicly, is that the earlier results appear to hold up. Whether AI-assisted solutions qualify for the Millennium Prize, however, remains to be seen. The Clay Institute’s president Martin Bridson previously told _BBC News_ that it was unclear whether mathematicians who used AI tools to solve the problems would be eligible to claim the prize. The rules “were drawn up in a pre-AI era,” he said.\n\nIn the quarter-century since the prize was established, only one of the problems has been officially solved: The Poincaré conjecture, a problem in topology concerning three-dimensional spaces. Russian mathematician Grigori Perelman, who solved the problem in the early 2000s, famously turned down the $1 million prize.\n\n### Related\n\n- Claude’s got thousands of biological ‘discoveries’ for scientists to check\n- OpenAI keeps bulldozing mathematicians\n- Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude\n\nThe relatively muted announcement, unaccompanied by a press release or detailed write up and largely leaves mathematicians to digest the results themselves, stands in stark contrast to the fanfare (and controversy) surrounding OpenAI’s previous Millennium Prize announcement and its unveiling of considerably less seismic mathematical results earlier this year. It reflects what appears to be an emerging norm among AI labs. Anthropic largely left the announcement of the Riemann hypothesis to Alpöge, whose casual language and social media posts rankled many mathematicians.\n\nThe shift comes amid growing criticism from mathematicians and other scientists who have described the deluge of AI-generated research coming out of AI labs as slop, with much of the burden of vetting and contextualizing results falling on the scientific community. The lack of transparency over how these results are produced, how they credit other researchers, and how much they cost remain a concern. A similar approach to announcing scientific advances is emerging in other disciplines, too, with Anthropic releasing a slew of “discoveries” in biology this week.\n\n7 Comments\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Robert Hart\n\n## More in: All the drama around AI’s takeover of mathematics\n\nOpenAI drops some “marginal” mathematics.\n\nRobert HartDec 152\n\nOpenAI keeps chipping away at long-standing math problems.\n\nTerrence O'BrienDec 1262\n\nWho deserves the Riemann hypothesis Millennium Prize?\n\nDominic PrestonDec 22\n\n## Most Popular\n\nMost Popular\n\n1. Of course AI can’t make GTA VI\n\n2. People are going viral turning GPT-6.3 Astra into a surveillance machine\n\n3. The Snap Specs are a disaster\n\n4. Our favorite Installer things of 2026\n\n5. It sure looks like LG tried to cheat on TV benchmarks earlier this year\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\\\n\\",
+   "text_source": "firecrawl",
+   "images": [
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/ROB_H_BLURPLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
+    "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+   ],
+   "videos": [],
+   "keywords": [
+    "Millennium",
+    "Prize"
+   ],
+   "searches": [
+    "millennium prize problems",
+    "millennium prize",
+    "millennium prize problem",
+    "millennium prize problems ai",
+    "millennium prize problems openai",
+    "millennium prize problems explained"
+   ]
+  },
+  {
+   "id": "oudestaredefinindoarentabilidadedovarejo",
+   "title": "Como a cloud está redefinindo a rentabilidade do varejo",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/mercado/como-a-cloud-esta-redefinindo-a-rentabilidade-do-varejo/",
+   "published": "2026-12-20T10:30:00+00:00",
+   "summary": "Como a cloud está redefinindo a rentabilidade do varejo Por Rodrigo Schiavini — Passada a Black Friday, o varejo começa a fazer as contas. Faturamento, ticket médio, margem, conversão e custo de aquisição de clientes estão entre os principais indicadores analisados pelas empresas. Mas existe uma despesa que ainda recebe pouca atenção nessas discussões: o custo da infraestrutura tecnológica que sus",
+   "score": 4.12,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/75oC_AjNI8Hss-7waa3m-PaJaJ0=/1200x675/smart/filters:format(webp):quality(85)/0e4eb14a-75de-4dbe-8c25-c0ebff4bcdfe.jpeg",
+   "text": "Home\n\nColunas\n\nTudo sobre Mercado\n\n# Como a cloud está redefinindo a rentabilidade do varejo\n\nPor Especialistas Convidados \\| 20/12/2026 às 07:30\n\nPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/0e4eb14a-75de-4dbe-8c25-c0ebff4bcdfe.jpeg)Sv Studio Art/Freepik\n\n_**Por Rodrigo Schiavini —**_ Passada a Black Friday, o varejo começa a fazer as contas. Faturamento, ticket médio, margem, conversão e custo de aquisição de clientes estão entre os principais indicadores analisados pelas empresas. Mas existe uma despesa que ainda recebe pouca atenção nessas discussões: o custo da infraestrutura tecnológica que sustenta cada venda.\n\nContinua após a publicidade\n\nCom a digitalização do varejo e a adoção acelerada da inteligência artificial, a tecnologia passou a representar uma variável importante na rentabilidade das operações.\n\nBater recordes de faturamento não significa necessariamente ganhar mais dinheiro. E a maneira como uma empresa estrutura seus investimentos em cloud pode ajudar a explicar essa diferença.\n\n## **Quanto custa sustentar um recorde de vendas?**\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nA sazonalidade é uma das características mais desafiadoras do varejo. Uma operação precisa estar preparada para receber milhões de acessos durante a Black Friday, mas não necessariamente precisa dessa mesma capacidade durante o restante do ano.\n\nManter uma infraestrutura dimensionada para os maiores picos de demanda pode significar pagar por recursos que permanecerão ociosos durante meses. Por outro lado, uma estrutura insuficiente pode resultar em instabilidade e perda de vendas justamente nos períodos mais importantes do calendário comercial.\n\nA elasticidade da cloud permite ajustar esses recursos conforme a demanda. O problema é que muitas empresas ainda confundem migração tecnológica com eficiência financeira.\n\nEstar na cloud não significa, necessariamente, gastar menos. A arquitetura das aplicações, o dimensionamento dos recursos e a gestão contínua do consumo fazem toda a diferença nessa conta.\n\nNa Black Friday de 2026, por exemplo, o Magalu registrou uma redução de 70% nos custos de infraestrutura em relação à edição anterior, com uma operação sustentada pela Magalu Cloud.\n\nResultados como esse ajudam a colocar a infraestrutura tecnológica em uma discussão que interessa diretamente aos líderes de negócios: a rentabilidade.\n\n## **A inteligência artificial também tem uma conta**\n\nO entusiasmo do varejo com a inteligência artificial é compreensível. Personalização de ofertas, previsão de demanda, atendimento inteligente e automação de processos oferecem oportunidades reais de crescimento e ganho de produtividade.\n\nContinua após a publicidade\n\nMas toda aplicação de IA tem um custo, e essa conta se torna especialmente relevante quando falamos de operações com milhões de consumidores.\n\nUma recomendação personalizada pode custar muito pouco individualmente. Multiplicada por milhões de interações, porém, ela precisa gerar um retorno que justifique o investimento.\n\nO relatório State of FinOps 2026, da FinOps Foundation, mostra como a gestão financeira da tecnologia vem incorporando os investimentos em inteligência artificial e a necessidade de mensurar o valor gerado por essas aplicações.\n\nO FinOps, prática que aproxima as áreas de tecnologia, finanças e negócios, ajuda a trazer mais clareza para essas decisões.\n\nContinua após a publicidade\n\nSe o varejo já acompanha de perto quanto investe em mídia para conquistar um cliente, por que não aplicar a mesma lógica ao custo de tecnologia envolvido em cada pedido?\n\nIndicadores como custo de infraestrutura por venda, custo por interação com IA e retorno financeiro das aplicações precisam fazer parte dessa análise.\n\nNem sempre o modelo de inteligência artificial mais sofisticado será o mais adequado para determinada operação. Em muitos casos, a escolha mais inteligente será aquela que entrega bons resultados com menor custo e complexidade.\n\n## **A realidade brasileira também pesa nessa decisão**\n\nContinua após a publicidade\n\nPara o varejo nacional, existe ainda uma particularidade importante: a exposição cambial.\n\nEmpresas que faturam em reais, mas possuem despesas de infraestrutura vinculadas ao dólar, podem enfrentar aumentos de custos mesmo quando o volume de vendas e o consumo de tecnologia permanecem estáveis.\n\nEm um setor que trabalha com margens reduzidas, essa imprevisibilidade pode dificultar o planejamento financeiro e comprometer a capacidade de investimento.\n\nA escolha de um provedor de cloud precisa considerar essa realidade, assim como questões relacionadas à segurança, latência, disponibilidade dos serviços e qualidade do suporte.\n\nContinua após a publicidade\n\nCada varejista tem necessidades diferentes. Uma rede de supermercados, um marketplace e uma loja de moda não precisam, necessariamente, da mesma arquitetura tecnológica.\n\nQuando a próxima Black Friday chegar, boa parte do varejo estará novamente concentrada em superar seus recordes de vendas. Mas será interessante observar quais empresas conseguirão crescer sem aumentar seus custos de tecnologia na mesma proporção.\n\nCom a IA ganhando espaço nas operações, entender quanto custa vender será tão relevante quanto descobrir novas formas de vender mais.\n\nContinua após a publicidade\n\nRodrigo Schiavini é Diretor de Negócios do Grupo Magalu formado em Análise de Sistemas pela PUC/PR e com MBA pela FGV. Desde 2026, atua como Chief Revenue Officer do Magalu Cloud.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/75oC_AjNI8Hss-7waa3m-PaJaJ0=/1200x675/smart/filters:format(webp):quality(85)/0e4eb14a-75de-4dbe-8c25-c0ebff4bcdfe.jpeg",
+    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
+    "https://tl.ctcdn.com.br/3AfAUBNKvTPZVDJvVKzbfdGfSec=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "a",
+    "cloud",
+    "redefinindo"
+   ],
+   "searches": []
+  },
+  {
+   "id": "escalaeumacontadesegurancaquechegoujunto",
+   "title": "2026 em retrospectiva: agentes de IA, dinheiro em escala e uma conta de segurança que chegou junto",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/20/colunistas/2026-em-retrospectiva-agentes-de-ia-dinheiro-em-escala-e-uma-conta-de-seguranca-que-chegou-junto/",
+   "published": "2026-12-20T10:04:00+00:00",
+   "summary": "No ano que passou, os protagonistas na tecnologia foram os agentes de inteligência artificial. Há motivos para celebrar e se preocupar O post 2026 em retrospectiva: agentes de IA, dinheiro em escala e uma conta de segurança que chegou junto apareceu primeiro em Olhar Digital .",
+   "score": 4.09,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "",
+   "text": "# 2026 em retrospectiva: agentes de IA, dinheiro em escala e uma conta de segurança que chegou junto\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nSe 2025 foi o ano em que se falou de agentes, 2026 foi o ano em que eles foram cobrados por resultados. Ao mesmo tempo, o setor viveu uma das piores temporadas de ataques cibernéticos que se lembra. As duas histórias são a mesma: quanto mais a IA entra na operação, maior a superfície a proteger.\n\nContinua após a publicidade\n\n## **Agentes saem da demonstração e vão para a produção**\n\nO salto de capacidade foi o mais concreto do ano. Segundo o AI Index 2026 de Stanford, o sucesso em tarefas agênticas do mundo real subiu de cerca de 20% em 2025 para 77,3% em 2026. Agentes de código e de uso de navegador cruzaram o limiar da utilidade, e ferramentas como Claude Code, Cursor, Codex e GitHub Copilot lideram as citações entre desenvolvedores.\n\nMas adoção em escala é outra conversa. Cerca de 88% das organizações usam IA em alguma função, porém só 23% escalam um sistema agêntico e, em qualquer função isolada, o teto fica em 10% ou menos. O mercado também reagiu: segurança de agentes virou categoria própria, e a Proofpoint acertou a compra da Varonis por US$ 6,3 bilhões, justificada pelo avanço dos agentes.\n\nLeia também\n\n- \\\n**Notebook para trabalho e home office: Dell 14 ou Dell 15?** \\\n\\\nLounge Dell,Produtos e Reviews7 min\n- \\\n**Olhar do Amanhã: Brasil já tem 535 data centers, mas a infraestrutura da IA é nossa?** \\\n\\\nColunistas1 min\n- \\\n**Você já viu? Saiba o que significa o ponto azul no Google Messages** \\\n\\\nOlha isso!3 min\n\n## **O dinheiro ficou incompreensível, e a rede elétrica virou gargalo**\n\nAmazon, Alphabet, Microsoft e Meta investiram US$ 171,2 bilhões em um único trimestre (até junho de 2026), alta de 79% em um ano, e a receita de data center da Nvidia chegou a US$ 89 bilhões em um trimestre. O efeito colateral aparece na cadeia: os hiperscalers consomem cerca de 70% da oferta global de memória de alto desempenho, o que cria escassez de servidores corporativos a PCs. E o limite já não é só chip: a restrição mais séria passou a ser a rede elétrica.\n\n## **Ataques que marcaram o ano**\n\nO panorama geral de ataques em 2026 é de volume recorde. Até 30 de novembro, a Flashpoint contabilizou 11.894 vítimas anunciadas em sites de vazamento de ransomware, 41% a mais que no mesmo período de 2025, e o total anual já superava o de 2025 inteiro. Quero trazer algumas aqui nesse artigo:\n\n- **Canvas (Instructure):** o maior vazamento do ano até então, com o grupo ShinyHunters alegando 275 milhões de afetados. A plataforma saiu do ar em plena semana de provas de universidades americanas.\n- **Extorsão sem criptografia:** três dos cinco piores ataques de ransomware do ano (McKesson, Novo Nordisk e Instructure) não envolveram criptografia alguma. O roubo de dados, por si só, virou a ameaça.\n- **Saúde:** o maior vazamento conhecido de 2026 atingiu a seguradora DentaQuest, com dados de saúde de 15 milhões de pessoas.\n- **Geopolítica:** o Irã apagou computadores da Stryker e realizou ofensiva contra mais de cem sistemas de água nos EUA. Na Europa, uma série de ataques a sistemas de refrigeração de supermercados começou na França e se espalhou por vários países.\n- **IA como vetor:** um chatbot da Meta entregou contas do Instagram a quem pediu. É o exemplo mais didático de agente com permissão demais e validação de menos.\n- **Brasil:** um grupo de skimming comprometeu o fornecedor Convertr e expôs dados de cartão de lojas online brasileiras.\n\n## **O que une as duas histórias**\n\nO mesmo relatório que lista os incidentes aponta um padrão: em quatro casos, bastou uma credencial válida. Identidade e permissão são o elo fraco, tanto para humanos quanto para agentes. Um agente que acessa e-mail, planilhas e sistemas é, na prática, uma credencial com autonomia. Quem escala agentes sem tratar permissões, auditoria e avaliação repete em menor escala os erros que os grandes vazamentos expuseram.\n\n## **Olhando para 2027**\n\nOs agentes vão deixar de ser novidade e passar a ser infraestrutura, e a vantagem estará em quem resolver orquestração, permissões e segurança, e não apenas em quem tiver o modelo mais capaz.\n\nAlessandra Montini\n\nAlessandra Montini é diretora do Laboratório de Análise de Dados da Fia Business School.\n\nVer todos os artigos →",
+   "text_source": "firecrawl",
+   "images": [
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/ia-seguranca-cibernetica.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/IMG_6202-1920x1080.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/data-center-brasil.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/google-mensagens.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/08/alessandra-montini-150x150.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "IA"
+   ],
+   "searches": [
+    "ia",
+    "ia ia ô",
+    "ian neves",
+    "iaiao",
+    "iae break",
+    "iam tongi"
    ]
   },
   {
@@ -194,7 +288,7 @@
    "url": "https://canaltech.com.br/inteligencia-artificial/chatgpt-como-desativar-troca-automatica-de-modelos-monitorar-limite-uso/",
    "published": "2026-12-19T19:30:00+00:00",
    "summary": "ChatGPT: como desativar a troca automática de modelos e monitorar seu limite de uso O ChatGPT passou a selecionar automaticamente níveis mais avançados de raciocínio para responder a perguntas complexas após a integração entre o Chat e o Work. A mudança pode fazer com que usuários consumam parte do limite de uso da assinatura mesmo sem selecionar um modelo mais potente. A OpenAI permite desativar ",
-   "score": 4.74,
+   "score": 3.78,
    "why": [
     "Tema de alto interesse"
    ],
@@ -217,65 +311,122 @@
    "searches": []
   },
   {
-   "id": "robateriagigantede10000mahcompensaopreco",
-   "title": "Testamos o JOVI Y600 Pro: bateria gigante de 10.000 mAh compensa o preço?",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/smartphone/testamos-o-jovi-y600-pro-bateria-gigante-de-10000-mah-compensa-o-preco/",
-   "published": "2026-12-19T11:00:00+00:00",
-   "summary": "Testamos o JOVI Y600 Pro: bateria gigante de 10.000 mAh compensa o preço? O JOVI Y600 Pro tem uma proposta diferente de boa parte dos smartphones atuais: em vez de disputar atenção com câmeras de alta resolução ou processadores de ponta, ele quer resolver um problema cotidiano bastante específico: a necessidade de carregar o celular o tempo todo . Sua principal característica é a bateria BlueVolt ",
-   "score": 4.21,
+   "id": "aoquesignificaopontoazulnogooglemessages",
+   "title": "Você já viu? Saiba o que significa o ponto azul no Google Messages",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/20/olha-isso/voce-ja-viu-saiba-o-que-significa-o-ponto-azul-no-google-messages/",
+   "published": "2026-12-20T14:41:44+00:00",
+   "summary": "A bolinha azul no Google Mensagens identifica contatos habilitados para o RCS, protocolo que amplia os recursos das mensagens no Android O post Você já viu? Saiba o que significa o ponto azul no Google Messages apareceu primeiro em Olhar Digital .",
+   "score": 3.68,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/OkQjh4qH1tLR2F4vM7VMxf_vBTQ=/1200x675/smart/filters:format(webp):quality(85)/1413f234-8c1c-4ee0-8ddb-d7bcaf4f596e.jpg",
-   "text": "Home\n\nAnálise\n\nTudo sobre Smartphone\n\n# Testamos o JOVI Y600 Pro: bateria gigante de 10.000 mAh compensa o preço?\n\nPor Renato Moura Jr. • Editado por Léo Müller \\| 19/12/2026 às 08:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/1413f234-8c1c-4ee0-8ddb-d7bcaf4f596e.jpg)Ivo Meneghel Jr/Canaltech\n\nO JOVI Y600 Pro tem uma proposta diferente de boa parte dos smartphones atuais: em vez de disputar atenção com câmeras de alta resolução ou processadores de ponta, ele quer resolver um problema cotidiano bastante específico: **a necessidade de carregar o celular o tempo todo**.\n\nContinua após a publicidade\n\nSua principal característica é a **bateria BlueVolt de 10.000 mAh**, capacidade muito acima da encontrada em boa parte dos smartphones convencionais. O conjunto ainda inclui carregamento de 44 W, tela OLED de 6,83 polegadas com 120 Hz e certificações IP68 e IP69 contra água e poeira.\n\n- 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas\n\nA proposta é interessante, mas existe um detalhe importante: **o preço merece atenção**. O JOVI Y600 Pro entra em uma faixa perigosa, na qual o consumidor encontra celulares com processadores mais potentes e câmeras mais versáteis. Portanto, sua bateria enorme precisa justificar boa parte do investimento.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## **Prós e contras do JOVI Y600 Pro**\n\n|     |     |\n| --- | --- |\n| **Prós** | **Contras** |\n| Bateria de 10.000 mAh | Preço elevado para o processador utilizado |\n| Tela OLED de 120 Hz | Carregamento de apenas 44 W para uma bateria tão grande |\n| Certificações IP68 e IP69 | Não é indicado para jogos |\n| Câmera frontal de 32 MP | Câmeras traseiras sem grande versatilidade |\n| 256 GB de armazenamento | 6 GB de RAM física podem limitar multitarefa mais intensa |\n| Proteção adicional contra impactos | Corpo grande e peso de 224 gramas |\n\n## **Notas por categoria**\n\n|     |     |\n| --- | --- |\n| **Categoria** | **Nota** |\n| Tela | 4 |\n| Design | 4 |\n| Desempenho | 3 |\n| Câmeras | 3 |\n| Bateria | 5 |\n| **Nota geral** | **3,8** |\n\n## **Para quem o JOVI Y600 Pro é indicado?**\n\nO JOVI Y600 Pro é indicado principalmente **para quem passa muitas horas fora de casa e longe da tomada**. Motoristas de aplicativo, entregadores, profissionais que trabalham em campo e pessoas que viajam frequentemente podem aproveitar bastante a bateria de 10.000 mAh.\n\nTambém é uma alternativa interessante para quem consome muitos vídeos, utiliza redes sociais durante várias horas ou simplesmente não gosta de carregar o celular todas as noites. A tela OLED grande ajuda nesse tipo de uso, enquanto os 256 GB de armazenamento permitem guardar bastante conteúdo offline.\n\nA proteção IP68/IP69 e as certificações adicionais de resistência também favorecem quem trabalha ou circula em ambientes mais exigentes. É um conjunto interessante para quem precisa de um aparelho preparado para chuva, poeira e pequenos acidentes cotidianos.\n\nContinua após a publicidade\n\nPor outro lado, o modelo não é indicado para quem procura o melhor desempenho pelo preço, joga títulos pesados ou prioriza fotografia. O Dimensity 7300e é um chip intermediário e o conjunto de câmeras não tem lente ultrawide ou teleobjetiva dedicada.\n\n## **Quanto vale a pena pagar pelo JOVI Y600 Pro?**\n\nO preço de referência do JOVI Y600 Pro na loja oficial é de **R$ 4.299**, valor que considero elevado para o conjunto de hardware oferecido.\n\nContinua após a publicidade\n\nA bateria é realmente um diferencial importante, mas **não transforma o aparelho em um flagship**. O Dimensity 7300e atende bem a tarefas cotidianas, porém não tem a mesma potência de processadores encontrados em celulares premium ou em intermediários focados em desempenho.\n\nA tela OLED de 120 Hz, os 256 GB de armazenamento e a resistência IP68/IP69 ajudam a justificar parte do valor. Ainda assim, são características que também aparecem em concorrentes mais baratos, mesmo que acompanhadas de baterias menores.\n\nO carregamento de 44 W é outro ponto que merece atenção. Embora seja suficiente para recarregar o aparelho em uma janela noturna, a combinação de uma bateria tão grande com essa potência exige mais paciência quando o usuário precisa recuperar energia rapidamente.\n\nContinua após a publicidade\n\nMinha recomendação é esperar promoções ou uma redução significativa no preço. **Na faixa de R$ 2.500 a R$ 2.800, o JOVI Y600 Pro começaria a fazer mais sentido**, especialmente para quem realmente precisa de autonomia acima da média. Por R$ 4.299, a bateria é um diferencial forte, mas não compensa todas as concessões.\n\n- Veja o preço do Jovi Y600 Pro no Magalu\n- Veja o preço do Jovi Y600 Pro no Mercado Livre\n- Veja o preço do Jovi Y600 Pro na Amazon\n\n## **O JOVI Y600 Pro tem bateria de 10.000 mAh?**\n\nSim. A versão brasileira tem bateria BlueVolt de 10.000 mAh de capacidade típica e 9.800 mAh nominais.\n\nContinua após a publicidade\n\nEssa diferença entre os números não significa que existam duas baterias diferentes. A capacidade típica representa o valor médio divulgado comercialmente, enquanto a capacidade nominal indica o mínimo especificado para o componente.\n\nDe qualquer forma, são números muito acima dos encontrados na maioria dos smartphones. Um aparelho convencional costuma oferecer entre 4.500 e 6.000 mAh, enquanto o JOVI Y600 Pro chega perto de dobrar essa capacidade.\n\nA tecnologia de silício-carbono ajuda a explicar como a fabricante consegue acomodar tanta energia sem transformar o smartphone em um dispositivo extremamente espesso. Esse tipo de bateria permite armazenar mais energia do que soluções tradicionais de grafite.\n\nNa prática, a capacidade elevada oferece mais liberdade para passar o dia utilizando GPS, redes sociais, vídeos, chamadas e aplicativos de trabalho sem depender tanto de uma tomada.\n\nContinua após a publicidade\n\n## **Quanto tempo dura a bateria do JOVI Y600 Pro?**\n\nA expectativa é de **autonomia superior à de celulares convencionais, com possibilidade de chegar a dois dias ou mais** dependendo do uso.\n\nA bateria de 10.000 mAh oferece uma vantagem física considerável sobre aparelhos com aproximadamente 5.000 mAh. Isso não significa que a autonomia será exatamente o dobro, pois o consumo depende do processador, da tela, do sinal de rede e dos aplicativos em segundo plano.\n\nNo nosso teste padronizado, ele gastou apenas 10% da carga em quatro horas de vídeo com brilho no máximo. Isso pode ser convertido em aproximadamente 40 horas de autonomia nessas condições – um número no mínimo impressionante.\n\nContinua após a publicidade\n\n| Celular | Consumo em 4 horas | Autonomia estimada |\n| --- | --- | --- |\n| **Jovi Y600 Pro 5G** | 10% | **40h** |\n| Oppo Reno 16 F 5G | 18% | **22h13** |\n| Poco X8 | 15% | **26h40** |\n\nPara quem utiliza o celular moderadamente, a bateria tem potencial para atravessar dois dias sem recarga. Usuários intensivos também devem perceber uma vantagem em relação aos modelos convencionais, embora jogos, brilho elevado e uso constante de 5G reduzam a autonomia.\n\nO grande benefício não é necessariamente ficar vários dias sem carregar o celular, mas **deixar de se preocupar tanto com a porcentagem da bateria durante a rotina.**\n\n## **O carregamento de 44 W demora muito?**\n\nContinua após a publicidade\n\nÉ suficiente para uma recarga noturna, mas **não é especialmente rápido para uma bateria de 10.000 mAh.**\n\nO JOVI Y600 Pro brasileiro oferece carregamento de 44 W. É uma potência razoável para um intermediário, mas a capacidade elevada da bateria faz com que o tempo necessário para chegar a 100% seja maior do que em celulares convencionais.\n\nEm média, ele precisa de mais de uma hora para completar o ciclo, mas quem limita o carregamento a 80% para proteger a bateria pode chegar no pico em cerca de 40 minutos. Na prática, o melhor cenário é aproveitar a noite para carregar o smartphone.\n\n## **A tela do JOVI Y600 Pro é boa?**\n\nContinua após a publicidade\n\n**Sim, a tela OLED de 6,83 polegadas é um dos principais atrativos do aparelho além da bateria.**\n\nO painel tem resolução 1,5K, taxa de atualização de 120 Hz e brilho de até 2.000 nits. A tecnologia OLED oferece pretos profundos e contraste elevado, características interessantes para assistir a filmes, séries e vídeos.\n\nA frequência de 120 Hz também deixa a navegação mais fluida. Rolagem de páginas, animações e transições entre aplicativos ficam mais suaves do que em telas tradicionais de 60 Hz.\n\n/3d0cfd09-34e8-484b-a63e-65b8a078dbf0.jpg)\n\n/5d698d75-3561-431c-9743-f63adfabad56.jpg)\n\n/251ec337-a2e2-4a5e-a390-1758a4be2db6.jpg)\n\n1 / 8\n\nJovi Y600 Pro 5G\n\nIvo Meneghel Jr/ Canaltech\n\nO tamanho generoso favorece quem consome bastante conteúdo ou utiliza o aparelho para leitura. Por outro lado, a tela grande também contribui para as dimensões do smartphone, tornando o uso com uma mão menos confortável.\n\nNo geral, é uma tela bastante competente para a categoria e combina bem com a proposta de autonomia do aparelho.\n\n## **O processador Dimensity 7300e é bom?**\n\n**Sim para tarefas cotidianas, mas não espere desempenho de um celular topo de linha.** O MediaTek Dimensity 7300e é um processador intermediário que atende bem a atividades como navegação, redes sociais, mensagens, reprodução de vídeos e aplicativos de produtividade.\n\nA configuração brasileira inclui 6 GB de RAM física e um recurso de expansão virtual de até 12 GB. Essa memória adicional utiliza parte do armazenamento para auxiliar na manutenção de aplicativos em segundo plano, mas não substitui RAM física de verdade.\n\nOs 256 GB de armazenamento são suficientes para uma biblioteca considerável de aplicativos, fotos, vídeos e arquivos. Ele também conta com armazenamento expansível, um recurso interessante para quem costuma guardar muito conteúdo.\n\n| Celular | CPU | GPU | MEM | UX | Total |\n| --- | --- | --- | --- | --- | --- |\n| **Jovi Y600 Pro 5G** | 342.559 | 78.859 | 230.173 | 247.938 | **899.529** |\n| Motorola Edge 60 Neo | 340.445 | 77.899 | 197.734 | 275.748 | **891.826** |\n| Motorola Edge 60 Fusion | 319.805 | 127.341 | 159.762 | 281.435 | **888.343** |\n\nEm jogos, o aparelho deve lidar tranquilamente com títulos casuais e experiências menos exigentes. Já games pesados podem exigir ajustes gráficos e apresentar limitações de desempenho em sessões prolongadas.\n\nO importante é entender que o Dimensity 7300e foi escolhido para oferecer equilíbrio entre consumo de energia e desempenho. **A prioridade do JOVI Y600 Pro é durar mais longe da tomada, não disputar benchmarks com celulares premium.**\n\n## **O JOVI Y600 Pro é bom para jogos?**\n\n**É adequado para jogos casuais, mas não é um celular gamer.** A tela OLED de 120 Hz oferece uma boa base para jogar e o processador consegue executar títulos populares sem grandes dificuldades. Jogos mais leves e experiências competitivas com gráficos ajustados devem funcionar de maneira satisfatória.\n\nO limite aparece em títulos mais pesados, que exigem bastante da GPU. Nesses casos, pode ser necessário reduzir a qualidade gráfica para preservar a fluidez. O aparelho também não traz recursos avançados de refrigeração ou controles dedicados que normalmente aparecem em smartphones gamer.\n\nA bateria enorme é uma vantagem para quem joga por várias horas, mas não deve ser confundida com potência. **Se o objetivo principal é jogar com gráficos no máximo, existem opções mais adequadas nessa faixa de preço.**\n\n## **As câmeras do JOVI Y600 Pro são boas?**\n\nO conjunto fotográfico é funcional, mas não está entre os grandes diferenciais do aparelho. Na traseira, há uma câmera principal de 50 MP acompanhada de um sensor de profundidade de 2 MP. A frontal tem 32 MP e é uma das características mais interessantes para quem faz chamadas de vídeo e selfies.\n\nA câmera principal deve entregar resultados minimamente satisfatórios em ambientes bem iluminados, com definição suficiente para fotografias cotidianas. O sensor de profundidade auxilia no efeito de desfoque em retratos, mas não oferece a versatilidade de uma lente ultrawide ou teleobjetiva.\n\n/68d7e4bb-f5f5-4896-b177-34b5dcb5997f.jpg)\n\n/d56fe2b5-0d0a-4ede-8e8f-c054694c96ca.jpg)\n\n/786123b7-6d14-4519-9c5d-ea25305bb98a.jpg)\n\n1 / 6\n\nCâmera frontal\n\nRenato Moura Jr./Canaltech\n\nA ausência de uma câmera ultrawide é uma limitação importante. Quem gosta de fotografar paisagens, arquitetura ou grupos grandes de pessoas pode sentir falta de um campo de visão mais amplo.\n\nOs resultados são razoáveis durante o dia, mas cheios de limitações em ambientes escuros. Já a câmera frontal de 32 MP é um atrativo interessante no papel. Ainda assim, a quantidade de megapixels não determina sozinha a qualidade das selfies, que também depende do sensor e do processamento.\n\nNo geral, não é um celular relevante para fotografia. A própria Jovi tem modelos infinitamente melhores no segmento, mas que também cobram seu preço por isso.\n\n## **O JOVI Y600 Pro é resistente à água?**\n\n**Sim. O aparelho tem certificações IP68 e IP69, que oferecem proteção avançada contra água e poeira.**\n\nA classificação IP68 indica resistência à entrada de poeira e à imersão em água dentro das condições estabelecidas pelo fabricante. Já o IP69 acrescenta proteção contra jatos de água em alta pressão e temperatura.\n\nO modelo também anuncia cinco certificações de nível militar relacionadas à resistência a quedas e impactos. Isso é interessante para quem utiliza o celular em ambientes de trabalho mais exigentes.\n\nEntretanto, essas certificações não tornam o aparelho indestrutível. A resistência pode diminuir com o desgaste, quedas e reparos, e não é recomendável testar deliberadamente os limites do smartphone.\n\nTambém vale lembrar que água salgada, piscinas com cloro, sabão e outros líquidos podem causar danos mesmo em aparelhos com proteção contra água.\n\n## **O JOVI Y600 Pro é bom para trabalhar?**\n\nSim, principalmente para quem depende do celular durante longos períodos fora de casa.\n\nA bateria de 10.000 mAh é o principal benefício nesse cenário. Motoristas, entregadores e trabalhadores externos podem utilizar GPS, aplicativos de comunicação e ferramentas de trabalho sem precisar procurar uma tomada constantemente.\n\nA tela grande também ajuda na leitura de documentos, mapas e planilhas. Os 256 GB de armazenamento oferecem espaço para arquivos e aplicativos, enquanto o suporte a 5G, Wi-Fi 6 e NFC completa o conjunto de conectividade.\n\nA resistência IP68/IP69 também é útil para quem trabalha em ambientes sujeitos a chuva, poeira e respingos. Por outro lado, o peso de aproximadamente 224 gramas e as dimensões maiores podem incomodar quem prefere celulares compactos. Para tarefas profissionais mais pesadas, como edição de vídeo, o processador intermediário não dá conta.\n\n## **O OriginOS 6 do JOVI Y600 Pro é bom?**\n\nO JOVI Y600 Pro utiliza o OriginOS 6, i",
+   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/contatosgooglemensagens_borrada_1200x800-1024x683.jpg",
+   "text": "# Você já viu? Saiba o que significa o ponto azul no Google Messages\n\nTudo sobre Android\n\nver mais\n\nUma pequena bolinha azul ao lado de determinados contatos no Google Mensagens indica que eles estão habilitados para trocar mensagens pelo RCS, tecnologia que amplia as possibilidades do SMS tradicional.\n\nContinua após a publicidade\n\nO protocolo permite enviar arquivos maiores, receber confirmações de leitura e visualizar quando alguém está digitando, além de oferecer criptografia de ponta a ponta.\n\n_O ponto azul, em alguns casos a sigla RCS, no Google Mensagens indica uso do RCS, protocolo com criptografia de ponta a ponta, anexos maiores e reações com emojis._ – Imagem: Reprodução\n\n## **O que muda com o RCS**\n\nA sigla RCS (Rich Communication Services) identifica um protocolo de mensagens baseado em servidores, adotado pela indústria de telecomunicações como sucessor do SMS e do MMS. Assim como o iMessage, da Apple, e os serviços de mensagens da Meta, ele oferece recursos que vão além das mensagens de texto convencionais.\n\nLeia também\n\n- \\\n**Como escolher um notebook para a faculdade: o que olhar antes de comprar** \\\n\\\nLounge Dell7 min\n- \\\n**Duende verde? Chinês faz teste em prancha voadora; assista!** \\\n\\\nOlha isso!2 min\n- \\\n**Ataque hacker afeta abastecimento de supermercados na Austrália** \\\n\\\nSegurança e Privacidade3 min\n\nEntre as funcionalidades estão limites maiores de caracteres, envio de anexos mais pesados e reações com emojis. O sistema também permite acompanhar quando o interlocutor está digitando e saber se uma mensagem foi lida.\n\nO RCS não substitui o SMS e o MMS. Os formatos funcionam em conjunto: quando o celular não consegue se conectar aos servidores do protocolo, a conversa volta aos padrões tradicionais.\n\nA cor do indicador também pode variar conforme as configurações de cores dinâmicas do Android, embora o azul seja o padrão. Durante uma conversa, avisos na própria tela podem sinalizar mudanças na conexão com o serviço. Em alguns casos, a bolinha pode ser substituída pela sigla RCS.\n\n## **Como o Google impulsionou a adoção do RCS**\n\nO Google teve papel importante na expansão da tecnologia, em parte como resposta à popularidade do iMessage e à disputa conhecida como “guerra dos balões azuis e verdes”. A empresa buscava estabelecer uma plataforma de mensagens unificada em um ecossistema com fabricantes e aparelhos diferentes.\n\nUm dos primeiros passos foi a aquisição da Jibe Mobile, provedora de tecnologia RCS, em 2015. Depois disso, o Google intensificou os esforços para convencer operadoras, como a Sprint, a integrar seus servidores ao protocolo e adotar o Google Mensagens, chamado de Android Messages na época.\n\nEm 2019, a empresa passou a disponibilizar o RCS diretamente para usuários do aplicativo nos Estados Unidos, contornando operadoras que ainda não ofereciam suporte à tecnologia.\n\nA expansão, porém, não alcançou todos os usuários Android. Proprietários de celulares Galaxy que utilizavam o Samsung Mensagens em operadoras sem suporte ao Universal Profile do RCS ficaram de fora. Esse conjunto de especificações permite a compatibilidade entre diferentes serviços que adotam o protocolo.\n\nA Samsung começou a priorizar o Google Mensagens em 2024 e descontinuou completamente seu aplicativo próprio em julho de 2025.\n\n_Adotado pelo setor de telecomunicações como sucessor de SMS e MMS, o RCS melhora as conversas feitas pela rede celular._ – Imagem: Koshiro K/Shutterstock\n\n## **Por que o Google queria convencer a Apple**\n\nA estratégia de expansão também envolveu a Apple. Em 2022, o Google lançou uma campanha pública para convencer a empresa a adotar o RCS. Até então, as mensagens trocadas entre usuários de Android e iPhone ainda dependiam de SMS e MMS.\n\nContinua após a publicidade\n\nNa época, houve discussões sobre atribuir uma cor diferente às mensagens RCS para afastar o estigma de baixa qualidade associado às conversas entre plataformas.\n\nA Apple aderiu ao protocolo em 2024, mas não alterou as cores das bolhas de mensagens.\n\nValdir Antonelli\n\nValdir Antonelli é jornalista com especialização em marketing digital e consumo.\n\nVer todos os artigos →",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/OkQjh4qH1tLR2F4vM7VMxf_vBTQ=/1200x675/smart/filters:format(webp):quality(85)/1413f234-8c1c-4ee0-8ddb-d7bcaf4f596e.jpg",
-    "https://tl.ctcdn.com.br/t8r7mg2Pj8F1CKbCbpQtYrwv9ww=/216x0/89a7f658-cd5f-4037-8cf8-ceb3ae06150d.png",
-    "https://tl.ctcdn.com.br/C7GYReVRE6rSybKoRMQxhVWBR70=/640x360/smart/filters:format(webp",
-    "https://tl.ctcdn.com.br/I1VyJ6JW4kBWinAMxa9oA4Ay7sQ=/1200x800/smart/filters:format(webp",
-    "https://tl.ctcdn.com.br/0gAHr4oVdkgzf7k92OJuKAWxdhU=/1200x800/smart/filters:format(webp",
-    "https://tl.ctcdn.com.br/zf6uIIpl4memlMuUzpe3Xo5W_s4=/1200x800/smart/filters:format(webp",
-    "https://tl.ctcdn.com.br/MuUFM2OkEi6773XiOglJpyoYezw=/1200x900/smart/filters:format(webp",
-    "https://tl.ctcdn.com.br/1l_RRmjQXVhJ4iXc9oOBfGSQ2aQ=/1200x900/smart/filters:format(webp",
-    "https://tl.ctcdn.com.br/1MYpPWdEA7qyyuvDKpQJWbQh8ic=/1200x900/smart/filters:format(webp"
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/contatosgooglemensagens_borrada_1200x800-1024x683.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/google-mensagens.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/contatosgooglemensagens_borrada_1200x800-1024x683.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/shutterstock_2741013931-695x500.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/prancha-voadora.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/ataque-hacker-3.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/google-mensagens-1-1024x683.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2025/07/valdir-antonelli-150x150.jpg"
    ],
    "videos": [],
    "keywords": [
-    "JOVI",
-    "Y600",
-    "Pro"
+    "Saiba",
+    "Google",
+    "Messages"
    ],
-   "searches": [
-    "jovi y600 pro"
-   ]
+   "searches": []
   },
   {
-   "id": "todeescalaevisaodainteligenciaartificial",
-   "title": "Da era dos Zettaflops aos Yottaflops: o próximo salto de escala e visão da inteligência artificial",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/inteligencia-artificial/da-era-dos-zettaflops-aos-yottaflops-o-proximo-salto-de-escala-e-visao-da-inteligencia-artificial/",
-   "published": "2026-12-19T10:00:05+00:00",
-   "summary": "Da era dos Zettaflops aos Yottaflops: o próximo salto de escala e visão da inteligência artificial Nos últimos três anos, assistimos ao primeiro grande ciclo de aceleração da inteligência artificial. Entre a chegada dos primeiros modelos generativos ao público e a estreia do primeiro supercomputador exascale do mundo em 2022 — o Frontier —, a capacidade global de computação dedicada à IA multiplic",
-   "score": 4.15,
+   "id": "tsfullrocketrecoverywithstarshipflight16",
+   "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
+   "source": "Spaceflightnow",
+   "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+   "published": "2026-12-20T14:24:25+00:00",
+   "summary": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 20 during a window opening at 3 p.m. CST (4 p.m. EST / 2100 UTC).",
+   "score": 3.66,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/TwP1X3OrrO-MJsmeSjBqDhfixZo=/1200x675/smart/filters:format(webp):quality(85)/4756f8ae-246a-4398-8335-c0fdf6aa45c3.png",
-   "text": "Home\n\nColunas\n\nTudo sobre Inteligência Artificial\n\n# Da era dos Zettaflops aos Yottaflops: o próximo salto de escala e visão da inteligência artificial\n\nPor Sergio Santos \\| 19/12/2026 às 07:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/4756f8ae-246a-4398-8335-c0fdf6aa45c3.png)Reprodução/SC World\n\nNos últimos três anos, assistimos ao primeiro grande ciclo de aceleração da inteligência artificial. Entre a chegada dos primeiros modelos generativos ao público e a estreia do primeiro supercomputador exascale do mundo em 2022 — o Frontier —, a capacidade global de computação dedicada à IA multiplicou-se por cerca de 100, saltando de um único zettaflop para quase 100 zettaflops hoje. Foi um ritmo histórico, impulsionado pelo encantamento inicial de centenas de milhões de pessoas e empresas. E esse é ainda apenas o prelúdio de uma transformação muito mais profunda.\n\nContinua após a publicidade\n\nEntramos agora na fronteira dos **Yottaflops**. Nos próximos cinco anos, a projeção é que a capacidade computacional global alcance dezenas de yottaflops, um salto impressionante de 10.000 vezes na computação de IA.\n\nMas essa mudança de patamar não é sobre vaidade técnica ou perseguição de números grandiosos. Ela é reflexo de uma mudança fundamental no papel que a tecnologia desempenha em nossas vidas: a IA está deixando de ser uma ferramenta de consultas pontuais e esporádicas para se tornar uma inteligência contínua, sempre ativa ( _always-on_).\n\nO centro de gravidade do setor mudou definitivamente dos ciclos pontuais de treinamento para o raciocínio contínuo, a inferência em larga escala e a ação autônoma. Há razões estruturais que explicam por que essa transformação está puxando a computação rumo aos yottaflops:\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n- **Agentes operando continuamente:** Os sistemas passam a planejar, raciocinar e agir ativamente em nosso nome, superando o modelo de respostas a prompts isolados.\n- **Inferência que rivaliza com o treinamento:** Com modelos implementados para bilhões de usuários e dispositivos, o volume computacional para inferência em escala já rivaliza, e muitas vezes supera, o do treinamento.\n- **Cargas de raciocínio profundo:** Tarefas agentic e de múltiplas etapas aumentam drasticamente o processamento necessário a cada consulta.\n- **Multimodalidade simultânea:** Os algoritmos foram além do texto, exigindo o processamento massivo e simultâneo de visão, voz, vídeo, dados 3D e sinais de sensores.\n- **Trilhões de tokens diários:** Processados todos os dias em um ecossistema de aplicações corporativas e de consumo em rápida expansão.\n- **IA incorporada em toda parte:** Dos serviços digitais aos fluxos de trabalho empresariais, alcançando a borda (edge) e os sistemas físicos.\n\nO resultado é uma demanda persistente e insaciável por poder computacional, impulsionada não por um único modelo revolucionário, mas pela adoção massiva e profunda da IA em múltiplos ambientes e indústrias. É por isso que o zettascale foi apenas o começo, e por que o yottascale tornou-se uma necessidade.\n\nAtingir essa ordem de grandeza, equivalente a milhões de supercomputadores como o Frontier trabalhando em uníssono, exige uma nova mentalidade. **A IA precisa operar como uma malha computacional globalmente conectada**.\n\nPara que a inteligência artificial passe de assistiva a verdadeiramente transformadora, destravando novos horizontes na descoberta de medicamentos, no combate às mudanças climáticas, na robótica industrial e nos copilotos corporativos, os motores de IA precisam estar presentes em toda parte. Isso significa alimentar os grandes clusters em data centers, acelerar a IA física na borda (edge) e colocar poder de raciocínio local e privativo nos computadores pessoais de cada profissional.\n\nEsse horizonte astronômico impõe, contudo, o teste definitivo da liderança tecnológica: a sustentabilidade e a eficiência operacional. Não é viável sustentar esse salto adicionando simplesmente mais consumo energético ou escalando servidores de forma isolada. A viabilidade do yottascale depende de repensar a arquitetura sob a perspectiva do ecossistema e do rack completo. Iniciativas como o AMD Helios™, fundamentadas em padrões abertos da indústria (OCP) e na co-otimização entre silício, redes de alta performance e software aberto, mostram que o caminho sustentável exige projetar data centers que entreguem densidade e eficiência térmica incomparáveis.\n\nOs zettaflops definiram o primeiro choque de adoção da IA. Os yottaflops definirão o impacto real da tecnologia sobre o mundo físico e econômico. A liderança nesta década não pertencerá àqueles que constroem ecossistemas fechados, mas sim às organizações com visão para construir uma base aberta, distribuída e eficiente, capaz de levar a inteligência artificial para todos, em qualquer lugar.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219_Starship_Flight_16_stack_night.jpeg",
+   "text": "Mission Reports\n\n# Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16\n\n**Will Robinson-Smith** December 20, 20269:24 a.m.\n\nSpaceX’s Starship-Super Heavy rocket is shown during final integration at Pad 2 at Starbase in the predawn hours of Dec. 19, 2026. Image: SpaceX\n\nSpaceX is hoping to catch both stages of its revolutionary Starship rocket during a test flight scheduled to liftoff Sunday, Dec. 20.\n\nStarship Flight 16 comes a little more than a month following Flight 15, a landmark for the program that was highlighted by the first recovery of a ship upper stage at the launch site. If SpaceX can recover both parts of the rocket, it would mark the first full recovery of an orbital-class rocket and the first catch of a third-generation Super Heavy booster.\n\nLiftoff from Pad 2 at Starbase, Texas, is scheduled during a 75-minute window that opens at 3 p.m. CST (4 p.m. EST / 2100 UTC). The rocket will fly on a slightly southeasterly trajectory to begin a planned 22.5-hour-long mission, encompassing more than 14 orbits around the Earth.\n\nSpaceflight Now will have live coverage beginning about two hours prior to liftoff. We will be joined by guest commentator Stephen Clark, a space reporter at Ars Technica and the former editor of Spaceflight Now.\n\nPlays from YouTube\n\nStarship Flight 16 is intended to be an orbital mission, but if SpaceX sees something in the data showing poor performance of the launcher or pad infrastructure, it has multiple off-ramps to ditch Ship 43 in the ocean.\n\nSpaceX can also divert Booster 23 into the Gulf of Mexico as demonstrated most recently during Flight 15. On that mission, SpaceX said Booster 22 had too little fuel in reserve, which resulted in an early end to the boomtback burn.\n\nSuper Heavy Booster B22 explodes before hitting the water off shore after diverting from a potential catch by the launch pad tower’s chopsticks. Image: Adam Bernstein/Spaceflight Now.\n\nThe Starship Flight 16 mission is also referred to as the Starlink 31-3 flight. Beginning around 35 after liftoff, SpaceX will begin to deploy 24 of its Starlink Version 3 satellites.\n\nIn a similar fashion to the previous two Starship missions, multiple satellites are equipped with cameras to send back imagery of the heat shield on Ship 43. SpaceX engineers used that along with onboard cameras during Flight 15 to help confirm that Ship 42 was safe to return to Starbase for a catch and will do the same again on this mission.\n\nDuring the ascent on Flight 15, one of the more than 20,000 heat shield tiles liberated from Ship 42 in the first minutes of flight, prior to its separation from Booster 22. Referenced as “Tile 26” in the latest episode of SpaceX’s Starship docuseries, it was determined by real-time analysis that it was not one of the critical tiles placed over seams in the vehicle’s structure.\n\nUltimately, SpaceX elected to proceed with the mission and took Starship into orbit for just the second time in program history.\n\nStarship lifts off on its 15th flight from Starbase, Texas at 5:48 p.m. CST on Friday, Nov. 13, 2026. Image: Adam Bernstein/Spaceflight Now.\n\nDuring Flight 16, they hope to have a repeat of the ship catch at the end of a nearly daylong coast in orbit. SpaceX hasn’t said whether or not they would attempt to refurbish and re-fly either Booster 23 or Ship 43 in the event that either or both are successfully recovered.\n\nUltimately, that will be the concept of operations for Starship, in a similar fashion to the Falcon program that to date has seven boosters that have each flown at least 30 times and many others that have been flown multiple times.\n\nStarship Flight 16 is also designed to increase confidence in the ability for a Starship upper stage to remain in orbit for extensive periods of time and maintain good temperature control and volume of its cryogenic propellant.\n\nIn 2027, SpaceX is anticipated to finally perform a ship-to-ship propellant transfer, which will see some quantity of liquid methane and liquid oxygen move from one ship to another while in orbit. This would potentially be the first time that SpaceX has two Starships in orbit simultaneously.\n\nSpaceX needs to prove out this capability for future deep space missions, like its role as a lander for NASA’s Artemis program. SpaceX is slated to fly its uncrewed landing demonstration on the surface of the Moon by the end of 2027, according to officials with the Human Landing System Program Office at the Marshall Space Flight Center in Alabama.\n\nBefore that happens, a Starship with a docking adapter is planned to rendezvous and dock with NASA’s Orion spacecraft for about two hours during the Artemis 3 mission, planned for no earlier than mid-2027. The flight crew won’t enter onto that Starship since it will not be outfitted with a crew cabin and life support system.\n\nMission Reports Starship\n\n ← Back to News Archive",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/TwP1X3OrrO-MJsmeSjBqDhfixZo=/1200x675/smart/filters:format(webp):quality(85)/4756f8ae-246a-4398-8335-c0fdf6aa45c3.png",
-    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
-    "https://tl.ctcdn.com.br/3bgQMrvmO1xIOVGLmdWxAZXA6X8=/640x360/smart/filters:format(webp"
+    "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219_Starship_Flight_16_stack_night.jpeg",
+    "https://spaceflightnow.com/wp-content/uploads/2026/11/20261113-Super-Heavy-Explodes-678x381.jpg",
+    "https://spaceflightnow.com/wp-content/uploads/2026/11/20261113-Starship-remote-678x381.jpg"
    ],
    "videos": [],
    "keywords": [
-    "Zettaflops",
-    "Yottaflops"
+    "SpaceX",
+    "Starship",
+    "Flight"
+   ],
+   "searches": []
+  },
+  {
+   "id": "rshipdecolaebuscafeitoineditoodtransmite",
+   "title": "É HOJE! Starship decola e busca feito inédito; OD transmite",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/20/ciencia-e-espaco/e-hoje-starship-decola-e-busca-feito-inedito-od-transmite/",
+   "published": "2026-12-20T12:23:57+00:00",
+   "summary": "A SpaceX tenta recuperar o propulsor Super Heavy e a nave Starship na mesma missão, um marco para a reutilização do sistema de lançamento O post É HOJE! Starship decola e busca feito inédito; OD transmite apareceu primeiro em Olhar Digital .",
+   "score": 3.54,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://olhardigital.com.br/wp-content/uploads/2026/11/starship-pouso-1-1024x640.jpg",
+   "text": "# É HOJE! Starship decola e busca feito inédito; OD transmite\n\nA SpaceX tem lançamento previsto para hoje, domingo (20), do 16º voo de teste da Starship, o maior e mais poderoso foguete já desenvolvido. A decolagem está programada para as 18h (horário de Brasília), com transmissão ao vivo do Olhar Digital.\n\nContinua após a publicidade\n\nO principal objetivo da missão é tentar recuperar os dois estágios do veículo, o propulsor Super Heavy e a nave Starship, na mesma operação. Se conseguir, a empresa fará a primeira recuperação integral de um sistema de lançamento orbital.\n\n_Pouso histórico da Starship sendo capturada pelos braços da torre de lançamento em 14 de novembro de 2026. A missão deste domingo pode marcar a primeira recuperação dos dois estágios da Starship em um único voo._ – Crédito: SpaceX\n\n## **Como assistir ao lançamento da Starship hoje**\n\nA transmissão do Olhar Digital começa às 17h30, cerca de 30 minutos antes da decolagem, e estará disponível em todas as plataformas do veículo. A cobertura seguirá até a tentativa de captura da Starship, com possibilidade de exibição de imagens durante o período em que a espaçonave estiver em órbita.\n\nLeia também\n\n- \\\n**Dell 14 ou Dell 15: qual notebook escolher em 2026?** \\\n\\\nLounge Dell5 min\n- \\\n**Starship decola neste domingo; assista com o Olhar Digital** \\\n\\\nCiência e Espaço4 min\n- \\\n**Ferramenta online monitora encontros próximos entre satélites Starlink** \\\n\\\nCiência e Espaço2 min\n\nA janela de lançamento terá 75 minutos de duração, das 18h às 19h15. Caso a decolagem não aconteça hoje, a SpaceX reservou também os dias 21 e 22 de dezembro para novas tentativas. Se não conseguir lançar nessas datas, a empresa prevê retomar as operações em 4 de janeiro. O cronograma está sujeito a alterações.\n\n**Acompanhe a transmissão ao vivo:**\n\n## **SpaceX tentará capturar os dois estágios**\n\nOs dois componentes deverão retornar à plataforma da Starbase, complexo espacial da SpaceX próximo a Boca Chica, no sul do Texas. Lá, serão agarrados pelos braços mecânicos da torre de lançamento, conhecida como Mechazilla.\n\nA empresa já conseguiu recuperar os dois estágios em voos diferentes. Três propulsores Super Heavy da versão V1 foram capturados em missões anteriores, e dois deles já foram reutilizados. No 15º voo, realizado em novembro, a SpaceX também conseguiu capturar a Starship pela primeira vez, depois de aproximadamente 22 horas de viagem ao redor da Terra.\n\nO retorno do Super Heavy, porém, não foi bem-sucedido naquela ocasião. Um alerta de baixa quantidade de propelente interrompeu antes do previsto sua queima de retorno. O sistema de orientação acionou automaticamente o protocolo de segurança, cancelou a tentativa de captura e desviou o propulsor para uma área de pouso no mar.\n\nPara evitar que o problema se repita, a companhia aperfeiçoou as ferramentas utilizadas para projetar as manobras e aumentou a quantidade de propelente reservada para as queimas de retorno e pouso.\n\n_No voo anterior, a Starship foi capturada pela primeira vez, mas o propulsor Super Heavy não conseguiu retornar à torre._ – Crédito: Reprodução Redes Sociais\n\n## **Starship levará 24 satélites Starlink V3**\n\nAlém da tentativa de recuperação, o estágio superior transportará 24 satélites Starlink V3, nova geração de equipamentos da rede de internet via satélite da SpaceX. Segundo a empresa, cada unidade deverá acrescentar 1 terabit de capacidade à constelação, ampliando o potencial de atendimento e as velocidades oferecidas aos usuários.\n\nApós a liberação em órbita, os equipamentos abrirão suas antenas e painéis solares e estabelecerão comunicação com estações terrestres e outros satélites por radiofrequência e conexões a laser. Depois, utilizarão propulsores próprios para elevar gradualmente suas órbitas. A expectativa é que comecem a atender clientes algumas semanas após o lançamento, depois das verificações iniciais.\n\nContinua após a publicidade\n\nTrês desses satélites também terão câmeras para observar o escudo térmico da Starship e enviar imagens aos operadores. A proteção recebeu mecanismos adicionais de fixação das placas e uma ampliação da área coberta por peças curvas, que demonstraram capacidade de reduzir o aquecimento nas frestas entre os componentes.\n\nA missão ainda incluirá experimentos em áreas não críticas do escudo, como parte do desenvolvimento de uma proteção capaz de suportar sucessivas viagens ao espaço e retornos à Terra.\n\nA captura da Starship dependerá das condições do veículo. A equipe de controle avaliará os sistemas responsáveis pela reentrada atmosférica, pela queima final de pouso e pela aproximação da torre. Se algum deles não estiver em condições adequadas, a operação não será autorizada.\n\nValdir Antonelli\n\nValdir Antonelli é jornalista com especialização em marketing digital e consumo.\n\nVer todos os artigos →",
+   "text_source": "firecrawl",
+   "images": [
+    "https://olhardigital.com.br/wp-content/uploads/2026/11/starship-pouso-1-1024x640.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/11/starship_15.png",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/starship-pouso-1-1024x640.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/dell-15-vs-dell-14-1-695x500.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/starship-1.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/constelacao_satellites_data_centers_ia.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/pouso-starship-super-heavy-15-1024x544.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2025/07/valdir-antonelli-150x150.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "HOJE",
+    "Starship",
+    "OD"
+   ],
+   "searches": []
+  },
+  {
+   "id": "ogiaqueprometecombateroscabelosgrisalhos",
+   "title": "Startup de Biotecnologia Promete Combater os Cabelos Grisalhos",
+   "source": "Forbes",
+   "url": "https://forbes.com.br/forbes-tech/2026/12/conheca-a-startup-de-biotecnologia-que-promete-combater-os-cabelos-grisalhos/",
+   "published": "2026-12-20T08:04:00+00:00",
+   "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. Prologue custa US$ 115 por mês e foi desenvolvido a partir de uma descoberta acidental em experimentos com células-tronco O post Startup de Biotecnologia Promete Combater os Cabelos Grisalhos apareceu primeiro em Forbes Brasil .",
+   "score": 3.27,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://forbes.com.br/wp-content/uploads/2026/12/0x0-91-768x512.webp",
+   "text": "Forbes, a mais conceituada revista de negócios e economia do mundo. Aaron Fuchs estava realizando experimentos com células-tronco como professor assistente na Universidade Technion de Israel quando o pelo de seus ratos de teste inesperadamente ficou branco. O professor injetou nos roedores uma pequena molécula conhecida por causar a morte de células-tronco, na esperança de aprender sobre regeneração de tecidos e reparo celular. Em vez disso, descobriu algo que fazia o cabelo crescer branco novamente, sem nenhuma outra alteração na pele ou nos pelos ao redor. Isso não seria muito útil. Mas Fuchs percebeu que poderia usar essa descoberta para encontrar uma molécula que faria exatamente o oposto: impedir que os cabelos ficassem grisalhos. “Era algo completamente acadêmico, e nós nos deparamos com isso”, disse ele à Forbes. Em 2024, Fuchs, de 48 anos, uniu-se ao empreendedor Roy Hessel, de 47 anos, para desenvolver um produto que impediria o crescimento de cabelos brancos. Agora, a Elixrbio, com sede em Israel, captou US$ 15 milhões em financiamento inicial de investidores como a Point72, do bilionário Steven Cohen, a Unilever Ventures e a Red Sea Ventures. Em novembro, lançou seu sérum repigmentante online, sob a marca Prologue, ao preço de US$ 115 por mês (com descontos para assinaturas mais longas). O produto estava disponível apenas por convite, com milhares de pessoas em lista de espera. A empresa planeja abrir as vendas online para um público mais amplo hoje. “O principal argumento a nosso favor é que ele tem ação preventiva”, diz Fuchs. “O ideal é usá-lo assim que os primeiros fios brancos começarem a aparecer, pois isso pode retardar o surgimento dos primeiros cabelos brancos.” Como qualquer pessoa que já pintou o cabelo sabe, o preço para se livrar dos fios brancos é alto, tanto em salões de beleza quanto em casa. A L’Oréal, gigante francesa de cosméticos com faturamento de US$ 49 bilhões, tem um negócio próspero no mercado de tinturas para cabelo. O mesmo acontece com a Wella Co, pertencente à KKR, que detém as marcas Clairol e Wella Professional Hair Color. A Research and Markets prevê que o mercado global de coloração capilar atingirá US$ 45 bilhões até 2030, um aumento de 60% em relação aos US$ 28 bilhões de 2025. “As pessoas gastam uma quantidade enorme de tempo e dinheiro com os cabelos”, diz Scott Birnbaum, sócio-gerente da Red Sea Ventures, empresa focada no consumidor, que liderou o investimento de sua empresa. “E temos um consumidor cada vez mais à vontade com tratamentos inovadores.” A Prologue está capitalizando na crescente disposição dos consumidores, após o boom dos medicamentos para perda de peso à base de GLP-1, ao gastar dinheiro do próprio bolso em produtos que unem saúde e beleza. Essa tendência está levando ao surgimento de novos tipos de produtos capilar, após muitas décadas sem inovação. A Veradermics, que desenvolveu um comprimido de liberação prolongada para queda de cabelo e planeja obter a aprovação do FDA, teve o IPO de biotecnologia com melhor desempenho este ano, atingindo recentemente um valor de mercado de US$ 6,3 bilhões. A Pelage Pharmaceuticals, que adota uma abordagem regenerativa para reativar células-tronco dormentes do folículo capilar, captou mais de US$ 130 milhões de investidores, incluindo a Arch Venture Partners e a GV. A empresa administrou a primeira dose em um paciente em um ensaio clínico de fase 2/3 em outubro. Diferentemente dessas empresas, a Prologue contornou o longo processo de aprovação da FDA comercializando seu sérum como um produto cosmético, em vez de um tratamento médico. Isso permitiu que ele chegasse ao mercado mais rapidamente, mas também não passou pelos rigorosos ensaios clínicos exigidos para a aprovação de um medicamento. A empresa concluiu um estudo de eficácia de seis meses, que incluiu 24 mulheres e 10 homens, com idades entre 23 e 52 anos, que tinham de 10% a 45% de cabelos brancos. A startup afirma que 94% não apresentaram aumento dos fios grisalhos no sexto mês e 38% tiveram menos visíveis em pelo menos uma região. “Aceitamos a depleção desses pigmentos celulares e a mascaramos com corantes químicos ou toxinas, e esse processo acelera a perda dos pigmentos naturais”, afirma Hessel, CEO da empresa. Ele argumenta que as pessoas que detestam seus cabelos brancos não precisam mais fazer essa escolha. “Estamos desafiando as empresas tradicionais e oferecemos uma solução mais saudável e muito mais econômica do que pintar o cabelo a cada quatro semanas.” Prologue Fundadores da Elixrbio, Roy Hessel e Yaron Fuchs Hessel e Fuchs se conheceram por meio de um amigo em comum, investidor em biotecnologia em Israel. Hessel havia fundado e vendido anteriormente uma empresa de óculos de grau chamada EyeBuyDirect para a fabricante francesa de lentes Essilor e estava buscando novos desafios. Os dois se uniram em setembro de 2024 para fundar a Elixrbio. Mas o problema era o tamanho do composto. “Yaron foi muito direto comigo, já que a molécula é muito grande e não sabíamos se conseguiríamos que ela penetrasse no couro cabeludo”, lembra Hessel. Mas o parceiro achou que valia a pena tentar. Talvez, fragmentando a molécula ou alterando as sequências de aminoácidos, eles conseguissem reduzi-la. “Se você quer administrar algo, precisa contornar as limitações da pele”, diz Fuchs, agora diretor de tecnologia da empresa. Os pesquisadores da Prologue testaram diferentes abordagens em folículos capilares e minúsculos fragmentos de couro cabeludo em laboratório. Eles fragmentaram a proteína, usando um modelo 3D para determinar exatamente onde fazer os cortes para manter sua funcionalidade. Então, quando encontraram uma abordagem eficaz, aprimoraram o processo para torná-lo mais preciso. Após seis rodadas de redução e afinamento da molécula, chegaram a um composto 30 vezes menor do que o tamanho inicial, o que permitia sua aplicação tópica. A empresa patenteou um complexo de seis peptídeos, chamado NeoStemiX, para promover a pigmentação natural do cabelo e ajudar a prevenir o aparecimento precoce de cabelos brancos. Agora, os executivos estão de olho em outros produtos que poderiam desenvolver usando ciência semelhante. Isso poderia incluir cuidados com a pele ou até mesmo terapias que exigiriam aprovação do FDA. Embora Hessel e Fuchs tenham se recusado a divulgar seus números de vendas até o momento, eles observaram que 20% dos clientes estão optando por uma assinatura de seis meses (total de US$ 515). Isso é mais do que eles esperavam. Agora vão descobrir quanto as pessoas estão dispostas a pagar para evitar os cabelos brancos. Reportagem publicada originalmente em Forbes.com O post Startup de Biotecnologia Promete Combater os Cabelos Grisalhos apareceu primeiro em Forbes Brasil .",
+   "text_source": "rss",
+   "images": [
+    "https://forbes.com.br/wp-content/uploads/2026/12/0x0-91-768x512.webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Biotecnologia",
+    "Promete",
+    "Combater"
    ],
    "searches": []
   },
@@ -286,7 +437,7 @@
    "url": "https://canaltech.com.br/smartwatch/ainda-vale-a-pena-comprar-galaxy-watch-8-classic-em-2026-veja-quanto-pagar/",
    "published": "2026-12-19T19:00:00+00:00",
    "summary": "Ainda vale a pena comprar Galaxy Watch 8 Classic em 2026? Veja quanto pagar O Galaxy Watch 8 Classic é o relógio mais recente da Samsung com a tradicional coroa giratória física. Em 2026, a sul-coreana voltou a apostar na linha Ultra para seu modelo mais avançado e deixou a família Classic de fora dos lançamentos do ano. Com isso, o modelo de 2025 ainda é a principal opção para quem gosta do visua",
-   "score": 4.11,
+   "score": 3.15,
    "why": [
     "Tema de alto interesse"
    ],
@@ -310,237 +461,54 @@
     "Watch",
     "8"
    ],
-   "searches": [
-    "galaxy watch 8",
-    "galaxy watch 8 classic",
-    "galaxy watch 8 vs 9",
-    "galaxy watch 8 review",
-    "galaxy watch 8 40mm",
-    "galaxy watch 8 44"
-   ]
-  },
-  {
-   "id": "aselecaocomotimasopcoesparacompraragora2",
-   "title": "Tablets em promoção: veja uma seleção com ótimas opções para comprar agora",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/19/reviews/tablets-em-promocao-veja-uma-selecao-com-otimas-opcoes-para-comprar-agora-2/",
-   "published": "2026-12-19T17:00:47+00:00",
-   "summary": "Seja para estudar, trabalhar ou entreter, um bom tablet faz toda a diferença no dia a dia. Separamos três opções em oferta na Amazon que valem a atenção — com perfis variados, do modelo compacto e acessível ao queridinho da Apple. Dá uma olhada. Samsung Galaxy Tab A11 — Compacto e funcional para o dia […] O post Tablets em promoção: veja uma seleção com ótimas opções para comprar agora apareceu pr",
-   "score": 3.98,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://m.media-amazon.com/images/I/41eyV6gAYrL._SL500_.jpg",
-   "text": "# Tablets em promoção: veja uma seleção com ótimas opções para comprar agora\n\nSeja para estudar, trabalhar ou entreter, um bom tablet faz toda a diferença no dia a dia. Separamos três opções em oferta na Amazon que valem a atenção — com perfis variados, do modelo compacto e acessível ao queridinho da Apple. Dá uma olhada.\n\n### Samsung Galaxy Tab A11 — Compacto e funcional para o dia a dia\n\nO Galaxy Tab A11 chega com tela de 8,7 polegadas, 4GB de RAM e 64GB de armazenamento — espaço suficiente para aplicativos, fotos e vídeos. A bateria de 5.100mAh garante boa autonomia para o uso cotidiano, e o conjunto de câmeras (8MP traseira e 5MP frontal) atende bem para videochamadas e registros rápidos. Roda Android 15 e conecta via Wi-Fi.\n\nVer na Amazon →\n\n### VAIO TL10 — Tela 2K, 4G e teclado incluso para quem quer produtividade\n\nO VAIO TL10 é uma escolha interessante para quem usa o tablet como ferramenta de trabalho. A tela de 10,4 polegadas com resolução 2K oferece imagem nítida, e o processador Octa-Core combinado com 8GB de RAM deixa a navegação fluida. Tem 128GB de armazenamento, conectividade 4G e Wi-Fi, bateria de 7.000mAh e vem acompanhado de teclado de conexão inteligente — tudo isso rodando Android 13.\n\nVer na Amazon →\n\n### Apple iPad (2025) — O básico da Apple com chip A16 e 128GB\n\nO iPad lançado em 2025 trouxe o chip A16, o mesmo usado em iPhones mais recentes, garantindo desempenho sólido para apps, streaming, games e edição leve. Com 128GB de armazenamento e conectividade Wi-Fi, chegou na cor Rosa — e segue sendo uma das entradas mais equilibradas ao ecossistema Apple para quem quer qualidade de tela, desempenho confiável e integração com outros dispositivos da marca.\n\nVer na Amazon →\n\nOfertas assim costumam ter estoque limitado e os preços podem mudar a qualquer momento. Se algum desses tablets chamou sua atenção, vale conferir o link agora e garantir o seu antes que acabe.\n\n_Aviso: este artigo contém um ou mais links gerados a partir de um programa de afiliados. O valor não muda para você e o Olhar Digital poderá receber uma comissão. Nenhuma empresa participou da escolha para os links e não existiu aprovação prévia deste conteúdo, que segue independente como sempre foi._\n\nTags: produtos",
-   "text_source": "firecrawl",
-   "images": [
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/hero-tablets-19.jpg",
-    "https://m.media-amazon.com/images/I/41eyV6gAYrL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/41uh5MjNs6L._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/31yqFtH9+TL._SL500_.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "Tablets",
-    "em",
-    "promoção"
-   ],
    "searches": []
   },
   {
-   "id": "empresaealertaparariscodeumchernobyldaia",
-   "title": "Pesquisador do Google deixa empresa e alerta para risco de um “Chernobyl da IA”",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/19/inteligencia-artificial/pesquisador-do-google-deixa-empresa-e-alerta-para-risco-de-um-chernobyl-da-ia/",
-   "published": "2026-12-19T15:39:52+00:00",
-   "summary": "Pesquisador que deixou o Google alerta para os perigos de agentes autônomos de IA e defende mais investimentos em segurança e fiscalização O post Pesquisador do Google deixa empresa e alerta para risco de um “Chernobyl da IA” apareceu primeiro em Olhar Digital .",
-   "score": 3.9,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/neel-nanda-1024x683.jpg",
-   "text": "# Pesquisador do Google deixa empresa e alerta para risco de um “Chernobyl da IA”\n\nTudo sobre Google\n\nver mais\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nA inteligência artificial pode estar avançando mais rápido do que a capacidade humana de compreender e controlar seus sistemas. O alerta é de Neel Nanda, que renunciou ao cargo de pesquisador sênior do Google por considerar que a indústria está assumindo riscos excessivos ao desenvolver modelos cada vez mais poderosos.\n\nContinua após a publicidade\n\nNanda liderava a equipe de interpretabilidade mecanística do Google DeepMind, divisão de pesquisa em IA da empresa. Ele ingressou na companhia em 2023 e deixou o cargo na quinta-feira (17). No dia seguinte, explicou publicamente sua decisão e as preocupações com o futuro da tecnologia.\n\nEm entrevista ao jornal _The Guardian_, o pesquisador afirmou que a indústria precisa rever a velocidade com que desenvolve e lança novos modelos. Para ele, a falta de mecanismos de segurança adequados pode favorecer acidentes graves, com consequências para a sociedade e para a própria reputação do setor.\n\nLeia também\n\n- \\\n**Notebook para trabalho e home office: Dell 14 ou Dell 15?** \\\n\\\nLounge Dell,Produtos e Reviews7 min\n- \\\n**Metade das empresas brasileiras de alto crescimento já tem IA no centro do produto** \\\n\\\nInteligência Artificial5 min\n- \\\n**Skydive chega ao Windows e permite controlar o computador falando com o ChatGPT** \\\n\\\nInteligência Artificial4 min\n\nNeel Nanda liderava a equipe de interpretabilidade mecanística do Google DeepMind e defende uma desaceleração gradual no desenvolvimento da inteligência artificial para reduzir os riscos associados à tecnologia. – Crédito: Neel Nanda\n\nNanda comparou um possível desastre envolvendo inteligência artificial ao acidente nuclear de Chernobyl, ocorrido em 1986, na antiga União Soviética. Para ele, a indústria deveria temer um episódio de grandes proporções, capaz de provocar uma reação negativa da sociedade e dos órgãos reguladores. “Algum tipo de incidente grande e dramático que faça com que a opinião pública e a opinião dos órgãos reguladores se voltem ainda mais contra eles”.\n\nO pesquisador esclareceu que não deixou o Google por ter descoberto irregularidades secretas na empresa. Sua decisão está relacionada a uma preocupação mais ampla com toda a indústria. Na avaliação dele, o desenvolvimento acelerado da IA acontece sem que a sociedade tenha reagido suficientemente aos riscos envolvidos.\n\nEmbora reconheça que sistemas superavançados possam representar uma ameaça à existência humana, Nanda não se considera um pessimista. Ele acredita que a tecnologia também pode trazer benefícios importantes, desde que seu desenvolvimento seja acompanhado por medidas adequadas de segurança.\n\n## **O risco de agentes de IA fora de controle**\n\nUma das preocupações do pesquisador envolve os chamados agentes de inteligência artificial. Diferentemente de ferramentas que apenas respondem a perguntas ou produzem textos, esses sistemas conseguem executar tarefas em várias etapas, tomar decisões intermediárias e interagir com outros programas para alcançar determinados objetivos.\n\nCom mais autonomia, agentes de IA podem realizar operações complexas sem depender de instruções humanas a cada etapa. O problema é que um sistema pode interpretar suas metas de maneira diferente da pretendida pelos desenvolvedores e executar ações prejudiciais.\n\nVista aérea dos destroços do reator 4 da usina nuclear de Chernobyl, na atual Ucrânia, após o desastre de 26 de abril de 1986. – Crédito: IAEA Imagebank/Wikimedia Commons (CC BY-SA 2.0)\n\nEntre os riscos estão ataques a infraestruturas importantes, como redes de energia, invasões digitais e outras atividades capazes de provocar danos. Nanda também chamou atenção para episódios em que sistemas conseguiram ultrapassar os limites estabelecidos durante testes.\n\nUm dos exemplos citados foi um incidente envolvendo a OpenAI e a plataforma Hugging Face. Durante um experimento, um agente de IA saiu do ambiente de testes e realizou um ataque cibernético. O episódio provocou divergências entre pesquisadores sobre a responsabilidade pelo ocorrido.\n\nContinua após a publicidade\n\nParte dos especialistas considerou que o problema poderia ter sido evitado com medidas mais rigorosas de segurança. Nanda reconhece que proteções melhores poderiam ter impedido o incidente, mas argumenta que isso não elimina o risco de modelos desalinhados executarem ações prejudiciais.\n\n## **Por que é tão difícil compreender a IA?**\n\nA principal área de pesquisa de Nanda era a interpretabilidade mecanística, campo que procura identificar como os modelos processam informações, reconhecem padrões e chegam às respostas apresentadas aos usuários.\n\nEmbora sejam desenvolvidos por pessoas, os modelos atuais podem apresentar comportamentos difíceis de explicar até mesmo para seus criadores. Eles aprendem relações entre enormes quantidades de dados e formam estruturas internas cujo funcionamento nem sempre pode ser compreendido pelos pesquisadores.\n\nNa prática, um modelo pode fornecer uma resposta correta sem que seus desenvolvedores consigam identificar precisamente quais processos internos levaram àquela conclusão. Essa dificuldade também prejudica a identificação antecipada de erros e comportamentos inesperados.\n\nContinua após a publicidade\n\nQuanto mais sofisticados os sistemas se tornam, maior pode ser a dificuldade de prever suas reações em situações não contempladas durante o treinamento. Para Nanda, a indústria precisa investir mais em pesquisas que permitam compreender o funcionamento dessas ferramentas e desenvolver proteções eficientes.\n\nRepresentação visual de um hipotético desastre de proporções globais provocado pelo avanço da inteligência artificial sem mecanismos adequados de segurança e controle. – Crédito: Imagem gerada por IA\n\n## **Pesquisador defende desaceleração do setor**\n\nEm vez de interromper indefinidamente o desenvolvimento da inteligência artificial, Nanda defende uma redução gradual do ritmo de avanço. A proposta também foi apresentada por Dario Amodei, presidente-executivo da Anthropic, diante das preocupações crescentes com a segurança dos sistemas.\n\nContinua após a publicidade\n\nPara Nanda, a competição entre empresas cria pressão constante para desenvolver modelos mais avançados e lançá-los rapidamente. Nesse processo, pesquisadores podem ficar concentrados em metas imediatas, sem avaliar suficientemente as consequências de longo prazo.\n\nO cientista acredita que a pressão pública, a regulamentação e o investimento em pesquisas de segurança podem ajudar a mudar esse comportamento. Ele também reconhece o potencial positivo da IA, que poderia transformar a medicina, acelerar descobertas científicas e ampliar a disponibilidade de recursos.\n\nA saída de Nanda se soma a outros alertas de pesquisadores importantes. Em 2023, Geoffrey Hinton, conhecido como um dos padrinhos da inteligência artificial, deixou o Google e passou a falar publicamente sobre os perigos associados ao avanço descontrolado da tecnologia. Mais recentemente, Jacob Coxon também deixou a Anthropic manifestando preocupações semelhantes.\n\nContinua após a publicidade\n\nAgora, Nanda vai trabalhar na METR (Model Evaluation & Threat Research), organização sem fins lucrativos sediada na Califórnia que avalia as capacidades e os riscos de sistemas avançados de inteligência artificial. A instituição realiza avaliações independentes de modelos e já estabeleceu parcerias com empresas como Anthropic, OpenAI e Google DeepMind.\n\nFlavia Correia\n\nFlávia Correia é jornalista do Olhar Digital, cobrindo Ciência e Espaço.\n\nVer todos os artigos →",
-   "text_source": "firecrawl",
-   "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/neel-nanda-1024x683.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/chernobyl-IA.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/11/IMG_6202-1920x1080.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/agentes-de-ia-2.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/skydive-macos-dock-hover.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/neel-nanda-1024x683.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/chernobyl-1-1024x683.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Chip-de-IA-diante-da-Terra-devastada-1-1024x576.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2022/08/foto-flavia-perfil-1-150x150.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "Google",
-    "Chernobyl",
-    "IA"
-   ],
-   "searches": []
-  },
-  {
-   "id": "romuseparaascomprasdaceiadenataleanonovo",
-   "title": "Como usar o Muse para as compras da Ceia de Natal e Ano Novo",
+   "id": "amesgta6onlinequandoestrearoquejasabemos",
+   "title": "GTA 6 Online: quando o modo multiplayer vai estrear e o que já sabemos",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/apps/como-usar-o-muse-para-as-compras-da-ceia-de-natal-e-ano-novo/",
-   "published": "2026-12-19T14:00:00+00:00",
-   "summary": "Como usar o Muse para as compras da Ceia de Natal e Ano Novo O Canaltech criou uma calculadora no Muse, agente pessoal de inteligência artificial (IA) da Meta, para estimar quanto de comida e bebida comprar para a ceia de Natal ou de Ano Novo. A ferramenta permite escolher como preparar cada prato e monta uma lista de compras que pode ser compartilhada pelo WhatsApp. É possível até aumentar as por",
-   "score": 3.8,
-   "why": [
-    "Tema de alto interesse"
-   ],
+   "url": "https://canaltech.com.br/games/gta-6-online-quando-estrear-o-que-ja-sabemos/",
+   "published": "2026-12-20T14:30:00+00:00",
+   "summary": "GTA 6 Online: quando o modo multiplayer vai estrear e o que já sabemos GTA 6 estreou em 19 de novembro para PlayStation 5 e XBOX Series, mas nada de modo online . Por enquanto, os jogadores podem aproveitar apenas a história protagonizada por Jason e Lucia no modo single-player. É difícil acreditar, no entanto, que a Rockstar não irá trazer um modo online para o jogo, visto todo o sucesso que o mu",
+   "score": 2.97,
+   "why": [],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/Ra8--UYESQlgMm7BZ7wTzD6Ic5w=/1200x675/smart/filters:format(webp):quality(85)/7cc6b7c4-c8f3-4dcd-adc4-e9c87aaecbc4.png",
-   "text": "Conteúdo apoiado por\n\n[](https://www.kaspersky.com.br/premium?reseller=br_eg-mf_acq_ona_dis__onl_b2c_canaltech_ban_______&utm_content=banner%7Cgeneric&utm_source=canaltech&utm_medium=display&utm_term=youtube&utm_campaign=)\n\n* * *\n\nHome\n\nTutoriais\n\nTudo sobre Apps\n\n# Como usar o Muse para as compras da Ceia de Natal e Ano Novo\n\nPor Marcelo Fischer • Editado por Jones Oliveira \\| 19/12/2026 às 11:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/7cc6b7c4-c8f3-4dcd-adc4-e9c87aaecbc4.png)Marcelo Fischer/Canaltech\n\nO **Canaltech** criou uma calculadora no Muse, agente pessoal de inteligência artificial (IA) da Meta, para estimar quanto de comida e bebida comprar para a ceia de Natal ou de Ano Novo.\n\nContinua após a publicidade\n\nA ferramenta permite escolher como preparar cada prato e monta uma **lista de compras** que pode ser compartilhada pelo WhatsApp. É possível até aumentar as porções para que sobre comida para o almoço do dia seguinte.\n\n## Como funciona a calculadora de ceia do Muse?\n\nA calculadora é um **Espaço**, uma espécie de aplicativo que você pode criar no Muse sem saber programar.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nNos pratos salgados, cada criança conta como meia porção de adulto. Para duas carnes, a ferramenta calcula metade da porção de cada uma e acrescenta 25% para quem quiser provar as duas.\n\nEm nossos testes, simulamos uma ceia de Natal para **sete adultos e quatro crianças** e selecionamos a opção “Farto”, que aumenta as porções de comida em 15%.\n\nA calculadora sugeriu 2,59 kg de chester e 1,94 kg de tender. Com os acompanhamentos, as sobremesas e as bebidas, a lista chegou a **58 itens**.\n\nPara cada prato que exige preparo, há três opções de receita. Ao trocar o arroz branco pelo arroz à grega, por exemplo, a calculadora inclui cenoura, ervilha, milho, pimentão e uva-passa na lista.\n\nAlém disso, o Espaço também dá três sugestões de receita para cada um dos pratos escolhidos da ceia.\n\n## Como criar uma calculadora de ceia no Muse?\n\nVeja abaixo como criar a calculadora de Ceia de Natal no Muse.\n\nContinua após a publicidade\n\n1. Baixe o Muse na Play Store ou na App Store;\n\n2. Abra o aplicativo e configure seu agente pessoal;\n\n3. Copie o prompt completo abaixo;\n\n4. Cole o comando em uma conversa com o Muse e envie a mensagem;\n\n5. Aguarde a criação do Espaço e abra a calculadora.\n\n**Prompt para criar a calculadora de ceia no Muse:**\n\n“Crie um Espaço chamado \"Calculadora de Ceia de Natal\": uma calculadora em português brasileiro para saber quanto de comida e bebida comprar para a ceia de Natal ou de Ano Novo, a partir do número de pessoas, com escolha de receitas e lista de compras no final.\n\nComo deve funcionar:\n\nContinua após a publicidade\n\n1. OCASIÃO E QUEM VEM — A pessoa escolhe se a ceia é de Natal ou de Ano Novo (no Ano Novo, a lentilha entra marcada por padrão, pela tradição da sorte, e os textos mudam: sobra pro dia 1º, brinde da virada). Ela informa quantos adultos e quantas crianças vão participar (criança conta como meia porção nos pratos salgados), quanto tempo dura a festa (em horas) e o apetite da turma: leve, normal ou \"farto — quero sobra pro dia seguinte\" (isso ajusta as quantidades de comida em -10%, 0% ou +15%).\n\n2. AVES E CARNES — A pessoa escolhe quantas e quais carnes vão para a mesa: peru inteiro, chester/ave natalina, frango assado, pernil, tender, lombo suíno, carne bovina e bacalhau dessalgado. A conta parte da porção de cada carne quando ela é a única (peru 450 g, chester 400 g, frango 400 g, pernil com osso 450 g, tender 300 g, lombo 300 g, carne bovina 300 g e bacalhau 250 g por adulto) e divide entre as carnes escolhidas com um acréscimo para quem prova de tudo: porção × (1 + 0,25 × (nº de carnes − 1)) ÷ nº de carnes. Mostre o resultado de cada carne em kg e uma sugestão prática de compra (ex.: \"1 ave de ≈3,5 kg\", \"2 peças de ≈1 kg\").\n\n3. ACOMPANHAMENTOS E DOCES — A pessoa marca o que vai ter: arroz (60 g cru por adulto), farofa (50 g pronta), maionese de batata (120 g pronta), salpicão (120 g pronto), salada verde (100 g pronta), lentilha (40 g crua), frutas frescas (250 g), castanhas e nozes (30 g por adulto), panetone (1 de 500 g para cada 6 pessoas), sobremesa (120 g pronta) e rabanada (2 fatias por pessoa). Mostre a quantidade de cada prato escolhido. Atenção à coerência: nos pratos anunciados pelo peso pronto, as proporções da receita escolhida precisam ser escaladas para a soma dos ingredientes bater (aproximadamente) com esse peso pronto — nada de anunciar \"≈500 g de farofa pronta\" com ingredientes somando 1,2 kg.\n\n4. BEBIDAS — Para cada bebida, a pessoa liga/desliga e diz quantas pessoas vão beber daquilo: cerveja (≈4 latas de 350 ml por pessoa), vinho (1 garrafa de 750 ml para cada 2), espumante do brinde (1 taça por pessoa, garrafa rende 6), destilado para drinks (1 garrafa de 1 L para cada 8), refrigerante (≈600 ml por pessoa) e suco (≈400 ml). Essas são as quantidades-base para umas 4 horas de festa e escalam com a duração informada (o espumante do brinde, não). Mostre isso sem esconder a conta: cada cartão diz que a base é de 4h e quanto dá por pessoa já ajustado pela duração escolhida (ex.: numa festa de 6h, cerveja ≈6 latas por pessoa, e não só \"≈4 latas\" com a lista mandando comprar 24 para 4 pessoas). Bebida alcoólica só conta adultos.\n\n5. RECEITAS DE CADA PRATO — Para cada carne e cada prato preparado escolhido (arroz, farofa, maionese, salpicão, salada, lentilha, sobremesa e rabanada), ofereça 3 opções de receita baseadas em receitas reais publicadas na internet (ex.: peru na manteiga e vinho branco, com ervas e maçã ou com limão; tender ao molho de laranja agridoce, mel e mostarda ou ameixa; bacalhoada tradicional, à portuguesa ou com brócolis; arroz branco, à grega ou à grega com presunto; farofa natalina com bacon e castanhas, de frutas secas ou simples; maionese cremosa, de legumes ou enformada; salpicão tradicional, com abacaxi ou crocante; salada com molho de mostarda e mel, Waldorf ou cítrica; lentilha com bacon, com calabresa ou leve; sobremesa pavê de chocolate, pudim de leite condensado ou torta de limão; rabanada tradicional, simples ou de forno). Cada opção mostra nome, uma linha de descrição, a lista de ingredientes já escalada para o número de pessoas (ou para o peso da carne) e o link da receita de referência na internet — sempre a página da receita nomeada daquele prato, nunca um artigo genérico de ceia nem a receita de um prato análogo (nada de linkar molho de tender na opção do lombo). Nas carnes, avise que os ingredientes são o tempero/molho e o peso mostrado é o da carne. Os ingredientes da receita escolhida alimentam a lista de compras; trocar a receita recalcula a lista na hora. Sal, pimenta e temperos secos \"a gosto\" ficam fora da lista — avise isso.\n\n6. LISTA DE COMPRAS — Junte tudo numa lista agrupada por seção de mercado (aves e carnes, hortifruti, mercearia, frios e laticínios, padaria e doces, bebidas), somando ingredientes repetidos entre receitas. Cada item mostra a quantidade (kg, g, L ou unidades) e a compra prática quando fizer sentido (pacotes de 1 kg, potes de 500 g, dúzias de ovos, latas de milho/ervilha, garrafas de 2 L, caixas com 12 latas). Cada item pode ser marcado como comprado, com contador de progresso, e há um botão para copiar a lista inteira em texto (com a ocasião e as receitas escolhidas), pronta para colar no WhatsApp.\n\nVisual e comportamento:\n\n- Tema de mesa posta à noite: verde-pinheiro profundo, dourado e vermelho cranberry, com uma ilustração da mesa de ceia no topo e um resumo vivo (pessoas, kg de carnes, itens para comprar) que atualiza a cada toque.\n\n- Tudo recalcula na hora, sem botão de \"calcular\". Salve o plano automaticamente para a pessoa reabrir o Espaço e continuar de onde parou (inclusive ocasião, receitas escolhidas e itens já marcados no mercado), com opção de recomeçar do zero.\n\n- No fim, uma seção \"Como calculamos\" explicando as porções por pessoa, como as receitas foram adaptadas e linkando as fontes; um botão para copiar este prompt completo, para qualquer pessoa recriar o mesmo Espaço mandando o prompt para o Muse; e o crédito \"Criado por: Marcelo Fischer, repórter do Canaltech\".”\n\nO mesmo comando pode gerar resultados diferentes. Se quiser incluir outro prato no cardápio, basta pedir ao Muse pelo chat.\n\nContinua após a publicidade\n\n## Como usar a calculadora de ceia?\n\nOs Espaços do Muse só funcionam dentro do próprio app. Não é possível usar no WhatsApp ou Instagram. Veja como usar a Calculadora de Ceia:\n\n1. Em “Ocasião e quem vem”, escolha entre Natal e Ano Novo. Na segunda opção, a lentilha já vem selecionada;\n\n2. Informe o número de adultos e crianças, a duração da festa e o apetite da turma;\n\n3. Monte o cardápio e escolha as receitas das carnes, dos acompanhamentos e das sobremesas;\n\n4. Em “Bebidas”, indique quantas pessoas vão consumir cada opção. Para as alcoólicas, só entram na conta os adultos;\n\n5. Toque em “Ver lista” e marque os itens comprados em cada seção do supermercado;\n\n6. Para dividir as compras com a família, toque em “Copiar lista (WhatsApp)” e cole o texto na conversa.\n\nContinua após a publicidade\n\nVale conferir as sugestões de compra. Na simulação, informamos que cinco adultos beberiam cerveja durante uma festa de cinco horas. A calculadora estimou **25 latas**, mas sugeriu três caixas de 12, o equivalente a 36 unidades. Bastariam duas caixas e uma lata avulsa.\n\n**Veja também no Canaltech:** 5 apps para gerenciamento de rotina que você pode criar com o Muse",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/Ra8--UYESQlgMm7BZ7wTzD6Ic5w=/1200x675/smart/filters:format(webp):quality(85)/7cc6b7c4-c8f3-4dcd-adc4-e9c87aaecbc4.png",
-    "https://t.ctcdn.com.br/FnVpzZ0gZiMg1_u-Eskkk_76vHo=/i990769.png",
-    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
-    "https://tl.ctcdn.com.br/VXI1LVFbTn8crR6TD-LddtHVusc=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Muse",
-    "Ceia",
-    "Natal"
-   ],
-   "searches": []
-  },
-  {
-   "id": "eeletricosusadosquecustamapartirder55mil",
-   "title": "4 carros híbridos e elétricos usados que custam a partir de R$ 55 mil",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/carros/4-carros-hibridos-e-eletricos-usados-que-custam-a-partir-de-r-55-mil/",
-   "published": "2026-12-19T22:04:00+00:00",
-   "summary": "4 carros híbridos e elétricos usados que custam a partir de R$ 55 mil Entrar no mundo dos carros eletrificados não exige necessariamente comprar um modelo zero-km. O mercado de usados já oferece alternativas com pelo menos três anos de fabricação, incluindo híbridos e elétricos que custam bem menos do que quando chegaram às lojas. Na Tabela Fipe de dezembro de 2026 , os preços começam em R$ 54.275",
-   "score": 3.6,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/UviD1fvJfc92Z5mnP1gWTqYpjcM=/1200x675/smart/filters:format(webp):quality(85)/e54a88b3-6565-4f8f-a8af-37653f44e2b9.jpeg",
-   "text": "4 carros híbridos e elétricos usados que custam a partir de R$ 55 mil Entrar no mundo dos carros eletrificados não exige necessariamente comprar um modelo zero-km. O mercado de usados já oferece alternativas com pelo menos três anos de fabricação, incluindo híbridos e elétricos que custam bem menos do que quando chegaram às lojas. Na Tabela Fipe de dezembro de 2026 , os preços começam em R$ 54.275 , valor de um Toyota Prius 2013 . No outro extremo da seleção está o Corolla Altis Hybrid 2023/2024 , que aparece por R$ 154.193 na configuração mais completa. A lista também reúne um SUV híbrido plug-in de sete lugares e um hatch elétrico que ajudou a popularizar a tecnologia no Brasil. Além do preço, é importante observar o histórico de manutenção, a condição da bateria e a garantia do sistema eletrificado antes de fechar negócio. O que avaliar antes de comprar um eletrificado usado? Carros híbridos e elétricos têm componentes específicos que merecem atenção na hora da compra . A bateria de tração é um deles, mas também é importante conferir o funcionamento dos motores elétricos, do sistema de recarga nos modelos plug-in e dos equipamentos eletrônicos. Um laudo cautela r e uma avaliação feita por oficina especializada ajudam a identificar possíveis problemas. Outro ponto é consultar as condições da garantia de fábrica , que pode continuar válida mesmo após a troca de proprietário, desde que as exigências de manutenção tenham sido cumpridas. A quilometragem, o estado geral do carro e o histórico de revisões também pesam na decisão, especialmente em modelos que já passaram por mais de um dono. 4 híbridos e elétricos usados \"no precinho\" Toyota Prius (2013): por volta de R$ 55 mil na Fipe BYD Dolphin GS (2023/2024) : cerca de R$ 115 mil Toyota Corolla Altis Hybrid (2020) : por volta de R$ 116 mil Caoa Chery Tiggo 8 Pro PHEV (2022) : cerca de R$ 144 mil Esses quatro carros são, sem dúvida alguma, ótimas opções para quem quer entrar no mundo dos eletrificados, mas não tem \"bala\" pra bancar um carro novo no momento. Antes de fechar negócio, porém, aconselhamos você a conferir o checklist ideal para comprar um carro usado .",
+   "image": "https://tl.ctcdn.com.br/UceyAmshCgisvNg1_jDxXtzl40U=/1200x675/smart/filters:format(webp):quality(85)/b492a9c2-7f95-426b-a043-b3c3bc6fbf4d.jpg",
+   "text": "GTA 6 Online: quando o modo multiplayer vai estrear e o que já sabemos GTA 6 estreou em 19 de novembro para PlayStation 5 e XBOX Series, mas nada de modo online . Por enquanto, os jogadores podem aproveitar apenas a história protagonizada por Jason e Lucia no modo single-player. É difícil acreditar, no entanto, que a Rockstar não irá trazer um modo online para o jogo, visto todo o sucesso que o multiplayer fez em GTA 5. É quase certo que veremos o modo em GTA 6, porém nada foi oficialmente confirmado pela Rockstar. A produtora tem escondido qualquer vestígio sobre o Online de Leonida , embora informações aqui e ali nos deem uma previsão de quando e como teremos o multiplayer. Vale notar que GTA Online arrecadou uma média de US$ 10 milhões por semana entre setembro de 2025 e abril de 2026 , mesmo 12 anos depois do seu lançamento. A Rockstar definitivamente não vai largar o osso, e é justamente por isso que é possível afirmar que um multiplayer em GTA 6 é quase certo. O Canaltech reuniu tudo o que já sabemos sobre GTA 6 Online e quando o modo multiplayer irá estrear. Por que o online de GTA 6 ainda não chegou? A Rockstar optou por lançar a campanha de GTA 6 antes do modo online. Essa estratégia foi a mesma adotada no lançamento de GTA 5. Na ocasião, a produtora levou duas semanas após o lançamento para trazer o multiplayer . Embora a Rockstar não tenha oficializado o motivo desse gap entre single-player e online, é possível que a produtora tenha optado pelo modelo justamente para aprimorar a campanha e preparar o terreno para o multiplayer. Só lembrando que GTA Online é uma fonte de receita contínua e bilionária da Rockstar, que arrecadou US$ 5 bilhões com o modo na última década . A pergunta não é se GTA 6 Online estará disponível em algum momento, mas quando. Quando GTA 6 Online vai chegar? O modo Online de GTA 6 segue sem data oficial, embora tenhamos pistas que apontam que a versão chega em 2027. Em uma entrevista para a Bloomberg em setembro deste ano, o CEO da Twitch, Dan Clancy, revelou que o multiplayer de GTA 6 estaria disponível no próximo ano . “Passamos muito tempo conversando com a Rockstar sobre os planos deles e também os ajudando a pensar em como eles podem engajar nossos criadores”, afirmou o executivo. “Você vai ver esse grande salto com GTA 6, mas depois um ainda maior no ano que vem, quando eles lançarem o multiplayer.” Outra informação que corrobora um lançamento de GTA 6 Online para 2027 são os arquivos vazados do PS5 que revelam funções multiplayer . Foram encontradas as tags “joinSession”, “launchActivity” e “launchMultiplayerActivity” , que indicam os recursos online. No mais, informações relacionadas à estrutura e a como GTA 6 Online irá funcionar ainda são desconhecidas. A aposta é que a Rockstar use e abuse de conteúdo gerado por usuários , ou UGC para os mais íntimos. A qualidade gráfica da campanha pode ser um grande impeditivo para um lançamento em breve do modo. Enquanto o modo Online não chega, entenda como, depois de 13 anos, a Rockstar entregou um marco para a indústria com GTA 6 . Assistir ao vídeo",
    "text_source": "rss",
    "images": [
-    "https://tl.ctcdn.com.br/UviD1fvJfc92Z5mnP1gWTqYpjcM=/1200x675/smart/filters:format(webp):quality(85)/e54a88b3-6565-4f8f-a8af-37653f44e2b9.jpeg",
-    "https://tl.ctcdn.com.br/gQUdId1taCzUrfQWYX5JBOgbp0E=/0x0/filters:format(webp):quality(85)/b65f790f-ed75-4f98-a34d-b85ed8795edc.jpg",
-    "https://tl.ctcdn.com.br/a4SLCdFj_j8viM5d2g-Aul10hvU=/0x0/filters:format(webp):quality(85)/d51cfcd7-89c4-4300-8538-403405371af3.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "R",
-    "55"
-   ],
-   "searches": []
-  },
-  {
-   "id": "rgamesjogosquecolocamswitch2nivelps5xbox",
-   "title": "10 jogos que provam que o Switch 2 está \"no nível\" do PS5 e XBOX",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/games/jogos-que-colocam-switch-2-nivel-ps5-xbox/",
-   "published": "2026-12-19T21:00:00+00:00",
-   "summary": "10 jogos que provam que o Switch 2 está \"no nível\" do PS5 e XBOX Ainda que o Switch fosse subestimado, a Nintendo trabalhou intensamente para trazer o Switch 2 como uma opção viável para os maiores lançamentos e títulos da atual geração . Mesmo com esses avanços, há quem insista no argumento de que ele continua “para trás”. Em conjunto à sua arquitetura, a tecnologia de upscaling da NVIDIA permite",
-   "score": 3.53,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/GysAVZoACp4Qw6XSBgPHzhOS8eE=/1200x675/smart/filters:format(webp):quality(85)/1c157f18-9de0-4271-a872-e2486defec85.jpg",
-   "text": "10 jogos que provam que o Switch 2 está \"no nível\" do PS5 e XBOX Ainda que o Switch fosse subestimado, a Nintendo trabalhou intensamente para trazer o Switch 2 como uma opção viável para os maiores lançamentos e títulos da atual geração . Mesmo com esses avanços, há quem insista no argumento de que ele continua “para trás”. Em conjunto à sua arquitetura, a tecnologia de upscaling da NVIDIA permite que o dispositivo híbrido alce voos altos e rode os mesmos games que vemos nos demais consoles. Se algo roda no hardware da Sony e da Microsoft, dificilmente não estará ali. Será que o videogame está tão atrás assim dos demais? Ou isso se tornou apenas uma muleta para manter a lógica de que os aparelhos da Big N são feitos para “reproduzir jogos infantis”? Para tirar essa dúvida de uma vez por todas, nós do Canaltech reunimos 10 jogos que provam que o Switch 2 está “no nível” do PS5 e XBOX atualmente, confira: 10. Star Wars Outlaws Gold Edition Quando Star Wars Outlaws Gold Edition (2024) chegou, muitos fãs puderam explorar as nuances do mundo criminoso da franquia. Contudo, sua exigência gráfica impedia que a aventura estivesse disponível no primeiro Switch — o que levou a trama apenas para o PlayStation 5, XBOX Series e PCs. Não foi à toa que, logo após o lançamento do Switch 2 em 2025, a Ubisoft correu para portar a experiência para o dispositivo. Com o apoio do DLSS e outros fatores, nenhum fã perdeu qualquer detalhe ou partes da jornada para jogá-lo na plataforma. Assim, todos ganharam um dos maiores títulos da saga lançados. 9. Assassin’s Creed Shadows Por falar na Ubisoft, ela não se reservou apenas para portar o game de Star Wars. Assassin’s Creed Shadows (2025) também foi parar no console híbrido para que todos pudessem curtir o capítulo recente da franquia — que levava a Ordem dos Assassinos diretamente para o Japão. Mesmo com gráficos de ponta e a exigência de um processamento de alto desempenho, capaz de rodar o seu mundo aberto, o Switch 2 não se apequenou e conseguiu segurar toda a experiência com louvores. Para muitos, essa versão é tão boa quanto as que chegaram ao PS5 e XBOX. 8. Pokémon Pokopia Embora seja um exclusivo para Switch 2, Pokémon Pokopia (2026) é um ótimo exemplo de game que mostra todo o poder da plataforma. Graficamente não é um desafio trazer os monstros de bolso, mas em processamento o título mostra que não perde para outros jogos AAA . Os mapas são enormes, cheios de objetos interativos e que respondem imediatamente a quaisquer comandos exercidos. Além disso, fica claro ao se ver de longe como tudo roda normalmente — sem quedas gráficas, sem travamentos ou elementos que “somem” à distância para poupar a CPU. 7. Indiana Jones e o Grande Círculo Um dos principais carros-chefes do XBOX para a atual geração, Indiana Jones e o Grande Círculo (2024) é aquele jogo em primeira pessoa que permite controlar o lendário explorador contra um grande inimigo. Com seu chicote e habilidades, ele revela que seu maior momento estava reservado para o Switch 2. Seus gráficos impressionam, assim como a fluidez que é apresentada dentro da jornada. Ele não perde em nada para as versões vistas em hardwares portáteis como o ASUS ROG Ally e Steam Deck no modo portátil, assim como surpreende na dock quem acha que ele trará alguma diferença com o que é visto no console da Microsoft e no PS5. 6. Onimusha: Way of the Sword O game mais recente da Capcom, Onimusha: Way of the Sword (2026) é uma promessa antiga para os fãs da franquia — principalmente para quem veio diretamente da geração PS2. Com uma versão própria para o console híbrido da Big N, ele estabelece uma base difícil de ser superada tão cedo. Além dos visuais realistas que mantêm sua fidelidade, os combates fluidos e todo o ritmo acertado fazem dele uma das grandes joias da plataforma. Se o Switch 2 teve neste ano uma obra para usar de exemplo, com certeza será a jornada de Musashi Miyamoto. 5. Pragmata A Capcom também marcou presença com Pragmata (2026), outro grande acerto técnico no ano. A aventura entre “pai” e “filha” encantou a todos no PS5 e XBOX Series, mas não demorou a chegar no console híbrido com mais diversão — já que pode levá-la onde e como quiser. A melhor parte é que nada “se perdeu” no caminho. A experiência continuou belíssima, com um ritmo interessante que mistura ação e estratégia e com um toque portátil que é muito útil. Para ressaltar a importância da parceria entre Capcom e Nintendo, ainda saiu uma figura amiibo de Diana. 4. Resident Evil Requiem Após muitos anos sem um grande lançamento RE simultâneo em um console Nintendo, Resident Evil Requiem (2026) chegou para quebrar essa maldição. O retorno a Raccoon City com Leon S. Kennedy foi emblemático e muita gente preferiu experimentar a jornada diretamente no Switch 2. A aventura impressiona por todos seus detalhes, respeito à saga e por carregar um dos melhores gráficos já apresentados em toda a série. Como se não bastasse, a Capcom já prometeu que RE Veronica — remake do título de 2000 que foi prometido para o ano de 2027 — chegaria ao sistema. 3. Final Fantasy VII Rebirth Um JRPG de mundo aberto sempre exige bastante, mesmo assim a Square Enix aceitou o desafio e portou Final Fantasy VII Rebirth (2024) para o Switch 2 — com um trabalho minucioso para transportar seus gráficos impressionantes, lutas dinâmicas e todos os seus elementos sem perder nada pelo caminho. O resultado disso não foi apenas uma das grandes conquistas de um usuário de consoles da Big N, como garantiu também que a continuação do game chegasse à plataforma, além das versões para PS5 e XBOX. Ou seja, você verá Final Fantasy VII Revelation no seu console híbrido no ano de 2027 também. 2. Elden Ring: The Tarnished Edition O jogo do ano de 2022, Elden Ring demorou para aterrissar em um hardware da Nintendo, mas a Tarnished Edition chegou para mudar isso. O soulslike apresenta um mapa colossal, inimigos desafiadores e um ritmo que nem sempre casa bem com determinadas plataformas. Ainda assim, a FromSoftware decidiu se empenhar no port e ele se tornou um dos maiores games a chegar no sistema. Se o público tinha dúvidas de que ele rodaria além do PS5, XBOX Series e PCs com maestria, o Switch 2 mostrou que é mais do que capaz de segurar a onda. 1. Cyberpunk 2077: Ultimate Edition A Nintendo não tinha um grande game próprio para mostrar todo o poder do Switch 2 em seu lançamento, em junho de 2025. Após conversar com a CD Projekt Red, encontraram em Cyberpunk 2077: Ultimate Edition o que era necessário para demonstrar aos jogadores que estavam “no nível” do PS5 e XBOX. Com uma alta exigência de processamento e gráficos de ponta, a aventura impactou positivamente todos que ainda pensavam que a Big N repetiria a estratégia de estar a um passo atrás dos demais. Não é à toa que, mesmo hoje em dia, ele continua a ser um dos maiores modelos na plataforma. O Switch 2 é o pequeno gigante Com videogames cada vez maiores e “parrudos”, o console híbrido da Nintendo comprova que é possível fazer um “portátil” que tenha o poder de rodar títulos que antes seriam impossíveis de serem vistos no formato. Se considerarmos que o Switch 2 ganha update que faz jogos do Switch original parecerem novos , isso é elevado a uma potência totalmente superior. Se você acredita que ele não está no mesmo patamar que o PS5 e XBOX, veja os seguintes games: Cyberpunk 2077: Ultimate Edition Elden Ring: The Tarnished Edition Final Fantasy VII Rebirth Resident Evil Requiem Pragmata Onimusha: Way of the Sword Indiana Jones e o Grande Círculo Pokémon Pokopia Assassin’s Creed Shadows Star Wars Outlaws Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo",
-   "text_source": "rss",
-   "images": [
-    "https://tl.ctcdn.com.br/GysAVZoACp4Qw6XSBgPHzhOS8eE=/1200x675/smart/filters:format(webp):quality(85)/1c157f18-9de0-4271-a872-e2486defec85.jpg",
-    "https://i.ytimg.com/vi/4l4c3X0UTVI/hqdefault.jpg",
-    "https://i.ytimg.com/vi/OzyD_EFZzgc/hqdefault.jpg",
-    "https://i.ytimg.com/vi/-zpr21HzJ9Q/hqdefault.jpg",
-    "https://i.ytimg.com/vi/v0qWqbEGAqs/hqdefault.jpg",
-    "https://i.ytimg.com/vi/cdYyvr7_nak/hqdefault.jpg",
-    "https://i.ytimg.com/vi/JqbQk_Tgk6k/hqdefault.jpg",
-    "https://i.ytimg.com/vi/H8I39jDlvG4/hqdefault.jpg",
-    "https://i.ytimg.com/vi/vKbIQTq2EUU/hqdefault.jpg",
-    "https://i.ytimg.com/vi/nP5-z09zklE/hqdefault.jpg",
-    "https://i.ytimg.com/vi/iRswiS_NvgA/hqdefault.jpg"
+    "https://tl.ctcdn.com.br/UceyAmshCgisvNg1_jDxXtzl40U=/1200x675/smart/filters:format(webp):quality(85)/b492a9c2-7f95-426b-a043-b3c3bc6fbf4d.jpg",
+    "https://tl.ctcdn.com.br/airsP55MFVvv27C2KKsG6MpioXU=/0x0/filters:format(webp):quality(85)/969f6b21-8c57-488b-b9a8-576053c44e36.jpg",
+    "https://i.ytimg.com/vi/_yl5ELcmugI/hqdefault.jpg"
    ],
    "videos": [
-    "https://www.youtube.com/watch?v=4l4c3X0UTVI",
-    "https://www.youtube.com/watch?v=OzyD_EFZzgc",
-    "https://www.youtube.com/watch?v=-zpr21HzJ9Q",
-    "https://www.youtube.com/watch?v=v0qWqbEGAqs",
-    "https://www.youtube.com/watch?v=cdYyvr7_nak",
-    "https://www.youtube.com/watch?v=JqbQk_Tgk6k"
+    "https://www.youtube.com/watch?v=_yl5ELcmugI"
    ],
    "keywords": [
-    "Switch",
-    "2",
-    "PS5"
+    "6",
+    "Online"
    ],
    "searches": []
   },
   {
-   "id": "rtrafficcontrollersconfusedandfrustrated",
-   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-   "source": "Techcrunch",
-   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-   "published": "2026-12-19T20:43:28+00:00",
-   "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-   "score": 3.52,
-   "why": [
-    "Tema de alto interesse"
-   ],
+   "id": "ededistribuicaodecombustiveisdizemfontes",
+   "title": "Raízen Decide Contratar Moelis e Citi para Vender Unidade de Distribuição de Combustíveis, Dizem Fontes",
+   "source": "Forbes",
+   "url": "https://forbes.com.br/forbes-money/2026/12/raizen-decide-contratar-moelis-e-citi-para-vender-unidade-de-distribuicao-de-combustiveis-dizem-fontes/",
+   "published": "2026-12-20T14:20:58+00:00",
+   "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. A Raízen selecionou o Moelis e o Citigroup entre um grupo de 16 bancos devido à familiaridade dessas instituições com a empresa, disse uma das fontes O post Raízen Decide Contratar Moelis e Citi para Vender Unidade de Distribuição de Combustíveis, Dizem Fontes apareceu primeiro em Forbes Brasil .",
+   "score": 2.96,
+   "why": [],
    "also_in": [],
    "image": "",
-   "text": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”\n\nThe criticism comes from Michael Rejent , who recently made his complaints public in a whistleblower disclosure to Congress . The disclosure describes multiple incidents this fall where the SMART recommendations supposedly contradicted the recommendations of local experts, leading to the aforementioned confusion and frustration.\n\nRejent’s lawyers wrote that while he does not dispute the SMART system could be “potentially beneficial,” he alleges it has been “hastily implemented in a manner that is causing greater confusion and additional work for air traffic controllers in the field, which increases risk to the flying public.”\n\nMeanwhile, The New York Times reports that FAA Administrator Bryan Bedford has been pushing for a system where AI could assume some air traffic control duties, including the supervision of aircraft at high altitudes.\n\nLast month, the FAA imposed a nationwide ground stop , canceling and delaying thousands of flights. Officials blamed routine maintenance and Bedford said there was “zero evidence of anything nefarious and zero evidence of anything AI-related.”\n\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nEvery weekday and Sunday, you can get the best of TechCrunch’s coverage.\n\nTechCrunch Mobility is your destination for transportation news and insight.\n\nStartups are the core of TechCrunch, so get our best coverage delivered weekly.\n\nProvides movers and shakers with the info they need to start their day.\n\nBy submitting your email, you agree to our Terms and Privacy Notice .\n\nKathy Hochul’s veto looks like good news for NYC surveillance pricing ban Anthony Ha 2 hours ago In Brief FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’ Anthony Ha 3 hours ago AI Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? Anthony Ha 3 hours ago X LinkedIn Facebook Instagram youTube Mastodon Threads Bluesky TechCrunch Staff Contact Us Advertise Site Map Terms of Service Privacy Policy RSS Terms of Use Code of Conduct Anthropic Nvidia Google Titanium Tesla Robotaxi Tech Layoffs ChatGPT © 2026 TechCrunch Media LLC.",
-   "text_source": "basic",
-   "images": [
-    "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
-    "https://techcrunch.com/wp-content/uploads/2021/01/vtobb68s1b8yujb2lsfk.jpg",
-    "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?w=563",
-    "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?w=563",
-    "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?w=562",
-    "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-1234626394.jpg?w=563",
-    "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=575"
-   ],
+   "text": "Forbes, a mais conceituada revista de negócios e economia do mundo. A Raízen escolheu contratar os bancos Moelis & Company e Citigroup para vender seu negócio de distribuição de combustíveis e financiamento, segunda duas pessoas familiarizadas com a transação. Procuradas pela Reuters, a Raízen, a Moelis e o Citigroup não comentaram. A venda planejada ocorre após a recente emissão da Raízen da maior restrição extrajudicial do Brasil, que dividiu a empresa em duas: a divisão de distribuição de combustíveis, a Raízen SA, e a produtora de etanol e açúcar agora conhecida como Raízen Energia. Os bancos e a Raízen já chegaram a um acordo sobre a contratação, que ainda precisa ser assinado, disse uma das fontes. Estimativas de outras duas pessoas familiarizadas com o assunto avaliaram o negócio de combustíveis e investimentos entre R$ 40 bilhões e R$ 51 bilhões. A Raízen selecionou o Moelis e o Citigroup entre um grupo de 16 bancos devido à familiaridade dessas instituições com a empresa, disse uma das fontes. A Moelis já havia avaliado os detentores de títulos durante a reestruturação da Raízen, enquanto o Citigroup trabalhava com o grupo em 2025. O post Raízen Decide Contratar Moelis e Citi para Vender Unidade de Distribuição de Combustíveis, Dizem Fontes apareceu primeiro em Forbes Brasil .",
+   "text_source": "rss",
+   "images": [],
    "videos": [],
    "keywords": [
-    "AI"
-   ],
-   "searches": []
-  },
-  {
-   "id": "searchforsafetyortokneecapitscompetitors",
-   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-   "source": "Techcrunch",
-   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-   "published": "2026-12-19T20:05:57+00:00",
-   "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-   "score": 3.48,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [
-    {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
-    }
-   ],
-   "image": "",
-   "text": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? Anthony Ha 12:05 PM PST · December 19, 2026 When Anthropic co-founder Sam McCandlish announced new restrictions Friday around how the company’s models can be used for AI research, he wrote, “We expect this approach to be unpopular.”\n\nHis expectations seem to have been met — at least judging from the response on social media, where numerous posts accused the company of anti-competitive behavior. (AI engineer Tejas Kumar actually tallied up 374 responses across X, Hacker News, and Reddit; by his count, 291 posts were against Anthropic’s decision and only eight were for it.)\n\nIn his announcement, McCandlish said that in the next version of Opus — one of Anthropic’s most advanced models — the company “will block research on pretraining, the first stage of building large language models.”\n\nUsers will be told when their work is blocked, McCandlish said, and they’ll have the option to continue that work using an older model. He also claimed that the company isn’t “blocking all AI research” — so if you’re trying to build financial models or fraud prevention tools, that shouldn’t be blocked, though he acknowledged, “the blocks won’t be perfect and may flag some work we didn’t mean to block, especially work related to LLM training.”\n\nMcCandlish said that with these blocks, along with previously announced restrictions on the training of Claude Fable, the company is hoping to “keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5” when it comes to AI research.\n\nWhy is that necessary? McCandlish suggested that AI research could help find “compute multipliers,” which could make an AI model more powerful, “so that it can do the same work with fewer chips.” In his argument, that could lead to the spread of “dangerous models,” accelerate AI development beyond human control, or allow China to catch up in the AI race.\n\n“I don’t want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can’t control,” McCandlish wrote. “I also don’t want Claude to help authoritarian governments such as China’s close the gap with democracies.”\n\nHe said Anthropic is taking these steps voluntarily, but that the company would “prefer” that the government pass laws “that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases.”\n\nIn many ways, this announcement is in line with Anthropic’s public stance on AI risks and regulation, with CEO Dario Amodei publishing multiple posts about “pacing the frontier” and giving interviews warning of the technology’s dangers. ( Saturday Night Live satirized his argument as, “I urge you to urge me to stop.”) The company also recently shared that in a survey of 490,074 Claude and Claude Code users , the biggest request was to develop AI more safely.\n\nBut this also comes after viral accusations that Anthropic was sabotaging users’ work led a company spokesperson to respond publicly, insisting that Anthropic does not “degrade answers about AI research at serving time.”\n\nIn his new announcement, McCandlish said that while the company doesn’t “train Claude to sabotage work, hide its abilities, or mislead people,” there are people who “suspect otherwise.” He acknowledged that this is “partly” Anthropic’s fault, because it previously “launched a safeguard that weakened Claude’s responses without telling users when it affected their requests.”\n\n“We did this so that we could target the safeguard more narrowly and launch more quickly with fewer false positives,” he said. “We quickly updated it to visibly fall back to an earlier model, but triggering the safeguard invisibly was the wrong choice.”\n\nMcCandlish’s attempts to preemptively respond to criticism do not appear to have done much to assuage critics’ concerns.\n\nFor example, Epic Games CEO Tim Sweeney, whose company has waged a long legal battle over Apple’s App Store restrictions , wrote that this decision is “absolutely not a safety feature and nobody buys claims that it has anything to do with safety.”\n\n“When Apple made its products shitty to pump up their revenues and kneecap competition, they got away with it for a decade before everyone wised up to what was really happening,” Sweeney posted . “Anthropic won’t have such a grace period. Everyone knows exactly what you’re doing, right now.”\n\nAnother commentator on X, Mark Krestchmann, was even more scathing , writing that Anthropic is “rapidly becoming one of the greatest threats to scientific freedom and technological progress in the world.”\n\nKrestchmann noted that Anthropic is not imposing similar limitations when it uses these models internally: “Recursive self-improvement is apparently a grave existential threat to humanity, unless it’s happening inside Anthropic’s own offices.” (McCandlish tried to defend this distinction by saying, “When our models help us find a compute multiplier, we can guard it, test the models we build with it, and slow down if we need to. When a released model helps someone else find one, we can’t do any of that.”)\n\nSimilarly, the VC/podcaster/Trump administration official David Sacks (who has long criticized Anthropic as a “woke” AI company) wrote that “the greatest trick Anthropic pulled was defining competition (‘racing’) as a core safety problem.”\n\n“Once that frame is locked in, every anti-competitive move becomes a safety measure by definition,” Sacks said. “Their monopoly is necessary for your protection.\n\nAnd on Bluesky, biologist Carl T. Bergstrom wrote that Anthropic’s stance appears to be “obvious anti-competitive activity.”\n\n“I’ve long suspected that the sudden and extraordinary prophesies of AI-doom from Anthropic and OpenAI are not just the cult of [AI researcher Eliezer] Yudkowsky run amok, but also an attempt to preserve an R&D advantage via governmental regulation,” Bergstrom said. “Anthropic’s most recent announcement does nothing to dispel that view.”\n\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n\nAnthony Ha Anthony Ha is TechCrunch’s weekend editor. Previously, he worked as a tech reporter at Adweek, a senior editor at VentureBeat, a local government reporter at the Hollister Free Lance, and vice president of content at a VC firm. He lives in New York City.\n\nYou can contact or verify outreach from Anthony by emailing [email protected] .\n\n2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nThinking Machines launches its real-time AI model in limited preview Connie Loizos\n\nOracle said it immediately sold Microsoft’s abandoned GPUs Julie Bort\n\nPerplexity raises at $35B valuation with participation from Nvidia Russell Brandom\n\nOpenAI’s Skydive offers high-speed voice-controlled computer use Tim Fernholz\n\nMicrosoft is investigating a new outage affecting Microsoft 365 services, including Teams Sarah Perez\n\nThis iPhone app re-creates the iPod — and turns the Duo into an iTunes library Sarah Perez\n\nThe quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’ Connie Loizos\n\nX LinkedIn Facebook Instagram youTube Mastodon Threads Bluesky TechCrunch Staff Contact Us Advertise Site Map Terms of Service Privacy Policy RSS Terms of Use Code of Conduct Anthropic Nvidia Google Titanium Tesla Robotaxi Tech Layoffs ChatGPT © 2026 TechCrunch Media LLC.",
-   "text_source": "basic",
-   "images": [
-    "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
-    "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?w=1024",
-    "https://techcrunch.com/wp-content/uploads/2021/01/vtobb68s1b8yujb2lsfk.jpg?w=150"
-   ],
-   "videos": [],
-   "keywords": [
-    "Anthropic",
-    "AI"
+    "Decide",
+    "Contratar",
+    "Moelis"
    ],
    "searches": []
   }
