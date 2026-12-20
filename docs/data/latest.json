@@ -1,51 +1,51 @@
 {
- "generated_at": "2026-12-20T14:59:12.312063+00:00",
+ "generated_at": "2026-12-20T19:05:44.561265+00:00",
  "trends": [
   {
-   "term": "lá na minha terra",
-   "traffic": 500
+   "term": "denúncia",
+   "traffic": 200
   },
   {
-   "term": "cuba donald trump",
-   "traffic": 10000
-  },
-  {
-   "term": "lula brb",
-   "traffic": 1000
-  },
-  {
-   "term": "everton",
-   "traffic": 500
-  },
-  {
-   "term": "passagens aereas",
-   "traffic": 500
-  },
-  {
-   "term": "dinamo zagreb",
+   "term": "jogo do real madrid hoje",
    "traffic": 100
   },
   {
-   "term": "despedida tevez",
-   "traffic": 100
-  },
-  {
-   "term": "celta de vigo x atlético madrid",
+   "term": "ciclone",
    "traffic": 5000
   },
   {
-   "term": "brighton",
-   "traffic": 1000
+   "term": "classificações de union berlin x hoffenheim",
+   "traffic": 500
   },
   {
-   "term": "crystal palace",
+   "term": "jacy",
+   "traffic": 200
+  },
+  {
+   "term": "superliga brasileira de voleibol feminino - série a",
+   "traffic": 200
+  },
+  {
+   "term": "texans x jaguars",
+   "traffic": 200
+  },
+  {
+   "term": "bb seguridade",
+   "traffic": 500
+  },
+  {
+   "term": "arthur mamelodi sundowns",
+   "traffic": 2000
+  },
+  {
+   "term": "palmeiras feminino",
    "traffic": 500
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 192,
-  "used_today": 7,
+  "used": 197,
+  "used_today": 12,
   "daily_allowance": 51
  },
  "sources": [
@@ -65,7 +65,7 @@
    "name": "TecMundo",
    "feed": "https://rss.tecmundo.com.br/feed",
    "count": 0,
-   "ok": true
+   "ok": false
   },
   {
    "name": "The Verge",
@@ -76,7 +76,7 @@
   {
    "name": "Ars Technica",
    "feed": "https://feeds.arstechnica.com/arstechnica/index",
-   "count": 17,
+   "count": 9,
    "ok": true
   },
   {
@@ -88,7 +88,7 @@
   {
    "name": "Popsci",
    "feed": "https://www.popsci.com/feed/",
-   "count": 13,
+   "count": 7,
    "ok": true
   },
   {
@@ -106,7 +106,7 @@
   {
    "name": "Techcrunch",
    "feed": "https://techcrunch.com/feed/",
-   "count": 14,
+   "count": 16,
    "ok": true
   },
   {
@@ -149,13 +149,40 @@
  "manual": [],
  "stories": [
   {
+   "id": "damediatekaindasofrempreconceitonobrasil",
+   "title": "Por que os chips da MediaTek ainda sofrem preconceito no Brasil?",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/smartphone/por-que-os-chips-da-mediatek-ainda-sofrem-preconceito-no-brasil/",
+   "published": "2026-12-20T15:00:00+00:00",
+   "summary": "Por que os chips da MediaTek ainda sofrem preconceito no Brasil? Apesar de liderar o mercado de chipsets para celulares no Brasil e no mundo, ainda sinto que a MediaTek, assim como a Samsung com os chips Exynos, ainda convive com um certo \"preconceito\" por parte dos consumidores brasileiros. É normal, como quem acompanha o mercado, ver que ainda há muita preferência por smartphones equipados com o",
+   "score": 4.74,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/6qDC8DO7_q83bIdcvuWDs2is3kI=/1200x675/smart/filters:format(webp):quality(85)/8abf1e97-fd9d-4eea-9476-1508cc469fab.png",
+   "text": "Home\n\nArtigos\n\nTudo sobre Smartphone\n\n# Por que os chips da MediaTek ainda sofrem preconceito no Brasil?\n\nPor Bruno Bertonzin • Editado por Léo Müller \\| 20/12/2026 às 12:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/8abf1e97-fd9d-4eea-9476-1508cc469fab.png)Imagem gerada por IA\n\nApesar de liderar o mercado de chipsets para celulares no Brasil e no mundo, ainda sinto que a MediaTek, assim como a Samsung com os chips Exynos, ainda convive com um certo \"preconceito\" por parte dos consumidores brasileiros.\n\nContinua após a publicidade\n\nÉ normal, como quem acompanha o mercado, ver que ainda há muita preferência por smartphones equipados com os componentes da Qualcomm, principalmente no segmento topo de linha, agora com a linha Snapdragon 8 Elite.\n\nPara entender se isso é só uma percepção minha, conversei com Samir Vani, diretor de desenvolvimento de negócios da empresa para a América Latina, que explicou a origem desse estigma, mas minimizou esse suposto preconceito.\n\nSegundo o executivo, essa percepção tem relação com a forma como a fabricante ganhou espaço no mercado brasileiro há quase duas décadas, com a popularização dos celulares com suporte para dois chips de operadora.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Preconceito começou com os celulares Dual SIM\n\nEntre 2008 e 2010, a MediaTek foi uma das empresas responsáveis por popularizar os celulares Dual SIM no Brasil. Na época, porém, esse recurso ainda era pouco explorado pelas grandes fabricantes de smartphones.\n\nCom isso, os chipsets da MediaTek equipavam muitos aparelhos de marcas pouco conhecidas, que nem sempre ofereciam uma boa experiência de uso. Essa associação acabou por prejudicar a imagem da fabricante de semicondutores.\n\nO cenário, no entanto, mudou bastante nos últimos anos. Além da forte presença no segmento intermediário, a MediaTek passou a competir diretamente com a Qualcomm no mercado de celulares topo de linha com a família Dimensity 9000.\n\n## Maioria dos consumidores não sabe qual chip equipa seu celular\n\nApesar das críticas que ainda aparecem nas redes sociais, Vani não acredita que a resistência aos chipsets da MediaTek tenha um impacto significativo nas vendas de smartphones.\n\nNa visão do executivo, a discussão sobre qual processador é melhor está muito mais restrita aos entusiastas de tecnologia do que ao público geral. Para a maioria dos consumidores, sequer existe uma preocupação com a marca do chipset que equipa seu celular.\n\nContinua após a publicidade\n\nFazendo uma estimativa superficial, Vani destaca que, se perguntássemos a 100 pessoas em um shopping qual é o processador de seus smartphones, mais de 90 não saberiam responder.\n\nMesmo entre os consumidores que conhecem as fabricantes de chipsets, o executivo faz uma distinção. Há quem avalie o desempenho dos processadores para escolher o melhor produto e quem tenha uma preferência por determinada marca, independentemente de sua evolução tecnológica.\n\nSegundo Vani, esse segundo grupo costuma fazer mais \"barulho\" nas redes sociais, mas as manifestações negativas nem sempre se refletem nos números de vendas.\n\n## Marcas chinesas podem ajudar a mudar esse cenário\n\nContinua após a publicidade\n\nOutro ponto abordado durante a entrevista foi a pouca variedade de celulares topo de linha equipados com chipsets da MediaTek no Brasil.\n\nSegundo Vani, isso tem mais relação com a concentração do mercado nacional em poucas fabricantes de smartphones do que com uma eventual rejeição aos processadores da empresa.\n\nA expectativa da MediaTek é que o crescimento das fabricantes chinesas no Brasil ajude a mudar esse cenário, já que muitas delas utilizam seus chipsets nos celulares mais avançados em outros mercados.\n\nA MediaTek já detém 45,5% do mercado brasileiro de processadores para smartphones, segundo dados da IDC referentes ao terceiro trimestre de 2026. A participação é superior à média global, de 33,4%.\n\nContinua após a publicidade\n\nAgora, além de preservar essa liderança, a fabricante pretende conquistar uma fatia maior do segmento premium no país. No mercado intermediário, a MediaTek deve equipar um novo celular da Samsung, o Galaxy A38, que pode ganhar bateria maior e um chip mais econômico.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/6qDC8DO7_q83bIdcvuWDs2is3kI=/1200x675/smart/filters:format(webp):quality(85)/8abf1e97-fd9d-4eea-9476-1508cc469fab.png",
+    "https://tl.ctcdn.com.br/t8r7mg2Pj8F1CKbCbpQtYrwv9ww=/216x0/89a7f658-cd5f-4037-8cf8-ceb3ae06150d.png",
+    "https://tl.ctcdn.com.br/JyWs-7mMlALFNkCIr8dfs7rApG0=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "MediaTek",
+    "Brasil"
+   ],
+   "searches": []
+  },
+  {
    "id": "alesecomofuncionaraciociniointernodasias",
    "title": "O que é neuralese e como funciona o raciocínio interno das IAs",
    "source": "Canaltech",
    "url": "https://canaltech.com.br/inteligencia-artificial/o-que-e-neuralese-como-funciona-raciocinio-interno-das-ias/",
    "published": "2026-12-20T12:30:04+00:00",
    "summary": "O que é neuralese e como funciona o raciocínio interno das IAs Neuralese (ou neuralês , em tradução livre) é um termo usado para descrever uma forma de comunicação usada entre duas IAs e que não pode ser interpretada por humanos . Por muito tempo, esse conceito ficou apenas no campo teórico, mas já existem preocupações sobre o uso da linguagem no campo da inteligência artificial. Esse fenômeno aco",
-   "score": 4.84,
+   "score": 4.59,
    "why": [
     "Tema de alto interesse"
    ],
@@ -188,7 +215,7 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
    "published": "2026-12-20T11:59:15+00:00",
    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
-   "score": 4.21,
+   "score": 3.96,
    "why": [
     "Tema de alto interesse"
    ],
@@ -224,7 +251,7 @@
    "url": "https://canaltech.com.br/mercado/como-a-cloud-esta-redefinindo-a-rentabilidade-do-varejo/",
    "published": "2026-12-20T10:30:00+00:00",
    "summary": "Como a cloud está redefinindo a rentabilidade do varejo Por Rodrigo Schiavini — Passada a Black Friday, o varejo começa a fazer as contas. Faturamento, ticket médio, margem, conversão e custo de aquisição de clientes estão entre os principais indicadores analisados pelas empresas. Mas existe uma despesa que ainda recebe pouca atenção nessas discussões: o custo da infraestrutura tecnológica que sus",
-   "score": 4.12,
+   "score": 3.86,
    "why": [
     "Tema de alto interesse"
    ],
@@ -246,40 +273,217 @@
    "searches": []
   },
   {
-   "id": "escalaeumacontadesegurancaquechegoujunto",
-   "title": "2026 em retrospectiva: agentes de IA, dinheiro em escala e uma conta de segurança que chegou junto",
+   "id": "zervocedescobrirumanovapaixaohobbyem2027",
+   "title": "7 tecnologias que podem fazer você descobrir uma nova paixão ou hobby em 2027",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/produtos/tecnologias-que-podem-fazer-voce-descobrir-uma-nova-paixaohobby-em-2027/",
+   "published": "2026-12-20T19:00:04+00:00",
+   "summary": "7 tecnologias que podem fazer você descobrir uma nova paixão ou hobby em 2027 Começar um novo ano costuma trazer aquela vontade de experimentar atividades diferentes, aprender uma nova habilidade ou encontrar um hobby para chamar de seu e sair um pouco da rotina. Para quem já entrou nesse mood mas ainda não sabe por onde começar, algumas tecnologias podem servir como ponto de partida para descobri",
+   "score": 3.69,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/4ESe51rkhy1z8_w_SD3TqJxhFCU=/1200x675/smart/filters:format(webp):quality(85)/c1585cec-a9f6-43a5-b204-cf03bc7d2ddf.jpeg",
+   "text": "Home\n\nListas\n\nTudo sobre Produtos\n\n# 7 tecnologias que podem fazer você descobrir uma nova paixão ou hobby em 2027\n\nPor João Melo • Editado por Léo Müller \\| 20/12/2026 às 16:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/c1585cec-a9f6-43a5-b204-cf03bc7d2ddf.jpeg)Imagem gerada por IA/Gemini\n\nComeçar um novo ano costuma trazer aquela vontade de experimentar atividades diferentes, aprender uma nova habilidade ou **encontrar um hobby para chamar de seu** e sair um pouco da rotina. Para quem já entrou nesse _mood_ mas ainda não sabe por onde começar, algumas tecnologias podem servir como ponto de partida para descobrir novos interesses e se aventurar em 2027.\n\nContinua após a publicidade\n\nUm **toca-discos**, por exemplo, pode **despertar o gosto por colecionar discos de vinil**, enquanto uma máquina de café permite explorar diferentes grãos e métodos de preparo. Também é possível encontrar na fotografia, impressão 3D e até mesmo na astronomia opções para começar uma atividade nova.\n\nE **não é necessário investir em equipamentos profissionais logo de cara** para experimentar essas possibilidades. De opções voltadas ao entretenimento doméstico até dispositivos para criação e exploração científica, reunimos sete tecnologias que podem ajudar você a descobrir uma nova paixão em 2027:\n\n1. Toca-discos para começar a colecionar discos de vinil\n\n2. Cafeteira espresso para se aventurar nas bebidas especiais\n\n3. Projetores portáteis para criar um cinema em casa\n\n4. Câmeras analógicas para experimentar a fotografia em filme\n\n5. Instrumentos eletrônicos para aprender a tocar música\n\n6. Impressoras 3D para transformar ideias em objetos\n\n7. Telescópios e binóculos para explorar a astronomia\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## 1\\. Toca-discos para começar a colecionar discos de vinil\n\nSe você gosta de música e costuma passar bastante tempo ouvindo seus artistas favoritos, **começar uma coleção de discos de vinil** pode ser uma maneira diferente de aproveitar esse interesse. Em vez de escolher uma playlist em um serviço de streaming, a proposta é selecionar um álbum, colocar o disco para tocar e acompanhar a sequência de faixas de cada trabalho.\n\nO primeiro passo é **escolher um toca-discos** compatível com os discos que você pretende colecionar. Existem modelos automáticos e manuais, além de opções com conectividade Bluetooth, que permitem transmitir o áudio para caixas de som ou fones compatíveis.\n\nOutra opção mais barata para quem deseja entrar no universo dos LPs são as **vitrolas de maleta**. No entanto, é importante ficar atento às limitações que esse tipo de equipamento pode ter em relação aos toca-discos tradicionais.\n\nContinua após a publicidade\n\nNa hora de escolher, também vale conferir quais conexões o aparelho oferece e se ele conta com **pré-amplificador integrado**. Enquanto alguns toca-discos tradicionais **exigem a compra de caixas de som** e outros componentes separadamente, determinadas vitrolas de maleta já possuem alto-falantes embutidos, embora ofereçam menos possibilidades de personalização.\n\nCom tudo funcionando, é chegada a hora de começar a procurar álbuns de artistas favoritos, garimpar discos em lojas físicas e e descobrir trabalhos de diferentes gêneros musicais.\n\n- Compre seu toca-discos no Magalu\n- Compre seu toca-discos no Mercado livre\n- Compre seu toca-discos na Amazon\n\nContinua após a publicidade\n\n## 2\\. Cafeteira espresso para se aventurar nos cafés especiais\n\nPara quem não dispensa uma xícara de café durante o dia, preparar a bebida pode deixar de ser apenas uma tarefa cotidiana e se transformar em uma **experiência para explorar novos sabores**. O universo dos cafés especiais permite conhecer diferentes grãos, origens e níveis de torra, além de testar métodos até encontrar combinações que agradem ao paladar.\n\nDiante disso, uma das principais portas de entrada para esse hobby são as **cafeteiras espresso**, disponíveis em versões manuais, semiautomáticas e automáticas. Enquanto alguns modelos exigem mais participação no preparo, outros automatizam etapas como a moagem dos grãos e a extração da bebida, facilitando a experiência para quem ainda está aprendendo.\n\nTambém existem máquinas voltadas ao preparo de café filtrado, além de acessórios que ajudam a aprimorar os resultados. Alguns exemplos de objetos complementares são **moedores elétricos, balanças digitais e chaleiras com controle de temperatura**.\n\nContinua após a publicidade\n\nUma boa maneira de começar é **escolher um equipamento que combine com a rotina** e experimentar diferentes grãos e receitas. Conforme ganha familiaridade, é possível pode testar novas regulagens e métodos, descobrindo como pequenas mudanças influenciam o sabor da bebida.\n\n- Compre uma cafeteira espresso no Magalu\n- Compre uma cafeteira espresso no Mercado livre\n- Compre uma cafeteira espresso na Amazon\n\n## 3\\. Projetores portáteis para criar um cinema em casa\n\nContinua após a publicidade\n\nQuem gosta de assistir a filmes e séries também pode transformar esse interesse em uma atividade mais elaborada com a ajuda de um **projetor portátil**. O aparelho permite **criar sessões de cinema em casa**, organizar noites temáticas e até reunir amigos para assistir a produções clássicas em uma tela maior.\n\nHá modelos compactos com sistemas inteligentes, conexão Wi-Fi e Bluetooth, além de **opções com bateria integrada para facilitar o transporte**. Alguns permitem acessar plataformas de streaming diretamente pelo aparelho, enquanto outros precisam ser conectados a um notebook, TV Box ou dispositivo externo.\n\nAntes de escolher um modelo, vale prestar atenção à resolução e ao brilho, **geralmente informado em lúmens ANSI ou ISO**, além da distância necessária para projetar a imagem. Esses fatores ajudam a determinar o tamanho da projeção e a qualidade que o equipamento consegue entregar.\n\nOutro ponto é que ambientes mais escuros favorecem a visualização, já que a iluminação externa pode prejudicar o contraste e a experiência. Ainda assim, modelos com resolução 4K podem ajudar a compensar o excesso de luminosidade do ambiente.\n\nContinua após a publicidade\n\nCom um espaço adequado, também dá para **experimentar diferentes tamanhos de tela** e criar uma programação própria de filmes para aproveitar a novidade.\n\n- Encontre um projetor portátil no Magalu\n- Encontre um projetor portátil no Mercado Livre\n- Encontre um projetor portátil na Amazon\n\n## 4\\. Câmeras analógicas para experimentar a fotografia em filme\n\nContinua após a publicidade\n\nPara quem gosta de registrar momentos, a fotografia analógica pode ser uma oportunidade de experimentar uma maneira diferente de trabalhar com imagens. Ao contrário das câmeras digitais e dos celulares, os modelos de filme exigem mais planejamento, já que cada fotografia ocupa um espaço limitado no rolo e **não pode ser conferida imediatamente**.\n\nUma porta de entrada são as **câmeras analógicas de 35 mm**, disponíveis tanto em versões automáticas quanto em modelos que permitem controlar configurações como foco, abertura e velocidade do obturador. Também existem câmeras descartáveis mais simples, indicadas para quem quer conhecer esse formato sem precisar lidar com tantos ajustes.\n\nÉ necessário **comprar filmes compatíveis com o equipamento** e considerar os custos de revelação e digitalização das fotografias. A quantidade de poses também varia conforme o rolo escolhido, o que incentiva a pensar melhor antes de cada clique.\n\nDepois de registrar as imagens, o filme precisa ser levado a um laboratório especializado para passar pelo processo de revelação. **A espera pelo resultado faz parte da experiência** e pode ajudar quem está começando a prestar mais atenção na iluminação, no enquadramento e na composição de cada fotografia.\n\nContinua após a publicidade\n\n- Compre uma câmera analógica no Magalu\n- Compre uma câmera analógica no Mercado Livre\n- Compre uma câmera analógica na Amazon\n\n## 5\\. Instrumentos eletrônicos para aprender a tocar música\n\nAprender a tocar um instrumento também pode entrar na lista de novas experiências para 2027, especialmente com a variedade de equipamentos eletrônicos disponíveis atualmente. **Teclados musicais, pianos digitais e baterias eletrônicas** permitem começar os estudos em casa sem necessariamente precisar montar um espaço profissional.\n\nContinua após a publicidade\n\nPara quem pretende aprender piano, por exemplo, existem **teclados de entrada com 61 teclas e pianos digitais com 88 teclas**, que oferecem uma experiência mais próxima à de um instrumento acústico. Modelos com teclas sensíveis ao toque ou com mecanismos de peso também permitem desenvolver melhor a dinâmica ao tocar.\n\nJá quem prefere ritmos e percussão pode experimentar uma bateria eletrônica, que ocupa menos espaço do que um kit acústico e geralmente permite praticar utilizando fones de ouvido. Alguns instrumentos também oferecem **conexões USB ou MIDI para interagir com computadores e softwares de produção musical**.\n\nOutra possibilidade é utilizar aplicativos e plataformas de aprendizado para acompanhar exercícios e desenvolver novas habilidades. Assim, o primeiro passo pode ser escolher o instrumento que mais desperta interesse e começar com aulas básicas, respeitando o próprio ritmo de evolução.\n\n- Compre seu teclado musical no Magalu\n- Compre seu teclado musical no Mercado Livre\n- Compre seu teclado musical na Amazon\n\n## 6\\. Impressoras 3D para transformar ideias em objetos\n\nSe a ideia é colocar a criatividade em prática, as **impressoras 3D** podem abrir caminho para uma atividade que mistura **tecnologia, desenho e trabalhos manuais.** Com elas, é possível produzir miniaturas, suportes, organizadores, peças decorativas e até componentes personalizados para pequenos projetos.\n\nUma opção para quem está começando são as **impressoras do tipo FDM**, que utilizam filamentos plásticos para construir objetos em camadas. O **PLA é um dos materiais mais comuns nesse segmento** por ser relativamente fácil de trabalhar, enquanto programas conhecidos como fatiadores preparam os modelos digitais para que a impressora consiga reproduzir cada peça.\n\nTambém existem repositórios na internet com projetos prontos que podem ser baixados e enviados para impressão, sem que o usuário precise aprender modelagem 3D logo no início. Isso permite experimentar diferentes criações e entender melhor como funciona o processo antes de desenvolver projetos próprios.\n\nConforme ganha experiência, a pessoa pode começar a modificar arquivos e criar objetos personalizados, **explorando diferentes formatos, cores e funcionalidades**. Você pode, inclusive, conferir o review que o Canaltech fez de uma impressora 3D para ter uma ideia de como esses equipamentos funcionam.\n\n- Compre uma impressora 3D no Magalu\n- Compre uma impressora 3D no Mercado Livre\n- Compre uma impressora 3D na Amazon\n\n## 7\\. Telescópios e binóculos para explorar a astronomia\n\nObservar o céu pode ser uma maneira interessante de descobrir uma atividade que mistura **curiosidade, ciência e contato com a natureza.** Com os equipamentos adequados, é possível acompanhar as fases da Lua, observar planetas e identificar diferentes objetos celestes, transformando uma noite comum em uma oportunidade de exploração.\n\nPara começar, não é obrigatório comprar um telescópio avançado, já que **binóculos astronômicos** também permitem observar algumas regiões do céu com mais detalhes. Quem pretende investir em um equipamento dedicado pode procurar **telescópios refratores ou refletores**, além de modelos inteligentes que utilizam aplicativos para auxiliar na localização de objetos celestes.\n\nNa hora de escolher, **vale prestar atenção principalmente à abertura óptica**, que determina a quantidade de luz captada, e à estabilidade da montagem do equipamento. Esses fatores influenciam a qualidade da observação e podem fazer diferença para quem pretende avançar no hobby.\n\n**Aplicativos de astronomia** também podem ajudar a **identificar constelações e localizar planetas**, facilitando os primeiros passos de quem ainda está aprendendo a reconhecer o céu noturno. Assim, basta escolher um local com pouca poluição luminosa, preparar o equipamento e começar a explorar o que aparece acima de nós.\n\n- Compre seu telescópio no Magalu\n- Compre seu telescópio no Mercado Livre\n- Compre seu telescópio na Amazon\n\nVocê também pode estar interessado em **tornar a sua casa mais inteligente**, e para isso vale conferir como começar essa transformação com apenas R$ 500.",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/4ESe51rkhy1z8_w_SD3TqJxhFCU=/1200x675/smart/filters:format(webp):quality(85)/c1585cec-a9f6-43a5-b204-cf03bc7d2ddf.jpeg",
+    "https://tl.ctcdn.com.br/t8r7mg2Pj8F1CKbCbpQtYrwv9ww=/216x0/89a7f658-cd5f-4037-8cf8-ceb3ae06150d.png",
+    "https://tl.ctcdn.com.br/CEvuVqsYMPZTFbeP3sf2blZQsaw=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "2027"
+   ],
+   "searches": [
+    "2027",
+    "2027 funk",
+    "2027 kia telluride",
+    "2027 honda odyssey",
+    "2027 silverado 1500",
+    "2027 gp da zl"
+   ]
+  },
+  {
+   "id": "eriaecancelamentoderuidoemofertanaamazon",
+   "title": "Fones Bluetooth com boa bateria e cancelamento de ruído em oferta na Amazon",
    "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/20/colunistas/2026-em-retrospectiva-agentes-de-ia-dinheiro-em-escala-e-uma-conta-de-seguranca-que-chegou-junto/",
-   "published": "2026-12-20T10:04:00+00:00",
-   "summary": "No ano que passou, os protagonistas na tecnologia foram os agentes de inteligência artificial. Há motivos para celebrar e se preocupar O post 2026 em retrospectiva: agentes de IA, dinheiro em escala e uma conta de segurança que chegou junto apareceu primeiro em Olhar Digital .",
-   "score": 4.09,
+   "url": "https://olhardigital.com.br/2026/12/20/reviews/fones-bluetooth-com-boa-bateria-e-cancelamento-de-ruido-em-oferta-na-amazon/",
+   "published": "2026-12-20T18:31:46+00:00",
+   "summary": "Se você está procurando um bom fone Bluetooth sem gastar muito, a Amazon reúne neste momento algumas opções interessantes com tecnologia TWS, cancelamento de ruído ativo e bateria que dura horas. Separamos três modelos que se destacam pela qualidade e pelo custo-benefício — confira abaixo. Philips TAT1109 – Fone TWS Sem Fio (Branco) O Philips […] O post Fones Bluetooth com boa bateria e cancelamen",
+   "score": 3.66,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://m.media-amazon.com/images/I/31OZmIoY7dL._SL500_.jpg",
+   "text": "# Fones Bluetooth com boa bateria e cancelamento de ruído em oferta na Amazon\n\nSe você está procurando um bom fone Bluetooth sem gastar muito, a Amazon reúne neste momento algumas opções interessantes com tecnologia TWS, cancelamento de ruído ativo e bateria que dura horas. Separamos três modelos que se destacam pela qualidade e pelo custo-benefício — confira abaixo.\n\n### Philips TAT1109 – Fone TWS Sem Fio (Branco)\n\nO Philips TAT1109 na versão branca traz conexão Bluetooth sem fio, microfone integrado para chamadas e até 24 horas de autonomia de bateria combinando o fone com o estojo de carregamento. Um modelo compacto e prático para o dia a dia.\n\nVer na Amazon →\n\n### Philips TAT1109 – Fone TWS Sem Fio (Preto)\n\nA versão preta do Philips TAT1109 oferece as mesmas especificações do modelo branco: conexão Bluetooth, microfone embutido e até 24 horas de bateria. Para quem prefere um visual mais discreto sem abrir mão da praticidade.\n\nVer na Amazon →\n\n### Fone TWS com Cancelamento de Ruído Ativo e 50h de Bateria\n\nPensado para quem treina ou trabalha em ambientes barulhentos, este modelo traz cancelamento de ruído ativo (ANC), microfone integrado e resistência à água com certificação IPX4. A autonomia total chega a até 50 horas de uso e é compatível com iPhone e Android.\n\nVer na Amazon →\n\nOs estoques podem mudar a qualquer momento, então vale conferir as ofertas agora mesmo antes que algum modelo saia de promoção. Clique no botão do produto que mais chamou sua atenção e aproveite.\n\n_Aviso: este artigo contém um ou mais links gerados a partir de um programa de afiliados. O valor não muda para você e o Olhar Digital poderá receber uma comissão. Nenhuma empresa participou da escolha para os links e não existiu aprovação prévia deste conteúdo, que segue independente como sempre foi._\n\nTags: produtos",
+   "text_source": "firecrawl",
+   "images": [
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/hero-fones-bluetooth-20.jpg",
+    "https://m.media-amazon.com/images/I/31OZmIoY7dL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/31eeSqQHCvL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/41acwijMc8L._SL500_.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "Bluetooth",
+    "Amazon"
+   ],
+   "searches": [
+    "bluetooth amazon",
+    "bluetooth amazon fire stick",
+    "migliori cuffie bluetooth amazon",
+    "best amazon bluetooth headphones",
+    "amazon bluetooth speaker",
+    "amazon bluetooth receiver"
+   ]
+  },
+  {
+   "id": "rarodargtavinopcantesdolancamentooficial",
+   "title": "Fãs usam IA para rodar GTA VI no PC antes do lançamento oficial",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/20/games-e-consoles/fas-usam-ia-para-rodar-gta-vi-no-pc-antes-do-lancamento-oficial/",
+   "published": "2026-12-20T18:04:20+00:00",
+   "summary": "Fãs adaptaram uma versão de desenvolvimento vazada de GTA VI e conseguiram executar o jogo em computadores com ajuda de ferramentas de IA O post Fãs usam IA para rodar GTA VI no PC antes do lançamento oficial apareceu primeiro em Olhar Digital .",
+   "score": 3.64,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/Jason_and_Lucia_11-1-1024x576.jpg",
+   "text": "# Fãs usam IA para rodar GTA VI no PC antes do lançamento oficial\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nFãs conseguiram executar uma versão não oficial de _Grand Theft Auto VI_ em computadores apenas duas semanas após o lançamento nos consoles, em 19 de novembro. Para isso, utilizaram ferramentas de inteligência artificial (IA) para adaptar uma versão de desenvolvimento que vazou.\n\nContinua após a publicidade\n\nA Rockstar Games ainda não anunciou uma data para a chegada do jogo ao PC. A estreia nos consoles, segundo a empresa, gerou US$ 3,79 bilhões (cerca de R$ 21,8 bilhões) em vendas no varejo no primeiro dia.\n\n_Desenvolvedores recorreram ao Claude para adaptar GTA VI, mas precisaram lidar com limites de uso das ferramentas._ – Rockstar Games/ Divulgação\n\n## Como funciona a versão não oficial\n\nApós o vazamento de uma versão de desenvolvimento para Xbox, entusiastas recorreram a ferramentas de programação com IA para fazer o título rodar em computadores. Em um dos testes, o jogo alcançou pouco menos de 30 quadros por segundo, desempenho próximo ao das versões para consoles. A demonstração incluiu missões, confrontos com policiais, helicópteros e explosões em Vice City.\n\nLeia também\n\n- \\\n**Dell 14 ou Dell 15: qual notebook escolher em 2026?** \\\n\\\nLounge Dell5 min\n- \\\n**A culpa é da IA? Por que consoles e PCs gamers podem ficar mais caros em 2027** \\\n\\\nGames e Consoles3 min\n- \\\n**Stranger Than Heaven ganha demo gratuita do prólogo no PS5 e Xbox, e música-tema com Snoop Dogg e Ado chega ao streaming** \\\n\\\nGames e Consoles3 min\n\nA execução ocorreu em uma máquina de alto desempenho, equipada com placa de vídeo Nvidia GeForce RTX 4070 Super, processador AMD Ryzen 7 7800X3D e 32 GB de memória RAM. Apesar dos resultados, o desempenho varia conforme a versão utilizada e o hardware. Uma compilação que funciona bem em determinado computador pode não apresentar os mesmos resultados em outras máquinas.\n\nEm 15 de dezembro, o GitHub, plataforma pertencente à Microsoft, publicou notificações de remoção por violação de direitos autorais enviadas pela Take-Two Interactive, controladora da Rockstar. As solicitações atingiram projetos como LARP e Foxhound.\n\n## O papel da inteligência artificial\n\nSegundo o criador do site PortWatch, identificado pelo pseudônimo 4lwayz, muitos desenvolvedores utilizam assinaturas do Claude, da Anthropic, para manter os custos baixos. Ele explicou que algumas pessoas recorrem a esses projetos porque não querem comprar um console para jogar apenas um título e descreveu o desenvolvimento das versões alternativas como um projeto de paixão.\n\nO acesso às ferramentas, porém, também representa um obstáculo. Os desenvolvedores enfrentam limites de utilização e precisam aguardar quando atingem a cota disponível em uma janela de cinco horas.\n\nEm 26 de novembro, um programador conhecido como Java publicou no X um painel que apontava US$ 2.026 (cerca de R$ 11.650) em despesas com a API do Claude após pouco mais de 12 horas de trabalho. A interface de programação permite que diferentes softwares se comuniquem. Java afirmou ter utilizado os modelos Fable 5.2 e Opus 5.5 no projeto.\n\nA Anthropic já havia ajustado as instruções do Claude Code para o Opus 5.5, em 30 de outubro, para desencorajar a recriação de jogos existentes, citando sua política contra violações de propriedade intelectual. Addy Osmani, integrante da equipe responsável pela ferramenta, explicou a mudança em uma publicação no X.\n\nOutros projetos também enfrentaram dificuldades. O responsável pelo Foxhound afirmou no Reddit que esgotou a cota semanal de Claude disponibilizada por seu empregador e depois mostrou que a organização havia desativado seu acesso ao Claude Code. Já o Leonida Legacy encerrou o desenvolvimento no início de dezembro. Segundo o TechSpot, seu fundador, identificado como Orkan, relatou ter conseguido acesso praticamente ilimitado ao Claude por meio de uma falha que posteriormente foi corrigida.\n\nContinua após a publicidade\n\n_Analistas avaliam que as versões não oficiais terão impacto limitado nas vendas de GTA VI para PC._ – Rockstar Games\n\n## Pouco impacto previsto nas vendas\n\nAnalistas ouvidos pela CNBC avaliam que as versões não oficiais devem ter impacto limitado nas futuras vendas de GTA VI para computadores. Narinder Kapur, da Niko Partners, lembra que _GTA V_ e _Red Dead Redemption 2_ chegaram ao PC aproximadamente 19 meses e um ano depois de suas estreias nos consoles, respectivamente. Ele também avalia que as etapas técnicas necessárias para executar as versões alternativas restringem sua adoção pelo público geral.\n\nDoug Creutz, da TD Cowen, prevê que o lançamento oficial para computadores aconteça em 2027. O analista também classifica como insignificante o possível impacto das versões não oficiais nas vendas e acredita que os jogadores vão preferir a edição original, com correções, atualizações e acesso ao modo multiplayer on-line.\n\nContinua após a publicidade\n\nEsse último recurso também deve ter peso importante nos resultados comerciais. Creutz estima que as partidas on-line geraram quase metade da receita acumulada de _GTA V_. Para o novo jogo, ele espera que os gastos recorrentes nesse ambiente representem a maior parte da receita.\n\n**Amazon Prime também é feito para jogadores!**\n\nTodo mês, obtenha itens exclusivos, jogos grátis,\numa assinatura gratuita na Twitch.tv e muito mais\ncom sua assinatura **Prime**.\nClique **aqui** para um teste gratuito de 30 dias.\n\nValdir Antonelli\n\nValdir Antonelli é jornalista com especialização em marketing digital e consumo.\n\nVer todos os artigos →",
+   "text_source": "firecrawl",
+   "images": [
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/Jason_and_Lucia_11-1-1024x576.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/gta-vi.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Jason_and_Lucia_11-1-1024x576.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/dell-15-vs-dell-14-1-695x500.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/shutterstock_2642040995-1.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/OD-Comprimir-IMGs-10.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Rockstar-Divulgao-3-1024x576.png",
+    "https://img.odcdn.com.br/wp-content/uploads/2025/07/valdir-antonelli-150x150.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "IA",
+    "GTA",
+    "VI"
+   ],
+   "searches": []
+  },
+  {
+   "id": "novalaketudooquejasabemossobrelancamento",
+   "title": "Intel Core Ultra Series 4 (Nova Lake): tudo o que já sabemos sobre o lançamento",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/hardware/intel-core-ultra-series-4-nova-lake-tudo-o-que-ja-sabemos-sobre-lancamento/",
+   "published": "2026-12-20T17:30:04+00:00",
+   "summary": "Intel Core Ultra Series 4 (Nova Lake): tudo o que já sabemos sobre o lançamento Depois de passar praticamente dois anos sem uma nova arquitetura para desktop desde os Core Ultra 200, a Intel prepara sua maior ofensiva para retomar o espaço perdido para a AMD no segmento entusiasta e gamer. Chamada de Nova Lake , a linha Core Ultra Series 4 oficialmente (ou Core Ultra 4000, segundo vazamentos) já t",
+   "score": 3.6,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/tL8iJJCAcp0k49WlGIBiI4UacGk=/1200x675/smart/filters:format(webp):quality(85)/6c7c0dcd-609b-4433-81a3-21d8339bc56a.jpg",
+   "text": "Home\n\nArtigos\n\nTudo sobre Hardware\n\n# Intel Core Ultra Series 4 (Nova Lake): tudo o que já sabemos sobre o lançamento\n\nPor Raphael Giannotti • Editado por Jones Oliveira \\| 20/12/2026 às 14:30\n\nCompartilhe:\n\nCompartilhar com Whatsapp%3A%20tudo%20o%20que%20j%C3%A1%20sabemos%20sobre%20o%20lan%C3%A7amento%20https://ir.canalte.ch/ct-14327 \"Compartilhar com Whatsapp\")Compartilhar com FacebookCompartilhar com E-mail%3A%20tudo%20o%20que%20j%C3%A1%20sabemos%20sobre%20o%20lan%C3%A7amento&body=Intel%20Core%20Ultra%20Series%204%20(Nova%20Lake)%3A%20tudo%20o%20que%20j%C3%A1%20sabemos%20sobre%20o%20lan%C3%A7amento%0D%0A%0D%0A%20Veja%20o%20conte%C3%BAdo%20completo%20em%20https://ir.canalte.ch/ct-14327 \"Compartilhar com E-mail\")Prefira o CT no Google\n\n[](https://canaltech.com.br/ctup/ \"CTUP\")\n\n:quality(85)/6c7c0dcd-609b-4433-81a3-21d8339bc56a.jpg)Intel/Reprodução\n\nDepois de passar praticamente dois anos sem uma nova arquitetura para desktop desde os Core Ultra 200, a Intel prepara sua maior ofensiva para retomar o espaço perdido para a AMD no segmento entusiasta e gamer. Chamada de **Nova Lake**, a linha **Core Ultra Series 4 oficialmente (ou Core Ultra 4000, segundo vazamentos)** já teve diversos detalhes revelados por vazamentos, rumores, softwares e executivos da própria fabricante antes da sua apresentação oficial na CES 2027, em janeiro.\n\nContinua após a publicidade\n\nSegundo o CEO da Intel, Lip-Bu Tan, o projeto está adiantado em relação ao cronograma original e foi desenhado para cobrir a lacuna de processadores de alto desempenho que marcou o portfólio recente do Time Azul. Combinando a nova **litografia** **Intel 18A-P**, uma contagem agressiva de núcleos e uma resposta direta ao famoso 3D V-Cache da rival, a geração promete redefinir o patamar da marca tanto nos desktops quanto nos notebooks topo de linha.\n\n## Nova nomenclatura e resposta ao 3D V-Cache da AMD\n\nUma das mudanças mais visíveis dessa geração está na forma como os processadores serão identificados. Tanto vazamentos quanto uma atualização do AIDA64 confirmaram os Core Ultra 4000, abandonando o padrão de três dígitos adotado nas séries 100, 200 e 300 para compor um portfólio que deve marcar uma mudança importante para a empresa.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nO destaque comercial ficará por conta da nova sigla **BFC**, que identificará os modelos desbloqueados equipados com a tecnologia bLLC. Essa é a aposta da Intel para bater de frente com os Ryzen X3D da AMD com o público gamer, entregando até **144 MB de cache** nos chips topo de linha, como o **Core Ultra 9 4970K BFC** (28 núcleos) e o **Core Ultra 7 4870K BFC** (24 núcleos).\n\n## Arquitetura, até 52 núcleos e iGPU exigente\n\nEm termos de especificações, a arquitetura Nova Lake combina núcleos de desempenho **Coyote Cove (P-Cores)**, núcleos eficientes **Arctic Wolf (E-Cores)** e núcleos de baixo consumo ( **LPE**) em uma estrutura modular. Enquanto modelos de alto desempenho devem chegar a 28 núcleos, o caso do Core Ultra 9 4950K, que já deu as caras em testes superando a barreira dos 1.000 pontos em single-core no CPU-Z, a Intel guarda cartas ainda mais pesadas para o segmento extremo.\n\nPara o segundo semestre de 2027, são esperados os modelos com dois blocos de computação: o **Core Ultra 9 4980X BFC** (44 núcleos) e o monstruoso **Core Ultra 9 4990X BFC**, equipado com **52 núcleos**, impressionantes **288 MB de cache bLLC** e consumo que pode alcançar **474 W em carga máxima**. Além disso, as variantes equipadas com a configuração máxima de **12 núcleos gráficos Xe3P** devem exigir até 65 W apenas para alimentar a iGPU Intel Arc, demandando fases de energia dedicadas na placa-mãe.\n\n## Nova Lake também nos notebooks\n\nEmbora os números da amostra de engenharia já mostrem avanços claros em instruções por clock (IPC) e suporte a instruções como AVX-512 e APX, nem todo vazamento empolgou de imediato. Um benchmark vazado do PassMark indicou ganhos tímidos de cerca de 3% em single-thread sobre o Core Ultra 9 285K em amostras iniciais, um cenário que ainda deve mudar com drivers e refinamentos finais, além da ativação do cache bLLC nos jogos.\n\nContinua após a publicidade\n\nAlém disso, a Intel já deixou claro que a prioridade absoluta dessa geração está nos jogadores de desktop, confirmando que os novos núcleos estreiam primeiro nos PCs de mesa. Somente em um segundo momento a família chegará aos notebooks de alto desempenho, liderada pelo Core Ultra 9 4995HX com 28 núcleos e TDP de até 160 W para competir nas máquinas portáteis mais extremas do mercado.\n\n## Novo socket LGA-1954 e risco de escassez de placas-mãe\n\nPara aproveitar toda essa evolução, quem está na plataforma atual terá que preparar o bolso para uma troca completa. Os processadores Nova Lake aposentam o soquete LGA-1851 e inauguram o novo padrão **LGA-1954**, acompanhado pelos chipsets da **série 900** (como as placas-mãe topo de linha Z990).\n\nContinua após a publicidade\n\nA grande preocupação para o lançamento oficial, marcado para a CES 2027, não está apenas na disputa contra os futuros Ryzen Zen 6 da AMD, que prometem dar dor de cabeça para a Intel, mas na cadeia de suprimentos. Por conta da crise global provocada pelos data centers de IA, os processadores Nova Lake podem sofrer com falta de placas-mãe nas primeiras semanas nas lojas, já que a escassez de PCBs limitou os estoques iniciais das fabricantes parceiras.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/tL8iJJCAcp0k49WlGIBiI4UacGk=/1200x675/smart/filters:format(webp):quality(85)/6c7c0dcd-609b-4433-81a3-21d8339bc56a.jpg",
+    "https://tl.ctcdn.com.br/BQ8JXk5xMZFP3uPXLvoq-Pi6mn0=/216x0/e6220043-ae7b-4bbe-b486-19e4ce1b8dc1.png",
+    "https://tl.ctcdn.com.br/Ds22skrNKf2JfqGg5Dy4apK7XZ0=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Core",
+    "Ultra",
+    "Series"
+   ],
+   "searches": []
+  },
+  {
+   "id": "stringirpesquisasdeianoproximomodeloopus",
+   "title": "Anthropic vai restringir pesquisas de IA no próximo modelo Opus",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/20/inteligencia-artificial/anthropic-vai-restringir-pesquisas-de-ia-no-proximo-modelo-opus/",
+   "published": "2026-12-20T17:30:16+00:00",
+   "summary": "Novas regras do Claude visam conter multiplicadores de computação em LLMs, mas mantêm liberadas pesquisas em modelos fora dessa categoria O post Anthropic vai restringir pesquisas de IA no próximo modelo Opus apareceu primeiro em Olhar Digital .",
+   "score": 3.6,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/grandes-modelos-de-linguagem-1024x492.jpg",
+   "text": "A Anthropic anunciou novas restrições ao uso do Claude em pesquisas de inteligência artificial. A partir de seu próximo modelo Opus, a empresa bloqueará solicitações relacionadas ao pré-treinamento de grandes modelos de linguagem (LLMs) e modificará o treinamento de seus sistemas para desacelerar avanços nessa área. A iniciativa busca evitar que a IA acelere o próprio desenvolvimento por meio de técnicas que reduzem a necessidade de poder computacional. A empresa mudará o treinamento de modelos públicos para evitar que futuras versões superem significativamente o Claude Opus 5.5 nessa tarefa. – Imagem: kobps2/Shutterstock O que muda nas restrições ao Claude Com a nova política, o Claude passará a recusar pedidos relacionados ao pré-treinamento, etapa inicial da construção de grandes modelos de linguagem . O bloqueio abrangerá atividades relacionadas a: Dados de treinamento; Tokenizadores; Arquiteturas de modelos; Otimizadores; Técnicas de escalabilidade. As restrições valerão para modelos de todos os tamanhos. Além desse bloqueio direto, a Anthropic pretende modificar a maneira como treina os sistemas disponibilizados publicamente, fazendo com que avancem mais lentamente nesse tipo de atividade. A meta é evitar que novas versões ultrapassem significativamente as capacidades do Claude Opus 5.5 nessa área. O risco dos multiplicadores de computação Uma das principais preocupações da empresa envolve os chamados multiplicadores de computação ( compute multipliers ), melhorias algorítmicas que permitem treinar modelos utilizando menos recursos computacionais. Na avaliação da Anthropic, controlar a distribuição de chips é relativamente mais simples, já que a fabricação desses componentes está concentrada em poucas fábricas especializadas. O desafio é maior quando se trata de descobertas que tornam o treinamento mais eficiente. Essas técnicas podem circular por meio de artigos científicos, materiais vazados, códigos compartilhados ou da transferência de pesquisadores entre empresas. Diferentemente dos chips, essas ideias não podem ser recolhidas depois que se tornam públicas. A empresa também alertou que os sistemas de inteligência artificial estão ficando melhores em encontrar esses atalhos. Com isso, atividades que antes exigiam mais de um ano de trabalho de especialistas poderão, em breve, ser realizadas por um modelo em poucas horas. Apesar das restrições, a Anthropic afirmou que não pretende bloquear todas as pesquisas em IA. Trabalhos de programação e aprendizado de máquina envolvendo modelos diferentes dos LLMs não são alvo da política. Entre os exemplos estão modelos financeiros, sistemas de recomendação e ferramentas de prevenção a fraudes. A iniciativa busca evitar avanços rápidos e difíceis de controlar em IA, desacelerando a evolução de modelos públicos em pré-treinamento. – Imagem: Samuel Boivin/Shutterstock Empresa também altera cronograma de desenvolvimento As mudanças também atingem o planejamento dos próximos modelos. A Anthropic adiou em pelo menos seis semanas seu próximo grande ciclo de pré-treinamento e está testando um período de espera de 14 dias antes de utilizar qualquer novo modelo avançado para ajudar a desenvolver seus sucessores. A medida busca reduzir riscos associados ao autoaperfeiçoamento recursivo, processo no qual sistemas de inteligência artificial participam do desenvolvimento de versões posteriores de si mesmos. O post Anthropic vai restringir pesquisas de IA no próximo modelo Opus apareceu primeiro em Olhar Digital .",
+   "text_source": "rss",
+   "images": [
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/grandes-modelos-de-linguagem-1024x492.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/claude-1024x682.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "IA",
+    "Opus"
+   ],
+   "searches": []
+  },
+  {
+   "id": "halametclosessnlwithapleaforaiguardrails",
+   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "source": "Techcrunch",
+   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "published": "2026-12-20T17:26:34+00:00",
+   "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+   "score": 3.6,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
    "image": "",
-   "text": "# 2026 em retrospectiva: agentes de IA, dinheiro em escala e uma conta de segurança que chegou junto\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nSe 2025 foi o ano em que se falou de agentes, 2026 foi o ano em que eles foram cobrados por resultados. Ao mesmo tempo, o setor viveu uma das piores temporadas de ataques cibernéticos que se lembra. As duas histórias são a mesma: quanto mais a IA entra na operação, maior a superfície a proteger.\n\nContinua após a publicidade\n\n## **Agentes saem da demonstração e vão para a produção**\n\nO salto de capacidade foi o mais concreto do ano. Segundo o AI Index 2026 de Stanford, o sucesso em tarefas agênticas do mundo real subiu de cerca de 20% em 2025 para 77,3% em 2026. Agentes de código e de uso de navegador cruzaram o limiar da utilidade, e ferramentas como Claude Code, Cursor, Codex e GitHub Copilot lideram as citações entre desenvolvedores.\n\nMas adoção em escala é outra conversa. Cerca de 88% das organizações usam IA em alguma função, porém só 23% escalam um sistema agêntico e, em qualquer função isolada, o teto fica em 10% ou menos. O mercado também reagiu: segurança de agentes virou categoria própria, e a Proofpoint acertou a compra da Varonis por US$ 6,3 bilhões, justificada pelo avanço dos agentes.\n\nLeia também\n\n- \\\n**Notebook para trabalho e home office: Dell 14 ou Dell 15?** \\\n\\\nLounge Dell,Produtos e Reviews7 min\n- \\\n**Olhar do Amanhã: Brasil já tem 535 data centers, mas a infraestrutura da IA é nossa?** \\\n\\\nColunistas1 min\n- \\\n**Você já viu? Saiba o que significa o ponto azul no Google Messages** \\\n\\\nOlha isso!3 min\n\n## **O dinheiro ficou incompreensível, e a rede elétrica virou gargalo**\n\nAmazon, Alphabet, Microsoft e Meta investiram US$ 171,2 bilhões em um único trimestre (até junho de 2026), alta de 79% em um ano, e a receita de data center da Nvidia chegou a US$ 89 bilhões em um trimestre. O efeito colateral aparece na cadeia: os hiperscalers consomem cerca de 70% da oferta global de memória de alto desempenho, o que cria escassez de servidores corporativos a PCs. E o limite já não é só chip: a restrição mais séria passou a ser a rede elétrica.\n\n## **Ataques que marcaram o ano**\n\nO panorama geral de ataques em 2026 é de volume recorde. Até 30 de novembro, a Flashpoint contabilizou 11.894 vítimas anunciadas em sites de vazamento de ransomware, 41% a mais que no mesmo período de 2025, e o total anual já superava o de 2025 inteiro. Quero trazer algumas aqui nesse artigo:\n\n- **Canvas (Instructure):** o maior vazamento do ano até então, com o grupo ShinyHunters alegando 275 milhões de afetados. A plataforma saiu do ar em plena semana de provas de universidades americanas.\n- **Extorsão sem criptografia:** três dos cinco piores ataques de ransomware do ano (McKesson, Novo Nordisk e Instructure) não envolveram criptografia alguma. O roubo de dados, por si só, virou a ameaça.\n- **Saúde:** o maior vazamento conhecido de 2026 atingiu a seguradora DentaQuest, com dados de saúde de 15 milhões de pessoas.\n- **Geopolítica:** o Irã apagou computadores da Stryker e realizou ofensiva contra mais de cem sistemas de água nos EUA. Na Europa, uma série de ataques a sistemas de refrigeração de supermercados começou na França e se espalhou por vários países.\n- **IA como vetor:** um chatbot da Meta entregou contas do Instagram a quem pediu. É o exemplo mais didático de agente com permissão demais e validação de menos.\n- **Brasil:** um grupo de skimming comprometeu o fornecedor Convertr e expôs dados de cartão de lojas online brasileiras.\n\n## **O que une as duas histórias**\n\nO mesmo relatório que lista os incidentes aponta um padrão: em quatro casos, bastou uma credencial válida. Identidade e permissão são o elo fraco, tanto para humanos quanto para agentes. Um agente que acessa e-mail, planilhas e sistemas é, na prática, uma credencial com autonomia. Quem escala agentes sem tratar permissões, auditoria e avaliação repete em menor escala os erros que os grandes vazamentos expuseram.\n\n## **Olhando para 2027**\n\nOs agentes vão deixar de ser novidade e passar a ser infraestrutura, e a vantagem estará em quem resolver orquestração, permissões e segurança, e não apenas em quem tiver o modelo mais capaz.\n\nAlessandra Montini\n\nAlessandra Montini é diretora do Laboratório de Análise de Dados da Fia Business School.\n\nVer todos os artigos →",
-   "text_source": "firecrawl",
+   "text": "Timothée Chalamet closes SNL with a plea for AI guardrails Anthony Ha 9:26 AM PST · December 20, 2026 Actor Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.\n\nThis season, sketches caricaturing tech executives like Nvidia CEO Jensen Huang have become a regular feature on SNL — arguably funniest and most biting was Jane Wickline’s impression of Anthropic CEO Dario Amodei and his predictions of AI doom.\n\nBut there were no jokes to undercut Chalamet’s apparently unscripted warning, which wasn’t part of a sketch and came at the very end of the show, as he said goodnight to the cast and audience.\n\n“I’m not trying to dampen the mood but this is a big platform,” he said. “I’m no expert on this subject. I got no moral high ground. But the people that are experts on this artificial intelligence stuff, they’re saying we need guardrails.”\n\nAfter a couple more self-deprecating disclaimers about how he “basically” has “no clue” what he’s talking about, Chalamet added, “Those that are actually empowered with this thing, please put some guardrails on […] Because we don’t all want to fucking die.”\n\nTimothée Chalamet goes off-script at SNL goodnights, warns of AI threat: \"Because we don't all want to fucking die\" Watch:\n\nAside from a few scattered cheers, the audience sounded uncertain about how to respond to Chalamet’s call-to-action. But if nothing else, his comments are a sign of how strongly the actor seems to feel about the subject, and of how the debate over AI safety — with its terminology like “guardrails” — has escaped the confines of Silicon Valley.\n\nAmusingly, the actor was on SNL to promote the third and final “Dune” movie, and was joined on-stage by his “Dune Part 3” castmates Anya Taylor-Joy and Jason Momoa, who watched respectfully (if a little awkwardly) as Chalamet made his speech.\n\n“Dune,” of course, takes place after the “Butlerian Jihad,” a future war during in all thinking machines were destroyed; “Butlerian Jihad Now” has even become a catchphrase for critics of the AI industry.\n\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n\nAnthony Ha Anthony Ha is TechCrunch’s weekend editor. Previously, he worked as a tech reporter at Adweek, a senior editor at VentureBeat, a local government reporter at the Hollister Free Lance, and vice president of content at a VC firm. He lives in New York City.\n\nYou can contact or verify outreach from Anthony by emailing [email protected] .\n\n2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nThinking Machines launches its real-time AI model in limited preview Connie Loizos\n\nUC Berkeley professor launches platform to help academics protect and publish their work in the AI age Julie Bort\n\nOracle said it immediately sold Microsoft’s abandoned GPUs Julie Bort\n\nPerplexity raises at $35B valuation with participation from Nvidia Russell Brandom\n\nOpenAI’s Skydive offers high-speed voice-controlled computer use Tim Fernholz\n\nMicrosoft is investigating a new outage affecting Microsoft 365 services, including Teams Sarah Perez\n\nThis iPhone app re-creates the iPod — and turns the Duo into an iTunes library Sarah Perez\n\nX LinkedIn Facebook Instagram youTube Mastodon Threads Bluesky TechCrunch Staff Contact Us Advertise Site Map Terms of Service Privacy Policy RSS Terms of Use Code of Conduct Anthropic Nvidia Google Titanium Tesla Robotaxi Tech Layoffs ChatGPT © 2026 TechCrunch Media LLC.",
+   "text_source": "basic",
    "images": [
-    "https://img.odcdn.com.br/wp-content/uploads/2026/11/ia-seguranca-cibernetica.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/11/IMG_6202-1920x1080.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/data-center-brasil.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/google-mensagens.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/08/alessandra-montini-150x150.jpg"
+    "https://techcrunch.com/wp-content/uploads/2026/12/chalamet-screenshot.jpg?resize=1200,597",
+    "https://techcrunch.com/wp-content/uploads/2026/12/chalamet-screenshot.jpg?w=1024",
+    "https://techcrunch.com/wp-content/uploads/2021/01/vtobb68s1b8yujb2lsfk.jpg?w=150"
    ],
    "videos": [],
    "keywords": [
-    "IA"
+    "Chalamet",
+    "SNL",
+    "AI"
    ],
-   "searches": [
-    "ia",
-    "ia ia ô",
-    "ian neves",
-    "iaiao",
-    "iae break",
-    "iam tongi"
-   ]
+   "searches": []
+  },
+  {
+   "id": "tyfromabeerruntoadriverlesstruckbusiness",
+   "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+   "source": "Techcrunch",
+   "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+   "published": "2026-12-20T17:05:00+00:00",
+   "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+   "score": 3.57,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "",
+   "text": "TechCrunch Mobility: From a beer run to a driverless truck business Kirsten Korosec 9:05 AM PST · December 20, 2026 Welcome back to TechCrunch Mobility , your hub for the future of transportation and, now more than ever, the role AI is playing in it. To get this in your inbox, sign up here for free — just click TechCrunch Mobility !\n\nBefore we jump into the newsletter, a quick bit of housekeeping. This will be the last newsletter of the year! I will be back in 2027, a year that will kick off in Las Vegas at the Consumer Electronics Show. Until then, I wish you all a happy holiday and a safe and healthy New Year.\n\nKodiak AI reached a major milestone this month when it pulled the human safety driver from the cab of its self-driving truck as it completed driverless commercial freight deliveries for Ikea.\n\nI wanted to share some of founder and CEO Don Burnette’s thoughts on the company, future plans, and the industry that didn’t make it into my article. For instance, when I asked Burnette if he ever wondered if Kodiak would meet this driverless goal, he talked about how one of the big challenges was proving the technology was safe enough. I included his quote on that in my article. But then he continued by saying, “The team made a heroic effort, especially to get it out on the deadline that we set for ourselves, which was a big, big challenge. But yeah, I mean, for me, this is 18 years in the making, you know the culmination of my entire life’s work. It’s still kind of soaking in a little bit.”\n\nHere are a few more nuggets, which I edited for clarity and brevity.\n\n“I didn’t really start thinking hard about trucks until 2015, the year before Otto. Most people forget or never knew, I was not an entrepreneur. I was not one of these people who are like, ‘I’m gonna go and disrupt industries’ and all this stuff. I was like a tech nerd, a professor in the making, and I didn’t really know what I wanted to do or how I was going to do it. I didn’t know any of the ropes of the game. I just loved the technology, and I thought we could save lives with it.\n\n“I was on the robotaxi train back in the early days of Waymo for quite some time until we started to realize how complicated of a world that would be, and also the taxi market was just very small. Arguably, it is still very small, right? I’m a believer, by the way. I’m not saying it’s not going to happen, but the trucking market was just so much bigger of an opportunity; 2015 is really where I started to become more entrepreneurial, thinking about the users and how and when and why people use it and what’s the value creation, what’s the value chain. That led me to trucks.”\n\n(For context, Burnette was an early member of the Google self-driving project that would become Waymo. He then left and was one of several co-founders behind Otto, a self-driving trucks company that Uber acquired and that received a lot of attention after demonstrating the tech by carrying 50,000 cans of Budweiser beer between two cities in Colorado.)\n\nOn the Otto self-driving truck beer run: “Even in that moment, I didn’t truly put into perspective how hard this problem was. The beer run was great. I always tell people I’m proud of what we did. I stand behind what we did at the time. But it really was a cultivated demo. It was like when you get to this turn, add a little extra left, right. It really was choreographed as a one-time, one-and-done thing that couldn’t be repeated, and it was what it was.\n\n“It was apparent then just how difficult this problem was going to be, but it wasn’t apparent how hard proving safety was going to be. Safety as a concept is really easy to talk about. You need to make sure you’re safe. You need to make sure you have fallback systems. You need to make sure you have redundancy. These are all very easy words to say. They’re a lot harder to validate on a scientific basis, and I think that’s what Kodiak and the rest of the industry underestimated. And it’s also what I think a lot of upstart companies or newer entrants just completely don’t appreciate the level of detail you have to go through to truly be honest about safety.”\n\nOn competition and how many self-driving companies the market can handle:\n\n“I think the clear front runners are Aurora and Kodiak, and I should add that one thing I’m exceptionally proud of is the fact that many believed up until today that it wasn’t possible to do this outside of a multibillion-dollar budget with thousands of people. And today, Kodiak really proved that it was possible.\n\n“I think the industry will not accept only one. There’s no way the industry accepts only one provider. There’s no competition. There’s no leverage. There’s no pricing power. There’s just no way that will be possible. I think that likely two to three, maybe four, but my money would be on two to three [self-driving truck companies]. Four would be the canonical. That’s what you have in the OEM space, and so that kind of fits into the narrative quite well. But I don’t think it’s many more than that.”\n\nHere’s a fun one to look forward to. I spoke to some little birds recently who told me that Rivian’s autonomy stack is destined for other applications beyond the D2 robotaxi that it’s building for Uber.\n\nOf course, that got me immediately thinking about Also , the micromobility startup that spun out of Rivian, as well as Mind Robotics , the industrial robotics and AI startup and brainchild of Rivian founder RJ Scaringe. We reported earlier this year that Also is working with DoorDash to develop autonomous delivery vehicles. Based on this chatter, it seems like Rivian is ramping up its autonomy plans.\n\nGot a tip for us? Email Kirsten Korosec at [email protected] or my Signal at kkorosec.07.\n\nNearly 11 years ago, I sat under a massive tent erected in a parking lot near the Las Vegas Strip for the unveiling of what the then-secretive automaker Faraday Future was working on. In the months leading up to the event, speculation and rumors that the company was somehow attached to Apple — plus lots of other theories — swirled. Many people who attended that event immediately put those grand ideas to rest.\n\nFaraday Future had plenty of ambitious plans. But the promises and pomp always seemed out of balance with reality. It was because of this that I wasn’t surprised when the company announced this week in a regulatory filing that it was putting its automotive business up for sale to pursue the next big and hypey endeavor: robotics and physical AI. No buyers have been announced. For those who want to learn about Faraday Future’s history, I recommend perusing our coverage of this controversial company over the years. You can find it here.\n\nCandela , a Swedish startup building electric hydrofoil vessels, raised €25 million ($26.7 million) to scale production of its next-generation Candela P-12 electric hydrofoil ferry. Investors include newcomers ReOcean Fund, a Monaco-based ocean impact investment fund, and U.S.-based investor Hubbadu Capital. Existing investors EQT Ventures, SEB Private Equity, Ocean Zero LLC, and KanDela also participated.\n\nDynolt , an Indian EV charger maker, raised $5 million in an equity and debt round led by Transition VC. The startup plans to expand beyond EV chargers to battery energy storage, drones, and four-wheeler EV charging.\n\nFreight Company , a startup that developed a direct shipper-to-carrier freight platform, raised $20 million in a seed round led by Eclipse. Khosla Ventures, Autotech, Avid Ventures, and Play Time Ventures also participated.\n\nReconex , a developer of transportation and freight management software, has been acquired by Accel-KKR. As part of that deal, it will merge with ShipHawk, an existing Accel-KKR portfolio company that provides warehouse management and shipping software.\n\nTera , a startup developing a spatial reasoning AI system to provide visual navigation for autonomous robots, raised $16 million in a Series A funding round led by Tamarack and King River.\n\nWestmag , a San Francisco-based startup that makes robot actuators and drone motors, raised $80 million in a Series A round co-led by Andreessen Horowitz and Lightspeed Venture Partners. Other investors included Valor Equity Partners, StepStone Group, Menlo Ventures, Founders Fund, Lux Capital, and NFDG, among others.\n\nCongress passed legislation (the Connected Vehicle Security Act of 2026) this week that will ban Chinese cars from being sold in the United States for at least the next 15 years. Here’s the bill , which is awaiting President Trump’s signature. I spent some time talking to folks to unpack what this will actually do and if any companies will be unexpectedly affected. I have an interesting article (I think) coming out early next week on this. The measure was heartily endorsed by labor organizers and U.S. automakers, but many of those supporters argued that this law won’t be enough to protect the U.S. auto industry. Only tech and innovation will, they said.\n\nGeneral Motors promoted newcomer and chief product officer Sterling Anderson to the role of president, fueling speculation that the self-driving tech pioneer will eventually replace the company’s chair and CEO, Mary Barra. Here’s why I believe the company’s CEO succession plans are being shaped by AI, autonomy, and robotics .\n\nTesla had a busy week! One of the company’s unoccupied Cybercabs crashed into a roadside barrier in Round Rock, a suburb north of Austin. Police are still investigating the single-vehicle crash (there were no injuries). As of Thursday evening, Tesla was not offering Cybercab rides in Round Rock or on higher-speed roads. Important tidbit: Tesla expanded its robotaxi service area to Round Rock in early December.\n\nThe news was better for the company in Europe, where the 27-member European Commission approved Tesla’s advanced driving system (which is in consumer vehicles), opening up another source of revenue in the region. And finally, it looks like Tesla is taking the required regulatory steps to someday provide a robotaxi service (with actual driverless vehicles) in California. The company has applied for a driverless testing permit; my article explains what that means and what else Tesla has to do before it can operate a commercial service.\n\nScout Motors , the VW spinoff developing rugged electrified SUVs and trucks for the U.S. market, is investing another $800 million into its South Carolina factory to build a new off-road-capable Audi vehicle. It will be the first Audi manufactured in the United States.\n\nVay , the driverless car-sharing startup that employs humans to remotely pilot empty rental cars to customers, expanded into Austin, Texas , its second market.\n\nThe Autonocast , the future of transportation podcast I co-host with Alex Roy and Ed Niedermeyer, recently interviewed Ali Kashani, the CEO of Serve Robotics. Check it out!\n\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n\n2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nThinking Machines launches its real-time AI model in limited preview Connie Loizos\n\nUC Berkeley professor launches platform to help academics protect and publish their work in the AI age Julie Bort\n\nOracle said it immediately sold Microsoft’s abandoned GPUs Julie Bort\n\nPerplexity raises at $35B valuation with participation from Nvidia Russell Brandom\n\nOpenAI’s Skydive offers high-speed voice-controlled computer use Tim Fernholz\n\nMicrosoft is investigating a new outage affecting Microsoft 365 services, including Teams Sarah Perez\n\nThis iPhone app re-creates the iPod — and turns the Duo into an iTunes library Sarah Perez\n\nX LinkedIn Facebook Instagram youTube Mastodon Threads Bluesky TechCrunch Staff Contact Us Advertise Site Map Terms of Service Privacy Policy RSS Terms of Use Code of Conduct Anthropic Nvidia Google Titanium Tesla Robotaxi Tech Layoffs ChatGPT © 2026 TechCrunch Media LLC.",
+   "text_source": "basic",
+   "images": [
+    "https://techcrunch.com/wp-content/uploads/2026/12/Kodiak_Driverless_1_1.jpg?resize=1200,675",
+    "https://techcrunch.com/wp-content/uploads/2026/12/Kodiak_Driverless_1_1.jpg?w=1024",
+    "https://techcrunch.com/wp-content/uploads/2019/10/money-the-station.png?w=680",
+    "https://techcrunch.com/wp-content/uploads/2019/12/the-station-ride-hailing1.png?w=680",
+    "https://techcrunch.com/wp-content/uploads/2021/08/Screen-Shot-2021-08-18-at-12.33.03-PM.png?w=150"
+   ],
+   "videos": [],
+   "keywords": [
+    "Mobility",
+    "From"
+   ],
+   "searches": []
   },
   {
    "id": "ocaautomaticademodelosmonitorarlimiteuso",
@@ -288,7 +492,7 @@
    "url": "https://canaltech.com.br/inteligencia-artificial/chatgpt-como-desativar-troca-automatica-de-modelos-monitorar-limite-uso/",
    "published": "2026-12-19T19:30:00+00:00",
    "summary": "ChatGPT: como desativar a troca automática de modelos e monitorar seu limite de uso O ChatGPT passou a selecionar automaticamente níveis mais avançados de raciocínio para responder a perguntas complexas após a integração entre o Chat e o Work. A mudança pode fazer com que usuários consumam parte do limite de uso da assinatura mesmo sem selecionar um modelo mais potente. A OpenAI permite desativar ",
-   "score": 3.78,
+   "score": 3.53,
    "why": [
     "Tema de alto interesse"
    ],
@@ -307,208 +511,6 @@
     "ChatGPT",
     "desativar",
     "a"
-   ],
-   "searches": []
-  },
-  {
-   "id": "aoquesignificaopontoazulnogooglemessages",
-   "title": "Você já viu? Saiba o que significa o ponto azul no Google Messages",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/20/olha-isso/voce-ja-viu-saiba-o-que-significa-o-ponto-azul-no-google-messages/",
-   "published": "2026-12-20T14:41:44+00:00",
-   "summary": "A bolinha azul no Google Mensagens identifica contatos habilitados para o RCS, protocolo que amplia os recursos das mensagens no Android O post Você já viu? Saiba o que significa o ponto azul no Google Messages apareceu primeiro em Olhar Digital .",
-   "score": 3.68,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/contatosgooglemensagens_borrada_1200x800-1024x683.jpg",
-   "text": "# Você já viu? Saiba o que significa o ponto azul no Google Messages\n\nTudo sobre Android\n\nver mais\n\nUma pequena bolinha azul ao lado de determinados contatos no Google Mensagens indica que eles estão habilitados para trocar mensagens pelo RCS, tecnologia que amplia as possibilidades do SMS tradicional.\n\nContinua após a publicidade\n\nO protocolo permite enviar arquivos maiores, receber confirmações de leitura e visualizar quando alguém está digitando, além de oferecer criptografia de ponta a ponta.\n\n_O ponto azul, em alguns casos a sigla RCS, no Google Mensagens indica uso do RCS, protocolo com criptografia de ponta a ponta, anexos maiores e reações com emojis._ – Imagem: Reprodução\n\n## **O que muda com o RCS**\n\nA sigla RCS (Rich Communication Services) identifica um protocolo de mensagens baseado em servidores, adotado pela indústria de telecomunicações como sucessor do SMS e do MMS. Assim como o iMessage, da Apple, e os serviços de mensagens da Meta, ele oferece recursos que vão além das mensagens de texto convencionais.\n\nLeia também\n\n- \\\n**Como escolher um notebook para a faculdade: o que olhar antes de comprar** \\\n\\\nLounge Dell7 min\n- \\\n**Duende verde? Chinês faz teste em prancha voadora; assista!** \\\n\\\nOlha isso!2 min\n- \\\n**Ataque hacker afeta abastecimento de supermercados na Austrália** \\\n\\\nSegurança e Privacidade3 min\n\nEntre as funcionalidades estão limites maiores de caracteres, envio de anexos mais pesados e reações com emojis. O sistema também permite acompanhar quando o interlocutor está digitando e saber se uma mensagem foi lida.\n\nO RCS não substitui o SMS e o MMS. Os formatos funcionam em conjunto: quando o celular não consegue se conectar aos servidores do protocolo, a conversa volta aos padrões tradicionais.\n\nA cor do indicador também pode variar conforme as configurações de cores dinâmicas do Android, embora o azul seja o padrão. Durante uma conversa, avisos na própria tela podem sinalizar mudanças na conexão com o serviço. Em alguns casos, a bolinha pode ser substituída pela sigla RCS.\n\n## **Como o Google impulsionou a adoção do RCS**\n\nO Google teve papel importante na expansão da tecnologia, em parte como resposta à popularidade do iMessage e à disputa conhecida como “guerra dos balões azuis e verdes”. A empresa buscava estabelecer uma plataforma de mensagens unificada em um ecossistema com fabricantes e aparelhos diferentes.\n\nUm dos primeiros passos foi a aquisição da Jibe Mobile, provedora de tecnologia RCS, em 2015. Depois disso, o Google intensificou os esforços para convencer operadoras, como a Sprint, a integrar seus servidores ao protocolo e adotar o Google Mensagens, chamado de Android Messages na época.\n\nEm 2019, a empresa passou a disponibilizar o RCS diretamente para usuários do aplicativo nos Estados Unidos, contornando operadoras que ainda não ofereciam suporte à tecnologia.\n\nA expansão, porém, não alcançou todos os usuários Android. Proprietários de celulares Galaxy que utilizavam o Samsung Mensagens em operadoras sem suporte ao Universal Profile do RCS ficaram de fora. Esse conjunto de especificações permite a compatibilidade entre diferentes serviços que adotam o protocolo.\n\nA Samsung começou a priorizar o Google Mensagens em 2024 e descontinuou completamente seu aplicativo próprio em julho de 2025.\n\n_Adotado pelo setor de telecomunicações como sucessor de SMS e MMS, o RCS melhora as conversas feitas pela rede celular._ – Imagem: Koshiro K/Shutterstock\n\n## **Por que o Google queria convencer a Apple**\n\nA estratégia de expansão também envolveu a Apple. Em 2022, o Google lançou uma campanha pública para convencer a empresa a adotar o RCS. Até então, as mensagens trocadas entre usuários de Android e iPhone ainda dependiam de SMS e MMS.\n\nContinua após a publicidade\n\nNa época, houve discussões sobre atribuir uma cor diferente às mensagens RCS para afastar o estigma de baixa qualidade associado às conversas entre plataformas.\n\nA Apple aderiu ao protocolo em 2024, mas não alterou as cores das bolhas de mensagens.\n\nValdir Antonelli\n\nValdir Antonelli é jornalista com especialização em marketing digital e consumo.\n\nVer todos os artigos →",
-   "text_source": "firecrawl",
-   "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/contatosgooglemensagens_borrada_1200x800-1024x683.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/google-mensagens.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/contatosgooglemensagens_borrada_1200x800-1024x683.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/11/shutterstock_2741013931-695x500.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/prancha-voadora.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/ataque-hacker-3.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/google-mensagens-1-1024x683.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2025/07/valdir-antonelli-150x150.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "Saiba",
-    "Google",
-    "Messages"
-   ],
-   "searches": []
-  },
-  {
-   "id": "tsfullrocketrecoverywithstarshipflight16",
-   "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
-   "source": "Spaceflightnow",
-   "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
-   "published": "2026-12-20T14:24:25+00:00",
-   "summary": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 20 during a window opening at 3 p.m. CST (4 p.m. EST / 2100 UTC).",
-   "score": 3.66,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219_Starship_Flight_16_stack_night.jpeg",
-   "text": "Mission Reports\n\n# Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16\n\n**Will Robinson-Smith** December 20, 20269:24 a.m.\n\nSpaceX’s Starship-Super Heavy rocket is shown during final integration at Pad 2 at Starbase in the predawn hours of Dec. 19, 2026. Image: SpaceX\n\nSpaceX is hoping to catch both stages of its revolutionary Starship rocket during a test flight scheduled to liftoff Sunday, Dec. 20.\n\nStarship Flight 16 comes a little more than a month following Flight 15, a landmark for the program that was highlighted by the first recovery of a ship upper stage at the launch site. If SpaceX can recover both parts of the rocket, it would mark the first full recovery of an orbital-class rocket and the first catch of a third-generation Super Heavy booster.\n\nLiftoff from Pad 2 at Starbase, Texas, is scheduled during a 75-minute window that opens at 3 p.m. CST (4 p.m. EST / 2100 UTC). The rocket will fly on a slightly southeasterly trajectory to begin a planned 22.5-hour-long mission, encompassing more than 14 orbits around the Earth.\n\nSpaceflight Now will have live coverage beginning about two hours prior to liftoff. We will be joined by guest commentator Stephen Clark, a space reporter at Ars Technica and the former editor of Spaceflight Now.\n\nPlays from YouTube\n\nStarship Flight 16 is intended to be an orbital mission, but if SpaceX sees something in the data showing poor performance of the launcher or pad infrastructure, it has multiple off-ramps to ditch Ship 43 in the ocean.\n\nSpaceX can also divert Booster 23 into the Gulf of Mexico as demonstrated most recently during Flight 15. On that mission, SpaceX said Booster 22 had too little fuel in reserve, which resulted in an early end to the boomtback burn.\n\nSuper Heavy Booster B22 explodes before hitting the water off shore after diverting from a potential catch by the launch pad tower’s chopsticks. Image: Adam Bernstein/Spaceflight Now.\n\nThe Starship Flight 16 mission is also referred to as the Starlink 31-3 flight. Beginning around 35 after liftoff, SpaceX will begin to deploy 24 of its Starlink Version 3 satellites.\n\nIn a similar fashion to the previous two Starship missions, multiple satellites are equipped with cameras to send back imagery of the heat shield on Ship 43. SpaceX engineers used that along with onboard cameras during Flight 15 to help confirm that Ship 42 was safe to return to Starbase for a catch and will do the same again on this mission.\n\nDuring the ascent on Flight 15, one of the more than 20,000 heat shield tiles liberated from Ship 42 in the first minutes of flight, prior to its separation from Booster 22. Referenced as “Tile 26” in the latest episode of SpaceX’s Starship docuseries, it was determined by real-time analysis that it was not one of the critical tiles placed over seams in the vehicle’s structure.\n\nUltimately, SpaceX elected to proceed with the mission and took Starship into orbit for just the second time in program history.\n\nStarship lifts off on its 15th flight from Starbase, Texas at 5:48 p.m. CST on Friday, Nov. 13, 2026. Image: Adam Bernstein/Spaceflight Now.\n\nDuring Flight 16, they hope to have a repeat of the ship catch at the end of a nearly daylong coast in orbit. SpaceX hasn’t said whether or not they would attempt to refurbish and re-fly either Booster 23 or Ship 43 in the event that either or both are successfully recovered.\n\nUltimately, that will be the concept of operations for Starship, in a similar fashion to the Falcon program that to date has seven boosters that have each flown at least 30 times and many others that have been flown multiple times.\n\nStarship Flight 16 is also designed to increase confidence in the ability for a Starship upper stage to remain in orbit for extensive periods of time and maintain good temperature control and volume of its cryogenic propellant.\n\nIn 2027, SpaceX is anticipated to finally perform a ship-to-ship propellant transfer, which will see some quantity of liquid methane and liquid oxygen move from one ship to another while in orbit. This would potentially be the first time that SpaceX has two Starships in orbit simultaneously.\n\nSpaceX needs to prove out this capability for future deep space missions, like its role as a lander for NASA’s Artemis program. SpaceX is slated to fly its uncrewed landing demonstration on the surface of the Moon by the end of 2027, according to officials with the Human Landing System Program Office at the Marshall Space Flight Center in Alabama.\n\nBefore that happens, a Starship with a docking adapter is planned to rendezvous and dock with NASA’s Orion spacecraft for about two hours during the Artemis 3 mission, planned for no earlier than mid-2027. The flight crew won’t enter onto that Starship since it will not be outfitted with a crew cabin and life support system.\n\nMission Reports Starship\n\n ← Back to News Archive",
-   "text_source": "firecrawl",
-   "images": [
-    "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219_Starship_Flight_16_stack_night.jpeg",
-    "https://spaceflightnow.com/wp-content/uploads/2026/11/20261113-Super-Heavy-Explodes-678x381.jpg",
-    "https://spaceflightnow.com/wp-content/uploads/2026/11/20261113-Starship-remote-678x381.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "SpaceX",
-    "Starship",
-    "Flight"
-   ],
-   "searches": []
-  },
-  {
-   "id": "rshipdecolaebuscafeitoineditoodtransmite",
-   "title": "É HOJE! Starship decola e busca feito inédito; OD transmite",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/20/ciencia-e-espaco/e-hoje-starship-decola-e-busca-feito-inedito-od-transmite/",
-   "published": "2026-12-20T12:23:57+00:00",
-   "summary": "A SpaceX tenta recuperar o propulsor Super Heavy e a nave Starship na mesma missão, um marco para a reutilização do sistema de lançamento O post É HOJE! Starship decola e busca feito inédito; OD transmite apareceu primeiro em Olhar Digital .",
-   "score": 3.54,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://olhardigital.com.br/wp-content/uploads/2026/11/starship-pouso-1-1024x640.jpg",
-   "text": "# É HOJE! Starship decola e busca feito inédito; OD transmite\n\nA SpaceX tem lançamento previsto para hoje, domingo (20), do 16º voo de teste da Starship, o maior e mais poderoso foguete já desenvolvido. A decolagem está programada para as 18h (horário de Brasília), com transmissão ao vivo do Olhar Digital.\n\nContinua após a publicidade\n\nO principal objetivo da missão é tentar recuperar os dois estágios do veículo, o propulsor Super Heavy e a nave Starship, na mesma operação. Se conseguir, a empresa fará a primeira recuperação integral de um sistema de lançamento orbital.\n\n_Pouso histórico da Starship sendo capturada pelos braços da torre de lançamento em 14 de novembro de 2026. A missão deste domingo pode marcar a primeira recuperação dos dois estágios da Starship em um único voo._ – Crédito: SpaceX\n\n## **Como assistir ao lançamento da Starship hoje**\n\nA transmissão do Olhar Digital começa às 17h30, cerca de 30 minutos antes da decolagem, e estará disponível em todas as plataformas do veículo. A cobertura seguirá até a tentativa de captura da Starship, com possibilidade de exibição de imagens durante o período em que a espaçonave estiver em órbita.\n\nLeia também\n\n- \\\n**Dell 14 ou Dell 15: qual notebook escolher em 2026?** \\\n\\\nLounge Dell5 min\n- \\\n**Starship decola neste domingo; assista com o Olhar Digital** \\\n\\\nCiência e Espaço4 min\n- \\\n**Ferramenta online monitora encontros próximos entre satélites Starlink** \\\n\\\nCiência e Espaço2 min\n\nA janela de lançamento terá 75 minutos de duração, das 18h às 19h15. Caso a decolagem não aconteça hoje, a SpaceX reservou também os dias 21 e 22 de dezembro para novas tentativas. Se não conseguir lançar nessas datas, a empresa prevê retomar as operações em 4 de janeiro. O cronograma está sujeito a alterações.\n\n**Acompanhe a transmissão ao vivo:**\n\n## **SpaceX tentará capturar os dois estágios**\n\nOs dois componentes deverão retornar à plataforma da Starbase, complexo espacial da SpaceX próximo a Boca Chica, no sul do Texas. Lá, serão agarrados pelos braços mecânicos da torre de lançamento, conhecida como Mechazilla.\n\nA empresa já conseguiu recuperar os dois estágios em voos diferentes. Três propulsores Super Heavy da versão V1 foram capturados em missões anteriores, e dois deles já foram reutilizados. No 15º voo, realizado em novembro, a SpaceX também conseguiu capturar a Starship pela primeira vez, depois de aproximadamente 22 horas de viagem ao redor da Terra.\n\nO retorno do Super Heavy, porém, não foi bem-sucedido naquela ocasião. Um alerta de baixa quantidade de propelente interrompeu antes do previsto sua queima de retorno. O sistema de orientação acionou automaticamente o protocolo de segurança, cancelou a tentativa de captura e desviou o propulsor para uma área de pouso no mar.\n\nPara evitar que o problema se repita, a companhia aperfeiçoou as ferramentas utilizadas para projetar as manobras e aumentou a quantidade de propelente reservada para as queimas de retorno e pouso.\n\n_No voo anterior, a Starship foi capturada pela primeira vez, mas o propulsor Super Heavy não conseguiu retornar à torre._ – Crédito: Reprodução Redes Sociais\n\n## **Starship levará 24 satélites Starlink V3**\n\nAlém da tentativa de recuperação, o estágio superior transportará 24 satélites Starlink V3, nova geração de equipamentos da rede de internet via satélite da SpaceX. Segundo a empresa, cada unidade deverá acrescentar 1 terabit de capacidade à constelação, ampliando o potencial de atendimento e as velocidades oferecidas aos usuários.\n\nApós a liberação em órbita, os equipamentos abrirão suas antenas e painéis solares e estabelecerão comunicação com estações terrestres e outros satélites por radiofrequência e conexões a laser. Depois, utilizarão propulsores próprios para elevar gradualmente suas órbitas. A expectativa é que comecem a atender clientes algumas semanas após o lançamento, depois das verificações iniciais.\n\nContinua após a publicidade\n\nTrês desses satélites também terão câmeras para observar o escudo térmico da Starship e enviar imagens aos operadores. A proteção recebeu mecanismos adicionais de fixação das placas e uma ampliação da área coberta por peças curvas, que demonstraram capacidade de reduzir o aquecimento nas frestas entre os componentes.\n\nA missão ainda incluirá experimentos em áreas não críticas do escudo, como parte do desenvolvimento de uma proteção capaz de suportar sucessivas viagens ao espaço e retornos à Terra.\n\nA captura da Starship dependerá das condições do veículo. A equipe de controle avaliará os sistemas responsáveis pela reentrada atmosférica, pela queima final de pouso e pela aproximação da torre. Se algum deles não estiver em condições adequadas, a operação não será autorizada.\n\nValdir Antonelli\n\nValdir Antonelli é jornalista com especialização em marketing digital e consumo.\n\nVer todos os artigos →",
-   "text_source": "firecrawl",
-   "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2026/11/starship-pouso-1-1024x640.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/11/starship_15.png",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/11/starship-pouso-1-1024x640.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/11/dell-15-vs-dell-14-1-695x500.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/starship-1.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/constelacao_satellites_data_centers_ia.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/11/pouso-starship-super-heavy-15-1024x544.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2025/07/valdir-antonelli-150x150.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "HOJE",
-    "Starship",
-    "OD"
-   ],
-   "searches": []
-  },
-  {
-   "id": "ogiaqueprometecombateroscabelosgrisalhos",
-   "title": "Startup de Biotecnologia Promete Combater os Cabelos Grisalhos",
-   "source": "Forbes",
-   "url": "https://forbes.com.br/forbes-tech/2026/12/conheca-a-startup-de-biotecnologia-que-promete-combater-os-cabelos-grisalhos/",
-   "published": "2026-12-20T08:04:00+00:00",
-   "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. Prologue custa US$ 115 por mês e foi desenvolvido a partir de uma descoberta acidental em experimentos com células-tronco O post Startup de Biotecnologia Promete Combater os Cabelos Grisalhos apareceu primeiro em Forbes Brasil .",
-   "score": 3.27,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://forbes.com.br/wp-content/uploads/2026/12/0x0-91-768x512.webp",
-   "text": "Forbes, a mais conceituada revista de negócios e economia do mundo. Aaron Fuchs estava realizando experimentos com células-tronco como professor assistente na Universidade Technion de Israel quando o pelo de seus ratos de teste inesperadamente ficou branco. O professor injetou nos roedores uma pequena molécula conhecida por causar a morte de células-tronco, na esperança de aprender sobre regeneração de tecidos e reparo celular. Em vez disso, descobriu algo que fazia o cabelo crescer branco novamente, sem nenhuma outra alteração na pele ou nos pelos ao redor. Isso não seria muito útil. Mas Fuchs percebeu que poderia usar essa descoberta para encontrar uma molécula que faria exatamente o oposto: impedir que os cabelos ficassem grisalhos. “Era algo completamente acadêmico, e nós nos deparamos com isso”, disse ele à Forbes. Em 2024, Fuchs, de 48 anos, uniu-se ao empreendedor Roy Hessel, de 47 anos, para desenvolver um produto que impediria o crescimento de cabelos brancos. Agora, a Elixrbio, com sede em Israel, captou US$ 15 milhões em financiamento inicial de investidores como a Point72, do bilionário Steven Cohen, a Unilever Ventures e a Red Sea Ventures. Em novembro, lançou seu sérum repigmentante online, sob a marca Prologue, ao preço de US$ 115 por mês (com descontos para assinaturas mais longas). O produto estava disponível apenas por convite, com milhares de pessoas em lista de espera. A empresa planeja abrir as vendas online para um público mais amplo hoje. “O principal argumento a nosso favor é que ele tem ação preventiva”, diz Fuchs. “O ideal é usá-lo assim que os primeiros fios brancos começarem a aparecer, pois isso pode retardar o surgimento dos primeiros cabelos brancos.” Como qualquer pessoa que já pintou o cabelo sabe, o preço para se livrar dos fios brancos é alto, tanto em salões de beleza quanto em casa. A L’Oréal, gigante francesa de cosméticos com faturamento de US$ 49 bilhões, tem um negócio próspero no mercado de tinturas para cabelo. O mesmo acontece com a Wella Co, pertencente à KKR, que detém as marcas Clairol e Wella Professional Hair Color. A Research and Markets prevê que o mercado global de coloração capilar atingirá US$ 45 bilhões até 2030, um aumento de 60% em relação aos US$ 28 bilhões de 2025. “As pessoas gastam uma quantidade enorme de tempo e dinheiro com os cabelos”, diz Scott Birnbaum, sócio-gerente da Red Sea Ventures, empresa focada no consumidor, que liderou o investimento de sua empresa. “E temos um consumidor cada vez mais à vontade com tratamentos inovadores.” A Prologue está capitalizando na crescente disposição dos consumidores, após o boom dos medicamentos para perda de peso à base de GLP-1, ao gastar dinheiro do próprio bolso em produtos que unem saúde e beleza. Essa tendência está levando ao surgimento de novos tipos de produtos capilar, após muitas décadas sem inovação. A Veradermics, que desenvolveu um comprimido de liberação prolongada para queda de cabelo e planeja obter a aprovação do FDA, teve o IPO de biotecnologia com melhor desempenho este ano, atingindo recentemente um valor de mercado de US$ 6,3 bilhões. A Pelage Pharmaceuticals, que adota uma abordagem regenerativa para reativar células-tronco dormentes do folículo capilar, captou mais de US$ 130 milhões de investidores, incluindo a Arch Venture Partners e a GV. A empresa administrou a primeira dose em um paciente em um ensaio clínico de fase 2/3 em outubro. Diferentemente dessas empresas, a Prologue contornou o longo processo de aprovação da FDA comercializando seu sérum como um produto cosmético, em vez de um tratamento médico. Isso permitiu que ele chegasse ao mercado mais rapidamente, mas também não passou pelos rigorosos ensaios clínicos exigidos para a aprovação de um medicamento. A empresa concluiu um estudo de eficácia de seis meses, que incluiu 24 mulheres e 10 homens, com idades entre 23 e 52 anos, que tinham de 10% a 45% de cabelos brancos. A startup afirma que 94% não apresentaram aumento dos fios grisalhos no sexto mês e 38% tiveram menos visíveis em pelo menos uma região. “Aceitamos a depleção desses pigmentos celulares e a mascaramos com corantes químicos ou toxinas, e esse processo acelera a perda dos pigmentos naturais”, afirma Hessel, CEO da empresa. Ele argumenta que as pessoas que detestam seus cabelos brancos não precisam mais fazer essa escolha. “Estamos desafiando as empresas tradicionais e oferecemos uma solução mais saudável e muito mais econômica do que pintar o cabelo a cada quatro semanas.” Prologue Fundadores da Elixrbio, Roy Hessel e Yaron Fuchs Hessel e Fuchs se conheceram por meio de um amigo em comum, investidor em biotecnologia em Israel. Hessel havia fundado e vendido anteriormente uma empresa de óculos de grau chamada EyeBuyDirect para a fabricante francesa de lentes Essilor e estava buscando novos desafios. Os dois se uniram em setembro de 2024 para fundar a Elixrbio. Mas o problema era o tamanho do composto. “Yaron foi muito direto comigo, já que a molécula é muito grande e não sabíamos se conseguiríamos que ela penetrasse no couro cabeludo”, lembra Hessel. Mas o parceiro achou que valia a pena tentar. Talvez, fragmentando a molécula ou alterando as sequências de aminoácidos, eles conseguissem reduzi-la. “Se você quer administrar algo, precisa contornar as limitações da pele”, diz Fuchs, agora diretor de tecnologia da empresa. Os pesquisadores da Prologue testaram diferentes abordagens em folículos capilares e minúsculos fragmentos de couro cabeludo em laboratório. Eles fragmentaram a proteína, usando um modelo 3D para determinar exatamente onde fazer os cortes para manter sua funcionalidade. Então, quando encontraram uma abordagem eficaz, aprimoraram o processo para torná-lo mais preciso. Após seis rodadas de redução e afinamento da molécula, chegaram a um composto 30 vezes menor do que o tamanho inicial, o que permitia sua aplicação tópica. A empresa patenteou um complexo de seis peptídeos, chamado NeoStemiX, para promover a pigmentação natural do cabelo e ajudar a prevenir o aparecimento precoce de cabelos brancos. Agora, os executivos estão de olho em outros produtos que poderiam desenvolver usando ciência semelhante. Isso poderia incluir cuidados com a pele ou até mesmo terapias que exigiriam aprovação do FDA. Embora Hessel e Fuchs tenham se recusado a divulgar seus números de vendas até o momento, eles observaram que 20% dos clientes estão optando por uma assinatura de seis meses (total de US$ 515). Isso é mais do que eles esperavam. Agora vão descobrir quanto as pessoas estão dispostas a pagar para evitar os cabelos brancos. Reportagem publicada originalmente em Forbes.com O post Startup de Biotecnologia Promete Combater os Cabelos Grisalhos apareceu primeiro em Forbes Brasil .",
-   "text_source": "rss",
-   "images": [
-    "https://forbes.com.br/wp-content/uploads/2026/12/0x0-91-768x512.webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Biotecnologia",
-    "Promete",
-    "Combater"
-   ],
-   "searches": []
-  },
-  {
-   "id": "galaxywatch8classicem2026vejaquantopagar",
-   "title": "Ainda vale a pena comprar Galaxy Watch 8 Classic em 2026? Veja quanto pagar",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/smartwatch/ainda-vale-a-pena-comprar-galaxy-watch-8-classic-em-2026-veja-quanto-pagar/",
-   "published": "2026-12-19T19:00:00+00:00",
-   "summary": "Ainda vale a pena comprar Galaxy Watch 8 Classic em 2026? Veja quanto pagar O Galaxy Watch 8 Classic é o relógio mais recente da Samsung com a tradicional coroa giratória física. Em 2026, a sul-coreana voltou a apostar na linha Ultra para seu modelo mais avançado e deixou a família Classic de fora dos lançamentos do ano. Com isso, o modelo de 2025 ainda é a principal opção para quem gosta do visua",
-   "score": 3.15,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [
-    {
-     "source": "Canaltech",
-     "url": "https://canaltech.com.br/produtos/vale-a-pena-comprar-webcam-em-2027/"
-    }
-   ],
-   "image": "https://tl.ctcdn.com.br/ofG97SYM_hDiHXF42TZb9pBc_rs=/1200x675/smart/filters:format(webp):quality(85)/adb51c8f-9984-4853-9f64-5bb170e4eab2.png",
-   "text": "Home\n\nArtigos\n\nTudo sobre Smartwatch\n\n# Ainda vale a pena comprar Galaxy Watch 8 Classic em 2026? Veja quanto pagar\n\nPor Bruno Bertonzin • Editado por Léo Müller \\| 19/12/2026 às 16:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/adb51c8f-9984-4853-9f64-5bb170e4eab2.png)Gabriel Furlan Batista/Canaltech\n\nO **Galaxy Watch 8 Classic** é o relógio mais recente da Samsung com a tradicional coroa giratória física. Em 2026, a sul-coreana voltou a apostar na linha Ultra para seu modelo mais avançado e deixou a família Classic de fora dos lançamentos do ano.\n\nContinua após a publicidade\n\nCom isso, o modelo de 2025 ainda é a principal opção para quem gosta do visual mais tradicional dos relógios da marca. Mas a queda de preço do **Galaxy Watch 9** já deixa a compra do seu antecessor um pouco mais complicada.\n\nAtualmente, os dois smartwatches são encontrados na mesma faixa de preço e, em algumas ofertas, o modelo mais recente chega a custar R$ 500 a menos. Diante disso, será que ainda vale a pena comprar o Galaxy Watch 8 Classic em 2026?\n\n## O que o Galaxy Watch 8 Classic tem de diferente?\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nO principal atrativo da linha Classic é, sem dúvidas, a coroa giratória física. Além de dar um aspecto mais tradicional ao relógio, ela facilita bastante a navegação pela interface do Wear OS, seja para acessar os widgets ou para ler uma mensagem mais longa no WhatsApp, por exemplo.\n\nMas há outros diferenciais em relação ao Galaxy Watch 9. O acabamento é um deles. Enquanto o modelo de 2026 tem uma caixa de alumínio, o Classic é feito em **aço inoxidável** e conta com um botão físico adicional, que pode ser personalizado para iniciar um exercício ou abrir o cronômetro, por exemplo.\n\nOutro ponto positivo é que ele tem o dobro de armazenamento interno. São **64 GB contra os 32 GB** do Watch 9. Para quem gosta de baixar músicas no Spotify para ouvir durante os treinos, é uma vantagem interessante.\n\nPor outro lado, é um relógio consideravelmente mais pesado. São 63,5 gramas contra as 34 gramas do Galaxy Watch 9 de 44 mm. E, apesar de ter uma caixa maior, de 46 mm, sua tela tem o mesmo tamanho da versão de 40 mm do sucessor, com 1,34 polegada.\n\nContinua após a publicidade\n\n## A queda de preço do Galaxy Watch 9 dificulta a escolha\n\nAtualmente, o Galaxy Watch 8 Classic tem um preço mais estável na faixa de R$ 1.900. Na Black Friday, porém, o relógio chegou a custar cerca de R$ 1.400.\n\nO problema é que o Galaxy Watch 9 já aparece com certa frequência em ofertas entre R$ 1.400 e R$ 1.600, tanto na versão de 40 mm quanto na de 44 mm. Fora das promoções, seu preço também fica próximo de R$ 1.900.\n\nNesse cenário, acho mais interessante apostar no modelo mais recente. Além de contar com um chipset mais moderno, ele tem a perspectiva de receber atualizações de software por mais tempo.\n\nContinua após a publicidade\n\nVale destacar, ainda, que a Samsung aumentou a capacidade da bateria do Watch 9. Com isso, a versão de 44 mm já tem os mesmos 445 mAh do Watch 8 Classic.\n\n- Compre o Galaxy Watch 8 Classic no Magalu\n- Compre o Galaxy Watch 8 Classic no Mercado Livre\n- Compre o Galaxy Watch 8 Classic na Amazon\n\n## A conexão LTE pode fazer diferença\n\nContinua após a publicidade\n\nHá um detalhe importante nessa comparação de preços. As ofertas mais atrativas do Galaxy Watch 9 são para a versão Bluetooth, enquanto o Watch 8 Classic já chegou ao Brasil com suporte às redes móveis.\n\nNa prática, isso permite sair de casa sem o celular e ainda fazer ligações, receber mensagens e acessar a internet pelo relógio, desde que você tenha um plano compatível com o serviço da operadora.\n\nSe você costuma sair para correr e prefere deixar o smartphone em casa, por exemplo, faz sentido colocar esse recurso na balança.\n\nNesse caso, o Galaxy Watch 9 já fica um pouco mais caro. A versão LTE de 40 mm aparece em ofertas por cerca de R$ 1.800, enquanto a de 44 mm custa por volta de R$ 2.200.\n\nContinua após a publicidade\n\n- Compre o Galaxy Watch 9 no Magalu\n- Compre o Galaxy Watch 9 no Mercado Livre\n- Compre o Galaxy Watch 9 na Amazon\n\n## Quanto vale a pena pagar pelo Galaxy Watch 8 Classic em 2026?\n\nNa minha opinião, ainda vale a pena comprar o Galaxy Watch 8 Classic, mas eu esperaria uma oferta mais próxima do que vimos na Black Friday. Algo entre R$ 1.500 e R$ 1.600 já é um bom preço pelo que o relógio oferece.\n\nAcima disso, eu daria preferência ao Galaxy Watch 9, principalmente pela longevidade do aparelho.\n\nContinua após a publicidade\n\nA única ressalva que faço é para quem realmente pretende utilizar a conexão LTE. Nesse caso, acho válido pagar até R$ 1.700 pelo Classic. Afinal, ainda é R$ 100 a menos do que o menor preço encontrado para o Watch 9 de 40 mm com o mesmo recurso, com a vantagem de levar um relógio com acabamento mais sofisticado e o dobro de armazenamento.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/ofG97SYM_hDiHXF42TZb9pBc_rs=/1200x675/smart/filters:format(webp):quality(85)/adb51c8f-9984-4853-9f64-5bb170e4eab2.png",
-    "https://tl.ctcdn.com.br/t8r7mg2Pj8F1CKbCbpQtYrwv9ww=/216x0/89a7f658-cd5f-4037-8cf8-ceb3ae06150d.png",
-    "https://tl.ctcdn.com.br/4tvMYrZMGUb_odSzjnuBkPtiTBA=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Galaxy",
-    "Watch",
-    "8"
-   ],
-   "searches": []
-  },
-  {
-   "id": "amesgta6onlinequandoestrearoquejasabemos",
-   "title": "GTA 6 Online: quando o modo multiplayer vai estrear e o que já sabemos",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/games/gta-6-online-quando-estrear-o-que-ja-sabemos/",
-   "published": "2026-12-20T14:30:00+00:00",
-   "summary": "GTA 6 Online: quando o modo multiplayer vai estrear e o que já sabemos GTA 6 estreou em 19 de novembro para PlayStation 5 e XBOX Series, mas nada de modo online . Por enquanto, os jogadores podem aproveitar apenas a história protagonizada por Jason e Lucia no modo single-player. É difícil acreditar, no entanto, que a Rockstar não irá trazer um modo online para o jogo, visto todo o sucesso que o mu",
-   "score": 2.97,
-   "why": [],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/UceyAmshCgisvNg1_jDxXtzl40U=/1200x675/smart/filters:format(webp):quality(85)/b492a9c2-7f95-426b-a043-b3c3bc6fbf4d.jpg",
-   "text": "GTA 6 Online: quando o modo multiplayer vai estrear e o que já sabemos GTA 6 estreou em 19 de novembro para PlayStation 5 e XBOX Series, mas nada de modo online . Por enquanto, os jogadores podem aproveitar apenas a história protagonizada por Jason e Lucia no modo single-player. É difícil acreditar, no entanto, que a Rockstar não irá trazer um modo online para o jogo, visto todo o sucesso que o multiplayer fez em GTA 5. É quase certo que veremos o modo em GTA 6, porém nada foi oficialmente confirmado pela Rockstar. A produtora tem escondido qualquer vestígio sobre o Online de Leonida , embora informações aqui e ali nos deem uma previsão de quando e como teremos o multiplayer. Vale notar que GTA Online arrecadou uma média de US$ 10 milhões por semana entre setembro de 2025 e abril de 2026 , mesmo 12 anos depois do seu lançamento. A Rockstar definitivamente não vai largar o osso, e é justamente por isso que é possível afirmar que um multiplayer em GTA 6 é quase certo. O Canaltech reuniu tudo o que já sabemos sobre GTA 6 Online e quando o modo multiplayer irá estrear. Por que o online de GTA 6 ainda não chegou? A Rockstar optou por lançar a campanha de GTA 6 antes do modo online. Essa estratégia foi a mesma adotada no lançamento de GTA 5. Na ocasião, a produtora levou duas semanas após o lançamento para trazer o multiplayer . Embora a Rockstar não tenha oficializado o motivo desse gap entre single-player e online, é possível que a produtora tenha optado pelo modelo justamente para aprimorar a campanha e preparar o terreno para o multiplayer. Só lembrando que GTA Online é uma fonte de receita contínua e bilionária da Rockstar, que arrecadou US$ 5 bilhões com o modo na última década . A pergunta não é se GTA 6 Online estará disponível em algum momento, mas quando. Quando GTA 6 Online vai chegar? O modo Online de GTA 6 segue sem data oficial, embora tenhamos pistas que apontam que a versão chega em 2027. Em uma entrevista para a Bloomberg em setembro deste ano, o CEO da Twitch, Dan Clancy, revelou que o multiplayer de GTA 6 estaria disponível no próximo ano . “Passamos muito tempo conversando com a Rockstar sobre os planos deles e também os ajudando a pensar em como eles podem engajar nossos criadores”, afirmou o executivo. “Você vai ver esse grande salto com GTA 6, mas depois um ainda maior no ano que vem, quando eles lançarem o multiplayer.” Outra informação que corrobora um lançamento de GTA 6 Online para 2027 são os arquivos vazados do PS5 que revelam funções multiplayer . Foram encontradas as tags “joinSession”, “launchActivity” e “launchMultiplayerActivity” , que indicam os recursos online. No mais, informações relacionadas à estrutura e a como GTA 6 Online irá funcionar ainda são desconhecidas. A aposta é que a Rockstar use e abuse de conteúdo gerado por usuários , ou UGC para os mais íntimos. A qualidade gráfica da campanha pode ser um grande impeditivo para um lançamento em breve do modo. Enquanto o modo Online não chega, entenda como, depois de 13 anos, a Rockstar entregou um marco para a indústria com GTA 6 . Assistir ao vídeo",
-   "text_source": "rss",
-   "images": [
-    "https://tl.ctcdn.com.br/UceyAmshCgisvNg1_jDxXtzl40U=/1200x675/smart/filters:format(webp):quality(85)/b492a9c2-7f95-426b-a043-b3c3bc6fbf4d.jpg",
-    "https://tl.ctcdn.com.br/airsP55MFVvv27C2KKsG6MpioXU=/0x0/filters:format(webp):quality(85)/969f6b21-8c57-488b-b9a8-576053c44e36.jpg",
-    "https://i.ytimg.com/vi/_yl5ELcmugI/hqdefault.jpg"
-   ],
-   "videos": [
-    "https://www.youtube.com/watch?v=_yl5ELcmugI"
-   ],
-   "keywords": [
-    "6",
-    "Online"
-   ],
-   "searches": []
-  },
-  {
-   "id": "ededistribuicaodecombustiveisdizemfontes",
-   "title": "Raízen Decide Contratar Moelis e Citi para Vender Unidade de Distribuição de Combustíveis, Dizem Fontes",
-   "source": "Forbes",
-   "url": "https://forbes.com.br/forbes-money/2026/12/raizen-decide-contratar-moelis-e-citi-para-vender-unidade-de-distribuicao-de-combustiveis-dizem-fontes/",
-   "published": "2026-12-20T14:20:58+00:00",
-   "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. A Raízen selecionou o Moelis e o Citigroup entre um grupo de 16 bancos devido à familiaridade dessas instituições com a empresa, disse uma das fontes O post Raízen Decide Contratar Moelis e Citi para Vender Unidade de Distribuição de Combustíveis, Dizem Fontes apareceu primeiro em Forbes Brasil .",
-   "score": 2.96,
-   "why": [],
-   "also_in": [],
-   "image": "",
-   "text": "Forbes, a mais conceituada revista de negócios e economia do mundo. A Raízen escolheu contratar os bancos Moelis & Company e Citigroup para vender seu negócio de distribuição de combustíveis e financiamento, segunda duas pessoas familiarizadas com a transação. Procuradas pela Reuters, a Raízen, a Moelis e o Citigroup não comentaram. A venda planejada ocorre após a recente emissão da Raízen da maior restrição extrajudicial do Brasil, que dividiu a empresa em duas: a divisão de distribuição de combustíveis, a Raízen SA, e a produtora de etanol e açúcar agora conhecida como Raízen Energia. Os bancos e a Raízen já chegaram a um acordo sobre a contratação, que ainda precisa ser assinado, disse uma das fontes. Estimativas de outras duas pessoas familiarizadas com o assunto avaliaram o negócio de combustíveis e investimentos entre R$ 40 bilhões e R$ 51 bilhões. A Raízen selecionou o Moelis e o Citigroup entre um grupo de 16 bancos devido à familiaridade dessas instituições com a empresa, disse uma das fontes. A Moelis já havia avaliado os detentores de títulos durante a reestruturação da Raízen, enquanto o Citigroup trabalhava com o grupo em 2025. O post Raízen Decide Contratar Moelis e Citi para Vender Unidade de Distribuição de Combustíveis, Dizem Fontes apareceu primeiro em Forbes Brasil .",
-   "text_source": "rss",
-   "images": [],
-   "videos": [],
-   "keywords": [
-    "Decide",
-    "Contratar",
-    "Moelis"
    ],
    "searches": []
   }
