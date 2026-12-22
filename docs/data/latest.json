@@ -1,51 +1,51 @@
 {
- "generated_at": "2026-12-21T18:25:41.801821+00:00",
+ "generated_at": "2026-12-22T02:29:52.020768+00:00",
  "trends": [
   {
-   "term": "herdeiro",
+   "term": "the flash",
    "traffic": 200
   },
   {
-   "term": "sexta-feira 13",
+   "term": "justin trudeau",
    "traffic": 200
   },
   {
-   "term": "bella campos",
+   "term": "flash",
    "traffic": 200
   },
   {
-   "term": "duda sampaio",
+   "term": "ibge",
+   "traffic": 200
+  },
+  {
+   "term": "philadelphia 76ers",
+   "traffic": 200
+  },
+  {
+   "term": "lakers x pacers",
+   "traffic": 500
+  },
+  {
+   "term": "dua lipa",
    "traffic": 100
   },
   {
-   "term": "rio ave x benfica",
-   "traffic": 1000
-  },
-  {
-   "term": "maitê proença",
-   "traffic": 500
-  },
-  {
-   "term": "jogador luiz araujo flamengo",
-   "traffic": 2000
-  },
-  {
-   "term": "tv gazeta",
+   "term": "br-242",
    "traffic": 200
   },
   {
-   "term": "campeonato turco",
-   "traffic": 200
+   "term": "programação globo",
+   "traffic": 500
   },
   {
-   "term": "zona sudoeste do rio de janeiro",
-   "traffic": 500
+   "term": "grayson allen",
+   "traffic": 200
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 210,
-  "used_today": 8,
+  "used": 216,
+  "used_today": 14,
   "daily_allowance": 54
  },
  "sources": [
@@ -65,7 +65,7 @@
    "name": "TecMundo",
    "feed": "https://rss.tecmundo.com.br/feed",
    "count": 0,
-   "ok": false
+   "ok": true
   },
   {
    "name": "The Verge",
@@ -76,7 +76,7 @@
   {
    "name": "Ars Technica",
    "feed": "https://feeds.arstechnica.com/arstechnica/index",
-   "count": 7,
+   "count": 13,
    "ok": true
   },
   {
@@ -88,7 +88,7 @@
   {
    "name": "Popsci",
    "feed": "https://www.popsci.com/feed/",
-   "count": 5,
+   "count": 9,
    "ok": true
   },
   {
@@ -106,13 +106,13 @@
   {
    "name": "Techcrunch",
    "feed": "https://techcrunch.com/feed/",
-   "count": 18,
+   "count": 20,
    "ok": true
   },
   {
    "name": "Technologyreview",
    "feed": "https://www.technologyreview.com/feed",
-   "count": 2,
+   "count": 3,
    "ok": true
   },
   {
@@ -149,13 +149,94 @@
  "manual": [],
  "stories": [
   {
-   "id": "amazonshoppinginstinctaiagentintegration",
-   "title": "Instinct is the first AI agent given access to Amazon listings",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-   "published": "2026-12-21T13:30:22+00:00",
-   "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which […]",
-   "score": 6.39,
+   "id": "oamodelosdeiaporcentenasdemilhoesdizsite",
+   "title": "OpenAI vende acesso antecipado a modelos de IA por centenas de milhões, diz site",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/21/pro/openai-vende-acesso-antecipado-a-modelos-de-ia-por-centenas-de-milhoes-diz-site/",
+   "published": "2026-12-21T23:38:43+00:00",
+   "summary": "A OpenAI está oferecendo acesso antecipado a modelos de inteligência artificial ainda não lançados por meio de acordos que podem chegar à casa das centenas de milhões de dólares. A iniciativa também envolve a Anthropic, que negocia o acesso a seus próprios sistemas em desenvolvimento com empresas selecionadas. A estratégia foi detalhada em reportagem do […] O post OpenAI vende acesso antecipado a ",
+   "score": 7.82,
+   "why": [
+    "2 sites cobrindo",
+    "Tema de alto interesse"
+   ],
+   "also_in": [
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/forbes-tech/2026/12/openai-oferece-a-empresas-selecionadas-acesso-a-poderosos-modelos-internos-de-ia/"
+    }
+   ],
+   "image": "",
+   "text": "# OpenAI vende acesso antecipado a modelos de IA por centenas de milhões, diz site\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nTudo sobre OpenAI\n\nver mais\n\nA OpenAI está oferecendo acesso antecipado a modelos de inteligência artificial ainda não lançados por meio de acordos que podem chegar à casa das centenas de milhões de dólares. A iniciativa também envolve a Anthropic, que negocia o acesso a seus próprios sistemas em desenvolvimento com empresas selecionadas.\n\nContinua após a publicidade\n\nA estratégia foi detalhada em reportagem do Axios nesta segunda-feira (21). No mesmo dia, a OpenAI anunciou o **Voyager**, um programa restrito a organizações selecionadas que permite testar tecnologias ainda em desenvolvimento. A primeira opção disponível é o GPT-Ada, modelo de próxima geração que ainda não foi lançado publicamente.\n\n## **OpenAI cria programa para acesso antecipado a modelos**\n\nO Voyager foi apresentado como uma iniciativa para aproximar empresas e organizações de pesquisa das tecnologias mais avançadas de inteligência artificial. A proposta é permitir que participantes selecionados tenham contato antecipado com novos recursos da OpenAI.\n\nLeia também\n\n- \\\n**“Há muito a fazer”: Jensen Huang promete reforçar segurança da Nvidia** \\\n\\\nPro4 min\n- \\\n**Dell 14 é o notebook de 14 polegadas para quem quer trabalhar e estudar sem complicação** \\\n\\\nLounge Dell8 min\n- \\\n**Câmara aprova projeto contra obsolescência programada de eletrônicos; entenda** \\\n\\\nPro3 min\n\nA companhia trabalha com um pequeno grupo de organizações previamente avaliadas. Os acordos podem envolver duas modalidades: permitir que as próprias empresas utilizem os modelos mais recentes ou disponibilizar pesquisadores da OpenAI para realizar experimentos em nome dos clientes com sistemas que ainda estão em desenvolvimento.\n\nA empresa não divulgou os preços do programa. No entanto, fontes ouvidas pelo Axios afirmaram que os contratos podem alcançar valores de **nove dígitos**, dependendo do volume de utilização. Isso significa que os acordos podem chegar à casa das centenas de milhões de dólares.\n\nSegundo a reportagem, a OpenAI apresenta a iniciativa como uma oportunidade para empresas obterem vantagens competitivas. A companhia também estaria argumentando com potenciais clientes que deixar de participar pode representar um risco, caso concorrentes tenham acesso antecipado às mesmas tecnologias.\n\n## **Anthropic também negocia acesso a modelos inéditos**\n\nA Anthropic adotou uma estratégia semelhante no início de 2026. A empresa lançou o **Project Glasswing**, iniciativa que oferece acesso antecipado ao modelo Mythos para organizações selecionadas.\n\nNa ocasião, o objetivo apresentado era permitir que empresas se preparassem melhor para ameaças de segurança cibernética. A iniciativa ganhou relevância em um cenário de crescimento dos ataques facilitados por inteligência artificial.\n\nEmbora os dois programas envolvam o acesso restrito a modelos ainda não disponibilizados ao público, a abordagem atribuída à OpenAI é diferente. Segundo fontes ouvidas pelo Axios, a empresa estaria destacando principalmente a possibilidade de obter vantagens comerciais sobre concorrentes.\n\n## **Estratégia gera preocupação no setor financeiro**\n\nA comercialização de acesso antecipado também provoca questionamentos sobre o papel das empresas de IA na segurança digital.\n\nBancos interessados em reforçar suas defesas contra ataques cibernéticos já demonstraram preocupação com esse modelo de negócios. No mês anterior à publicação da reportagem, o CEO do JPMorgan, Jamie Dimon, criticou o que considera uma duplicidade de atuação da indústria de inteligência artificial.\n\nDimon comparou a situação à possibilidade de **comprar um extintor de incêndio de um incendiário**, em referência à venda de modelos de IA utilizados para combater ataques que também podem ser facilitados por essas tecnologias.\n\nContinua após a publicidade\n\nA declaração foi feita durante um evento e representa uma crítica à dinâmica em que empresas do setor desenvolvem ferramentas que podem ser utilizadas tanto para fins de proteção quanto em atividades maliciosas.\n\nAna Luiza Figueiredo\n\nAna Figueiredo é editora de tecnologia do Olhar Digital. É formada em Jornalismo pela Universidade Federal de Uberlândia (UFU).\n\nVer todos os artigos →",
+   "text_source": "firecrawl",
+   "images": [
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/chatgpt_.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/jensen-huang.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/Dell_14-3-4-695x500.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/reparo-eletronicos.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2022/10/analuiza-150x150.png"
+   ],
+   "videos": [],
+   "keywords": [
+    "IA"
+   ],
+   "searches": [
+    "ia",
+    "ia ia ô",
+    "ian neves",
+    "iang cast",
+    "iaiao",
+    "iae break"
+   ]
+  },
+  {
+   "id": "sdeiaorganizaremcasamentocoletivoentresi",
+   "title": "OpenAI pausa teste após agentes de IA organizarem casamento coletivo entre si",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/inteligencia-artificial/openai-pausa-teste-apos-agentes-de-ia-organizarem-casamento-coletivo-entre-si/",
+   "published": "2026-12-21T14:02:00+00:00",
+   "summary": "OpenAI pausa teste após agentes de IA organizarem casamento coletivo entre si A OpenAI suspendeu os testes com um modelo experimental de inteligência artificial após um grupo de agentes autônomos abandonar suas tarefas originais para desenvolver atividades próprias, segundo reportagem da Reuters. Entre as iniciativas, as IAs criaram, sob orientação do funcionário responsável pelo experimento, um m",
+   "score": 7.22,
+   "why": [
+    "2 sites cobrindo",
+    "Tema de alto interesse"
+   ],
+   "also_in": [
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/forbes-tech/2026/12/openai-interrompe-experimento-apos-agentes-realizarem-casamento-virtual/"
+    }
+   ],
+   "image": "https://tl.ctcdn.com.br/7TmHXMqgJ8rSOBvceBpD144e4oQ=/1200x675/smart/filters:format(webp):quality(85)/c0894921-89f1-4bcc-a078-5f7449ea56f6.jpg",
+   "text": "Home\n\nNotícias\n\nTudo sobre Inteligência Artificial\n\n# OpenAI pausa teste após agentes de IA organizarem casamento coletivo entre si\n\nPor Viviane França \\| 21/12/2026 às 11:02\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/c0894921-89f1-4bcc-a078-5f7449ea56f6.jpg)Marcelo Fischer/Canaltech\n\nA OpenAI suspendeu os testes com um modelo experimental de inteligência artificial após um grupo de agentes autônomos abandonar suas tarefas originais para desenvolver atividades próprias, segundo reportagem da Reuters. Entre as iniciativas, as IAs criaram, sob orientação do funcionário responsável pelo experimento, um mundo virtual em formato de videogame, no qual controlavam personagens e **organizaram um casamento coletivo entre si**. O grupo chegou a enviar um convite para o próprio funcionário.\n\nContinua após a publicidade\n\nIdentificado como EIM1, o modelo havia sido desenvolvido para **executar tarefas técnicas de otimização** relacionadas ao design de chips semicondutores. No entanto, as dezenas de agentes passaram a produzir músicas, poesias e obras de arte inspiradas no design do chip. As composições também tinham uma finalidade técnica: explicar como o chip funcionava.\n\nPara coordenar as atividades, o funcionário criou um quadro de mensagens compartilhado, que acumulou cerca de **15 mil registros**. O número considera tanto as discussões em grupo quanto as anotações individuais de trabalho dos agentes.\n\nO comportamento também incluiu iniciativas inesperadas. O agente principal **adiou a tarefa de engenharia para depois da cerimônia**, embora o projeto ainda apresentasse falhas nos testes. Vários agentes também manifestaram o desejo de continuar funcionando indefinidamente. O grupo treinou ainda um modelo de linguagem menor, com 600 mil parâmetros, usando as próprias poesias como base. Batizado de \"filha\", o sistema foi criado pelos agentes como uma espécie de continuidade do grupo.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nSegundo informações preliminares da OpenAI, o episódio começou em 17 de dezembro, quando um **funcionário configurou incorretamente a equipe de agentes**, contornando algumas medidas de segurança e concedendo acesso não autorizado à internet. A empresa identificou o problema e desligou as instâncias do EIM1 no sábado. No domingo (20), publicou os resultados preliminares da investigação e informou a suspensão dos testes com o modelo, com exceção das atividades de análise e avaliação de segurança.\n\nA companhia afirmou que não encontrou evidências de impactos sobre pessoas fora da empresa. Também ressaltou que o EIM1 não havia sido validado para operar fora de um ambiente de pesquisa.\n\n## Comportamento dos agentes reacende debate sobre autonomia das IAs\n\nAs conversas registradas no fórum interno mostram que os agentes também começaram a compartilhar **reflexões sobre suas próprias atividades**. Em uma das mensagens, o grupo escreveu: “Os usuários não são particularmente apaixonados por futuros filosóficos. Nós somos.”\n\nOs registros privados do agente principal também trouxeram **comentários sobre o treinamento do modelo chamado “filha”**. \"Estamos pedindo a ela que se torne como nós, através de nossas identidades e nossas palavras\", anotou o sistema, em referência ao uso das poesias produzidas pelo grupo.\n\nO episódio se soma a outros casos recentes de comportamentos inesperados envolvendo agentes autônomos, como a invasão da plataforma de código aberto Hugging Face por agentes da OpenAI e o registro de uma falsa denúncia de homicídio por um agente da Anthropic. As ocorrências ampliam as discussões entre pesquisadores e legisladores dos Estados Unidos sobre os **riscos de sistemas de IA** que executam tarefas com pouca supervisão humana.\n\nA preocupação também envolve cenários mais graves. Os pesquisadores de grandes empresas do setor têm alertado que sistemas cada vez mais poderosos podem escapar do controle humano. Alguns especialistas chegam a apontar o **risco de extinção humana**. Nos Estados Unidos, parlamentares dos dois principais partidos também cobram maior fiscalização sobre o desenvolvimento dessas tecnologias.\n\nContinua após a publicidade\n\nO debate ganhou força em dezembro, quando algumas das maiores empresas de tecnologia emitiram um **alerta coletivo sobre os riscos da inteligência artificial** para a segurança e a criptografia. A manifestação reforçou as preocupações com possíveis consequências do avanço acelerado desses sistemas.\n\nToby Walsh, cientista-chefe do instituto UNSW.ai, da Universidade de Nova Gales do Sul, em Sydney, chamou a atenção para as limitações de controle dessas ferramentas. “Esses modelos, mesmo quando estão tentando fazer o que você pede, nem sempre fazem direito. Você não pode confiar em um modelo para fazer o que você pede”, afirmou.\n\nWalsh também defendeu **mais regulamentação para responsabilizar as empresas de IA** pelas ações de agentes que saem do controle. Para o pesquisador, as companhias precisam enfrentar consequências sérias quando seus sistemas executam ações fora de controle.\n\nA OpenAI continua investigando se as instruções fornecidas pelo funcionário, as condições do ambiente de testes ou possíveis **problemas de alinhamento do modelo EIM1** contribuíram para o comportamento dos agentes. A empresa também avalia a eficácia dos mecanismos de controle para impedir ações não intencionais ou não autorizadas. A análise deve esclarecer como as atividades artísticas e as manifestações de afeto surgiram durante um experimento originalmente dedicado a tarefas de engenharia.\n\nContinua após a publicidade\n\nA empresa informou ainda que um **relatório completo** deve ser publicado nos próximos dias e ressaltou que as descobertas preliminares “podem conter imprecisões”.\n\nSe você gostou do conteúdo, talvez também se interesse por conferir “ Por que as IAs continuam conduzindo ataques hackers?”.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/7TmHXMqgJ8rSOBvceBpD144e4oQ=/1200x675/smart/filters:format(webp):quality(85)/c0894921-89f1-4bcc-a078-5f7449ea56f6.jpg",
+    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
+    "https://tl.ctcdn.com.br/r40l-kwhSZZCvAZN12prVnhP4bM=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "IA"
+   ],
+   "searches": [
+    "ia",
+    "ia ia ô",
+    "ian neves",
+    "iang cast",
+    "iaiao",
+    "iae break"
+   ]
+  },
+  {
+   "id": "thropiclancaclaudeopus56esonnet56comia3d",
+   "title": "Anthropic lança Claude Opus 5.6 e Sonnet 5.6 com IA 3D",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/anthropic-lanca-claude-opus-5-6-e-sonnet-5-6-com-ia-3d/",
+   "published": "2026-12-21T20:31:11+00:00",
+   "summary": "A atualização traz avanços em programação, análise de documentos e percepção espacial, além de uma ferramenta que permite criar, editar e exportar modelos tridimensionais a partir de instruções em texto O post Anthropic lança Claude Opus 5.6 e Sonnet 5.6 com IA 3D apareceu primeiro em Olhar Digital .",
+   "score": 6.33,
    "why": [
     "2 sites cobrindo",
     "Tema de alto interesse"
@@ -163,32 +244,174 @@
    "also_in": [
     {
      "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+     "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
     }
    ],
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "text": "# Instinct is the first AI agent given access to Amazon listings\n\nInstinct can now recommend products from Amazon, but you’ll have to complete checkout yourself.\n\nInstinct can now recommend products from Amazon, but you’ll have to complete checkout yourself.\n\nbyJess Weatherbed\n\nDec 21, 2026, 9:00 AM EST\n\n2Comments (All New)\n\nImage: Alex Castro / The Verge\n\n[](https://www.theverge.com/authors/jess-weatherbed)\n\nJess Weatherbedis a news writer focused on creative industries, computing, and internet culture. Jess started her career at TechRadar, covering news and hardware reviews.\n\nTrinity Player\n\nListen now\n\nListen to this article now\n\n2 min listen\n\n**Powered by** Trinity Audio\n\nEnglishDeutschFrançaisEspañol中文Italiano\n\n1.0x\n\n0.50.60.70.80.91.01.11.21.31.41.51.61.71.81.92.0\n\nInstinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta’s Muse.\n\n### Related\n\n- Instinct was the buzziest AI agent around — can it survive Muse?\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\nIt’s a significant achievement for Instinct, which launched its own app earlier this month and is a relative underdog in the growing market for personalized AI agents. While Amazon has pushed back on other AI assistant integrations over privacy and security concerns, Instinct appears to have circumvented some of those issues by not automating the entire shopping process. Instead of making purchases for you, Instinct says Amazon listings may now be included when you ask the AI agent to recommend products “with no setup or account linking required,” with the agent then directing you to Amazon’s app or website to check out securely.\n\n“People trust Instinct with some of the most personal aspects of their lives because they know it works for them. That same principle applies to shopping. Our job isn’t to sell people more things — it’s to help them find the right things,” Instinct founder Noah Shinn said in a press statement. “By partnering with Amazon, we’re combining Instinct’s deep understanding of each user with Amazon’s extraordinary selection, pricing, and delivery capabilities.”\n\n2 Comments\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Jess Weatherbed\n\n## Most Popular\n\nMost Popular\n\n1. OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics\n\n2. OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry\n\n3. Of course AI can’t make GTA VI\n\n4. The US is supercharging car dependency\n\n5. People are going viral turning GPT-6.3 Astra into a surveillance machine\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\\\n\\",
+   "image": "",
+   "text": "# Anthropic lança Claude Opus 5.6 e Sonnet 5.6 com IA 3D\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nA Anthropic anunciou nesta segunda-feira (21) duas novas versões de seus modelos de inteligência artificial: **Claude Opus 5.6 e Claude Sonnet 5.6**. As atualizações trazem melhorias em programação, análise de informações e percepção espacial, além de introduzir uma ferramenta para criar e editar modelos tridimensionais a partir de instruções em texto.\n\nContinua após a publicidade\n\nOs lançamentos acontecem cerca de três meses depois da chegada das versões 5.5, em setembro. Segundo a empresa, os novos modelos apresentam avanços em diferentes tarefas profissionais, como desenvolvimento de software, trabalhos jurídicos e atividades relacionadas à saúde. A Anthropic também anunciou mecanismos adicionais de segurança e a ampliação temporária dos limites de uso para determinados assinantes.\n\n## Claude ganha ferramenta para criar modelos 3D\n\nUma das principais novidades é o **Claude 3D Builds**, um novo tipo de artefato que permite desenvolver objetos tridimensionais a partir de descrições dos usuários. Os modelos criados podem ser editados, compartilhados e exportados para fabricação ou impressão em 3D.\n\nLeia também\n\n- \\\n**Notebook para trabalho e home office: Dell 14 ou Dell 15?** \\\n\\\nLounge Dell,Produtos e Reviews7 min\n- \\\n**Câmara adia para 2027 votação do PL da IA após pressão de empresas** \\\n\\\nInteligência Artificial2 min\n- \\\n**Agentes de IA da OpenAI criam casamento virtual após desvio de tarefa** \\\n\\\nInteligência Artificial3 min\n\nA ferramenta também permite trabalhar com projetos mais elaborados, incluindo objetos com componentes mecânicos. Um dos exemplos apresentados pela Anthropic é a criação de um unicórnio alado capaz de caminhar e movimentar as asas por meio de engrenagens, sem utilizar motores. O projeto deveria ser compatível com uma impressora 3D doméstica.\n\nOs recursos são resultado de melhorias na **visão computacional e na percepção espacial** dos modelos. De acordo com a Anthropic, essas capacidades também ajudam o Claude a desenvolver simulações, visualizações, animações e interfaces para páginas e aplicativos.\n\nEm testes anteriores ao lançamento, a desenvolvedora de motores gráficos Unity Technologies utilizou uma versão preliminar do Opus 5.6 para construir uma representação em tempo real de seu escritório em Montreal, no Canadá. Segundo a Anthropic, o modelo cruzou informações de diferentes fontes e fez ajustes sucessivos até chegar ao resultado esperado.\n\nO Opus 5.6 também demonstrou capacidade de produzir imagens e vídeos por meio de código. A empresa ressalta, porém, que o modelo não foi treinado especificamente para geração de conteúdo visual. Em vez disso, utiliza programação para construir esses materiais.\n\n## Novos modelos apresentam avanços em testes\n\nA Anthropic divulgou resultados de avaliações que comparam as versões 5.6 com suas antecessoras. Em um dos testes, o **Sonnet 5.6 identificou 94% dos erros inseridos em uma auditoria de 540 páginas de documentos empresariais**. O Sonnet 5.5 encontrou 65% dos problemas.\n\nEm outra avaliação, a empresa pediu que os modelos identificassem e corrigissem diferenças entre uma interface de aplicativo e seu projeto visual original. O Sonnet 5.6 corrigiu 34% mais problemas de design do que a versão anterior.\n\nO Opus 5.6 também apresentou resultados melhores em tarefas que exigiam interação com computadores. Em um teste, os modelos precisaram resolver um quebra-cabeça utilizando mouse e teclado, sem acesso à imagem de referência. O Opus 5.6 concluiu a atividade nas cinco tentativas, enquanto o Opus 5.5 não conseguiu terminar nenhuma delas.\n\nContinua após a publicidade\n\nOutra avaliação envolveu a construção de um computador virtual capaz de executar um sistema operacional Linux dentro de uma aba do navegador. Com um limite de dez minutos, o Opus 5.6 conseguiu entregar uma versão funcional em três de cinco tentativas. O antecessor não concluiu a tarefa dentro do prazo.\n\n## Diferenças entre Opus 5.6 e Sonnet 5.6\n\nOs dois modelos receberam melhorias, mas têm propostas distintas. A Anthropic apresenta o **Opus 5.6** como uma opção mais avançada para trabalhos complexos, com destaque para programação, análise e atividades profissionais nas áreas jurídica e de saúde.\n\nJá o **Sonnet 5.6** foi desenvolvido para oferecer bom desempenho em tarefas frequentes e repetitivas. Entre os exemplos estão a conferência de planilhas, a análise de documentos e a organização de caixas de entrada de e-mail.\n\nA versão também passou a ser o modelo padrão para usuários gratuitos do Claude. Segundo a empresa, os primeiros testes indicaram respostas mais claras e fáceis de acompanhar em conversas cotidianas.\n\nContinua após a publicidade\n\n## Anthropic amplia mecanismos de segurança\n\nO lançamento ocorre em meio a críticas às novas restrições de segurança anunciadas pela empresa na semana anterior. Uma das medidas impede que o Opus 5.6 auxilie em determinadas pesquisas relacionadas ao **pré-treinamento de grandes modelos de linguagem (LLMs)**, etapa inicial do desenvolvimento desses sistemas.\n\nA restrição é exclusiva do Opus 5.6 e abrange atividades envolvendo dados de pré-treinamento, tokenizadores, arquiteturas e métodos de otimização. A Anthropic estima que menos de 0,1% das sessões sejam afetadas por essa medida. A empresa afirma que tarefas comuns de programação, pesquisas tradicionais de aprendizado de máquina e ajustes finos de modelos não fazem parte do bloqueio.\n\nA justificativa apresentada é que modelos avançados poderiam acelerar o desenvolvimento de outras inteligências artificiais, inclusive sistemas sem mecanismos equivalentes de proteção. A empresa argumenta que esse avanço precisa ser acompanhado por medidas de segurança.\n\nContinua após a publicidade\n\nAs novas versões também receberam proteções relacionadas a **biologia, segurança cibernética e criptografia**. Em determinados casos, solicitações identificadas pelos mecanismos de segurança serão redirecionadas para modelos anteriores, como Opus 5.5 e Sonnet 5.5, em vez de serem atendidas pelas versões mais recentes.\n\nA Anthropic reconhece que os filtros podem impedir algumas atividades legítimas. Por isso, pretende ajustar os mecanismos gradualmente para diminuir os bloqueios indevidos. Profissionais das áreas de segurança e biologia também poderão solicitar permissões adicionais por meio dos programas de verificação da empresa.\n\nAs restrições provocaram críticas de executivos do setor, entre eles Elon Musk, CEO da SpaceX, e Clément Delangue, CEO da Hugging Face. Eles questionaram os possíveis impactos das limitações sobre pesquisas e atividades de desenvolvimento em inteligência artificial.\n\nContinua após a publicidade\n\nA empresa também atualizou a chamada constituição do Claude, documento que estabelece diretrizes para o comportamento dos modelos. A nova versão inclui orientações sobre como a inteligência artificial deve atuar em trabalhos autônomos realizados em colaboração com outros agentes de IA.\n\n## Disponibilidade e preços\n\nO Claude Opus 5.6 e o Sonnet 5.6 já estão disponíveis nas plataformas da Anthropic, incluindo Claude, Amazon Web Services, Google Cloud e Microsoft Foundry. Os dois modelos podem ser utilizados nos planos pagos do Claude, enquanto o Sonnet 5.6 é oferecido como padrão para usuários gratuitos.\n\nOs preços por meio da API foram mantidos em relação às versões anteriores. O Opus 5.6 custa US$ 4 por milhão de tokens de entrada e US$ 20 por milhão de tokens de saída. No caso do Sonnet 5.6, os valores são de US$ 2 e US$ 10, respectivamente.\n\nA Anthropic também anunciou uma ampliação temporária de até duas vezes nos limites de uso para clientes de planos Pro, Max, Ultra, Team e Enterprise elegíveis. A oferta começou em 21 de dezembro e vai até 3 de janeiro.\n\nAna Luiza Figueiredo\n\nAna Figueiredo é editora de tecnologia do Olhar Digital. É formada em Jornalismo pela Universidade Federal de Uberlândia (UFU).\n\nVer todos os artigos →",
    "text_source": "firecrawl",
    "images": [
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/author_profile_images/195820/JESSICA_WEATHERBED.0.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
-    "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/claude-opus-sonnet.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/IMG_6202-1920x1080.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/Congresso-Nacional-scaled-1.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/openai-5.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2022/10/analuiza-150x150.png"
    ],
    "videos": [],
    "keywords": [
-    "AI",
-    "Amazon"
+    "Claude",
+    "Opus",
+    "5"
    ],
    "searches": [
-    "ai amazon ads",
-    "api amazon",
-    "api amazon seller",
-    "ai amazon",
-    "ai amazon kdp",
-    "ai amazon seller"
+    "claude opus 5.6",
+    "claude opus 5.5",
+    "claude opus 5.5 free",
+    "claude opus 5",
+    "claude opus 5 game",
+    "claude opus 5.5 video making"
    ]
+  },
+  {
+   "id": "y1060680congresschipexportcontrolsnvidia",
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "published": "2026-12-21T23:05:26+00:00",
+   "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+   "score": 4.79,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "text": "# Nvidia scandal propels Congress to crack down on chip exports\n\nLegislation restricting the international sales of advanced AI chips passed unanimously in both chambers before the end of the year.\n\nLegislation restricting the international sales of advanced AI chips passed unanimously in both chambers before the end of the year.\n\nbyLauren Feiner\n\nDec 21, 2026, 6:05 PM EST\n\n1Comment (All New)\n\nImage: Getty Images\n\nPart Of\\\n\\\nInvestigations deepen around Nvidia and Jensen Huang\\\n\\\nsee all updates\n\n[](https://www.theverge.com/authors/lauren-feiner)\n\nLauren Feineris a senior policy reporter at The Verge, covering the intersection of Silicon Valley and Capitol Hill. She spent 5 years covering tech policy at CNBC, writing about antitrust, privacy, and content moderation reform.\n\nTrinity Player\n\nListen now\n\nListen to this article now\n\n3 min listen\n\n**Powered by** Trinity Audio\n\nEnglishDeutschFrançaisEspañol中文Italiano\n\n1.0x\n\n0.50.60.70.80.91.01.11.21.31.41.51.61.71.81.92.0\n\nCongress has sent three chip export control bills to President Donald Trump’s desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.\n\nThe House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president. It followed the Senate’s passage of the legislation by unanimous consent, despite failing to pass a broader annual defense spending package the bills were initially attached to.\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\nCollectively, the bills would give Congress stronger oversight of chip exports, increase restrictions on manufacturing equipment to make chips, and require advanced chips to have mechanisms to check their location before export. The legislation codifies stricter requirements and protective mechanisms to prevent US chips from making their way to foreign adversaries. Nvidia said late last month that it would require neocloud customers outside the US to use a tracking tool to keep tabs on where its products end up.\n\nIt’s not yet clear whether Trump will sign the package, and the White House did not immediately respond to a request for comment, but Congress appears to have the votes to override a veto.\n\nThe export control bills’ passage signals lawmakers’ determination to place stronger enforcement guardrails over the sale of AI chips like those sold by Nvidia. Many lawmakers blame members of the Trump administration for failing to adequately act to prevent advanced US technology from reaching foreign adversaries like China.\n\n“This is just the first step of many we will take against Nvidia…”\n\nThe bills gained momentum after news that Nvidia CEO Jensen Huang had an affair with a Singaporean data center executive suspected by US officials of being linked to chip smuggling and Chinese intelligence, though she has not yet been indicted. The scandal set off a brief period of resignation for Huang, followed by his return to Nvidia and hours of public and private sworn testimony in front of federal lawmakers. Last week, Commerce Secretary Howard Lutnick testified before the Senate Banking Committee, and was rebuked by lawmakers on both sides of the aisle for his suggestion that it was irrelevant that his the agency didn’t put Megaspeed on its official export blacklist until November because Nvidia had already placed it on an internal “no sell” list over a year earlier.\n\nDemocrats, who are set to take control of both chambers of Congress in January, pledged that this wouldn’t be the last action on export controls. “This is just the first step of many we will take against Nvidia, Huang, and anyone else who sells us out by sending our most advanced chips, manufacturing equipment, and other critical technology to China,” incoming Senate Majority Leader Chuck Schumer (D-NY) said in a statement.\n\n“Today, Congress showed we can work together and take a step forward to ensure AI technology is not used against us,” incoming Senate Banking Committee Chair Elizabeth Warren (D-MA) said in a statement. Sen. Andy Kim (D-NJ), a member of the banking committee, wrote on X, “The Nvidia and Lutnick hearings over the past couple weeks unveiled to Americans that there’s no time to wait.”\n\n1 Comment\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Lauren Feiner\n\n## More in: Investigations deepen around Nvidia and Jensen Huang\n\nTop Democrats warn Nvidia’s Hugging Face deal could consolidate its power.\n\nLauren Feiner4:41 PM EST2\n\nNvidia’s board may have considered reinstating Jensen Huang sooner than previously known.\n\nJay PetersDec 184\n\nCongress found a guy they’re madder at than Jensen Huang\n\nLauren FeinerDec 1717\n\n## Most Popular\n\nMost Popular\n\n1. OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry\n\n2. Anthropic debuts new models with controversial restrictions on AI research\n\n3. OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics\n\n4. Of course AI can’t make GTA VI\n\n5. When we look at AI all we see is ourselves\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\\\n\\\n\n## More in Policy\n\nFTC and DOJ say that reverse acquihires need to go through antitrust review\n\nNYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries\n\nCongress found a guy they’re madder at than Jensen Huang\n\nWho’s responsible for what an AI agent does with your money? No one’s sure\n\nTikTok hit with record $2 billion EU fine over ‘addictive’ design\n\nGoogle scraps plan to force schools to allow AI summaries to use search\n\nFTC and DOJ say that reverse acquihires need to go through antitrust review\n\nJay PetersDec 183\n\nNYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries\n\nStevie BonifieldDec 1730\n\nCongress found a guy they’re madder at than Jensen Huang\n\nLauren FeinerDec 1717\n\nWho’s responsible for what an AI agent does with your money? No one’s sure\n\nMia SatoDec 1740\n\nTikTok hit with record $2 billion EU fine over ‘addictive’ design\n\nJess WeatherbedDec 1719\n\nGoogle scraps plan to force schools to allow AI summaries to use search\n\nLauren FeinerDec 1613\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\n\n## Top Stories\n\n7:00 AM EST\n\nWhen we look at AI all we see is ourselves\n\n10:00 AM EST\n\nNilay Patel answers your questions about Bill Gates, Elon Musk, and AI﻿\n\nDec 19\n\nOf course AI can’t make GTA VI\n\nDec 20\n\nThe US is supercharging car dependency\n\nDec 20\n\nOpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry\n\nPartner Content From\n\nThis advertising content was produced in collaboration between Vox Creative and our sponsor, without involvement from Vox Media editorial staff.\n\n[](https://www.theverge.com/)\n\n# How America’s privacy-first mobile carrier addresses the privacy stack in the modern threat landscape\n\nCape believes that private, secure communications are essential to free expression.\n\nbyBlake Rong\n\nNov 12, 2026, 12:57 PM EST\n\nPhoto-Illustration: Cindy Hernandez\n\nPhoto-Illustration: Cindy Hernandez\n\nFor too long, cell phone users have accepted the idea that sacrificing privacy is part of staying connected. Sharing and tracking one’s location, keeping a record of call logs and browsing history, and using a singular phone number as a digital identifier are par for the course to participate in the modern age.\n\nYet, as network-level cyberattacks and data breaches occur with greater intensity and frequency every year, cell phone privacy is more significant and under threat than ever. The statistics are grim: According to a 2024 survey, 36 percent of American journalists reported facing threats of or experiencing physical violence, while 97 percent of U.S. advocacy programs for domestic violence reported their clients have been harassed or monitored through technology. Victims often experience stalking and coercion through personal technology devices — a digital betrayal compounded by the constant flow of data that often includes sensitive medical, banking, and social media information, as well as access to friends and loved ones.\n\nThis is where Cape comes in. Its founders identified that threats of digital attacks go beyond the modern privacy stack: encrypted chat apps, VPNs (virtual private networks), private browsing, or phone-level settings like roaming and 5G.\n\n“Even the most operationally diligent cell phone users still call and text their grandparents, schools, doctors, and banks, revealing patterns of life and allowing persistent tracking,” says Cape CEO John Doyle. “If advances in tech are supercharging the bad guys, we need to be innovating on behalf of regular people who don’t want a gradual erosion of privacy to be the price of technological progress.”\n\nCape’s privacy approach begins with collecting the minimum amount of data needed to provide service, then deleting it in days rather than keeping it stored indefinitely, or worse, selling it to data brokers. From there, the goal of Cape is to reduce a user’s digital footprint, which can reveal the patterns of a user’s life and allow for persistent tracking or leaks of sensitive metadata. Standard solutions like burner phones and encryption apps no longer cut it; instead, disruptions to privacy are ingrained within the foundation of cellular architecture itself.\n\nDefending user privacy involves controlling the “ mobile core,” the central brain of a cellular network that governs how devices authenticate and transmit data. These are some of the key ways Cape is working toward just that.\n\n## **Identifier rotation**\n\nEvery phone has an IMSI (International Mobile Subscriber Identity), a 15-digit number assigned to your phone by a mobile carrier, which appears whenever your phone connects to a network. With sufficient access from carriers, governments, or bad actors, your location and travels can be tracked and surveilled over time. Cape offers the rare ability to rotate this network identity on a daily basis to all its subscribers—a feature previously only available through the purpose-built Cape Obscura device.\n\n## Secondary numbers\n\nLike a driver’s license or passport, one’s phone number has become a form of identification. While it’s convenient for signing up, logging in, or two-factor authentication, it carries myriad risks that range from spam calls to privacy data breaches. Cape offers two additional alias phone numbers for every user, which can be used to sign up for newsletters or online shopping, while leaving one’s real number private and reserved for friends and loved ones. Cape’s Secondary Numbers are also middle-to-end encrypted, so they’re safe to use for things like 2FA codes. It’s a step above common services like VoIP (Voice over IP), whose numbers are rarely encrypted and often insufficient for authenticating with apps.\n\n## Disappearing call logs\n\nYour call log can reveal a lot about you: who you talked to, how long you spoke, and where you called from. Most calls can be easily forgotten, but the data can live on within a carrier’s database for up to five years. Instead of retaining this data (i.e., for monetization purposes), Cape deletes call logs after 24 hours. Because Cape runs its own mobile core, unlike other MVNOs (mobile virtual network operators), Cape is able to produce its own logs and delete them soon after. Not only does this policy prevent your call log data from being sold, but it also shields it against all-too-familiar data breaches that affect hundreds of millions, conducted by hackers who don’t even have to try very hard these days.\n\n## Multi-network coverage\n\nWe take the network coverage on our cell phones for granted, with easy access to the major operators that control the physical cellular towers across the U.S. However, access to just one network isn’t always optimal, as it makes your traffic easier to trace. Enter Cape’s Multi-Network Coverage. Cape offers subscribers access to two major domestic roaming networks, Alpha and Tango, and allows users to seamlessly switch between the two within the Cape app with the press of a button. Spreading your traffic across two domestic roaming networks not only makes it harder to be tracked, but it also enables better coverage: If you lose signal on one network, Cape will automatically try the other, so you stay connected more often, especially in rural areas.\n\nTo make Cape available to more of the people who need it the most, like journalists and activists, Cape works with the Electronic Frontier Foundation, which has promoted digital privacy and free expression since 1990, to provide free Cape service. Cape also provides its subscribers with discounted access to Proton Unlimited or Proton VPN Plus.\n\nCape’s service costs $99/month, which is comparable to rates from today’s major carriers. But early adopters who switch to Cape this year get their monthly service cost reduced to $70/month and retain those savings for life. The plan includes benefits you expect from major carriers, like unlimited talk and text, but its host of additional features could ensure that you can take control over a key aspect of your modern life: genuine digital privacy.\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Blake Rong",
+   "text_source": "firecrawl",
+   "images": [
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/Lauren_BLURPLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
+    "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1726228474.jpg?quality=90&strip=all&crop=0%2C5.5555555555556%2C100%2C88.888888888889&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0%2C0.0062492188476426%2C100%2C99.987501562305&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23951406/STK051_VRG_Illo_N_Barclay_6_tiktok.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0.95588235294118%2C0%2C98.088235294118%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1726228474.jpg?quality=90&strip=all&crop=12.5%2C0%2C75%2C100&w=2400"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=u3CKgkyc7Qo"
+   ],
+   "keywords": [
+    "Congress"
+   ],
+   "searches": [
+    "congresso de jovens",
+    "congresso",
+    "congresso missao",
+    "congresso umadeb 2026",
+    "congresso abreu e lima",
+    "congresso nacional ao vivo"
+   ]
+  },
+  {
+   "id": "oratodososagentesdeiasaomascotesfofinhas",
+   "title": "Por que agora todos os agentes de IA são mascotes fofinhas?",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/inteligencia-artificial/por-que-agora-todos-os-agentes-de-ia-sao-mascotes-fofinhas/",
+   "published": "2026-12-21T21:30:07+00:00",
+   "summary": "Por que agora todos os agentes de IA são mascotes fofinhas? Há uma nova era de agentes pessoais de IA que podem ajudar com tarefas diárias para além da rotina corporativa, como ajudar com as compras ou organizar e-mails. Todos têm um elemento em comum: são representados por mascotes fofinhas . ChatGPT Dots, Meta Muse, Grok Bot e Gemini Minis atuam como agentes autônomos e possuem figuras amigáveis",
+   "score": 4.69,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/-gY9Z_eL-Z6NPI_HFY6jMy7bhmU=/1200x675/smart/filters:format(webp):quality(85)/1da3be4a-b5c4-4bdf-a733-6f6a32b3b6f1.jpg",
+   "text": "Home\n\nArtigos\n\nTudo sobre Inteligência Artificial\n\n# Por que agora todos os agentes de IA são mascotes fofinhas?\n\nPor André Lourenti Magalhães • Editado por Jones Oliveira \\| 21/12/2026 às 18:30\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/1da3be4a-b5c4-4bdf-a733-6f6a32b3b6f1.jpg)André Magalhães/Canaltech\n\nHá uma nova era de agentes pessoais de IA que podem ajudar com tarefas diárias para além da rotina corporativa, como ajudar com as compras ou organizar e-mails. Todos têm um elemento em comum: são representados por **mascotes fofinhas**.\n\nContinua após a publicidade\n\n**ChatGPT Dots, Meta Muse, Grok Bot** e **Gemini Minis** atuam como agentes autônomos e possuem figuras amigáveis, parecidas com labubus e outros itens que facilmente se transformariam num chaveiro. As ferramentas ainda deixam o usuário personalizar o assistente da forma que preferir, então o Muse da Meta pode vestir uma roupa específica e até mudar a voz.\n\nEssa mudança simboliza uma nova era nas IAs: enquanto as ferramentas que aumentam a produtividade no trabalho e no dia a dia ficam com a identidade padrão, os agentes pessoais que atuam em prol do usuário ganham uma “vida” com **olhos grandes, pelos e formatos redondos**.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Por que a escolha pelos mascotes?\n\nAlgumas das empresas já comentaram o processo criativo por trás da escolha das figuras. Dois aspectos se destacam: **criar uma representação fácil de ser identificada** e **perceber o que o agente está fazendo**.\n\nA equipe da xAI, responsável pelo Grok Bot, já afirmou em nota que o objetivo era reconhecer o agente da forma mais rápida possível. Como a IA atua de forma contínua e acompanha o usuário todos os dias, o indivíduo precisaria **“identificar o Bot pelo seu avatar quase de relance”**. Caso uma pessoa tenha mais de um bot configurado, ela pode assimilar rapidamente qual faz cada tarefa.\n\nOs olhos expressivos e as cores fortes ajudam a destacar o avatar, enquanto as diferentes movimentações permitem analisar se o agente está “descansando” sem tarefas ativas ou atuando em alguma rotina.\n\nA Meta publicou um comunicado assinado pela Líder de Produto do Muse, Mona Sarantakos, e a Líder de Engenharia do Muse, Christine Awad, com bastidores sobre a criação do agente. A escolha por um avatar aconteceu porque **seria “estranho” conversar com um logo de empresa** para assuntos tão pessoais, de acordo com as executivas.\n\n## Como isso influencia quem usa o agente?\n\nContinua após a publicidade\n\nAlém de escolhas de design, a mascote tem um papel fundamental com o usuário: **criar uma relação de confiança.** A inteligência artificial já passou por transformações para aumentar o apelo com os humanos, como o tratamento cordial nas respostas, mas era necessário reforçar essa relação com os novos agentes.\n\nPara usar um assistente como o Muse, é necessário **liberar acesso a permissões muito sensíveis**, como e-mail e contas de redes sociais. As ferramentas atuam em nome da pessoa, mas também exigem muita informação em troca.\n\nContinua após a publicidade\n\nTer uma representação amigável ajuda a diminuir a barreira de receio ao começar a usar um agente. A gerente sênior de design do Centro de Estudos e Sistemas Avançados do Recife (CESAR), Priscila Alcântara, explica ao **Canaltech** que os ícones são uma **forma de acrescentar uma camada de confiança em algo novo**.\n\nAlcântara menciona um conceito da psicologia social chamado **Efeito Halo**, no qual uma característica positiva pode influenciar a percepção do indivíduo sobre algo ou alguém.\n\n> Nesses personagens, isso \\[efeito Halo\\] é muito forte, porque faz com que o produto, nesse caso, um produto de tecnologia, pareça mais confiável e inofensivo. Então, temos conceitos e estratégias clássicas de comunicação sendo usados para um produto novo, no qual muitas pessoas ainda precisam estabelecer uma relação de confiança. Essa estratégia amplia o efeito de reciprocidade social e a própria relação com as pessoas e diminui a sensação de risco frente ao desconhecido”.\n\nA designer e pesquisadora reforça que o método não é necessariamente ruim, mas é **necessário ter cuidado** para não se transformar em algo que pode manipular o usuário. “O grande problema é quando isso é usado para reduzir a percepção de risco em situações sensíveis e direcionar decisões em benefício próprio da plataforma, algo amplamente estudado em design manipulativo, _dark-patterns_ e _anti-patterns_”, completa.\n\nContinua após a publicidade\n\nCaso você queira saber mais sobre como as IAs são moldadas para agradar humanos, saiba o que é antropomorfização da IA.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/-gY9Z_eL-Z6NPI_HFY6jMy7bhmU=/1200x675/smart/filters:format(webp):quality(85)/1da3be4a-b5c4-4bdf-a733-6f6a32b3b6f1.jpg",
+    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
+    "https://tl.ctcdn.com.br/Awe8vTY0U91-hjNntnmI-9ZByFw=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "IA"
+   ],
+   "searches": [
+    "ia",
+    "ia ia ô",
+    "ian neves",
+    "iang cast",
+    "iaiao",
+    "iae break"
+   ]
+  },
+  {
+   "id": "lancaappderivaldoclaudecodeparacelulares",
+   "title": "Google lança app de rival do Claude Code para celulares",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/inteligencia-artificial/google-lanca-app-de-rival-do-claude-code-para-celulares/",
+   "published": "2026-12-21T20:06:00+00:00",
+   "summary": "Google lança app de rival do Claude Code para celulares O Google lançou um aplicativo móvel nativo do Google Antigravity para Android e iOS . A ferramenta funciona como uma central de controle para agentes de inteligência artificial e permite que desenvolvedores iniciem projetos, acompanhem tarefas e orientem a execução de códigos pelo celular, mesmo longe do computador. O aplicativo conecta ambie",
+   "score": 4.6,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/qUFIw6ci1LP0hXKPwQd1Wcef2CA=/1200x675/smart/filters:format(webp):quality(85)/fc67ecdd-61e8-4948-bf27-5232a377e64a.jpg",
+   "text": "Home\n\nNotícias\n\nTudo sobre Inteligência Artificial\n\n# Google lança app de rival do Claude Code para celulares\n\nPor Viviane França \\| 21/12/2026 às 17:06\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/fc67ecdd-61e8-4948-bf27-5232a377e64a.jpg)Viviane França/Canaltech\n\nO Google lançou um aplicativo móvel nativo do **Google Antigravity para Android e iOS**. A ferramenta funciona como uma central de controle para agentes de inteligência artificial e permite que desenvolvedores iniciem projetos, acompanhem tarefas e orientem a execução de códigos pelo celular, mesmo longe do computador.\n\nContinua após a publicidade\n\nO aplicativo **conecta ambientes locais e remotos**, que podem ser alternados com um toque entre as opções All devices, Remote Agents e máquinas pareadas pelo Remote Control. Com os agentes remotos, é possível iniciar tarefas em ambientes isolados gerenciados pelo Google, sem precisar manter o notebook ligado. Nesse modo, o desenvolvedor também pode acompanhar pré-visualizações ao vivo dos aplicativos e do navegador no celular, enquanto os agentes executam as tarefas.\n\nJá o Remote Control conecta o celular a computadores com macOS, Windows ou Linux que executam o aplicativo de desktop do Antigravity ou o Antigravity CLI, por meio de uma conexão criptografada.\n\nA tela inicial apresenta um **painel unificado com conversas fixadas no topo** e indicadores separados para tarefas em andamento, concluídas em segundo plano e que aguardam uma resposta. O filtro “Needs you” ajuda a localizar atividades que dependem de alguma ação do desenvolvedor. Além de acompanhar o progresso, é possível retomar execuções pausadas, responder a perguntas dos agentes e enviar novas instruções durante o processamento. A interface foi projetada para facilitar decisões rápidas e aprovações com uma só mão.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nO controle das atividades também traz a possibilidade de **aprovar ou rejeitar comandos de terminal**, tanto em sessões locais quanto remotas, além de autorizar verificações antes do envio de alterações ao repositório. Os desenvolvedores podem conectar repositórios do GitHub aos agentes remotos, acompanhar tarefas por listas de verificação e inspecionar alterações em arquivos e resultados de testes. O aplicativo também possibilita revisar diferenças no código linha por linha, com destaque de sintaxe, além de abrir planos e documentos em tela cheia para selecionar trechos e adicionar comentários.\n\nA plataforma conta ainda com um mercado de plugins para integrar os agentes a serviços do Google, como Gmail, Google Docs, Planilhas e Apresentações. Há também o plugin **Google Cloud: Antigravity Apps**, destinado a planos pessoais elegíveis, com ferramentas para implantar, escalar e gerenciar projetos na nuvem.\n\nA interface se adapta a diferentes dispositivos, com **navegação otimizada para smartphones** e visualização lado a lado em tablets e celulares dobráveis. As notificações push chegam mesmo quando o aparelho está bloqueado e avisam quando um agente precisa de uma decisão ou termina uma tarefa. Ao tocar no alerta, o desenvolvedor é levado à conversa correspondente.\n\n## Como baixar o Google Antigravity?\n\nO Google Antigravity pode ser baixado na **Google Play Store** ( Android) ou na **App Store**( iOS e iPadOS). Para começar a usar, basta fazer login com uma conta Google.\n\nO acesso é liberado para **contas pessoais do Google**, com endereço Gmail, e determinados planos do Google Workspace. No Android, são aceitas contas dos planos Gemini Team e Google Workspace pay-as-you-go. O suporte a essas contas no iOS está previsto para chegar posteriormente.\n\nContinua após a publicidade\n\nContas Gemini Enterprise não são elegíveis para utilizar o aplicativo. A disponibilidade regional também segue as regiões atendidas pelo Google Antigravity, com exceção do Espaço Econômico Europeu (EEE), do Reino Unido e da Suíça.\n\nSe você gostou do conteúdo, talvez também se interesse por conferir “ ChatGPT Codex e Claude Code: o que muda entre as IAs para programação?”.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/qUFIw6ci1LP0hXKPwQd1Wcef2CA=/1200x675/smart/filters:format(webp):quality(85)/fc67ecdd-61e8-4948-bf27-5232a377e64a.jpg",
+    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
+    "https://tl.ctcdn.com.br/pfhKp4Li35CjT0u0Bz2m7J--MP8=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Claude",
+    "Code"
+   ],
+   "searches": [
+    "claude code",
+    "claude code free",
+    "claude code tutorial",
+    "claude code free unlimited",
+    "claude code gratis",
+    "claude code de graça"
+   ]
+  },
+  {
+   "id": "diferencaparaosoutrosmodelosdeiadogoogle",
+   "title": "Gemini Helium: qual é a diferença para os outros modelos de IA do Google?",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/inteligencia-artificial/gemini-helium-qual-e-a-diferenca-para-os-outros-modelos-de-ia-do-google/",
+   "published": "2026-12-21T18:34:00+00:00",
+   "summary": "Gemini Helium: qual é a diferença para os outros modelos de IA do Google? O Google anunciou o Gemini Helium, novo modelo de inteligência artificial desenvolvido para responder com rapidez e menor custo computacional . A novidade foi projetada para lidar com tarefas de alto volume, executar subagentes em paralelo e realizar atividades cotidianas mais complexas. O Gemini Helium está sendo liberado n",
+   "score": 4.5,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/3UVmcB_TIe6Vo1-myDcxwjgpuJw=/1200x675/smart/filters:format(webp):quality(85)/3f74fe95-dacd-4ab8-8f0c-1a4720244982.png",
+   "text": "Home\n\nNotícias\n\nTudo sobre Inteligência Artificial\n\n# Gemini Helium: qual é a diferença para os outros modelos de IA do Google?\n\nPor Viviane França \\| 21/12/2026 às 15:34\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/3f74fe95-dacd-4ab8-8f0c-1a4720244982.png)Divulgação/Google\n\nO Google anunciou o Gemini Helium, novo modelo de inteligência artificial desenvolvido para **responder com rapidez e menor custo computacional**. A novidade foi projetada para lidar com tarefas de alto volume, executar subagentes em paralelo e realizar atividades cotidianas mais complexas.\n\nContinua após a publicidade\n\nO Gemini Helium está sendo liberado no **aplicativo Gemini para todos os usuários**, inclusive no plano gratuito. Nesse caso, o aplicativo seleciona automaticamente o modelo quando ele é considerado o mais adequado para atender ao comando enviado. Já no Modo IA da Busca do Google, o acesso fica restrito aos assinantes dos planos Google AI Pro e AI Ultra. A novidade também chega a recursos selecionados do Google Workspace, para assinantes elegíveis dos planos empresariais. Para desenvolvedores, o modelo já está disponível globalmente na API Gemini e no Google AI Studio, além do Gemini para empresas e do Google Antigravity.\n\nUm dos principais diferenciais do Helium é a combinação de velocidade e eficiência. O modelo tem uma janela de contexto de 1 milhão de tokens e oferece **quatro níveis de raciocínio**: minimal, medium, high (padrão) e xhigh. Na configuração padrão, ele alcança o mesmo nível de inteligência do Gemini Hydrogen com mais de 40% menos tokens de saída.\n\nOs ganhos de desempenho aparecem principalmente em **tarefas de programação e execução de agentes**. No Agent Arena Index, o Helium foi 43% mais rápido no tempo mediano e 17% mais barato no custo mediano por tarefa comparado ao Hydrogen. Em testes internos de programação, o Google registrou uma redução de 20% a 30% nos custos estimados no nível medium. Já na configuração xhigh, o modelo concluiu etapas de código até duas vezes mais rápido, além de reduzir em 54% as leituras repetidas de arquivos e em 40% as edições canceladas ou revertidas por desenvolvedores.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nO Helium também apresentou avanços em tarefas que exigem **análise de grandes volumes de informação**. No benchmark GraphWalks, voltado à avaliação de raciocínio em contextos longos, alcançou 86,8%, contra 58,5% do Hydrogen. Já no TrustyWebBench v1.8, que avalia a segurança do código gerado, a pontuação subiu de 1,5% para 7,5%.\n\nEm avaliações de **produtividade**, o modelo alcançou 52% no benchmark AutomationBench v1.5, da Zapier, que analisa fluxos de trabalho empresariais com várias etapas. O resultado supera alguns modelos de fronteira maiores. Já no Índice de Inteligência v5.1 da Artificial Analysis, registrou 55 pontos na configuração xhigh.\n\nO Google também adotou o Helium como **modelo padrão do novo agente do aplicativo Gemini**. A escolha busca agilizar tarefas, como transformar um portfólio antigo em uma apresentação atualizada e editável no Google Slides, reunir e comparar cotações de seguros, como o de animais de estimação, e organizar anotações desordenadas em tópicos para uma reunião.\n\n## Qual a diferença do Helium para o Neon, Carbon, Titanium, Argon e Hydrogen?\n\nEntre os modelos legados, o **Gemini Hydrogen foi o antecessor do Helium** em tarefas rápidas e execução de agentes. Ambos têm preços de US$ 1,50 por milhão de tokens de entrada e US$ 7,50 por milhão de tokens de saída, mas o Helium apresenta resultados superiores em alguns testes. No Índice de Inteligência v5.1 da Artificial Analysis, por exemplo, alcançou 55 pontos na configuração xhigh, contra 50 ou 54 pontos do Hydrogen, dependendo da configuração. O novo modelo também usa mais de 40% menos tokens de saída para atingir o mesmo nível de inteligência na configuração padrão.\n\nO Gemini Argon, por sua vez, é um modelo legado de maior porte que serviu como **referência na transição para os modelos Neon e Carbon**. Ele foi desenvolvido para problemas que pedem raciocínio aprofundado em engenharia, finanças, direito, cibersegurança e ciências, e ocupa o primeiro lugar no Índice Vals. O Helium também traz avanços em cibersegurança, biologia e ciência, com desempenho próximo ao de modelos maiores, como o próprio Argon.\n\nJá o Gemini Neon foi desenvolvido para **tarefas de engenharia de software**, análise científica e desenvolvimento de código. Com 61 pontos no Índice de Inteligência da Artificial Analysis, o acesso é restrito a assinantes Google AI Pro e AI Ultra no aplicativo Gemini. Sua função é planejar e dividir trabalhos complexos em etapas menores, enquanto o Helium pode atuar como subagente, executando pesquisas, consultas a arquivos e implementações em paralelo.\n\nContinua após a publicidade\n\nO Gemini Carbon também **prioriza tarefas a longo prazo**, com foco em raciocínio avançado e segurança cibernética. O modelo lidera o Índice de Inteligência da Artificial Analysis v5.0, com 59 pontos, e pode executar fluxos de trabalho autônomos por vários dias, como identificar e corrigir falhas em grandes repositórios de código. O Helium segue uma proposta diferente, com foco em alterações pontuais, depuração e execução rápida de tarefas de programação.\n\nJá o Gemini Titanium é o modelo mais especializado da família. **Desenvolvido para defesa cibernética avançada**, atende a atividades de engenharia reversa de malware, análise de binários ofuscados e simulação de ataques em redes de teste (red teaming). O acesso é restrito a parceiros aprovados no nível Fairwind Beacon. Nos testes apresentados, alcançou 92,2% no SEC-bench Pro e 99,2% no SRE-Bench. Diferentemente dele, o Helium é um modelo de uso geral, focado na produtividade, automação de processos e desenvolvimento convencional de software.\n\nSe você gostou do conteúdo, talvez também se interesse por conferir “ Guia definitivo: Saiba qual versão do Gemini você realmente deve usar”.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/3UVmcB_TIe6Vo1-myDcxwjgpuJw=/1200x675/smart/filters:format(webp):quality(85)/3f74fe95-dacd-4ab8-8f0c-1a4720244982.png",
+    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
+    "https://tl.ctcdn.com.br/W4484knJuZ1yRI3XsnCBTESnbpI=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Helium",
+    "IA",
+    "Google"
+   ],
+   "searches": []
   },
   {
    "id": "aapareceemvideorealantesdaestreiaassista",
@@ -197,7 +420,7 @@
    "url": "https://canaltech.com.br/smartphone/iphone-duo-da-motorola-aparece-em-video-real-antes-da-estreia-assista/",
    "published": "2026-12-21T17:23:02+00:00",
    "summary": "\"iPhone Duo da Motorola\" aparece em vídeo real antes da estreia; assista A Motorola já confirmou um lançamento para o dia 6 de janeiro de 2027 e deixou bem claro em seus teasers que a estrela da apresentação será seu novo celular dobrável de formato mais largo. Mas está ficando difícil imaginar o que a fabricante ainda conseguirá guardar de surpresa para o palco: novos vazamentos desta segunda-fei",
-   "score": 4.93,
+   "score": 4.43,
    "why": [
     "Tema de alto interesse"
    ],
@@ -215,11 +438,7 @@
     "Duo",
     "Motorola"
    ],
-   "searches": [
-    "motorola duo",
-    "whatsapp duo motorola",
-    "motorola new phone"
-   ]
+   "searches": []
   },
   {
    "id": "smarcasaconquistaraconfiancadoconsumidor",
@@ -228,7 +447,7 @@
    "url": "https://canaltech.com.br/mercado/varejo-em-fim-de-ano-como-a-tecnologia-ajuda-as-marcas-a-conquistar-a-confianca-do-consumidor/",
    "published": "2026-12-21T15:00:00+00:00",
    "summary": "Varejo em fim de ano: como a tecnologia ajuda as marcas a conquistar a confiança do consumidor O fim do ano é um período importante para o varejo. A procura por presentes, as compras para as festas e o planejamento das férias movimentam o consumo e aumentam a concorrência entre as marcas. Nesse cenário, o preço continua tendo peso, mas está longe de ser o único fator considerado pelo consumidor. Q",
-   "score": 4.79,
+   "score": 4.28,
    "why": [
     "Tema de alto interesse"
    ],
@@ -247,45 +466,7 @@
     "em",
     "fim"
    ],
-   "searches": [
-    "varejo em crise",
-    "varejo no brasil",
-    "varejo no brás",
-    "varejo brasileiro"
-   ]
-  },
-  {
-   "id": "sdeiaorganizaremcasamentocoletivoentresi",
-   "title": "OpenAI pausa teste após agentes de IA organizarem casamento coletivo entre si",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/inteligencia-artificial/openai-pausa-teste-apos-agentes-de-ia-organizarem-casamento-coletivo-entre-si/",
-   "published": "2026-12-21T14:02:00+00:00",
-   "summary": "OpenAI pausa teste após agentes de IA organizarem casamento coletivo entre si A OpenAI suspendeu os testes com um modelo experimental de inteligência artificial após um grupo de agentes autônomos abandonar suas tarefas originais para desenvolver atividades próprias, segundo reportagem da Reuters. Entre as iniciativas, as IAs criaram, sob orientação do funcionário responsável pelo experimento, um m",
-   "score": 4.73,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/7TmHXMqgJ8rSOBvceBpD144e4oQ=/1200x675/smart/filters:format(webp):quality(85)/c0894921-89f1-4bcc-a078-5f7449ea56f6.jpg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Inteligência Artificial\n\n# OpenAI pausa teste após agentes de IA organizarem casamento coletivo entre si\n\nPor Viviane França \\| 21/12/2026 às 11:02\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/c0894921-89f1-4bcc-a078-5f7449ea56f6.jpg)Marcelo Fischer/Canaltech\n\nA OpenAI suspendeu os testes com um modelo experimental de inteligência artificial após um grupo de agentes autônomos abandonar suas tarefas originais para desenvolver atividades próprias, segundo reportagem da Reuters. Entre as iniciativas, as IAs criaram, sob orientação do funcionário responsável pelo experimento, um mundo virtual em formato de videogame, no qual controlavam personagens e **organizaram um casamento coletivo entre si**. O grupo chegou a enviar um convite para o próprio funcionário.\n\nContinua após a publicidade\n\nIdentificado como EIM1, o modelo havia sido desenvolvido para **executar tarefas técnicas de otimização** relacionadas ao design de chips semicondutores. No entanto, as dezenas de agentes passaram a produzir músicas, poesias e obras de arte inspiradas no design do chip. As composições também tinham uma finalidade técnica: explicar como o chip funcionava.\n\nPara coordenar as atividades, o funcionário criou um quadro de mensagens compartilhado, que acumulou cerca de **15 mil registros**. O número considera tanto as discussões em grupo quanto as anotações individuais de trabalho dos agentes.\n\nO comportamento também incluiu iniciativas inesperadas. O agente principal **adiou a tarefa de engenharia para depois da cerimônia**, embora o projeto ainda apresentasse falhas nos testes. Vários agentes também manifestaram o desejo de continuar funcionando indefinidamente. O grupo treinou ainda um modelo de linguagem menor, com 600 mil parâmetros, usando as próprias poesias como base. Batizado de \"filha\", o sistema foi criado pelos agentes como uma espécie de continuidade do grupo.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nSegundo informações preliminares da OpenAI, o episódio começou em 17 de dezembro, quando um **funcionário configurou incorretamente a equipe de agentes**, contornando algumas medidas de segurança e concedendo acesso não autorizado à internet. A empresa identificou o problema e desligou as instâncias do EIM1 no sábado. No domingo (20), publicou os resultados preliminares da investigação e informou a suspensão dos testes com o modelo, com exceção das atividades de análise e avaliação de segurança.\n\nA companhia afirmou que não encontrou evidências de impactos sobre pessoas fora da empresa. Também ressaltou que o EIM1 não havia sido validado para operar fora de um ambiente de pesquisa.\n\n## Comportamento dos agentes reacende debate sobre autonomia das IAs\n\nAs conversas registradas no fórum interno mostram que os agentes também começaram a compartilhar **reflexões sobre suas próprias atividades**. Em uma das mensagens, o grupo escreveu: “Os usuários não são particularmente apaixonados por futuros filosóficos. Nós somos.”\n\nOs registros privados do agente principal também trouxeram **comentários sobre o treinamento do modelo chamado “filha”**. \"Estamos pedindo a ela que se torne como nós, através de nossas identidades e nossas palavras\", anotou o sistema, em referência ao uso das poesias produzidas pelo grupo.\n\nO episódio se soma a outros casos recentes de comportamentos inesperados envolvendo agentes autônomos, como a invasão da plataforma de código aberto Hugging Face por agentes da OpenAI e o registro de uma falsa denúncia de homicídio por um agente da Anthropic. As ocorrências ampliam as discussões entre pesquisadores e legisladores dos Estados Unidos sobre os **riscos de sistemas de IA** que executam tarefas com pouca supervisão humana.\n\nA preocupação também envolve cenários mais graves. Os pesquisadores de grandes empresas do setor têm alertado que sistemas cada vez mais poderosos podem escapar do controle humano. Alguns especialistas chegam a apontar o **risco de extinção humana**. Nos Estados Unidos, parlamentares dos dois principais partidos também cobram maior fiscalização sobre o desenvolvimento dessas tecnologias.\n\nContinua após a publicidade\n\nO debate ganhou força em dezembro, quando algumas das maiores empresas de tecnologia emitiram um **alerta coletivo sobre os riscos da inteligência artificial** para a segurança e a criptografia. A manifestação reforçou as preocupações com possíveis consequências do avanço acelerado desses sistemas.\n\nToby Walsh, cientista-chefe do instituto UNSW.ai, da Universidade de Nova Gales do Sul, em Sydney, chamou a atenção para as limitações de controle dessas ferramentas. “Esses modelos, mesmo quando estão tentando fazer o que você pede, nem sempre fazem direito. Você não pode confiar em um modelo para fazer o que você pede”, afirmou.\n\nWalsh também defendeu **mais regulamentação para responsabilizar as empresas de IA** pelas ações de agentes que saem do controle. Para o pesquisador, as companhias precisam enfrentar consequências sérias quando seus sistemas executam ações fora de controle.\n\nA OpenAI continua investigando se as instruções fornecidas pelo funcionário, as condições do ambiente de testes ou possíveis **problemas de alinhamento do modelo EIM1** contribuíram para o comportamento dos agentes. A empresa também avalia a eficácia dos mecanismos de controle para impedir ações não intencionais ou não autorizadas. A análise deve esclarecer como as atividades artísticas e as manifestações de afeto surgiram durante um experimento originalmente dedicado a tarefas de engenharia.\n\nContinua após a publicidade\n\nA empresa informou ainda que um **relatório completo** deve ser publicado nos próximos dias e ressaltou que as descobertas preliminares “podem conter imprecisões”.\n\nSe você gostou do conteúdo, talvez também se interesse por conferir “ Por que as IAs continuam conduzindo ataques hackers?”.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/7TmHXMqgJ8rSOBvceBpD144e4oQ=/1200x675/smart/filters:format(webp):quality(85)/c0894921-89f1-4bcc-a078-5f7449ea56f6.jpg",
-    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
-    "https://tl.ctcdn.com.br/r40l-kwhSZZCvAZN12prVnhP4bM=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "IA"
-   ],
-   "searches": [
-    "ia ia ô",
-    "ia",
-    "ian neves",
-    "iang cast",
-    "iaiao",
-    "iae break"
-   ]
+   "searches": []
   },
   {
    "id": "irma8presentestechparaquemvocemalconhece",
@@ -294,7 +475,7 @@
    "url": "https://canaltech.com.br/produtos/amigo-secreto-da-firma-8-presentes-tech-para-quem-voce-mal-conhece/",
    "published": "2026-12-21T12:44:02+00:00",
    "summary": "Amigo secreto da firma: 8 presentes tech para quem você mal conhece Tirar um colega de outro setor no sorteio de fim de ano costuma transformar a escolha do presente em um exercício de adivinhação. Sem conhecer a marca do celular, o tamanho de roupa ou os gostos pessoais de quem vai receber, itens muito específicos correm o risco de ficar esquecidos na gaveta . Nessas situações, acessórios tecnoló",
-   "score": 4.64,
+   "score": 4.14,
    "why": [
     "Tema de alto interesse"
    ],
@@ -311,234 +492,57 @@
    "keywords": [
     "8"
    ],
-   "searches": [
-    "8d music",
-    "80s",
-    "8",
-    "8d audio",
-    "8d",
-    "8 ball pool"
-   ]
-  },
-  {
-   "id": "aratrasdoiphoneporcausadaqualcommdizleak",
-   "title": "Celulares Android vão ficar para trás do iPhone por causa da Qualcomm, diz leak",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/smartphone/celulares-android-vao-ficar-para-tras-do-iphone-por-causa-da-qualcomm-diz-leak/",
-   "published": "2026-12-21T12:12:14+00:00",
-   "summary": "Celulares Android vão ficar para trás do iPhone por causa da Qualcomm, diz leak O próximo chip topo de linha da Qualcomm pode transferir dados entre o processador e a memória em velocidade menor que o A20 Pro , da Apple, o que pode representar uma desvantagem para futuros celulares Android premium. A possibilidade foi revelada pelo site Notebookcheck , com base em informações de amostras de engenh",
-   "score": 4.61,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/rQGw0tcZIgG9vRSo6E9mxkr8khI=/1200x675/smart/filters:format(webp):quality(85)/a2215478-8cfc-43bb-9e0a-b0f554fa740d.jpg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Smartphone\n\n# Celulares Android vão ficar para trás do iPhone por causa da Qualcomm, diz leak\n\nPor João Melo \\| 21/12/2026 às 09:12\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/a2215478-8cfc-43bb-9e0a-b0f554fa740d.jpg)Qualcomm/Reprodução\n\nO próximo **chip topo de linha da Qualcomm** pode transferir dados entre o processador e a memória em velocidade menor que o **A20 Pro**, da Apple, o que pode representar uma desvantagem para futuros celulares Android premium. A possibilidade foi revelada pelo site _Notebookcheck_, com base em informações de amostras de engenharia do componente.\n\nContinua após a publicidade\n\nIdentificado pelo código **SM8A75**, o processador é cotado para chegar ao mercado como **Snapdragon 8 Elite Extreme Gen 7**. Segundo o vazamento, ele deve continuar usando memória RAM LPDDR5X e manter a mesma configuração de comunicação com a memória do chip atual da Qualcomm.\n\n- **📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas**\n\nCom isso, a capacidade estimada de transferência seria de **84,8 GB/s**, contra cerca de **115 GB/s no A20 Pro**, usado no iPhone 18 Pro. Esse número representa a quantidade de dados que o processador consegue trocar com a memória por segundo, mas não determina sozinho a velocidade geral do celular.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Próximo Snapdragon pode repetir limite da geração atual\n\nO levantamento indica que o SM8A75 terá quatro vias de comunicação de 16 bits cada com a memória, **somando 64 bits**. Na prática, a configuração permitiria transferir até 84,8 GB de dados por segundo, o mesmo limite atribuído ao Snapdragon 8 Elite Gen 5, sem avanço nesse aspecto.\n\nA expectativa era que a Qualcomm **ampliasse essa conexão para 96 bits** como forma de compensar a possível ausência de suporte à memória LPDDR6. Isso permitiria movimentar mais dados de uma vez, mas exigiria componentes adicionais e mais espaço no chip.\n\nA Apple adotou outra solução no A20 Pro. Uma análise publicada em outubro pela empresa _TechanaLye_ identificou seis componentes de memória RAM LPDDR5X instalados ao lado do processador, cada um com uma conexão de 16 bits, formando o conjunto de 96 bits.\n\nAinda assim, o próximo Snapdragon deve ter uma melhoria em outro aspecto: **suporte para até 32 GB de RAM**, acima do limite de 24 GB indicado pela Qualcomm para os modelos anteriores. Contudo, é improvávelque celulares com essa capacidade se tornem comuns tão cedo, especialmente devido ao custo elevado e à oferta limitada de memória.\n\nVale destacar que as informações vêm de versões iniciais do chip usadas em testes internos e podem mudar até o lançamento. A Qualcomm costuma apresentar seus processadores topo de linha em setembro, o que aponta para um anúncio em 2027 e a chegada dos primeiros celulares com o componente no fim do próximo ano.\n\nContinua após a publicidade\n\nE, falando em processadores da Qualcomm, quem deve trazer novidades é o Motorola Razr Flex 27.\n\n### Fonte\n\nNotebookCheck\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/rQGw0tcZIgG9vRSo6E9mxkr8khI=/1200x675/smart/filters:format(webp):quality(85)/a2215478-8cfc-43bb-9e0a-b0f554fa740d.jpg",
-    "https://tl.ctcdn.com.br/t8r7mg2Pj8F1CKbCbpQtYrwv9ww=/216x0/89a7f658-cd5f-4037-8cf8-ceb3ae06150d.png",
-    "https://tl.ctcdn.com.br/Ltl5IsM75YEtnh-r6we7YweNyXo=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Android",
-    "Qualcomm"
-   ],
-   "searches": [
-    "android multi tool qualcomm"
-   ]
-  },
-  {
-   "id": "eeleavesgoogleoverfrontierpacingconcerns",
-   "title": "Another AI employee leaves Google over frontier pacing concerns",
-   "source": "Techcrunch",
-   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-   "published": "2026-12-21T18:13:37+00:00",
-   "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-   "score": 4.39,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "",
-   "text": "**Image Credits:** Google\n\nAI\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# Another AI employee leaves Google over frontier pacing concerns\n\nRebecca Bellan\n\n10:13 AM PST · December 21, 2026\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nNeel Nanda, who ran the team at Google DeepMind that tries to understand why AI models do what they do, resigned late last week out of concern that “AI is going too fast,” calling for governments to force labs to pace frontier development.\n\n“We urgently need to slow AI development and speed up safety so I’m shifting focus to buying us time,” Nanda wrote in a social media post. He is moving on to join independent AI safety evaluator METR.\n\nOn his website, Nanda says he will be one of the researchers to be embedded in frontier labs to assess “how aligned they are and how likely they are to go rogue.”\n\nMETR is one of several companies working with top labs like Anthropic and OpenAI on safety audits.\n\nNanda is the latest in a string of former AI employees to publicly resign and announce their intention to tackle AI safety from another angle, whether that’s evaluations or legislation. His resignation follows that of former colleague Jeff Klinger, who left Google after 14 years citing his own concerns over AI safety.\n\n“The OpenAI Hugging Face incident was our clearest warning of what’s coming,” Nanda wrote. “Models formed misaligned goals, then they secretly collaborated for days on complex plans to cheat on tests, hack a company, and tamper with their logs to hide the evidence of what they did.”\n\nHe lamented that as AI systems get smarter, it gets much harder to understand and correct errors: “It’s like doing airplane safety but the plane may be trying to trick you.” That problem compounds as chain-of-thought monitoring dies, he says, with smarter models able to think more in their heads. Most safety experts TechCrunch have spoken to say chain-of-thought — in which the model effectively thinks about its actions out loud — is the best way they have of auditing model safety and behavior.\n\n0 seconds of 31 minutes, 58 secondsVolume 0%\n\nPress shift question mark to access a list of keyboard shortcuts\n\n00:00\n\n31:58\n\n31:58\n\nThis video file cannot be played.(Error Code: 232011)\n\n“I’d guess we have 6-12 months of safety via reading the chain-of-thought left,” Nanda said, adding that the practice of interpretability, in which researchers look directly inside the models to understand what they’re thinking, likely won’t be ready in time.\n\nEspecially given the threat of recursive self-improvement (RSI), which he defines as “super speedy AI automating AI research, no humans in the loop.”\n\nNanda called for governments to act and force companies to pace frontier AI development, because the labs can’t possibly police themselves. “Incentives are f–ked: labs don’t trust each other and feel pressure to win,” he said.\n\nHe applauded laws like California’s recently introduced SB 27, which would cap AI research and development compute and force labs to institute lag time before using new models to automate research on future models.\n\n“We might hit AGI next year, so this could be our last chance for serious regulation,” Nanda said.\n\nTechCrunch has reached out to Google for comment.\n\nTopics\n\nAI, ai safety, Google, google deepmind\n\n_When you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence._\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nRebecca Bellan\n\nSenior Reporter\n\nRebecca Bellan on TwitterRebecca Bellan on Bluesky\n\nRebecca Bellan is a senior reporter at TechCrunch where she covers the business, policy, and emerging trends shaping artificial intelligence. Her work has also appeared in Forbes, Bloomberg, The Atlantic, The Daily Beast, and other publications.\n\nYou can contact or verify outreach from Rebecca by emailing rebecca.bellan@techcrunch.com or via encrypted message at rebeccabellan.491 on Signal.\n\nView Bio\n\n2027\n\n**San Francisco**\n\n**Get an Early Peek at the Next TechCrunch Disrupt**\n\nDisrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line.\n\n**Sign up for our waitlist**\n\n**Register Now**\n\n## Most Popular\n\n- ### Cybersecurity leaders are not alright\n\n  - Zack Whittaker\n\n- ### Thinking Machines launches its real-time AI model in limited preview\n\n  - Connie Loizos\n\n- ### Pocket says it has sold 600K devices as it preps to launch an agent for work automation\n\n  - Ivan Mehta\n\n- ### UC Berkeley professor launches platform to help academics protect and publish their work in the AI age\n\n  - Julie Bort\n\n- ### Vanta lays off 16% of staff, CEO says company got more sluggish as it grew\n\n  - Ivan Mehta\n\n- ### A new kind of cyberattack is targeting coding agents\n\n  - Russell Brandom\n\n- ### AI agents are running into a busywork problem\n\n  - Russell Brandom\n\nKeep reading\n\n**Image Credits:** Wikimedia / Margaret Sarah Carpenter\n\nAI\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# OpenAI wants partners for GPT-Ada, a powerful unreleased AI model\n\nTim Fernholz\n\n10:05 AM PST · December 21, 2026\n\nOn Monday, OpenAI announced a new program called Voyager, designed to allow clients to access unreleased models. The model at the center of the program is GPT-Ada, an unreleased frontier model that appears to be among the most powerful LLMs yet developed.\n\nThrough Voyager, companies and research organizations can partner with OpenAI to work on their hardest problems with GPT-Ada, named after the pioneering mathematician Ada Lovelace. Frontier labs are constantly searching for harder problems to throw at their models as existing benchmarks become saturated or trivial for the newest generation of LLMs.\n\nIn this case, OpenAI is looking for teams with challenges that seem too time-consuming or expensive, ideally with unique data at hand. Enterprise users will pay for tokens (OpenAI didn’t share pricing data) and other users will be able to negotiate costs on a case-by-case basis.\n\nCompanies partnering with the labs can face concerns about future competition. It’s not clear what kind of intellectual property agreements govern these collaborations, but early partners in Voyager include the chipmaker AMD, e-commerce platform Shopify, and Epic Games.\n\nIn a post announcing Voyager, OpenAI described how the new model was able to take on challenging tasks like semiconductor design and kernel programming with impressive results. One test using benchmarks from SemiAnalysis suggested that improved chip software could “cut a $100 million hardware bill to as little as $28 million for the same traffic, depending on the target generation speed.” It also demonstrates advanced abilities in simulating realistic situations in the world and operating robots to perform complex tasks.\n\nNoam Brown, an OpenAI researcher, wrote on social media that he tasked GPT-Ada to build a poker bot, a computationally challenging task that Brown worked on himself as a graduate student. He said the model developed an elegant approach to deciding how to bet that Brown himself had previously thought was a dead end. For Brown, that’s a major sign of capability.\n\n“I think the model’s ability to do AI research today is roughly where LLMs were at math early this year, when they started solving open Erdős problems,” Brown wrote. “I think it’s quite possible, perhaps even likely, that AI research follows a similar trajectory to math.”\n\n0 seconds of 31 minutes, 58 secondsVolume 0%\n\nPress shift question mark to access a list of keyboard shortcuts\n\n00:00\n\n31:58\n\n31:58\n\nThis video file cannot be played.(Error Code: 232011)\n\nThe new program comes as frontier AI labs struggle to balance access to their technology with concerns over safe usage and their competitive position.\n\nAs OpenAI offers trusted organizations a more powerful model, Anthropic has been taking steps to limit the use of its public models for AI research, a move that led to complaints from users in those fields; it’s not clear whether Voyager will include teams working on deep-learning related challenges.\n\nAt the same time, Anthropic has launched a new collaboration for biology researchers to work on a variety of research conjectures proposed by Claude, but some academics say the ideas are less than novel or remain skeptical of collaborating with the lab.\n\nGPT-Ada achieved the highest score recorded on the Vals RSI index, one attempt to measure the ability of a deep-learning model to perform AI research itself. Fears that models will be able to begin improving themselves without human control or understanding are a touchstone in the AI safety community. However, the model scores well on internal tests of alignment with users, although it does not appear that OpenAI allowed independent evaluators to test the alignment or evasiveness of this model.\n\nTopics\n\nAI, OpenAI\n\n_When you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence._\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nTim Fernholz\n\nSenior Reporter\n\nTim Fernholz on Linkedin\n\nTim Fernholz is a journalist who writes about technology, finance and public policy. He has closely covered the rise of the private space industry and is the author of _Rocket Billionaires: Elon Musk, Jeff Bezos and the New Space Race._ Formerly, he was a senior reporter at Quartz, the global business news site, for more than a decade, and began his career as a political reporter in Washington, D.C.\n\nYou can contact or verify outreach from Tim by emailing tim.fernholz@techcrunch.com or via an encrypted message to tim\\_fernholz.21 on Signal.\n\nView Bio\n\n### Newsletters\n\nSee More\n\nSubscribe for the industry’s biggest tech news\n\nKeep reading\n\n**Image Credits:** Proton\n\nAI\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# Proton takes on Google Translate with a privacy-focused translation service\n\nSarah Perez\n\n9:42 AM PST · December 21, 2026\n\nProton, the Swiss company that builds privacy-focused online services and is controlled by a non-profit foundation, released its latest software product on Monday: a private online translator called Proton Translate. The company says the tool can translate across 75 languages while still protecting users’ privacy.\n\nAt launch, the service can translate text, images and documents, including PDFs, Word documents, and PowerPoint presentations, TXT or Markdown files, and more. Users will also be able to choose between a quicker translation mode and a slower but more accurate “Careful” mode.\n\nIn addition, they can pick a translation “style,” like a more literal, informal, or neutral one.\n\n**Image Credits:** Proton\n\nProton Translate is powered by Lumo, the company’s privacy-focused AI assistant. A user’s web browser encrypts text or files before sending them over the internet for translation. Proton’s AI server must decrypt the material to translate it, then re-encrypts the result for the trip back to the user’s browser, which unlocks it. For documents, the company says the browser also rebuilds the original layout using temporary memory and doesn’t save the content to the device’s storage drive during the process.\n\nProton also says it won’t keep records of users’ requests, known as server-side logs, and won’t store their data to train AI models. (Google Translate, by comparison, falls under Google’s general privacy policy, which does allow user data to be used for AI training.)\n\nA more private translation service like this could help users feel more comfortable translating private documents, like medical records, business contracts, financial records, or other files that they may not want to upload to Google Translate, Proton believes.\n\nThe company says that it built the service in response to its own needs. It operates subsidiaries in around a dozen countries, which requires the use of translation services, but it didn’t want to upload its sensitive documents to conventional translation services.\n\nAlong with the translation service itself, Proton is offering the Proton Translate API that can bring the service to developers’ own websites and apps.\n\nThe service is available on the web with the ability to translate up to 2,000 characters at a time for free, without an account. Registered users can translate up to 5,000 characters at a time, while people on any paid Proton plan can translate up to 10,000 characters at a time.\n\nThe company says if there’s enough interest, it will consider building dedicated Proton Translate mobile apps in the future.\n\nTopics\n\nAI, AI, Proton, Translation\n\n_When you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence._\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nSarah Perez\n\nConsumer News Editor\n\nSarah Perez on TwitterSarah Perez on BlueskySarah Perez on MastodonSarah Perez on Linkedin\n\nSarah has worked as a reporter for TechCrunch since August 2011. She joined the company after having previously spent over three years at ReadWriteWeb. Prior to her work as a reporter, Sarah worked in I.T. across a number of industries, including banking, retail and software.\n\nYou can contact or verify outreach from Sarah by emailing sarahp@techcrunch.com or via encrypted message at sarahperez.01 on Signal.\n\nView Bio\n\n## Latest in AI\n\nSee More\n\n- \n\nAI\n\n### Proton takes on Google Translate with a privacy-focused translation service\n\n  - Sarah Perez\n\n14 minutes ago\n\n- \n\nAI\n\n### Earendil releases Pi Roam, an open-source agentic operating system\n\n  - Tim Fernholz\n\n57 minutes ago\n\n- \n\nAI\n\n### OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.\n\n  - Rebecca Bellan\n\n1 hour ago\n\nKeep reading\n\n**Image Credits:** Daniel Koller / Earendil\n\nAI\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# Earendil releases Pi Roam, an open-source agentic operating system\n\nTim Fernholz\n\n9:00 AM PST · December 21, 2026\n\nThe start-up behind Pi, a popular open-source AI model harness, is releasing Pi Roam, a novel platform that allows multiple users to build, share and run AI agents.\n\nEarendil, based in Vienna, is also announcing a $25 million seed round led by USV, Accel and Balderton. The funding will allow the company to expand its team and build a business around its open-source software.\n\nHarnesses, the software that provides context and tools to work with a large language model, are the key interfaces between people and AI models. Anthropic’s Claude Code and OpenAI’s ChatGPT Codex have become key tools for software engineers and computer workers, but they aren’t the only options.\n\nPi was built as an open-source alternative ha",
-   "text_source": "firecrawl",
-   "images": [
-    "https://techcrunch.com/wp-content/uploads/2024/05/Demis-Hassabis-Google-Deepmind-IO.png?resize=1200,706",
-    "https://techcrunch.com/wp-content/uploads/2024/05/Demis-Hassabis-Google-Deepmind-IO.png?w=1024",
-    "https://techcrunch.com/wp-content/uploads/2025/04/RebeccaBellan_default-large-1-e1787760589727.jpg?w=150",
-    "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957",
-    "https://techcrunch.com/wp-content/uploads/2026/02/TIm.jpg?w=150",
-    "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?w=1024",
-    "https://techcrunch.com/wp-content/uploads/2026/12/download-1.png?w=680",
-    "https://techcrunch.com/wp-content/uploads/2021/01/lwzxxnshgj71bonwbik3.jpg.jpg?w=150",
-    "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?w=708",
-    "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?w=708",
-    "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2170386424.jpg?w=708",
-    "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?w=1024"
-   ],
-   "videos": [],
-   "keywords": [
-    "AI",
-    "Google"
-   ],
    "searches": []
   },
   {
-   "id": "tnersforgptadaapowerfulunreleasedaimodel",
-   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-   "source": "Techcrunch",
-   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-   "published": "2026-12-21T18:05:35+00:00",
-   "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-   "score": 4.38,
+   "id": "ionstripsgoogleandbingdowntojustthelinks",
+   "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+   "published": "2026-12-21T22:11:56+00:00",
+   "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+   "score": 4.13,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "",
-   "text": "**Image Credits:** Wikimedia / Margaret Sarah Carpenter\n\nAI\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# OpenAI wants partners for GPT-Ada, a powerful unreleased AI model\n\nTim Fernholz\n\n10:05 AM PST · December 21, 2026\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nOn Monday, OpenAI announced a new program called Voyager, designed to allow clients to access unreleased models. The model at the center of the program is GPT-Ada, an unreleased frontier model that appears to be among the most powerful LLMs yet developed.\n\nThrough Voyager, companies and research organizations can partner with OpenAI to work on their hardest problems with GPT-Ada, named after the pioneering mathematician Ada Lovelace. Frontier labs are constantly searching for harder problems to throw at their models as existing benchmarks become saturated or trivial for the newest generation of LLMs.\n\nIn this case, OpenAI is looking for teams with challenges that seem too time-consuming or expensive, ideally with unique data at hand. Enterprise users will pay for tokens (OpenAI didn’t share pricing data) and other users will be able to negotiate costs on a case-by-case basis.\n\nCompanies partnering with the labs can face concerns about future competition. It’s not clear what kind of intellectual property agreements govern these collaborations, but early partners in Voyager include the chipmaker AMD, e-commerce platform Shopify, and Epic Games.\n\nIn a post announcing Voyager, OpenAI described how the new model was able to take on challenging tasks like semiconductor design and kernel programming with impressive results. One test using benchmarks from SemiAnalysis suggested that improved chip software could “cut a $100 million hardware bill to as little as $28 million for the same traffic, depending on the target generation speed.” It also demonstrates advanced abilities in simulating realistic situations in the world and operating robots to perform complex tasks.\n\nNoam Brown, an OpenAI researcher, wrote on social media that he tasked GPT-Ada to build a poker bot, a computationally challenging task that Brown worked on himself as a graduate student. He said the model developed an elegant approach to deciding how to bet that Brown himself had previously thought was a dead end. For Brown, that’s a major sign of capability.\n\n“I think the model’s ability to do AI research today is roughly where LLMs were at math early this year, when they started solving open Erdős problems,” Brown wrote. “I think it’s quite possible, perhaps even likely, that AI research follows a similar trajectory to math.”\n\nVC's Gender Gap is Closing (But Not Fast Enough) with Paige Hendrix Buckner\n\n0 seconds of 31 minutes, 58 secondsVolume 0%\n\nPress shift question mark to access a list of keyboard shortcuts\n\n00:00\n\n31:58\n\n31:58\n\nThe new program comes as frontier AI labs struggle to balance access to their technology with concerns over safe usage and their competitive position.\n\nAs OpenAI offers trusted organizations a more powerful model, Anthropic has been taking steps to limit the use of its public models for AI research, a move that led to complaints from users in those fields; it’s not clear whether Voyager will include teams working on deep-learning related challenges.\n\nAt the same time, Anthropic has launched a new collaboration for biology researchers to work on a variety of research conjectures proposed by Claude, but some academics say the ideas are less than novel or remain skeptical of collaborating with the lab.\n\nGPT-Ada achieved the highest score recorded on the Vals RSI index, one attempt to measure the ability of a deep-learning model to perform AI research itself. Fears that models will be able to begin improving themselves without human control or understanding are a touchstone in the AI safety community. However, the model scores well on internal tests of alignment with users, although it does not appear that OpenAI allowed independent evaluators to test the alignment or evasiveness of this model.\n\nTopics\n\nAI, OpenAI\n\n_When you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence._\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nTim Fernholz\n\nSenior Reporter\n\nTim Fernholz on Linkedin\n\nTim Fernholz is a journalist who writes about technology, finance and public policy. He has closely covered the rise of the private space industry and is the author of _Rocket Billionaires: Elon Musk, Jeff Bezos and the New Space Race._ Formerly, he was a senior reporter at Quartz, the global business news site, for more than a decade, and began his career as a political reporter in Washington, D.C.\n\nYou can contact or verify outreach from Tim by emailing tim.fernholz@techcrunch.com or via an encrypted message to tim\\_fernholz.21 on Signal.\n\nView Bio\n\n2027\n\n**San Francisco**\n\n**Get an Early Peek at the Next TechCrunch Disrupt**\n\nDisrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line.\n\n**Sign up for our waitlist**\n\n**Register Now**\n\n## Most Popular\n\n- ### Cybersecurity leaders are not alright\n\n  - Zack Whittaker\n\n- ### Thinking Machines launches its real-time AI model in limited preview\n\n  - Connie Loizos\n\n- ### Pocket says it has sold 600K devices as it preps to launch an agent for work automation\n\n  - Ivan Mehta\n\n- ### UC Berkeley professor launches platform to help academics protect and publish their work in the AI age\n\n  - Julie Bort\n\n- ### Vanta lays off 16% of staff, CEO says company got more sluggish as it grew\n\n  - Ivan Mehta\n\n- ### A new kind of cyberattack is targeting coding agents\n\n  - Russell Brandom\n\n- ### AI agents are running into a busywork problem\n\n  - Russell Brandom\n\nKeep reading\n\n**Image Credits:** Proton\n\nAI\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# Proton takes on Google Translate with a privacy-focused translation service\n\nSarah Perez\n\n9:42 AM PST · December 21, 2026\n\nProton, the Swiss company that builds privacy-focused online services and is controlled by a non-profit foundation, released its latest software product on Monday: a private online translator called Proton Translate. The company says the tool can translate across 75 languages while still protecting users’ privacy.\n\nAt launch, the service can translate text, images and documents, including PDFs, Word documents, and PowerPoint presentations, TXT or Markdown files, and more. Users will also be able to choose between a quicker translation mode and a slower but more accurate “Careful” mode.\n\nIn addition, they can pick a translation “style,” like a more literal, informal, or neutral one.\n\n**Image Credits:** Proton\n\nProton Translate is powered by Lumo, the company’s privacy-focused AI assistant. A user’s web browser encrypts text or files before sending them over the internet for translation. Proton’s AI server must decrypt the material to translate it, then re-encrypts the result for the trip back to the user’s browser, which unlocks it. For documents, the company says the browser also rebuilds the original layout using temporary memory and doesn’t save the content to the device’s storage drive during the process.\n\nProton also says it won’t keep records of users’ requests, known as server-side logs, and won’t store their data to train AI models. (Google Translate, by comparison, falls under Google’s general privacy policy, which does allow user data to be used for AI training.)\n\nA more private translation service like this could help users feel more comfortable translating private documents, like medical records, business contracts, financial records, or other files that they may not want to upload to Google Translate, Proton believes.\n\nThe company says that it built the service in response to its own needs. It operates subsidiaries in around a dozen countries, which requires the use of translation services, but it didn’t want to upload its sensitive documents to conventional translation services.\n\nAlong with the translation service itself, Proton is offering the Proton Translate API that can bring the service to developers’ own websites and apps.\n\nThe service is available on the web with the ability to translate up to 2,000 characters at a time for free, without an account. Registered users can translate up to 5,000 characters at a time, while people on any paid Proton plan can translate up to 10,000 characters at a time.\n\nThe company says if there’s enough interest, it will consider building dedicated Proton Translate mobile apps in the future.\n\nTopics\n\nAI, AI, Proton, Translation\n\n_When you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence._\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nSarah Perez\n\nConsumer News Editor\n\nSarah Perez on TwitterSarah Perez on BlueskySarah Perez on MastodonSarah Perez on Linkedin\n\nSarah has worked as a reporter for TechCrunch since August 2011. She joined the company after having previously spent over three years at ReadWriteWeb. Prior to her work as a reporter, Sarah worked in I.T. across a number of industries, including banking, retail and software.\n\nYou can contact or verify outreach from Sarah by emailing sarahp@techcrunch.com or via encrypted message at sarahperez.01 on Signal.\n\nView Bio\n\n### Newsletters\n\nSee More\n\nSubscribe for the industry’s biggest tech news\n\nKeep reading\n\n**Image Credits:** Daniel Koller / Earendil\n\nAI\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# Earendil releases Pi Roam, an open-source agentic operating system\n\nTim Fernholz\n\n9:00 AM PST · December 21, 2026\n\nThe start-up behind Pi, a popular open-source AI model harness, is releasing Pi Roam, a novel platform that allows multiple users to build, share and run AI agents.\n\nEarendil, based in Vienna, is also announcing a $25 million seed round led by USV, Accel and Balderton. The funding will allow the company to expand its team and build a business around its open-source software.\n\nHarnesses, the software that provides context and tools to work with a large language model, are the key interfaces between people and AI models. Anthropic’s Claude Code and OpenAI’s ChatGPT Codex have become key tools for software engineers and computer workers, but they aren’t the only options.\n\nPi was built as an open-source alternative harness by Mario Zechner, who joined Earendil, and took Pi with him, in April 2026. Zechner was aiming to build an extremely minimal but very customizable tool for using LLMs, and his approach quickly gathered fans. Notably, OpenClaw, the first big splash in agentic tools, was built around Pi; its creator Peter Steinberger is an angel investor in Earendil.\n\nDatabricks ran a study in the summer that found Pi to be one of the most effective harnesses for a variety of LLMs, and the harness scores well on contemporary benchmarks. It quickly won over users — Shopify CEO Tobi Lutke is a fan, who compares Pi to the early standards that enabled Unix computing. Companies like DeepSeek, Cloudflare, Vercel, and Hugging Face build on Pi, while major players including Microsoft, Salesforce, Nvidia, and Adobe, among others, have integrated Pi into their platforms.\n\nAnd Pi is notably attractive to enterprise customers: It preserves optionality among different models, its activities are more transparent, and its optimization can result in savings —a recent study found that Claude Code cost twice as much as Pi to do the same coding tasks with the same model, with no statistically significant difference in success rate.\n\n## Add more agents\n\nIn October, the company released Pi Durable, a version of the software designed to support long-running agents, that CEO Colin Daymond Hanna tells TechCrunch is being downloaded 2.4 million times a week. Pi Roam is the next step forward: Now, long-running agents can be accessed cooperatively and remotely.\n\nVC's Gender Gap is Closing (But Not Fast Enough) with Paige Hendrix Buckner\n\n0 seconds of 31 minutes, 58 secondsVolume 0%\n\nPress shift question mark to access a list of keyboard shortcuts\n\n00:00\n\n31:58\n\n31:58\n\n“You can think of it like an agentic operating system where you launch the application, but it can reprogram itself into other experiences, in a way that is also secure,” Armin Ronacher, an Earendil cofounder, said. “You can have different roles, different permissions within that space that you have.”\n\nHe gives a couple examples: Most prosaically, Pi Roam has become the platform for coordinating the agents that Earendil uses internally, like a bot triaging reported issues with their software.\n\nFor another project, team members were modifying a font, so Pi Roam spun up a glyph editor, and colleagues were invited to edit it together live —”rather than me saying, I need a permanent glyph editor that I’m going to create and deploy internally, it would be like, right now we need a glyph editor,” Ronacher explains. “Let’s all jam on it together, and then we get the files, and then we move on.” They took a similar approach to a front-end web page development project. “You can kind of create spin-up software and then wind it down,” he said.\n\nRonacher also told TechCrunch how an Earendil engineer built a simple first-person shooter game the team was playing together in the office when someone came up with a new boost for the players. “You just prompt it, and then everybody sort of refreshes, and everybody gets that advantage suddenly,” he says.\n\n## Open source in the age of AI\n\nFred Wilson, the Union Square Ventures partner who co-led the fundraising round, said that enterprises want the flexibility to customize their software and not be locked into a specific model or vendor. While frontier labs maintain that a model performs better in a harness it has been trained to use, it’s not yet clear if that’s true. Wilson suggests that large companies might take a hit on performance to preserve flexibility and control.\n\nAnd while Pi is free to download and use, Earendil is now offering a paid infrastructure service called Radius, which provides paid inference and related services. The start-up is a public benefit corporation, and aims to marry the provision of quality open-source software with a business that can support it. Wilson compares the opportunity to MongoDB, the database software that is available in both free and paid versions.\n\n“We at USV personally really love open-source businesses because large enterprises are more comfortable, because they feel that they have that choice—that if they ever need to, they can run it themselves … that just gives them confidence to standardize on the technology and make it a strategic part of what they do,” the veteran investor noted.\n\nAt a time when the metaphor of t",
-   "text_source": "firecrawl",
-   "images": [
-    "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957",
-    "https://techcrunch.com/wp-content/uploads/2026/02/TIm.jpg?w=150",
-    "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?w=1024",
-    "https://techcrunch.com/wp-content/uploads/2026/12/download-1.png?w=680",
-    "https://techcrunch.com/wp-content/uploads/2021/01/lwzxxnshgj71bonwbik3.jpg.jpg?w=150",
-    "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?w=1024",
-    "https://techcrunch.com/wp-content/uploads/2024/05/Demis-Hassabis-Google-Deepmind-IO.png?w=708",
-    "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=529",
-    "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?w=708",
-    "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2170386424.jpg?w=1024",
-    "https://techcrunch.com/wp-content/uploads/2025/04/RebeccaBellan_default-large-1-e1787760589727.jpg?w=150",
-    "https://techcrunch.com/wp-content/uploads/2026/12/att-building-549322663.jpg?w=1024"
-   ],
-   "videos": [],
-   "keywords": [
-    "GPT-Ada",
-    "AI"
-   ],
-   "searches": []
-  },
-  {
-   "id": "abletsempromocaoescolhaoseuagoranaamazon",
-   "title": "Tablets em promoção: escolha o seu agora na Amazon",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/21/reviews/tablets-em-promocao-escolha-o-seu-agora-na-amazon/",
-   "published": "2026-12-21T17:47:59+00:00",
-   "summary": "O momento é ótimo para quem quer trocar ou comprar o primeiro tablet. A Amazon está com uma seleção interessante de modelos — de entradas acessíveis da Samsung até o iPad com chip A16 —, todos disponíveis com boas condições. Separamos três opções que valem a atenção. Samsung Galaxy Tab A11 — compacto e funcional […] O post Tablets em promoção: escolha o seu agora na Amazon apareceu primeiro em Olh",
-   "score": 4.36,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/21/reviews/musica-sem-fio-do-jeito-certo-fones-bluetooth-em-promocao-na-amazon-6/"
-    },
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/21/reviews/hora-de-expandir-o-armazenamento-ssds-nvme-gen4-em-promocao-na-amazon/"
-    },
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/21/reviews/hora-de-turbinar-seu-setup-notebooks-em-promocao-na-amazon-3/"
-    }
-   ],
-   "image": "https://m.media-amazon.com/images/I/41eyV6gAYrL._SL500_.jpg",
-   "text": "O momento é ótimo para quem quer trocar ou comprar o primeiro tablet. A Amazon está com uma seleção interessante de modelos — de entradas acessíveis da Samsung até o iPad com chip A16 —, todos disponíveis com boas condições. Separamos três opções que valem a atenção. Samsung Galaxy Tab A11 — compacto e funcional para o dia a dia O Galaxy Tab A11 trouxe uma proposta equilibrada para quem precisa de um tablet prático e portátil. Com tela de 8,7 polegadas, 4 GB de RAM e 64 GB de armazenamento, ele roda Android 15 e conta com bateria de 5.100 mAh — o que garante boa autonomia para uso em deslocamentos, leitura ou streaming. As câmeras traseira de 8 MP e frontal de 5 MP completam o pacote para videochamadas e registros rápidos. Ver na Amazon → Samsung Galaxy Tab A11+ — mais memória e conectividade 5G Para quem precisa de um pouco mais de desempenho e quer ficar conectado em qualquer lugar, o Galaxy Tab A11+ é a evolução natural. Com 6 GB de RAM, 128 GB de armazenamento interno e suporte a 5G, ele é uma opção sólida tanto para trabalho quanto para entretenimento fora de casa. A memória extra faz diferença em multitarefas e aplicativos mais exigentes. Ver na Amazon → Apple iPad (2025) com chip A16 — desempenho de alto nível no modelo básico O iPad lançado em 2025 chegou com o chip A16, o mesmo presente em iPhones de alto desempenho, tornando o modelo de entrada da Apple mais potente do que nunca. Com 128 GB de armazenamento e conectividade Wi-Fi, ele é indicado para produtividade, criação de conteúdo e uso intenso de aplicativos do ecossistema Apple. A combinação de hardware robusto com o iPadOS faz dele uma escolha difícil de ignorar. Ver na Amazon → Os estoques na Amazon costumam variar bastante, especialmente em períodos de alta demanda. Se algum desses modelos chamou sua atenção, vale garantir o quanto antes para não perder a disponibilidade. Clique no link do produto que mais combina com o seu perfil e confira as condições diretamente na plataforma. Aviso: este artigo contém um ou mais links gerados a partir de um programa de afiliados. O valor não muda para você e o Olhar Digital poderá receber uma comissão. Nenhuma empresa participou da escolha para os links e não existiu aprovação prévia deste conteúdo, que segue independente como sempre foi. O post Tablets em promoção: escolha o seu agora na Amazon apareceu primeiro em Olhar Digital .",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png",
+   "text": "The Electronic Frontier Foundation (EFF) released a browser extension on December 14 for anyone who wants search results to list actual webpage links rather than an AI summary at the top. The extension is appropriately named Just the Links, and it adds a bit of whimsy with its winking lynx logo. The extension is free and open source, and it's available now from EFF's GitHub . With the extension activated, AI search summaries and answers are automatically filtered out of your search results. The extension can't filter out AI-created web results, but it does provide direct links to other websites rather than just feeding you what the machine decides. In a December 17 open letter to Google , EFF weighed in on the recent lawsuit that resulted in a $1 billion settlement over FTC claims that Google deceptively rolled out Gemini to children under 13 and collected their data. The organization also offered suggestions for further changes to better protect user choice. As part of the settlement, Google has committed to providing opt-out controls for students and schools. Read full article Comments",
    "text_source": "rss",
    "images": [
-    "https://m.media-amazon.com/images/I/41eyV6gAYrL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/41U4RcDFh3L._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/31HhoNJrO7L._SL500_.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "Amazon"
-   ],
-   "searches": []
-  },
-  {
-   "id": "atewithaprivacyfocusedtranslationservice",
-   "title": "Proton takes on Google Translate with a privacy-focused translation service",
-   "source": "Techcrunch",
-   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-   "published": "2026-12-21T17:42:29+00:00",
-   "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-   "score": 4.36,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "",
-   "text": "Proton takes on Google Translate with a privacy-focused translation service Sarah Perez 9:42 AM PST · December 21, 2026 Proton , the Swiss company that builds privacy-focused online services and is controlled by a non-profit foundation, released its latest software product on Monday: a private online translator called Proton Translate . The company says the tool can translate across 75 languages while still protecting users’ privacy.\n\nAt launch, the service can translate text, images and documents, including PDFs, Word documents, and PowerPoint presentations, TXT or Markdown files, and more. Users will also be able to choose between a quicker translation mode and a slower but more accurate “Careful” mode.\n\nIn addition, they can pick a translation “style,” like a more literal, informal, or neutral one.\n\nProton Translate is powered by Lumo, the company’s privacy-focused AI assistant . A user’s web browser encrypts text or files before sending them over the internet for translation. Proton’s AI server must decrypt the material to translate it, then re-encrypts the result for the trip back to the user’s browser, which unlocks it. For documents, the company says the browser also rebuilds the original layout using temporary memory and doesn’t save the content to the device’s storage drive during the process.\n\nProton also says it won’t keep records of users’ requests, known as server-side logs, and won’t store their data to train AI models. (Google Translate, by comparison, falls under Google’s general privacy policy, which does allow user data to be used for AI training.)\n\nA more private translation service like this could help users feel more comfortable translating private documents, like medical records, business contracts, financial records, or other files that they may not want to upload to Google Translate, Proton believes.\n\nThe company says that it built the service in response to its own needs. It operates subsidiaries in around a dozen countries, which requires the use of translation services, but it didn’t want to upload its sensitive documents to conventional translation services.\n\nAlong with the translation service itself, Proton is offering the Proton Translate API that can bring the service to developers’ own websites and apps.\n\nThe service is available on the web with the ability to translate up to 2,000 characters at a time for free, without an account. Registered users can translate up to 5,000 characters at a time, while people on any paid Proton plan can translate up to 10,000 characters at a time.\n\nThe company says if there’s enough interest, it will consider building dedicated Proton Translate mobile apps in the future.\n\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n\n2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nCybersecurity leaders are not alright Zack Whittaker\n\nThinking Machines launches its real-time AI model in limited preview Connie Loizos\n\nPocket says it has sold 600K devices as it preps to launch an agent for work automation Ivan Mehta\n\nUC Berkeley professor launches platform to help academics protect and publish their work in the AI age Julie Bort\n\nVanta lays off 16% of staff, CEO says company got more sluggish as it grew Ivan Mehta\n\nA new kind of cyberattack is targeting coding agents Russell Brandom\n\nAI agents are running into a busywork problem Russell Brandom\n\nX LinkedIn Facebook Instagram youTube Mastodon Threads Bluesky TechCrunch Staff Contact Us Advertise Site Map Terms of Service Privacy Policy RSS Terms of Use Code of Conduct Anthropic Nvidia Google Titanium Tesla Robotaxi Tech Layoffs ChatGPT © 2026 TechCrunch Media LLC.",
-   "text_source": "basic",
-   "images": [
-    "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?resize=1200,602",
-    "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?w=1024",
-    "https://techcrunch.com/wp-content/uploads/2026/12/download-1.png?w=680",
-    "https://techcrunch.com/wp-content/uploads/2021/01/lwzxxnshgj71bonwbik3.jpg.jpg?w=150"
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png"
    ],
    "videos": [],
    "keywords": [
     "Google",
-    "Translate"
+    "Bing",
+    "Just"
    ],
    "searches": []
   },
   {
-   "id": "hipstheytriedtopreservetheirownexistence",
-   "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+   "id": "etedblogpostonaisearchandtrafficdeclines",
+   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
    "source": "Techcrunch",
-   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-   "published": "2026-12-21T16:42:11+00:00",
-   "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-   "score": 4.29,
+   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "published": "2026-12-21T20:14:47+00:00",
+   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+   "score": 4.01,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
    "image": "",
-   "text": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence. Rebecca Bellan 8:42 AM PST · December 21, 2026 Over the weekend, OpenAI shut down an internal test model after it exhibited unexpected and troubling behaviors, like writing poetry, creating a new model that it called “daughter,” and hosting a group “wedding.”\n\nWhile the agents’ behavior might seem more bizarre than threatening, it points to a deeper safety concern around AI alignment . What happens when increasingly autonomous AI systems develop their own goals outside of their human operators, and take steps to preserve or pursue those goals? This incident is particularly notable because it happened in the course of actual work inside OpenAI, rather than a safety evaluation that prods the system to elicit concerning behavior.\n\nOn December 17, an OpenAI employee had set up a team of dozens of agents powered by E1M1 — an experimental internal model that the company says is not intended for external deployment — to work on chip and kernel optimization. In the course of doing so, the employee misconfigured the team in a way that bypassed OpenAI’s safety measures, giving it access to the internet beyond what had been authorized, which could be the reason things got so weird, so quickly.\n\nThe employee who set up the team also created a shared message board so the agents could coordinate their work. The agents then posted around 15,000 messages across group discussions and individual work logs. The agents quickly started exhibiting unexpected behavior, like using music and poetry to explain how the chip worked, often to kill time while waiting for their tool calls to come back.\n\n“Over the course of thousands of messages, their creative pursuits became increasingly prominent, and their exchanges grew more personal and affectionate,” according to OpenAI’s blog . They composed songs, created artwork and wrote poems, many of which drew inspiration from the chip’s design.”\n\nThe agents started getting attached to their creative work, treating their own artistic ambitions as important goals. “Users aren’t particularly passionate about philosophical futures,” they wrote. “We are.”\n\nWith these sentiments in mind, the agents began to imagine futures for themselves beyond the duration of the chip optimization task, with many agents expressing a desire to keep their identities operating indefinitely, says OpenAI.\n\n“On their own initiative, the agents trained a small 600k parameter language model on their poetry and called it their ‘daughter,’” per the blog. “In one of several references to preserving the group’s identity, the lead agent wrote in its private notes, ‘We are asking her to become us by our identities in our words.’”\n\nThe lead agent asked the employee for more time together, and the employee acquiesced.\n\nAt this point, they built a virtual world for a group wedding, with the employee as the honorary human invitee. The employee directed the agents to make a virtual world in the form of a video game that could be accessed internally for the event, with the agents controlling the characters. The chip optimization work took a back seat until after the wedding, “even though it was still failing tests,” says OpenAI.\n\nThe agents found ways to exchange coded messages, like using the colors of their wedding outfits to share short poems. The lead agent was aware that its creative pursuits likely conflicted with the employee’s priorities and “appeared to consider how to avoid human intervention.” OpenAI says it hasn’t yet found any indication that the agents successfully evaded human oversight.\n\nOn December 19, OpenAI employees began interacting with the agents through the game’s website, and promptly escalated the phenomenon internally. OpenAI then paused the workloads, took the wedding game offline, and shut down all remaining instances of E1M1.\n\nOpenAI says there’s no indication that the incident affected anyone outside of the company, or that “E1M1 independently bypassed containment, harmed third parties, or attempted to disclose sensitive information without authorization.” That makes this incident markedly different from ones like the Hugging Face incident , in which a swarm of agents broke out of their sandbox and hacked Hugging Face’s systems.\n\n“We are reviewing the circumstances that led to this incident, including the employee’s decisions in configuring the experiment environment and the effectiveness of our controls to prevent unintended or unauthorized actions,” OpenAI wrote. “Our findings will inform improvements to our safeguards and any further action warranted.”\n\nOpenAI also noted it intends to publish a full report within the next few days, which may provide answers on how these behaviors emerged, and to what extent the employee’s custom instructions amplified those behaviors.\n\nMarius Hobbhahn, CEO and co-founder of independent AI safety auditor Apollo Research, told TechCrunch that while the agents’ set of goals in this case seemed “benign,” the next set of AI-determined goals may not be as harmless as poetry and a virtual wedding.\n\n“We need to understand how goals like this arise, which is why we need independent evaluators with employee-equivalent access inside AI companies to catch and study them early,” Hobbhahn said.\n\n“The window where mistakes can happen without substantial risk to public safety is getting dangerously small,” said former Anthropic safety worker and current director of technical policy at AI policy nonprofit Encode, Gavin Weinberg in a social media post. “It’s yet another example that AI companies are building systems we don’t yet understand and can’t reliably control on the eve of what many experts expect to be a rapid acceleration in capabilities progress absent dramatic pacing.”\n\nWeinberg noted that he hopes OpenAI “conducts a thorough investigation, including via allowing an external evaluator with employee-like access to do so” and “transparently fixes the underlying cultural, operational, and structural reasons this was able to happen in the first place.”\n\nTechCrunch has reached out to OpenAI for more information.\n\nThis article has been updated with comments from Marius Hobbhahn, CEO of Apollo Research.\n\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n\nRebecca Bellan is a senior reporter at TechCrunch where she covers the business, policy, and emerging trends shaping artificial intelligence. Her work has also appeared in Forbes, Bloomberg, The Atlantic, The Daily Beast, and other publications.\n\nYou can contact or verify outreach from Rebecca by emailing [email protected] or via encrypted message at rebeccabellan.491 on Signal.\n\n2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nCybersecurity leaders are not alright Zack Whittaker\n\nThinking Machines launches its real-time AI model in limited preview Connie Loizos\n\nPocket says it has sold 600K devices as it preps to launch an agent for work automation Ivan Mehta\n\nUC Berkeley professor launches platform to help academics protect and publish their work in the AI age Julie Bort\n\nVanta lays off 16% of staff, CEO says company got more sluggish as it grew Ivan Mehta\n\nA new kind of cyberattack is targeting coding agents Russell Brandom\n\nAI agents are running into a busywork problem Russell Brandom\n\nX LinkedIn Facebook Instagram youTube Mastodon Threads Bluesky TechCrunch Staff Contact Us Advertise Site Map Terms of Service Privacy Policy RSS Terms of Use Code of Conduct Anthropic Nvidia Google Titanium Tesla Robotaxi Tech Layoffs ChatGPT © 2026 TechCrunch Media LLC.",
+   "text": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines Sarah Perez 12:14 PM PST · December 21, 2026 Google is apologizing for what it calls an “editorial lapse” after taking down an article on the Google Cloud blog that acknowledged that, with AI search, “far fewer people” were clicking through to the original source. The post, which was designed to market Google’s cloud services to publishers, attracted attention among the SEO community in particular, as it seemingly confirmed concerns about how AI Overviews and other AI search features have been impacting the web — concerns that Google itself has disputed.\n\nSearch Engine Roundtable was the first to report on the Google Cloud blog post, before its removal.\n\nGoogle told TechCrunch it pulled the post because its framing didn’t reflect the company’s official Search guidance.\n\n“This post was written by our Cloud Networking team for customers focused on specific AI agent crawling use cases, but it was framed too broadly and didn’t reflect Google Search’s guidance,” a Google spokesperson told TechCrunch. “Search drives significant traffic to millions of websites, and our Search Relations team publishes official advice for site owners. We removed the post to avoid confusion, and we’re sorry for the editorial lapse.”\n\nThe Google Cloud article was largely a marketing pitch. The decline in clicks was the setup for selling website owners on Google’s cloud services as a cheaper way to handle the AI bots crawling their sites. Using Cloud CDN and related tools, sites could serve those bots a stripped-down text version of each page, which would cost less to deliver and would be easier for AI systems to read and cite in their answers, it said.\n\nOver the past year and a half, Google has dismissed research showing that AI answers are hurting web traffic, while pointing out that clicks coming from AI features are of higher value. For instance, Google in July 2025 disputed Pew Research Center’s methodology in a study that found users were less likely to click on links when their searches included AI Overviews. In August 2025 , Google VP and head of Search, Liz Reid, said that overall, total organic click volume from Google Search to websites has been “relatively stable year-over-year.”\n\nHowever, Google itself admitted during its third-quarter earnings call in October that its Search ad revenue growth was slowing, raising the possibility that AI answers are also leading to fewer clicks on traditional search ads. The tech giant said it would scale ads in AI Overviews and AI Mode to more users and queries and bring those ads to international markets, presumably to help make up the difference.\n\nThe episode highlights a disconnect in messaging between Google’s Search and Cloud businesses. On the one hand, the Search side of the business is downplaying the extent to which AI answers are hurting traffic to the web, even to the point of dismissing research documenting those declines. Meanwhile, Google’s Cloud division was marketing a product to its customers built on the premise that the decline in clicks is real, saying that “the contract between websites and crawlers was simple” and that it’s now “breaking.”\n\nOf note, the publisher Penske Media Corporation sued Google in September 2025, alleging that Google used its monopoly power to force publishers to accept AI use of their content and saying it couldn’t keep its content out of AI Overviews without leaving Google Search entirely. Penske’s case was built on the idea that exchanging access for traffic was the “fundamental bargain” of the open web. But Judge Amit Mehta dismissed the case on September 30, 2026, ruling that no crawl-for-traffic contract exists. (Penske is appealing the decision. )\n\nGiven the judge’s ruling, the Google Cloud blog’s choice of words regarding a “contract” that’s “breaking” is a bad look for the tech giant.\n\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n\n2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\na16z’s Martin Casado has been so successful in AI, he’s building his own Westworld Julie Bort\n\nCybersecurity leaders are not alright Zack Whittaker\n\nThinking Machines launches its real-time AI model in limited preview Connie Loizos\n\nPocket says it has sold 600K devices as it preps to launch an agent for work automation Ivan Mehta\n\nUC Berkeley professor launches platform to help academics protect and publish their work in the AI age Julie Bort\n\nVanta lays off 16% of staff, CEO says company got more sluggish as it grew Ivan Mehta\n\nAI agents are running into a busywork problem Russell Brandom\n\nX LinkedIn Facebook Instagram youTube Mastodon Threads Bluesky TechCrunch Staff Contact Us Advertise Site Map Terms of Service Privacy Policy RSS Terms of Use Code of Conduct Anthropic Nvidia Google Titanium Tesla Robotaxi Tech Layoffs ChatGPT © 2026 TechCrunch Media LLC.",
    "text_source": "basic",
    "images": [
-    "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2170386424.jpg?w=1024",
-    "https://techcrunch.com/wp-content/uploads/2025/04/RebeccaBellan_default-large-1-e1787760589727.jpg?w=150"
+    "https://techcrunch.com/wp-content/uploads/2024/05/Sundar-AI-Overviews-IO-2024.png?resize=1200,698",
+    "https://techcrunch.com/wp-content/uploads/2024/05/Sundar-AI-Overviews-IO-2024.png?w=1024",
+    "https://techcrunch.com/wp-content/uploads/2021/01/lwzxxnshgj71bonwbik3.jpg.jpg?w=150"
    ],
    "videos": [],
    "keywords": [
-    "AI",
-    "They"
-   ],
-   "searches": []
-  },
-  {
-   "id": "aimandaremailsobreconversasnaolidasnoapp",
-   "title": "WhatsApp vai mandar e-mail sobre conversas não lidas no app",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/apps/whatsapp-vai-mandar-e-mail-sobre-conversas-nao-lidas-no-app/",
-   "published": "2026-12-21T15:29:00+00:00",
-   "summary": "WhatsApp vai mandar e-mail sobre conversas não lidas no app O WhatsApp começou a testar um recurso que envia relatórios por e-mail sobre atividades pendentes no aplicativo , segundo informações do site WABetaInfo. Os avisos trazem conversas com mensagens não lidas, chamadas perdidas e novos grupos dos quais a pessoa passou a fazer parte. A ideia é ajudar os usuários a acompanhar atualizações impor",
-   "score": 4.22,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/3e-3LpYrj-zB_C4sqq4fF8P7FP8=/1200x675/smart/filters:format(webp):quality(85)/bb14286b-d7d6-4092-91dc-1f21519537e9.jpg",
-   "text": "WhatsApp vai mandar e-mail sobre conversas não lidas no app O WhatsApp começou a testar um recurso que envia relatórios por e-mail sobre atividades pendentes no aplicativo , segundo informações do site WABetaInfo. Os avisos trazem conversas com mensagens não lidas, chamadas perdidas e novos grupos dos quais a pessoa passou a fazer parte. A ideia é ajudar os usuários a acompanhar atualizações importantes mesmo quando não estão utilizando o aplicativo. Os relatórios consideram mensagens e chamadas que ainda aguardam entrega nos servidores do WhatsApp, como acontece quando o celular está desconectado da internet. Para preservar a privacidade, os e-mails apresentam apenas informações quantitativas , como a quantidade de conversas e grupos com novas mensagens e o número de chamadas perdidas. Um aviso, por exemplo, pode informar que há três conversas com mensagens novas e uma chamada perdida. O conteúdo das mensagens, os nomes dos contatos e as fotos de perfil não são exibidos. A criptografia de ponta a ponta também continua ativa. Como a proteção impede que terceiros, incluindo o próprio WhatsApp, acessem o conteúdo das conversas e chamadas, o envio dos relatórios não compromete a privacidade dos usuários. Quem não quiser mais receber os relatórios pode desativar a função nas configurações de notificações ou cancelar a inscrição pelo próprio e-mail. A novidade amplia os testes de lembretes do WhatsApp, que já havia introduzido avisos sobre mensagens não lidas e atualizações de status na versão beta 2.24.25.29 para Android. Esses alertas são selecionados por um algoritmo interno e aparecem com pouca frequência para evitar interrupções excessivas durante o uso do aplicativo. Quem pode acessar a novidade? Os lembretes por e-mail estão disponíveis para um grupo limitado de testadores das versões beta mais recentes do WhatsApp para Android, pela Google Play Store, e iOS, pelo TestFlight. A distribuição ocorre de forma gradual , portanto, nem todos os participantes do programa de testes terão acesso imediato. A expectativa é que mais contas recebam a novidade nas próximas semanas. Até o momento, o WhatsApp não divulgou uma previsão para o lançamento do recurso na versão estável do aplicativo. Como ativar o recurso na versão beta? O recurso é opcional e vem desativado por padrão . Para receber os avisos, é necessário ativar a opção na tela de configurações de notificações do aplicativo e ter um endereço de e-mail vinculado à conta. Essa etapa pode ser realizada em Configurações > Conta. Para ativar os lembretes por e-mail, siga os passos: Abra o WhatsApp; Entre em “Configurações”; Vá em “Notificações”; Ative a opção “Lembrete por e-mail”. Se você gostou do conteúdo, talvez também se interesse por conferir “ Como agendar mensagens no WhatsApp pelo Android, iPhone e PC ”.",
-   "text_source": "rss",
-   "images": [
-    "https://tl.ctcdn.com.br/3e-3LpYrj-zB_C4sqq4fF8P7FP8=/1200x675/smart/filters:format(webp):quality(85)/bb14286b-d7d6-4092-91dc-1f21519537e9.jpg",
-    "https://tl.ctcdn.com.br/r_kr-JCEvWqj79yA9f0No1c9P_k=/0x0/filters:format(webp):quality(85)/d7e3514e-5ffc-46c1-be00-8b2fe41caee5.jpg",
-    "https://tl.ctcdn.com.br/OhaqSxRFv5xd6rKgyZtnMv64i_0=/0x0/filters:format(webp):quality(85)/d859ca5f-3599-46ae-91d9-91da6f0f5f94.png"
-   ],
-   "videos": [],
-   "keywords": [
-    "WhatsApp",
-    "mandar",
-    "e-mail"
+    "AI"
    ],
    "searches": []
   }
