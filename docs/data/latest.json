@@ -1,51 +1,51 @@
 {
- "generated_at": "2026-12-22T16:47:15.733376+00:00",
+ "generated_at": "2026-12-23T00:54:11.455426+00:00",
  "trends": [
   {
-   "term": "pagamento inss",
-   "traffic": 5000
-  },
-  {
-   "term": "temperatura rio de janeiro",
-   "traffic": 200
-  },
-  {
-   "term": "graciele lacerda",
+   "term": "24 de dezembro",
    "traffic": 1000
   },
   {
-   "term": "pluto.tv",
+   "term": "quina 7193",
    "traffic": 200
   },
   {
-   "term": "emilio zanetic vidulic filho",
+   "term": "toronto raptors",
    "traffic": 200
   },
   {
-   "term": "eve air mobility",
-   "traffic": 100
-  },
-  {
-   "term": "exame nacional para certificação de competências de jovens e adultos",
-   "traffic": 200
-  },
-  {
-   "term": "luciana santos",
+   "term": "thunder x pistons",
    "traffic": 500
   },
   {
-   "term": "motorista",
+   "term": "lotofácil 3861",
+   "traffic": 2000
+  },
+  {
+   "term": "gabriel barbosa",
+   "traffic": 200
+  },
+  {
+   "term": "chris hemsworth",
    "traffic": 1000
   },
   {
-   "term": "segurança",
+   "term": "polícia",
+   "traffic": 2000
+  },
+  {
+   "term": "andré marques",
+   "traffic": 500
+  },
+  {
+   "term": "garrett mcnamara",
    "traffic": 200
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 229,
-  "used_today": 13,
+  "used": 234,
+  "used_today": 18,
   "daily_allowance": 58
  },
  "sources": [
@@ -76,7 +76,7 @@
   {
    "name": "Ars Technica",
    "feed": "https://feeds.arstechnica.com/arstechnica/index",
-   "count": 15,
+   "count": 20,
    "ok": true
   },
   {
@@ -88,7 +88,7 @@
   {
    "name": "Popsci",
    "feed": "https://www.popsci.com/feed/",
-   "count": 10,
+   "count": 15,
    "ok": true
   },
   {
@@ -149,197 +149,100 @@
  "manual": [],
  "stories": [
   {
-   "id": "ouasempresasem2026eoqueficousonodiscurso",
-   "title": "O que realmente transformou as empresas em 2026 e o que ficou só no discurso",
+   "id": "ubaprecosevendeborealmaisbaratoqueduster",
+   "title": "Renault derruba preços e vende Boreal mais barato que Duster",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/mercado/o-que-realmente-transformou-as-empresas-em-2026-e-o-que-ficou-so-no-discurso/",
-   "published": "2026-12-22T16:00:00+00:00",
-   "summary": "O que realmente transformou as empresas em 2026 e o que ficou só no discurso O ano de 2026 consolidou uma mudança importante na relação das empresas com a tecnologia: a discussão deixou de ser sobre a possibilidade de adotar inteligência artificial e passou a envolver como incorporá-la às operações e, principalmente, como transformar esse investimento em resultados. Em poucos meses, vimos organiza",
-   "score": 11.1,
+   "url": "https://canaltech.com.br/carros/renault-derruba-precos-e-vende-boreal-mais-barato-que-duster/",
+   "published": "2026-12-22T20:01:00+00:00",
+   "summary": "Renault derruba preços e vende Boreal mais barato que Duster A Renault criou uma situação curiosa dentro de sua própria linha ao resolver derrubar o preço do Boreal, um SUV médio , e oferecer o utilitário por um valor mais barato que o Duster . Com a combinação de descontos e bônus, a versão de entrada Evolution chega a R$ 149.990 , valor inferior ao preço de tabela do irmão menor. A diferença apa",
+   "score": 9.19,
    "why": [
-    "Em alta no Google: segurança",
-    "Tema de alto interesse"
+    "Em alta no Google: 24 de dezembro"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/fylfVIUgak1sYR54YJCdRkw8ky0=/1200x675/smart/filters:format(webp):quality(85)/cb53a18e-5921-460d-9c35-7f078448bb31.jpeg",
-   "text": "Home\n\nColunas\n\nTudo sobre Mercado\n\n# O que realmente transformou as empresas em 2026 e o que ficou só no discurso\n\nPor Rodrigo Resende • Editado por Jones Oliveira \\| 22/12/2026 às 13:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/cb53a18e-5921-460d-9c35-7f078448bb31.jpeg)DC Studio/Freepik\n\nO ano de 2026 consolidou uma mudança importante na relação das empresas com a tecnologia: a discussão deixou de ser sobre a possibilidade de adotar inteligência artificial e passou a envolver como **incorporá-la às operações** e, principalmente, como transformar esse investimento em resultados. Em poucos meses, vimos organizações acelerarem projetos, ampliarem o acesso a ferramentas e experimentarem novas aplicações. Mas a velocidade dessa movimentação também revelou um desafio: a capacidade de implementar uma tecnologia não significa, necessariamente, estar preparado para extrair valor dela.\n\nContinua após a publicidade\n\nA inteligência artificial foi, sem dúvida, o grande destaque desse movimento. O relatório AI Index 2026, da Universidade Stanford, aponta que 88% das organizações pesquisadas já utilizavam IA em 2025. É um avanço expressivo, que demonstra como a tecnologia **deixou de ocupar um espaço experimental para fazer parte da rotina corporativa**. Entretanto, a disseminação das ferramentas não significa que todas essas empresas tenham alcançado o mesmo nível de maturidade.\n\nUm levantamento global da McKinsey, publicado em novembro de 2025, ajuda a entender essa diferença. Embora 88% dos entrevistados afirmem que suas organizações utilizam IA regularmente em pelo menos uma função, aproximadamente dois terços ainda não haviam começado a expandir esses projetos para toda a empresa. Além disso, apenas 39% relataram algum impacto da tecnologia no resultado operacional (EBIT) da organização. Ou seja, muitas empresas passaram a usar inteligência artificial, mas ainda são poucas as que conseguiram transformar essa adoção em resultados concretos para o negócio.\n\nEsse cenário revela um dos principais equívocos de muitas empresas em 2026: **tratar a inteligência artificial como um atalho para a transformação digital.** Em muitos casos, a tecnologia foi incorporada antes mesmo de existir uma definição clara dos problemas que deveriam resolver. Sem indicadores, critérios de priorização e acompanhamento de custos, projetos que pareciam promissores passaram a gerar despesas superiores às estimativas iniciais, sem necessariamente entregar ganhos proporcionais.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nO problema não está na tecnologia, mas na **ausência de uma estratégia** que determine onde e por que utilizá-la. Automatizar uma atividade sem rever seu funcionamento pode apenas acelerar um processo ineficiente. Da mesma forma, implementar ferramentas de IA em diferentes departamentos, sem integração e objetivos compartilhados, pode criar novas camadas de complexidade em vez de simplificar a operação.\n\nÉ justamente por isso que outras frentes da transformação digital continuam tão relevantes. A cibersegurança, a hiperautomação, a integração de plataformas e a modernização da infraestrutura são partes de uma mesma estrutura. A inteligência artificial depende de dados confiáveis, sistemas capazes de trocar informações, ambientes seguros e processos bem definidos. Sem essa base, sua aplicação tende a ficar restrita a ganhos pontuais, sem alcançar o potencial de transformação esperado.\n\nA governança também precisa deixar de ser vista como uma etapa burocrática ou posterior à implementação. Ela deve **orientar as decisões desde o início**, estabelecendo responsabilidades, limites de utilização, critérios de segurança e indicadores de desempenho. Não basta acompanhar quanto uma empresa investe em IA: é necessário entender quanto custa cada aplicação, quais problemas ela resolve e que retorno efetivamente proporciona.\n\nO desafio fica ainda mais evidente quando observamos os próximos passos da tecnologia. O relatório global de IA da Deloitte para 2026 aponta que 81% das lideranças entrevistadas percebem maior velocidade na tomada de decisões e na execução de atividades com o uso da inteligência artificial, mas apenas 25% afirmam estar promovendo uma transformação profunda dos negócios. A diferença mostra que acelerar a operação é apenas uma parte da mudança. **Transformar exige rever processos, responsabilidades e modelos de trabalho.**\n\nPor isso, acredito que 2026 deve ser lembrado muito mais como um **ano de experimentação e aprendizado** do que como o momento em que a inteligência artificial finalmente se tornou a base da transformação digital. A partir de 2027, será necessário fazer uma escolha mais criteriosa: interromper iniciativas que não demonstraram valor, ampliar aquelas que apresentam resultados e, sobretudo, estabelecer modelos de governança capazes de sustentar essa evolução.\n\nO futuro da transformação digital não será definido pela quantidade de tecnologias que uma empresa consegue incorporar, mas pela maturidade com que ela combina essas ferramentas para resolver problemas reais. A inteligência artificial continuará avançando, mas precisará caminhar ao lado da segurança, da automação, da integração e de uma infraestrutura preparada para suportar novas demandas. No fim, inovar não é acompanhar todas as novidades do mercado. É saber quais delas fazem sentido para o negócio e ter capacidade de transformá-las em resultados sustentáveis.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "image": "https://tl.ctcdn.com.br/38qxtarNtWBb6BhNPrRZTrtC-J0=/1200x675/smart/filters:format(webp):quality(85)/699ce4b5-a43a-4e40-ac6f-959996d5ea74.jpeg",
+   "text": "Home\n\nNotícias\n\nTudo sobre Carros\n\n# Renault derruba preços e vende Boreal mais barato que Duster\n\nPor Paulo Amaral \\| 22/12/2026 às 17:01\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctauto/ \"CT Auto\")\n\n:quality(85)/699ce4b5-a43a-4e40-ac6f-959996d5ea74.jpeg)Paulo Amaral/Canaltech\n\nA **Renault** criou uma situação curiosa dentro de sua própria linha ao resolver **derrubar o preço do** **Boreal, um SUV médio**, e oferecer o utilitário por um **valor mais barato que o Duster**. Com a combinação de descontos e bônus, a versão de entrada Evolution chega a **R$ 149.990**, valor inferior ao preço de tabela do irmão menor.\n\nContinua após a publicidade\n\nA diferença aparece mesmo com o Boreal pertencendo a uma categoria superior. O **preço promocional fica cerca de** **R$ 22 mil abaixo dos R$ 171.990** cobrados pelo **Duster Iconic Plus 1.3 turbo** na tabela da fabricante. O Duster, porém, também tem ofertas próprias, que podem reduzir esse valor.\n\nPara chegar ao preço anunciado, o **comprador precisa entregar um carro usado na negociação** e cumprir as regras dos bônus. A campanha contempla unidades 2026/2026 na cor Preto Nacré e está limitada a 50 exemplares, com validade **até 31 de dezembro de 2026** ou enquanto durar o estoque.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Como a Renault derruba o preço do Boreal em R$ 33 mil?\n\nO **desconto total é formado por três parcelas**. A primeira representa **R$ 8 mil de redução direta** sobre o preço de tabela de R$ 182.990. Os outros R$ 25 mil vêm de dois bônus vinculados à negociação do usado: R$ 10 mil pela troca e mais R$ 15 mil da campanha Trade-in Conquista.\n\n**Sem os benefícios** relacionados à entrega do seminovo, o **Boreal Evolution custa R$ 174.990**. A oferta também prevê financiamento com taxa nominal de 0% em 24 meses, mediante entrada de R$ 91.362 e contratação facultativa de serviços de revisão e seguro. Sem esses produtos, valem as taxas convencionais, e o custo efetivo total informado é de 2,66% ao ano.\n\n## O que o Renault Boreal Evolution oferece?\n\nMesmo sendo a versão de entrada, o **Boreal Evolution tem** **motor 1.3 turbo flex de 163 cv e 27,5 kgf/m**, associado ao câmbio automatizado EDC de dupla embreagem banhada a óleo e seis marchas. Segundo a Renault, o SUV acelera de zero a 100 km/h em 9,5 segundos e alcança velocidade máxima de 180 km/h.\n\nA lista de equipamentos inclui **central multimídia de 10 polegadas**, painel digital de 7 polegadas, ar-condicionado automático de duas zonas, carregador de celular por indução e rodas de liga leve de 18 polegadas. Na segurança, são **seis airbags e um pacote com 13 assistentes de condução** (ADAS).\n\nContinua após a publicidade\n\nGostou de ver que o Boreal está em promoção? Então aproveite e confira **3 motivos para comprar e 2 para fugir do SUV francês.**\n\n### Fonte\n\nQuatro Rodas\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/fylfVIUgak1sYR54YJCdRkw8ky0=/1200x675/smart/filters:format(webp):quality(85)/cb53a18e-5921-460d-9c35-7f078448bb31.jpeg",
-    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
-    "https://tl.ctcdn.com.br/Cna1bbmBH6mip5RwvQvFQ3LI8Aw=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/38qxtarNtWBb6BhNPrRZTrtC-J0=/1200x675/smart/filters:format(webp):quality(85)/699ce4b5-a43a-4e40-ac6f-959996d5ea74.jpeg",
+    "https://tl.ctcdn.com.br/lzHgFI3sFzkk0-_s4ePlgioWZe8=/216x0/2049b9ce-d7e8-45ff-b814-2fa5bb4fb375.png",
+    "https://tl.ctcdn.com.br/dBc3fQWQE8nKSPCXOT5wPKKs0KA=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "2026"
+    "Boreal",
+    "Duster"
    ],
    "searches": [
-    "2026",
-    "2026 songs",
-    "2026 music",
-    "2026 world cup song",
-    "2026 world cup",
-    "2026 mc tuto"
+    "boreal duster",
+    "boreal ou duster",
+    "boreal x duster",
+    "duster x boreal",
+    "renault duster boreal",
+    "boreal mi duster mı"
    ]
   },
   {
-   "id": "acorporativaprecisadeesteiranaodemilagre",
-   "title": "Do DevOps ao MLOps: por que a IA corporativa precisa de esteira, não de milagre",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/inteligencia-artificial/do-devops-ao-mlops-por-que-a-ia-corporativa-precisa-de-esteira-nao-de-milagre/",
-   "published": "2026-12-22T11:00:00+00:00",
-   "summary": "Do DevOps ao MLOps: por que a IA corporativa precisa de esteira, não de milagre Há uma expectativa recorrente no mercado corporativo de que a IA funcione como uma espécie de solução mágica: basta conectar um modelo a uma base de dados e os resultados aparecem, prontos para escalar. Essa narrativa, alimentada por demonstrações espetaculares e cases isolados, esconde uma realidade bem menos glamoros",
-   "score": 10.79,
+   "id": "umeroseganhadoresdoconcurso7193terca2212",
+   "title": "Resultado da Quina de hoje: veja números e ganhadores do concurso 7193 (terça, 22/12)",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/22/internet-e-redes-sociais/resultado-da-quina-veja-numeros-e-ganhadores-do-concurso-7193-terca-22-12/",
+   "published": "2026-12-22T23:40:00+00:00",
+   "summary": "O sorteio do concurso 7193 da Quina aconteceu na noite desta terça-feira (21), às 21h. O prêmio está estimado em R$ 3 milhões O post Resultado da Quina de hoje: veja números e ganhadores do concurso 7193 (terça, 22/12) apareceu primeiro em Olhar Digital .",
+   "score": 9.07,
    "why": [
-    "Em alta no Google: segurança",
-    "Tema de alto interesse"
+    "Em alta no Google: quina 7193"
    ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/6scmupWqG5TiSA4dBCQwRgHj5Fo=/1200x675/smart/filters:format(webp):quality(85)/0a91427f-ec89-413c-8190-845ee1ccc7d8.png",
-   "text": "Home\n\nColunas\n\nTudo sobre Inteligência Artificial\n\n# Do DevOps ao MLOps: por que a IA corporativa precisa de esteira, não de milagre\n\nPor Boris Kuszka \\| 22/12/2026 às 08:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/0a91427f-ec89-413c-8190-845ee1ccc7d8.png)Reprodução/Digital Tech\n\nHá uma expectativa recorrente no mercado corporativo de que a IA funcione como uma espécie de solução mágica: basta conectar um modelo a uma base de dados e os resultados aparecem, prontos para escalar. Essa narrativa, alimentada por demonstrações espetaculares e cases isolados, esconde uma realidade bem menos glamorosa. Modelos, por mais sofisticados que sejam, não substituem a disciplina operacional. E é justamente na ausência dela que a maioria dos projetos de inteligência artificial corporativa fracassam antes mesmo de chegar à produção.\n\nContinua após a publicidade\n\nO paralelo histórico é evidente. Há pouco mais de uma década, a indústria de software vivia um problema parecido: equipes de desenvolvimento escreviam código cada vez mais rápido, mas a entrega em produção continuava lenta, frágil e dependente de heróis individuais. A resposta foi uma mudança cultural e de processo: o DevOps, que uniu desenvolvimento e operações em um ciclo contínuo de integração, teste e entrega. Hoje, a IA corporativa enfrenta o mesmo gargalo, só que em uma escala mais complexa, porque não lida apenas com código, mas com dados, modelos, versões e comportamento probabilístico. A resposta segue o mesmo raciocínio estrutural, mas ganha um nome próprio: MLOps.\n\n## **Por que MLOps não é DevOps com um nome diferente**\n\nMigrar da cultura DevOps para MLOps não é apenas trocar de sigla. Um pipeline de software tradicional lida com uma variável relativamente estável: o código. Se a dinâmica passa pelos primeiros testes, o comportamento em produção tende a ser previsível. Um pipeline de Machine Learning lida com pelo menos três variáveis em movimento simultâneo: código, dados e modelo. Isso muda tudo.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nUm modelo pode ficar tecnicamente \"correto\" em termos de código e, ainda assim, degradar silenciosamente sua performance em produção porque os dados do mundo real mudaram, fenômeno conhecido como _model drift_ e _data drift_. Times de ciência de dados frequentemente treinam e validam modelos em notebooks (plataformas interativas de programação muito usadas em fases de teste e experimentação). Quando esse trabalho roda de forma isolada, sem histórico de versionamento, sem rastreabilidade dos dados e sem automação na reimplantação quando a performance cai, o projeto fica preso a um processo experimental, incapaz de sustentar uma operação corporativa em escala. É exatamente esse tipo de lacuna que o MLOps foi desenhado para fechar: versionamento de dados e modelos, pipelines reprodutíveis de treinamento e validação, monitoramento contínuo de performance e a integração com as práticas de entrega contínua que o DevOps já consolidou no mercado.\n\nSem essa esteira estruturada, a organização não lida apenas com um problema específico de modelo, enfrenta um desafio de governança operacional em toda a sua arquitetura. E uma barreira de superestrutura, isto é, de administração global não se  resolve trocando de fornecedor de IA, equaciona-se por meio de três grandes pilares: processos integrados, plataformas adequadas e culturas resilientes aos novos desafios contemporâneos, exatamente os mesmos três eixos que sustentaram a revolução do DevOps.\n\n## **O papel decisivo dos contêineres e do Kubernetes**\n\nSe o MLOps é o processo, os contêineres são a infraestrutura que o torna viável em escala. A razão é simples: um modelo de IA carrega consigo um conjunto de dependências extremamente sensível, versões específicas de bibliotecas, suporte a runtime de GPU, frameworks de treinamento como TensorFlow e PyTorch, e qualquer inconsistência entre o ambiente de desenvolvimento e o de produção pode comprometer o resultado. Contêineres resolvem esse gargalo por meio do encapsulamento: menos consumo de recursos, isolamento seguro entre cargas de trabalho, inicialização rápida e, sobretudo, portabilidade e reprodutibilidade, a garantia de que o modelo que funcionou no notebook do cientista de dados é exatamente o mesmo que roda em escala.\n\nA iniciativa Kubernetes eleva esse encapsulamento a um patamar de orquestração. Implantações e reversões automatizadas, autoconserto (self-healing) diante de falhas, descoberta de serviço, balanceamento de carga e escalabilidade horizontal são recursos que se tornam indispensáveis quando dezenas de modelos precisam ser treinados, testados e servidos simultaneamente, cada um com seus próprios requisitos de GPU e latência. E, sobre essa camada de orquestração, plataformas empresariais agregam o que falta para transformar Kubernetes em infraestrutura de produção real: modelo de autoatendimento para cientistas de dados, fluxos de trabalho via interface web, métricas e monitoramento centralizados, suporte nativo a GPU, modelo de segurança Zero Trust e agnosticismo em relação a nuvem, condições que permitem que times de dados, desenvolvimento e TI colaborem em um ambiente comum, ao invés de operarem em silos com ferramentas incompatíveis.\n\nEssa progressão, do encapsulamento ao nível do contêiner, passando pela orquestração do Kubernetes, até a camada de gestão que a torna operável por equipes inteiras, é o que efetivamente sustenta o salto de ambientes experimentais de ciência de dados para operações de IA confiáveis, auditáveis e reprodutíveis em escala corporativa. Nenhuma das três camadas, isoladamente, seria suficiente: contêineres sem orquestração não escalam além de um punhado de modelos; orquestração sem uma camada de gestão de ciclo de vida escala a infraestrutura, mas não a governança; e é justamente a combinação das três que permite rastrear, reproduzir e confiar no que está em produção, condição sem a qual IA corporativa não sai do estágio de projeto piloto.\n\nLogo, não é mero acidente que o ecossistema open source em torno dessas tecnologias, liderado pelo próprio Kubernetes, tenha se consolidado como o padrão de da indústria em 2015.  Por meio dessa base aberta e amplamente adotada que as plataformas empresariais descritas pudessem ser construídas sobre um alicerce comum, em vez de reinventarem a orquestração de forma proprietária e fragmentada a cada nova organização.\n\n## **O fim do dogma do \"modelo único e gigante\"**\n\nContinua após a publicidade\n\nParalelamente à maturação da infraestrutura, o mercado atravessa uma segunda mudança de mentalidade, talvez ainda mais estratégica: o questionamento da premissa de que um único modelo de linguagem grande (LLM), genérico e proprietário, deve resolver todos os problemas de uma organização.\n\nOs números sustentam essa virada. Para a maioria das cargas de trabalho corporativas, um modelo de linguagem pequeno (SLM) ajustado a um domínio específico entrega desempenho equivalente ou superior a um LLM genérico, a uma fração do custo de infraestrutura. Estudos recentes do setor indicam uma tendência crescente de adoção de modelos menores e especializados para tarefas específicas, capazes de oferecer respostas mais rápidas e exigir menos recursos computacionais do que modelos generalistas. Já a Gartner projeta que, até 2027, organizações utilizarão modelos pequenos e específicos para tarefas em um volume pelo menos três vezes maior que o de LLMs generalistas.\n\nA lógica é econômica, mas também é técnica. Um SLM treinado ou ajustado sobre dados corporativos específicos, contratos, tickets de suporte, histórico de operações, tende a ser mais preciso justamente porque não precisa carregar conhecimento genérico irrelevante para o contexto do negócio.\n\nEle é mais fácil de auditar, mais barato de rodar, mais simples de manter dentro de perímetros de segurança e conformidade regulatória, e mais alinhado à realidade de setores empresariais: principalmente, o financeiro, jurídico e RH, departamentos onde a proveniência do dado de treinamento importa tanto quanto o resultado da inferência. Em outras palavras, a tendência que se consolida entre as organizações mais maduras não é \"SLM versus LLM\", mas um modelo híbrido: modelos de fronteira para tarefas de raciocínio complexo e multidomínio, SLMs especializados para o grosso das tarefas repetitivas e de alto volume.\n\nContinua após a publicidade\n\n## **Open source como motor da transição**\n\nEsse movimento de especialização não seria possível na velocidade atual sem o ecossistema open source. Modelos como o Granite, da IBM, o Gemma, do Google, e os modelos da Mistral exemplificam uma geração de SLMs abertos, auditáveis e otimizados para ajuste fino sobre dados proprietários, sem a cláusula de vendor lock-in característica de arquiteturas fechadas — cláusula que restringe o adotante a um único fornecedor licenciado.\n\nAo adotar formatos de licenciamento permissivo, esses projetos removeram, em boa medida, as barreiras que antes limitavam o uso comercial desses modelos; é justamente essa remoção que torna a filosofia aberta uma das soluções mais inteligentes disponíveis hoje para equacionar segurança, escalabilidade e governança de arquiteturas de IA: três exigências que, em modelos fechados, dependem inteiramente da política do fornecedor, mas que, em modelos abertos, a organização pode auditar, adaptar e controlar internamente.\n\nNesse ecossistema, o Hugging Face, recentemente adquirido pela NVIDIA por cerca de US$ 13 bilhões (o fechamento definitivo da compra ainda depende de aprovações regulatórias), se consolidou como o repositório central da indústria, o equivalente ao que o GitHub representa para o código-fonte: um ponto de encontro onde comunidades, empresas e pesquisadores publicam, versionam e compartilham modelos, pesos e conjuntos de dados.\n\nContinua após a publicidade\n\nNão é coincidência que uma fabricante de GPUs pague esse valor justamente pelo hub que concentra a distribuição desses modelos abertos: é a mesma lógica de efeito de rede discutida anteriormente a respeito do Kubernetes, agora se repetindo em outra camada da pilha de IA. Essa centralização cumpre um papel estrutural parecido ao que os registries de imagens de contêiner cumprem para aplicações tradicionais: oferece um ponto único de descoberta, versionamento e distribuição. Elemento sem o qual a promessa de reprodutibilidade do MLOps simplesmente não se sustenta.\n\n## **A esteira, não o modelo, é o que garante o resultado**\n\nVoltando ao ponto de partida: a IA corporativa não vai falhar por falta de modelos bons. Como visto, existem hoje mais opções abertas, especializadas e economicamente viáveis do que em qualquer momento anterior, e toda a infraestrutura discutida até aqui, de containers a Kubernetes, de plataformas de MLOps a hubs como o Hugging Face, já resolve o problema técnico da reprodutibilidade e da escala. O gargalo, portanto, não está mais na tecnologia disponível, mas na maneira como as organizações a utilizam: a IA corporativa tende a enfrentar dificuldades operacionais quando é tratada como projeto pontual, e não como disciplina de engenharia contínua, estruturada nos eixos técnico, econômico e cultural que este texto percorreu.\n\nContinua após a publicidade\n\nAssim como a evolução do DevOps não se resumiu à adoção de novas ferramentas, mas a uma mudança de mentalidade e de processos, a maturidade em MLOps exige o mesmo movimento, justamente porque a infraestrutura, por si só, não garante disciplina: pipelines reprodutíveis, versionamento rigoroso de dados e modelos, monitoramento contínuo, infraestrutura containerizada e orquestrada, e a escolha deliberada do modelo certo para cada tarefa, em vez do maior modelo disponível, são práticas que precisam ser incorporadas pelas equipes, não apenas disponibilizadas pelas plataformas.\n\nEmpresas que internalizarem essa disciplina operacional não estarão apenas experimentando com IA: estarão, de fato, colocando inteligência artificial em produção, de forma segura, auditável e sustentável no tempo.\n\nA pergunta que resta, portanto, não é mais se a IA generativa entrega valor — essa hipótese já foi comprovada pelo ecossistema aberto de negócios. Mas sim se a sua organização tem hoje, a esteira de engenharia necessária para transformar esse valor em resultados constantes e recorrentes.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "also_in": [
+    {
+     "source": "Olhar Digital",
+     "url": "https://olhardigital.com.br/2026/12/22/internet-e-redes-sociais/resultado-da-lotofacil-de-hoje-veja-numeros-e-ganhadores-do-concurso-3861-terca-22-12/"
+    }
+   ],
+   "image": "",
+   "text": "# Resultado da Quina de hoje: veja números e ganhadores do concurso 7193 (terça, 22/12)\n\n- **Quer saber resultados de todas as loterias? Clique aqui!**\n- **Caixa muda sorteios das loterias e leva concursos de sábado para domingo em 2026**\n\nContinua após a publicidade\n\nO sorteio do **concurso** **7193** da **Quina** acontece na noite desta **terça-feira (22)**, às 21h. O prêmio desta loteria está estimado em **R$ 3 milhões**.\n\nOs números sorteados da **Quina 7193**: **21 – 55 – 57 – 78 – 79**.\n\n## Resultado da Quina 7193\n\nConfira os **números sorteados** da **Quina de hoje** e descubra se o **prêmio milionário acumulou** ou se **teve ganhadores**. Em seguida, explore os **últimos resultados** e as informações sobre o **próximo sorteio**.\n\nLeia também\n\n- \\\n**X fora do ar? Antigo Twitter apresenta instabilidade nesta terça (22)** \\\n\\\nInternet e Redes Sociais2 min\n- \\\n**Jogos de hoje (22/12/26): onde assistir futebol ao vivo e horários das partidas** \\\n\\\nInternet e Redes Sociais2 min\n- \\\n**Notebook de presente: qual Dell 14 ou Dell 15 dar para cada pessoa** \\\n\\\nLounge Dell,Produtos e Reviews7 min\n\n### A Quina de hoje acumulou?\n\nNão, a Quina de hoje **não acumulou**. Uma aposta acertou as cinco dezenas e levou o prêmio de **R$ 2.942.568,41**. A estimativa de prêmio do próximo concurso é de **R$ 600 mil**.\n\n### Teve ganhador na Quina hoje?\n\n**Sim, uma aposta acertou as cinco dezenas** e ganhou R$ 2.942.568,41. Na faixa de quatro acertos, 36 apostas foram premiadas com R$ 9.879,22 cada. Outras 2.516 apostas acertaram três números e ganharam R$ 134,62. Já 66.454 apostas fizeram dois acertos e receberam R$ 5,09 cada.\n\n### Qual é o último resultado da Quina?\n\nO resultado da **Quina 7192** desta **segunda-feira (21)** é: **05 – 23 – 24 – 53 – 59**\n\n### Quando é o próximo sorteio da Quina?\n\nO **próximo sorteio é o 7194** e ele acontece na **quarta-feira, 23 de dezembro de 2026**.\n\n**Leia mais:**\n\n- Como ganhar dinheiro online com estas 7 dicas\n- 5 sites para escolher números para Mega-Sena\n- Como apostar na loteria europeia que paga milhões de euros\n\n## Últimos resultados da Quina\n\nOs **dez últimos resultados** dos sorteios da **Quina** foram:\n\n- **Quina 7192 (21/12/2026):** 05 – 23 – 24 – 53 – 59\n- **Quina 7191 (19/12/2026):** 04 – 24 – 25 – 54 – 66\n- **Quina 7190 (18/12/2026)**: 24 – 38 – 60 – 65 – 67\n- **Quina 7189 (17/12/2026)**: 21 – 33 – 38 – 64 – 75\n- **Quina 7188 (16/12/2026)**: 01 – 02 – 14 – 27 – 50\n- **Quina 7187 (15/12/2026):** 15 – 19 – 44 – 52 – 53\n- **Quina 7186 (14/12/2026):** 22 – 23 – 39 – 41 – 72\n- **Quina 7185 (13/12/2026):** 03 – 27 – 36 – 42 – 79\n- **Quina 7184 (11/12/2026):** 24 – 35 – 40 – 50 – 71\n- **Quina 7183 (10/12/2026):** 24 – 35 – 40 – 50 – 71\n\n## Como resgatar o prêmio da Quina\n\nAo ganhar na Quina, o processo de resgate do seu prêmio é simples e se diferencia principalmente pelo valor a ser recebido. Você tem a opção de fazer o resgate em **qualquer casa lotérica credenciada ou nas agências da Caixa**.\n\nVeja como funciona:\n\n- **Para prêmios brutos de até R$ 2.428,79:** você pode receber seu prêmio em qualquer casa lotérica credenciada ou nas agências da Caixa. Aqui, os ganhadores que apostaram online também podem resgatar o prêmio via transferência ao Mercado Pago.\n- **Para prêmios brutos a partir de R$ 2.428,80:** o pagamento é realizado somente nas agências da Caixa. Será necessário apresentar seu comprovante de identidade original com CPF e o recibo de aposta original e premiado.\n- **Para prêmios de R$ 10.000,00 ou mais:** esses valores são pagos em até dois dias úteis. O prazo começa a contar a partir da apresentação em uma Agência da Caixa.\n\nContinua após a publicidade\n\n## Quais os dias de sorteio da Quina?\n\nOs **sorteios da Quina** acontecem 6 vezes por semana. Eles ocorrem **de segunda a sexta** e no **domingo.**\n\n## Qual o horário do sorteio da Quina?\n\nO sorteio ocorre de segunda a sexta, às 21h, e no domingo, às 11h. Todos no horário de Brasília.\n\n## Onde assistir ao sorteio ao vivo da Quina?\n\nO **sorteio** é transmitido online pelo perfil da Caixa no YouTube e Facebook.\n\n## Como jogar na Quina?\n\nA aposta simples consiste em **marcar 5 números** entre os 80 disponíveis.\n\n## Até que horas é possível apostar na Quina?\n\nNos sorteios de segunda a sexta, as apostas poderão ser feitas até as 20h do mesmo dia. Já nos sorteios de domingo, as apostas poderão ser feitas até as 22h do sábado.\n\nJá a venda de bolões nos canais eletrônicos será finalizada 15 minutos antes do início de cada concurso.\n\n## Com quantos números se ganha na Quina?\n\nO apostador leva prêmio em dinheiro se acertar a partir de 2 números (duque). Ele também ganha com 3 números (terno), 4 números (quadra) e 5 números sorteados.\n\nContinua após a publicidade\n\n## Quantos números posso escolher para apostar na Quina?\n\nNo volante, seja em papel ou digital, há 80 números disponíveis. A menor aposta possível é escolher 5 números e custa R$ 3. Quanto mais números você escolher, maior será sua chance de ganhar.\n\nAna Luiza Figueiredo\n\nAna Figueiredo é editora de tecnologia do Olhar Digital. É formada em Jornalismo pela Universidade Federal de Uberlândia (UFU).\n\nVer todos os artigos →",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/6scmupWqG5TiSA4dBCQwRgHj5Fo=/1200x675/smart/filters:format(webp):quality(85)/0a91427f-ec89-413c-8190-845ee1ccc7d8.png",
-    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
-    "https://tl.ctcdn.com.br/23HIbdhSUdd2h-lh6U2KWv6m-bc=/640x360/smart/filters:format(webp"
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/resultado_quina_concurso_7193.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/03/x_twitter.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2024/06/futebol-streaming.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/IMG_8372-dell-intel.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2022/10/analuiza-150x150.png"
    ],
    "videos": [],
    "keywords": [
-    "DevOps",
-    "MLOps",
-    "IA"
+    "Quina",
+    "7193",
+    "22"
    ],
    "searches": []
   },
   {
-   "id": "hibridosmaiseconomicosdobrasilvejaotop10",
-   "title": "Carros híbridos mais econômicos do Brasil: veja o top 10",
+   "id": "resaquefez32milligacoesem24hfoibloqueada",
+   "title": "Atende e não fala nada? Empresa que fez 32 mil ligações em 24h foi bloqueada",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/carros/carros-hibridos-mais-economicos-do-brasil-veja-o-top-10/",
-   "published": "2026-12-22T14:03:00+00:00",
-   "summary": "Carros híbridos mais econômicos do Brasil: veja o top 10 Quem procura um carro híbrido para gastar menos combustível encontra uma vantagem importante nos modelos que podem ser recarregados na tomada. Um levantamento com os dados mais recentes do Inmetro e os preços de energia e combustíveis mostra que os dez híbridos mais econômicos do Brasil são plug-in . O primeiro colocado é o BYD Atto 2 , que ",
-   "score": 10.03,
+   "url": "https://canaltech.com.br/telecom/atende-e-nao-fala-nada-empresa-que-fez-32-mil-ligacoes-em-24h-foi-bloqueada/",
+   "published": "2026-12-22T16:19:13+00:00",
+   "summary": "Atende e não fala nada? Empresa que fez 32 mil ligações em 24h foi bloqueada A Anatel autorizou a Claro a bloquear as ligações de uma administradora de consórcios que fez mais de 32 mil tentativas de chamadas em menos de 24 horas em dezembro, antes mesmo de o recurso sobre o caso ser julgado pelo Conselho Diretor da agência. Isso porque 98,6% das chamadas realizadas pela Canopus Administradora de ",
+   "score": 8.96,
    "why": [
-    "Em alta no Google: motorista",
-    "Tema de alto interesse"
+    "Em alta no Google: 24 de dezembro"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/3eUgBOgBRavd2DmOHXox3qEU2PA=/1200x675/smart/filters:format(webp):quality(85)/f215d2ae-a84a-42a3-9eec-cc7269b6fb4d.jpg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Carros\n\n# Carros híbridos mais econômicos do Brasil: veja o top 10\n\nPor Paulo Amaral \\| 22/12/2026 às 11:03\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctauto/ \"CT Auto\")\n\n:quality(85)/f215d2ae-a84a-42a3-9eec-cc7269b6fb4d.jpg)Divulgação/BYD\n\nQuem procura um **carro híbrido para gastar menos combustível** encontra uma vantagem importante nos modelos que podem ser recarregados na tomada. Um levantamento com os dados mais recentes do Inmetro e os preços de energia e combustíveis mostra que **os dez híbridos mais econômicos do Brasil são plug-in**.\n\nContinua após a publicidade\n\nO primeiro colocado é o **BYD Atto 2**, que tem **custo estimado de apenas R$ 0,29 por quilômetro rodado** com etanol. O resultado considera tanto a energia utilizada para recarregar a bateria quanto o combustível necessário para percorrer o trajeto.\n\nA **diferença em relação aos híbridos convencionais** é considerável, mas existe uma condição: o motorista precisa aproveitar a recarga externa. Sem conectar o carro à tomada, a economia dos plug-in diminui e pode até desaparecer diante de modelos que não dependem de carregamento externo.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Por que os híbridos plug-in são mais econômicos?\n\nA **principal vantagem** está na possibilidade de percorrer parte dos trajetos usando apenas o **motor elétrico**, cuja energia custa menos por quilômetro do que a gasolina ou o etanol. No levantamento, os modelos plug-in foram avaliados considerando uma combinação entre rodagem elétrica e funcionamento com o motor a combustão, conforme estimativas de uso do Conselho Internacional de Transporte Limpo (ICCT).\n\nQuando **rodam exclusivamente no modo elétrico**, os dez primeiros do ranking apresentam custo entre **R$ 0,15 e R$ 0,21 por quilômetro**, considerando energia a R$ 1,07 por kWh. Sem recarga, porém, o BYD Atto 2 passa a custar R$ 0,39 por km com etanol, enquanto o Toyota Yaris Cross híbrido convencional registra R$ 0,37 por km.\n\n### 10 carros híbridos mais econômicos do Brasil\n\n01. **BYD Atto 2 DM-i:** R$ 0,29 por km\n02. **Caoa Changan CS55 PHEV:** R$ 0,30 por km\n03. **BYD Song Pro DM-i:** R$ 0,30 por km\n04. **Geely EX5 EM-i**: R$ 0,30 por km\n05. **BYD King DM-i:** R$ 0,32 por km\n06. **Jaecoo 7:** R$ 0,33 por km\n07. **GWM Haval H6 PHEV35**: R$ 0,34 por km\n08. **Caoa Chery Tiggo 7 PHEV**: R$ 0,34 por km\n09. **Leapmotor C10 REEV**: R$ 0,35 por km\n10. **Jetour T1 i-DM**: R$ 0,36 por km\n\nComo estamos falando de eletrificados, que tal conferirmos, juntos, **5 mitos sobre recarga de carros elétricos que podem custar caro**?\n\n### Fonte\n\nUol\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "image": "https://tl.ctcdn.com.br/byMBARM2fp6q5Z6atug2qSZOMlI=/1200x675/smart/filters:format(webp):quality(85)/24b549d7-c576-46da-93ec-049036dd4996.jpeg",
+   "text": "Home\n\nNotícias\n\nTudo sobre Telecom\n\n# Atende e não fala nada? Empresa que fez 32 mil ligações em 24h foi bloqueada\n\nPor Léo Müller \\| 22/12/2026 às 13:19\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/24b549d7-c576-46da-93ec-049036dd4996.jpeg)Gerada por IA\n\nA Anatel autorizou a Claro a bloquear as ligações de uma administradora de consórcios que fez mais de **32 mil tentativas de chamadas em menos de 24 horas** em dezembro, antes mesmo de o recurso sobre o caso ser julgado pelo Conselho Diretor da agência.\n\nContinua após a publicidade\n\nIsso porque **98,6% das chamadas realizadas pela Canopus Administradora de Consórcios foram classificadas como “ligações curtas”**, categoria que inclui chamadas com até seis segundos de duração.\n\nDe acordo com a Anatel, esse tipo de ligação pode ser usado por sistemas automáticos para descobrir quais números estão ativos e quais pessoas costumam atender chamadas desconhecidas. Caso essas informações cheguem às mãos de golpistas, elas podem ajudar na criação de listas de possíveis vítimas para novas tentativas de fraude.\n\nA agência ressalta, entretanto, que **a decisão não acusa a Canopus de praticar golpes ou fraudes**. O processo trata especificamente do uso considerado abusivo das linhas telefônicas.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Foram 32.913 tentativas de ligação em um único dia\n\nO caso que motivou a nova decisão aconteceu em **2 de dezembro**. Naquele dia, a Claro registrou **32.913 tentativas de chamadas** feitas por linhas contratadas pela Canopus. Desse total, praticamente todas (98,6%) se enquadraram na categoria de chamadas curtas.\n\nÉ justamente aquele tipo de ligação em que o telefone toca, você atende e ninguém fala nada antes de a chamada cair. Segundo a Anatel, isso pode acontecer quando uma central automática dispara mais chamadas ao mesmo tempo do que há atendentes disponíveis. O sistema liga para várias pessoas simultaneamente e, quando mais de uma atende, simplesmente abandona parte das chamadas.\n\n## Regra permite bloqueio por 15 dias\n\nUma operadora pode bloquear temporariamente as chamadas de saída quando um mesmo titular ultrapassa, em um único dia, **1.000 chamadas em uma única linha ou 10 mil chamadas somando suas diferentes linhas**, desde que pelo menos **85% delas sejam classificadas como curtas**.\n\nQuando esses critérios são atingidos, as ligações de saída podem ser bloqueadas por **15 dias**. A decisão não impede, porém, que clientes liguem para a empresa. O bloqueio atinge as **chamadas de saída**, então a administradora continua podendo receber telefonemas normalmente.\n\n## Empresa já tinha recebido um primeiro aviso\n\nA história começou antes das mais de 32 mil chamadas de 2 de dezembro. A Anatel já havia suspendido um primeiro bloqueio depois que a Canopus se comprometeu, em **25 de novembro**, a respeitar os limites estabelecidos para chamadas em massa.\n\nContinua após a publicidade\n\nA empresa também foi informada de que, caso o problema se repetisse, as regras de reincidência impediriam uma nova suspensão pelo mesmo procedimento.\n\nDepois disso, porém, novos registros de chamadas consideradas abusivas apareceram em **30 de novembro e nos dias 2 e 5 de dezembro**. A Claro então notificou a Canopus em 9 de dezembro sobre um novo bloqueio previsto para começar no dia 14.\n\nA empresa recorreu da medida e pediu que o bloqueio ficasse suspenso até o julgamento definitivo do caso. O presidente da Anatel, **Alexandre Freire**, negou esse pedido. Na prática, isso significa que a Claro pode aplicar a restrição de 15 dias antes mesmo de o Conselho Diretor da agência analisar o mérito completo do recurso apresentado pela administradora.\n\n## Canopus diz que houve falha técnica\n\nContinua após a publicidade\n\nEm sua defesa, a Canopus afirmou que o volume anormal de chamadas registrado em 2 de dezembro ocorreu por causa de uma **falha técnica** que teria impedido parte das ligações de chegar corretamente aos clientes.\n\nA empresa também alegou que fez ajustes em seu sistema de discagem automática e conseguiu reduzir em aproximadamente **80% o volume de ligações** entre duas notificações. Outro argumento foi que o bloqueio poderia atrapalhar o contato com clientes, principalmente em negociações relacionadas a parcelas de consórcios em atraso.\n\nA Anatel considerou, entretanto, que a administradora não demonstrou de forma suficiente a extensão da suposta falha técnica. A agência também lembrou que **tentativas de chamadas que não são concluídas entram na contagem**, justamente porque os sistemas de discagem em massa podem gerar chamadas que nunca chegam a ser atendidas ou completadas.\n\nSegundo a análise preliminar, mesmo uma eventual revisão dos dados do dia 2 não eliminaria outros registros feitos em dias próximos.\n\nContinua após a publicidade\n\n## Anatel aperta cerco contra chamadas abusivas\n\nA restrição faz parte de uma série de medidas adotadas pela Anatel para tentar reduzir ligações indesejadas e dificultar golpes por telefone. Além de monitorar a quantidade e a duração das chamadas, a agência determina que operadoras **interrompam temporariamente disparos em massa considerados fora dos limites de uso aceitável**.\n\nEm novembro deste ano, a Anatel derrubou uma central telefônica pirata que disparava milhares de SMS de números falsos para aplicar golpes. Outra medida é a autenticação obrigatória para call centers que realizam mais de 500 mil ligações por mês, mecanismo criado para tornar mais difícil que golpistas se passem por empresas conhecidas.\n\nNos casos em que há suspeita de falsificação do número exibido para o consumidor, as operadoras também podem ser obrigadas a rastrear a origem das chamadas e encaminhar as informações às autoridades.\n\nContinua após a publicidade\n\nEnquanto a Anatel e as operadoras não resolvem o problema completamente, você pode conferir esses cinco truques para receber menos ligações de golpistas e SMS suspeitos.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/3eUgBOgBRavd2DmOHXox3qEU2PA=/1200x675/smart/filters:format(webp):quality(85)/f215d2ae-a84a-42a3-9eec-cc7269b6fb4d.jpg",
-    "https://tl.ctcdn.com.br/lzHgFI3sFzkk0-_s4ePlgioWZe8=/216x0/2049b9ce-d7e8-45ff-b814-2fa5bb4fb375.png",
-    "https://tl.ctcdn.com.br/CzZDsUtoWO7U9TWI95zbrUOFMH4=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/byMBARM2fp6q5Z6atug2qSZOMlI=/1200x675/smart/filters:format(webp):quality(85)/24b549d7-c576-46da-93ec-049036dd4996.jpeg",
+    "https://tl.ctcdn.com.br/t8r7mg2Pj8F1CKbCbpQtYrwv9ww=/216x0/89a7f658-cd5f-4037-8cf8-ceb3ae06150d.png",
+    "https://tl.ctcdn.com.br/KtkGtp7UuWkqPlzzxUzXFFQrUiQ=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "Brasil",
-    "10"
+    "Empresa",
+    "32"
    ],
-   "searches": [
-    "brasil 100",
-    "brasil 10",
-    "brasil 10 a 1 na argentina",
-    "brasil 10x1",
-    "brasil 10x1 na argentina",
-    "brasil 1000"
-   ]
-  },
-  {
-   "id": "sarpiscaalertacomcarroemmovimentodamulta",
-   "title": "Chuva e neblina: usar pisca-alerta com carro em movimento dá multa?",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/carros/chuva-e-neblina-usar-pisca-alerta-com-carro-em-movimento-da-multa/",
-   "published": "2026-12-22T15:58:00+00:00",
-   "summary": "Chuva e neblina: usar pisca-alerta com carro em movimento dá multa? Ligar o pisca-alerta durante uma chuva forte ou ao entrar em um trecho com neblina parece uma forma de avisar os outros motoristas sobre o perigo. O problema é que esse hábito pode resultar em multa e pontos na CNH , mesmo quando a intenção é aumentar a segurança. O Código de Trânsito Brasileiro (CTB) determina que o equipamento s",
-   "score": 9.45,
-   "why": [
-    "Em alta no Google: motorista"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/KCpufEQsVEpEQ_N8LCSKuw1kT5M=/1200x675/smart/filters:format(webp):quality(85)/04011dff-8086-4195-92c1-1b2fe89f3186.jpg",
-   "text": "Home\n\nArtigos\n\nTudo sobre Carros\n\n# Chuva e neblina: usar pisca-alerta com carro em movimento dá multa?\n\nPor Paulo Amaral \\| 22/12/2026 às 12:58\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctauto/ \"CT Auto\")\n\n:quality(85)/04011dff-8086-4195-92c1-1b2fe89f3186.jpg)Chuttersnap/Unsplash/CC\n\nLigar o **pisca-alerta** durante uma **chuva forte** ou ao entrar em um **trecho com neblina** parece uma forma de avisar os outros motoristas sobre o perigo. O problema é que esse hábito pode resultar em **multa e pontos na CNH**, mesmo quando a intenção é aumentar a segurança.\n\nContinua após a publicidade\n\nO **Código de Trânsito Brasileiro (CTB)** determina que o equipamento seja utilizado em situações de **imobilização ou emergência**, além dos casos em que a sinalização da via exige seu acionamento. Portanto, a **chuva e a neblina**, por si só, não autorizam o uso do recurso com o carro em movimento.\n\nA regra está nos **artigos 40 e 251 do CTB** e vale para todos os motoristas. Em condições de visibilidade reduzida, a orientação é utilizar o **farol baixo**, e não manter as luzes de emergência piscando durante o deslocamento.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Quando o pisca-alerta pode ser usado?\n\nO dispositivo deve ser acionado **quando o carro estiver parado** por causa de uma emergência, como uma pane ou outra situação que represente risco aos demais usuários da via. Também é permitido quando a **regulamentação da estrada ou rua determinar o uso**, conforme a sinalização existente no local.\n\nJá circular com o pisca-alerta ligado **fora dessas condições** configura **infração média**, prevista no **artigo 251 do CTB**. A penalidade é de R$ 130,16 e quatro pontos na CNH. O Manual Brasileiro de Fiscalização de Trânsito também prevê situações específicas em que não cabe autuação, como a imobilização temporária para permitir a passagem de pedestres, ciclistas ou animais.\n\n## O que fazer ao dirigir na chuva ou na neblina?\n\nQuando a **visibilidade diminui por causa da chuva**, da neblina ou da cerração, o motorista deve manter **os faróis baixos acesos**, inclusive durante o dia. A **exigência está no artigo 250 do CTB**, e deixar de cumpri-la também é infração média, sujeita a multa de R$ 130,16.\n\nO **pisca-alerta pode confundir quem vem atrás**, já que as luzes indicadoras de direção ficam acionadas simultaneamente e dificultam a identificação de uma conversão ou mudança de faixa. Em condições adversas, o **mais seguro é reduzir a velocidade**, aumentar a distância do carro da frente e evitar manobras bruscas.\n\nContinua após a publicidade\n\nConfira também um conteúdo importante sobre **como saber se a CNH será renovada automaticamente**.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/KCpufEQsVEpEQ_N8LCSKuw1kT5M=/1200x675/smart/filters:format(webp):quality(85)/04011dff-8086-4195-92c1-1b2fe89f3186.jpg",
-    "https://tl.ctcdn.com.br/lzHgFI3sFzkk0-_s4ePlgioWZe8=/216x0/2049b9ce-d7e8-45ff-b814-2fa5bb4fb375.png",
-    "https://tl.ctcdn.com.br/T6CId4XYBNhr3cweo41Ekj5JwDs=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Chuva",
-    "e",
-    "neblina"
-   ],
-   "searches": [
-    "chuva neblina"
-   ]
-  },
-  {
-   "id": "capoucoconhecidaquepodeevitarmultapesada",
-   "title": "CNH tem mudança pouco conhecida que pode evitar multa pesada",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/carros/cnh-tem-mudanca-pouco-conhecida-que-pode-evitar-multa-pesada/",
-   "published": "2026-12-22T12:02:00+00:00",
-   "summary": "CNH tem mudança pouco conhecida que pode evitar multa pesada Quem tem CNH nas categorias C, D ou E , mas não trabalha mais com caminhões, ônibus ou outros veículos de maior porte, pode não precisar manter uma habilitação mais alta. Uma regra do Conselho Nacional de Trânsito (Contran) permite solicitar o rebaixamento para uma categoria inferior. A medida pode ser interessante principalmente para qu",
-   "score": 9.2,
-   "why": [
-    "Em alta no Google: motorista"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/rhNvGPGG6MiKRWNSqfmkmdtk-_M=/1200x675/smart/filters:format(webp):quality(85)/6f8bd564-86e7-4f64-86ce-8dc08323e822.jpeg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Carros\n\n# CNH tem mudança pouco conhecida que pode evitar multa pesada\n\nPor Paulo Amaral \\| 22/12/2026 às 09:02\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctauto/ \"CT Auto\")\n\n:quality(85)/6f8bd564-86e7-4f64-86ce-8dc08323e822.jpeg)Imagem gerada por IA/Gemini\n\nQuem tem **CNH nas categorias C, D ou E**, mas não trabalha mais com caminhões, ônibus ou outros veículos de maior porte, pode não precisar manter uma habilitação mais alta. Uma regra do Conselho Nacional de Trânsito (Contran) permite solicitar o rebaixamento para uma categoria inferior.\n\nContinua após a publicidade\n\nA medida pode ser interessante principalmente para quem não utiliza mais esse tipo de habilitação no dia a dia. Além de simplificar a documentação, a mudança pode evitar despesas e obrigações relacionadas ao **exame toxicológico periódico**.\n\nO pedido deve ser feito ao Detran responsável pelo registro do motorista. A **decisão, porém, tem consequências**: depois da alteração, o condutor **só poderá dirigir os veículos permitidos pela nova categoria**. Caso mude de ideia, poderá solicitar a reversão, desde que cumpra as exigências aplicáveis.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Como funciona o rebaixamento da CNH?\n\nA **Resolução Contran nº 1.020/2025** estabelece quais mudanças são permitidas. Quem tem categoria E pode passar para D, C ou B; o motorista habilitado na D pode escolher C ou B; já quem tem categoria C pode solicitar diretamente a B.\n\nO procedimento dispensa o **exame de aptidão física e mental**, o curso prático especializado e a prova de direção. Se a opção for pela categoria B, o motorista também fica dispensado do exame toxicológico exigido para as categorias profissionais. Na mudança para C ou D, essa exigência permanece.\n\n## Quais multas o motorista pode evitar?\n\nPelo Código de Trânsito Brasileiro (CTB), **condutores das categorias C, D e E** com menos de 70 anos precisam fazer o **exame toxicológico a cada dois anos e seis meses**, independentemente da validade da CNH. Deixar de realizar o teste após 30 dias do vencimento do prazo é infração gravíssima, com multa de R$ 1.467,35.\n\n**Dirigir sem ter feito o exame** dentro das condições previstas também **pode gerar multa de** **R$ 1.467,35**. Se houver reincidência em até 12 meses, a penalidade sobe para R$ 2.934,70, além da suspensão do direito de dirigir. Por outro lado, quem rebaixa a CNH para B deixa de estar sujeito à exigência específica das categorias C, D e E.\n\nContinua após a publicidade\n\nJá que o assunto é habilitação para dirigir, que tal ver também as mudanças que a comissão da Câmara aprovou na CNH e na CTB?\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/rhNvGPGG6MiKRWNSqfmkmdtk-_M=/1200x675/smart/filters:format(webp):quality(85)/6f8bd564-86e7-4f64-86ce-8dc08323e822.jpeg",
-    "https://tl.ctcdn.com.br/lzHgFI3sFzkk0-_s4ePlgioWZe8=/216x0/2049b9ce-d7e8-45ff-b814-2fa5bb4fb375.png",
-    "https://tl.ctcdn.com.br/U4sjIYp_k4uF1CuH0VpouFLGJPU=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "CNH",
-    "mudança",
-    "pouco"
-   ],
-   "searches": [
-    "mudar categoria cnh b para d",
-    "mudar categoria cnh b para c",
-    "como transferir minha habilitação para outro estado"
-   ]
-  },
-  {
-   "id": "rrovoadordaembraercompletavooquemudatudo",
-   "title": "Carro voador da Embraer completa voo que \"muda tudo\"",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/carros/carro-voador-da-embraer-completa-voo-que-muda-tudo/",
-   "published": "2026-12-22T15:02:46+00:00",
-   "summary": "Carro voador da Embraer completa voo que \"muda tudo\" O futuro da mobilidade aérea urbana deu um passo importante em território brasileiro. O carro voador elétrico desenvolvido pela Eve Air Mobility , empresa ligada à Embraer, completou pela primeira vez a transição integral entre o voo vertical e o deslocamento sustentado pelas asas . O teste aconteceu em Gavião Peixoto, no interior de São Paulo ,",
-   "score": 8.89,
-   "why": [
-    "Em alta no Google: eve air mobility"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/yIeclNRraLR2VDR-KOBM2rRmRy4=/1200x675/smart/filters:format(webp):quality(85)/82726acf-aecc-41d5-a183-826d5c9a287b.jpg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Carros\n\n# Carro voador da Embraer completa voo que \"muda tudo\"\n\nPor Paulo Amaral \\| 22/12/2026 às 12:02\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctauto/ \"CT Auto\")\n\n:quality(85)/82726acf-aecc-41d5-a183-826d5c9a287b.jpg)Divulgação/Embraer\n\nO **futuro da mobilidade aérea** urbana deu um passo importante em território brasileiro. O **carro voador elétrico desenvolvido pela Eve Air Mobility**, empresa ligada à Embraer, **completou pela primeira vez** a **transição integral entre o voo vertical e o deslocamento sustentado pelas asas**.\n\nContinua após a publicidade\n\nO teste aconteceu em **Gavião Peixoto, no interior de São Paulo**, e representa uma etapa fundamental para o desenvolvimento do eVTOL. A aeronave conseguiu deixar de depender dos rotores verticais durante o deslocamento e passou a voar como um avião convencional.\n\nO resultado aproxima a empresa de uma fase mais avançada do programa de testes, mas ainda não significa que o modelo esteja pronto para transportar passageiros. Antes disso, será necessário concluir outras avaliações e obter a **certificação da Anac** para iniciar as operações comerciais.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Como funciona o carro voador da Embraer?\n\nO protótipo utiliza **oito rotores elétricos** para decolar e pousar na vertical, sem precisar de uma pista convencional. Depois de ganhar altitude, uma **hélice traseira fornece o impulso necessário** para acelerar e permitir que as asas assumam progressivamente a sustentação.\n\nDurante o teste mais recente, o **eVTOL atingiu** **157 km/h**. Quando entrou em velocidade de cruzeiro, os rotores responsáveis pela decolagem vertical foram desligados. Eles voltaram a funcionar automaticamente durante a preparação para o pouso, repetindo o processo de forma inversa.\n\n## Quando o carro voador poderá transportar passageiros?\n\nA conclusão da transição completa é importante porque valida uma das etapas mais complexas do projeto. A Eve agora poderá utilizar os dados coletados para avançar no desenvolvimento de **seis protótipos de conformidade**, previstos para começar a ser produzidos em 2027. Essas aeronaves serão usadas na campanha de certificação.\n\nA expectativa da empresa é obter a **certificação comercial até o fim de 2028**, abrindo caminho para as primeiras operações. No Brasil, a FlyBIS já assinou um acordo para adquirir até 12 unidades, com planos de conectar cidades de Santa Catarina e do Rio Grande do Sul. Entre os destinos estudados estão Florianópolis, Navegantes e Balneário Camboriú.\n\nContinua após a publicidade\n\nJá que o assunto são carros voadores, aqui vai uma pergunta: será que qualquer um vai poder comprar e voar? O **CT Auto** explica.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/yIeclNRraLR2VDR-KOBM2rRmRy4=/1200x675/smart/filters:format(webp):quality(85)/82726acf-aecc-41d5-a183-826d5c9a287b.jpg",
-    "https://tl.ctcdn.com.br/lzHgFI3sFzkk0-_s4ePlgioWZe8=/216x0/2049b9ce-d7e8-45ff-b814-2fa5bb4fb375.png",
-    "https://tl.ctcdn.com.br/FgEM05Ma7PIB33DvlMmz3onehUU=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Embraer"
-   ],
-   "searches": [
-    "embraer",
-    "embraer e195 e2",
-    "embraer e2",
-    "embraer praetor 600",
-    "embraer phenom 300e",
-    "embraer phenom 300"
-   ]
+   "searches": []
   },
   {
    "id": "ganha1trailereconfirmaelencocomganondorf",
@@ -348,18 +251,18 @@
    "url": "https://canaltech.com.br/entretenimento/filme-de-the-legend-of-zelda-ganha-1-trailer-e-confirma-elenco-com-ganondorf/",
    "published": "2026-12-22T14:36:40+00:00",
    "summary": "Filme de The Legend of Zelda ganha 1º trailer e confirma elenco com Ganondorf A Nintendo divulgou nesta terça-feira (22) o primeiro trailer do filme The Legend of Zelda , obra baseada em sua franquia de jogos que celebra 40 anos em 2026. Na prévia, é revelado que a adaptação terá elementos inspirados em Ocarina of Time (1998) e Breath of the Wild (2017), apesar de seguir uma história inédita. O ví",
-   "score": 8.86,
+   "score": 8.36,
    "why": [
     "3 sites cobrindo"
    ],
    "also_in": [
     {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/22/games-e-consoles/filme-zelda-primeiro-trailer-elenco-data-estreia/"
-    },
-    {
      "source": "The Verge",
      "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer"
+    },
+    {
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/"
     }
    ],
    "image": "https://tl.ctcdn.com.br/1BV7e5doB-RtwX0Bp33deF0rTeI=/1200x675/smart/filters:format(webp):quality(85)/b550de97-ad31-447a-b8d2-3b8e531b9d4d.jpeg",
@@ -376,86 +279,65 @@
     "Legend",
     "Zelda"
    ],
-   "searches": []
+   "searches": [
+    "the legend zelda",
+    "the legend zelda ocarina of time",
+    "the legend zelda breath wild",
+    "the legend zelda minish cap",
+    "the legend zelda wind waker",
+    "the legend zelda skyward sword"
+   ]
   },
   {
-   "id": "stradavejadetalhesdaoperacaoveraododersp",
-   "title": "Vai pegar a estrada? Veja detalhes da Operação Verão do DER-SP",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/carros/vai-pegar-a-estrada-veja-detalhes-da-operacao-verao-do-der-sp/",
-   "published": "2026-12-22T09:55:00+00:00",
-   "summary": "Vai pegar a estrada? Veja detalhes da Operação Verão do DER-SP A Operação Verão 2026/2027 do DER-SP terá uma estrutura reforçada para atender quem pegar a estrada durante a temporada de férias. O órgão mobilizou 1.459 profissionais e 323 veículos para atuar em quase 12 mil quilômetros de rodovias estaduais não concedidas. O esquema especial começou em 14 de dezembro de 2026 e seguirá até 15 de fev",
-   "score": 8.72,
-   "why": [
-    "Em alta no Google: segurança"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/1vsLRJYX43tWF20FV8l9Z_NMzjc=/1200x675/smart/filters:format(webp):quality(85)/95499af7-7ba4-4d62-8486-0688a7e3cb45.jpg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Carros\n\n# Vai pegar a estrada? Veja detalhes da Operação Verão do DER-SP\n\nPor Paulo Amaral \\| 22/12/2026 às 06:55\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctauto/ \"CT Auto\")\n\n:quality(85)/95499af7-7ba4-4d62-8486-0688a7e3cb45.jpg)Divulgação/Ecovias\n\nA Operação Verão 2026/2027 do DER-SP terá uma estrutura reforçada para atender quem pegar a estrada durante a temporada de férias. O órgão mobilizou **1.459 profissionais e 323 veículos** para atuar em quase 12 mil quilômetros de rodovias estaduais não concedidas.\n\nContinua após a publicidade\n\nO esquema especial começou em **14 de dezembro de 2026** e seguirá até 15 de fevereiro de 2027. A expectativa é de que aproximadamente 14,95 milhões de veículos circulem pela malha administrada pelo departamento a cada fim de semana, aumentando a demanda por atendimento e fiscalização.\n\nA iniciativa busca melhorar a **segurança viária e a fluidez do trânsito**, principalmente nos acessos ao litoral e às regiões serranas. O planejamento prevê equipes posicionadas em pontos estratégicos para responder mais rapidamente a ocorrências e problemas nas pistas.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## O que muda nas rodovias durante a Operação Verão?\n\nA frota mobilizada inclui **motocicletas, caminhonetes, picapes e guinchos leves e pesados**, além de viaturas de brigadistas, veículos papa-cones e unidades de apoio. Também haverá equipes preparadas para a **captura de animais que possam representar riscos** aos motoristas.\n\nEntre as medidas previstas estão o **monitoramento do tráfego**, a liberação de acostamentos em trechos específicos e a implantação de faixas reversíveis. O DER-SP também poderá adotar controle de acesso, desvios operacionais e operações de pare e siga, conforme as condições de cada rodovia.\n\n## Quais rodovias devem receber mais carros?\n\nOs maiores volumes previstos estão concentrados em **corredores de acesso ao litoral e à serra**. A **SP-055**, na região de Caraguatatuba, deve receber 172.651 veículos por fim de semana. No trecho de Bertioga, a estimativa é de 171.584. Já a Rodovia Oswaldo Cruz (SP-125), ligação entre o Vale do Paraíba e Ubatuba, tem previsão de 168.806 veículos.\n\nPara escapar dos períodos mais movimentados, o DER-SP indica algumas faixas de menor fluxo: **sexta-feira, da meia-noite às 14h e das 22h à meia-noite; sábado, da meia-noite às 6h e das 21h à meia-noite; domingo, da meia-noite às 6h e das 22h à meia-noite**. Os horários são estimativas e podem variar conforme as condições do trânsito.\n\nContinua após a publicidade\n\nVale lembrar também que o Free-flow, também chamado de pedágio sem cancela, já começou a operar no sistema Anchieta-Imigrantes. Fique ligado no modo correto de usar para não levar multa.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/1vsLRJYX43tWF20FV8l9Z_NMzjc=/1200x675/smart/filters:format(webp):quality(85)/95499af7-7ba4-4d62-8486-0688a7e3cb45.jpg",
-    "https://tl.ctcdn.com.br/lzHgFI3sFzkk0-_s4ePlgioWZe8=/216x0/2049b9ce-d7e8-45ff-b814-2fa5bb4fb375.png",
-    "https://tl.ctcdn.com.br/Vxyle6AVmSy0dF494fYiNykLCA4=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Veja",
-    "Operação",
-    "Verão"
-   ],
-   "searches": []
-  },
-  {
-   "id": "mtech1059427thesmarthomein2026wasalltalk",
-   "title": "The smart home in 2026 was all talk",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
-   "published": "2026-12-22T11:17:05+00:00",
-   "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee maker,\" or shows me an AI-generated image of a coffee grinder. That's the […]",
-   "score": 6.36,
+   "id": "71aiscience5existentialquestionsanswered",
+   "title": "AI in science: 5 existential questions, answered",
+   "source": "Technologyreview",
+   "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+   "published": "2026-12-22T10:00:00+00:00",
+   "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
+   "score": 6.47,
    "why": [
     "2 sites cobrindo",
     "Tema de alto interesse"
    ],
    "also_in": [
     {
-     "source": "Popsci",
-     "url": "https://www.popsci.com/technology/oklahoma-resident-finds-wwii-smoke-grenade/"
+     "source": "Techcrunch",
+     "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
     }
    ],
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "text": "# The smart home in 2026 was all talk\n\nAmazon, Google, and Apple spent this year making their voice assistants chattier and more conversational. But they still haven’t made them smart enough to manage our homes.\n\nbyJennifer Pattison Tuohy\n\nDec 22, 2026, 7:00 AM EST\n\n2Comments (All New)\n\nImage: The Verge; Shutterstock\n\nPart Of\\\n\\\nThe Verge’s 2026 in review\\\n\\\nsee all\n\n[](https://www.theverge.com/authors/jennifer-tuohy)\n\nJennifer Pattison Tuohyis a senior reviewer with over twenty years of experience. She covers smart home, IoT, and connected tech, and has written previously for _Wirecutter_, _Wired_, _Dwell_, _BBC_, and _US News_.\n\nMost mornings, when I say “Alexa, make me a coffee grande,” my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, “I’d love to, but I’m fresh out of arms and a coffee maker,” or shows me an AI-generated image of a coffee grinder. That’s the state of smart home voice assistants in a nutshell: They’ve gotten chattier and better at understanding what we say, but they still don’t really understand our homes.\n\nI spent 2026 testing Alexa Plus, Gemini for Home, and Siri AI in my smart home. This new breed of generative AI-powered assistants, which arrived in millions of homes this year, was supposed to put us on a path to the proactive smart home we’ve long been promised.\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\nThe smart home doesn’t need another chatbot. It needs a brain.\n\nInstead, Amazon, Google, and Apple spent the year chasing chatbot-style features, such as booking a restaurant reservation, planning your next vacation, or having an in-depth conversation about Fed interest rates, rather than focusing on making their assistants better at understanding our homes. That’s a mistake, and one that could cost them their decade-long lead in the smart home as companies like OpenAI and Meta set their sights on the space.\n\n[](https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268864_Smart_home_photos_HMCRAE52.jpg?quality=90&strip=all&crop=0,0,100,100)\n\n_The Google Nest Hub, Apple HomeView, and Echo Show 11 smart displays_.Photo: Hunter McRae for The Verge\n\nThe new assistants are better in many ways.\n\nSubscribe to The Vergeto continue reading.\n\n## More In The Verge’s 2026 in review\n\nSee all\n\nWhen we look at AI all we see is ourselves\n\nElizabeth LopattoDec 2183\n\nIn 2026, we asked what TVs were really doing with our data\n\nJohn HigginsDec 184\n\nTesla spent 2026 quietly quitting the car business\n\nAndrew J. HawkinsDec 17125\n\n## Most Popular\n\nMost Popular\n\n1. Anthropic debuts new models with controversial restrictions on AI research\n\n2. OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry\n\n3. More Xbox Elite 3 controller leaks reveal customizable faceplates\n\n4. When we look at AI all we see is ourselves\n\n5. OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\\\n\\",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
+   "text": "Artificial intelligence\n\n# AI in science: 5 existential questions, answered\n\nAs AI logs an ongoing string of findings, scientists are questioning their role in discovery—and the future of science in general.\n\n- Daniel Grushkinarchive page\n\nDecember 22, 2026\n\nIsrael G. Vargas\n\nThe first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated and proved 19 hypotheses, 12 of which had not been posed before. Adam was the first machine credited with making and physically testing its own discoveries.\n\nTwo decades later, AI has swept across science, logging discoveries and igniting worry among some researchers that the tech could swipe their ideas. But every headline about a grand math challenge solved or a predictive model made more precise also anticipates a time when machines have advanced so far that even the smartest human beings can’t hope to keep up. Sociologist James Evans and philosopher Eamon Duede call this era “Science After Science.”\n\nAs for top-shelf research? “AIs are not there yet,” says Ross King, the Cambridge University professor who created Adam. “They don’t understand the big picture well enough. Not yet.” But he’s paving the way. King co-organizes the Nobel Turing Challenge, an effort to program an AI that could produce science at the level of a Nobel laureate. The idea had an initial target date of 2050. King now predicts that Nobel Turing will be solved before 2040.\n\nA (human) generation may separate us from that future. But the shifts are already underway, and they’re raising existential questions about how science gets done.\n\n* * *\n\n### If an AI can make its own discoveries, what are humans for?\n\n* * *\n\nWoohoo!\n\n* * *\n\nModels are finding solutions humans would never conceive of.\n\nBut wait …\n\n* * *\n\nSometimes, however, we can’t quite grasp the results.\n\nAt the University of Tübingen, in Germany, the quantum physicist Mario Krenn sets algorithms loose in virtual spaces to conduct their own experiments. He’s searching for “emergent phenomena,” properties in the universe that physics formulas can predict but that scientists have yet to describe.\n\nKrenn’s work has become a high-profile illustration of AI’s ability to make discoveries that confound its creators. In 2021, a group of physicists reached out to him about generating new configurations for LIGO—the Laser Interferometer Gravitational-Wave Observatory, an instrument featuring sets of mirrors in two pairs of 2.5-mile vacuum tubes, each arranged in an “L,” that detects the stretching and shrinking of space and time. Patterns in this flexing provide evidence of massive stellar events like the collision of black holes.\n\nThe problem is knowing how, exactly, to tune the instrument when the configurations for its elements are endless. Krenn fed the parameters to an algorithm he created called Urania, and after 1.5 million CPU hours (roughly six months), it came back with configurations that could multiply by 50 the volume of the universe LIGO could observe.\n\nThere was just one wrinkle: No one could figure out why they worked. The math was impeccable, but no concept in physics could explain them. “There’s some weird magical parameter that just works, and when you change one bit, it doesn’t work anymore,” Krenn says. After six months, Krenn and the LIGO team gave up and submitted the paper to _Physical Review X_ without offering a narrative-based explanation. It was a bittersweet milestone: Urania had produced unprecedented blueprints but no new scientific insights. “\\[In the past\\] we’ve had examples of solutions that seemed very weird, that shouldn’t even work. But when we looked into them after a couple of days or weeks, we were able to generalize them and saw a big picture behind them,” Krenn says.\n\nHe’s far from the only one questioning the roles of humans and machines in discovery. In May 2026, _Nature_ published an editorial that asked “Does science need humanity?” alongside two papers, one from Google and the other from the nonprofit AI research laboratory FutureHouse. Both groups had created AI scientist systems capable of devising meaningful hypotheses and then designing experiments to test them.\n\n> **In a 2025 survey of doctoral students published in _Nature_, 75% thought AI helped them work more efficiently; 65% thought that it might weaken their critical thinking, research, and writing skills.**\n\n_Nature_’s question was rhetorical. Of course humans are necessary. But in what capacity? For FutureHouse’s system, Robin, which sought out new treatments for macular degeneration, humans played the part of hands, performing lab tasks, while AI played the brain, proposing new experiments and interpreting results. In the case of Google’s Co-Scientist, humans were advisors, offering guidance as the AI scoured the literature for off-label treatments for 34 different kinds of cancer.\n\nFor Krenn, the role humans play might just be that of student to the machine. To overcome the challenge of decipherability, he imagines building an AI version of a professor to incrementally introduce concepts and assign exercises, and “at the end of the course, you understand the solution.”\n\n* * *\n\n### Is AI making junior scientists obsolete?\n\n* * *\n\nWoohoo!\n\n* * *\n\nScientists are going whole hog on AI because it does real work.\n\nBut wait …\n\n* * *\n\nIt’s stealing the tasks on which fledgling scientists are trained.\n\nIn a 2026 working paper from the National Bureau of Economic Research, a US-based nonprofit, researchers questioned 20,000 people across the labor force to find out which jobs had the highest AI adoption rate. While computer and information research scientists topped the list with 87% of workers using the technology, life scientists were next among researchers, at 69%.\n\nThat makes sense. LLMs can digest and organize massive amounts of information, mirroring the scholarly work of a PhD student—at least on the surface. Alongside lab work, a good portion of that job requires studying: parsing literature, struggling to interpret context, and zeroing in on the research that will move the field forward. A few years ago, grad students had Google Scholar, PubMed, and the library. Now they also have AI.\n\n> **‟In our culture, preferring an algorithm to a trainee feels like a betrayal of the academic mission. Yet I see these calculations shaping the labs around me.”**\n>\n> Ariel Rosenfeld, computer scientist, Bar-Ilan University\n\nFor fledgling scientists, AI presents a double-­edged sword. It can shortcut literature reviews, speed up data analysis, and even design experiments. But it can’t figure out when it’s wrong, and without doing the kind of work that gradually turns a novice into an expert, junior scientists may not be able to tell either. Doctoral students’ ambivalence reflects their predicament: In a 2025 survey in _Nature_, 75% thought AI helped them work more efficiently, but 65% thought that it might weaken their critical thinking, research, and writing skills. “I worry about people losing their analytical skills,” says Marian Shaw, a PhD candidate in biomedical engineering at Columbia University. “It’s on each of us to try and stay sharp.”\n\nMeanwhile, senior scientists have access to the same tools, and “AI requires no ramp-ups, no meetings, and absolutely no emotional support,” Ariel Rosenfeld, a computer scientist at Bar-Ilan University, wrote in _Science_ last March. “In our culture, preferring an algorithm to a trainee feels like a betrayal of the academic mission. Yet I see these calculations shaping the labs around me.”\n\nThe situation presents a potential crisis for the next generation of scientists. “If we automate their jobs, how will they complete their learning curve?” says Fengli Xu, a researcher at Tsinghua University in Beijing who studies AI and the scientific process. “The more you learn from a textbook rather than develop an embodied skill, the more exposed you are.”\n\ncontent frame\n\n**An error has occurred**\n\n[](https://www.technologyreview.com/subscribe/?itm_source=in-article&itm_medium=onsite&itm_campaign=InArticle-TR10-SneakPeek27&utm_content=TR10_SNEAKPEEK27_WEBUNITS&_ptid=%7Bkpdx%7DAAAAv24QZA3ygwoKV1VPQ05TVWdwdRIQbXh6ZGUxZ3duYzd3b2wxZhoMRVhRUjVDN0lKTEhWIiUxODA3aGpnMGRjLTAwMDAzOGwwNm9rNDFwMTFzZnJ0NWQzcjM4KhpzaG93VGVtcGxhdGUyQktTRUVFNzBTTE41MzABOgxPVDFVS0dHWURBQkdCDU9UVk9YSEpKOTNLWkVSEnYthADwGGgxODFyaDRzY3FaDDUuMTgzLjkxLjEzMWIDZGxjaOnCsdkGcDF4BA)\n\n**Coming soon:**\n\n**10 Breakthrough Technologies 2027**\n\nSubscribe to save 25% on the most coveted list of the year, plus receive last year’s print copy for free.\n\nCLAIM OFFER\n\nISRAEL G. VARGAS\n\n* * *\n\n### Could AI be tilting the research playing field?\n\n* * *\n\nWoohoo!\n\n* * *\n\nAI may catapult scientific careers.\n\nBut wait …\n\n* * *\n\nHello, groupthink?\n\nWhen a team from Tsinghua University and the University of Chicago correlated individual scientists’ careers with 41 million scientific papers published between 1980 and 2025, a pattern emerged. Those who used AI, from early machine-learning models in the 1980s to today’s generative models, became established faster and leapfrogged their peers by more than a year—1.37 years, to be exact. They published three times as many papers, and those works were cited five times more often than their colleagues’. Publication, advancement, the respect of peers—all the elements that put jetpacks on their careers.\n\nBut there were downsides, too. AI lowered engagement with their colleagues by 22% and narrowed the scope of their research by nearly 5%, which may not sound like much, but it can create blind spots. An image of the prototypical AI-using scientist took shape: ambitious, prolific, but also aloof and so laser-focused as to miss the unexpected lines of inquiry that can lead to paradigm shifts in science. What’s good for the individual isn’t necessarily good for the whole, says Xu, the study’s coauthor.\n\nXu attributes the narrowing of scientific scope to the nature of the current AI tools. “It’s like putting an elevator on a very popular mountain. You can get to the top very quickly and conveniently. It just doesn’t help you explore the unknown ones,” he says.\n\nThose findings correspond with a larger narrative about AI’s role in mature scientific fields. For the last 20 years, some researchers have lamented the slowing pace of discovery, in part blaming increasing complexity and the sheer volume of literature: The more that is known about a subject, the longer it takes to synthesize, and thus the slower a field may be to advance. Even as the number of publications increased, the pace of breakthroughs slackened. In 2020 a team from Stanford and MIT asked in the _American Economic Review_, “Are ideas getting harder to find?” AI unlocks a way to analyze enormous datasets and help recognize patterns across literature. As such, it presents a way forward.\n\n> **‟It’s like putting an elevator on a very popular mountain. You can get to the top very quickly and conveniently. It just doesn’t help you explore the unknown ones.”**\n>\n> Fengli Xu, researcher, Tsinghua University, Beijing\n\nSo far, it has succeeded unevenly. Xu points to Google DeepMind’s AlphaFold (the Nobel-winning model that predicts the 3D structure of proteins) as an illustration: If you’re not in structural biology—say, you’re an animal behaviorist—it won’t advance your field or your career. In fields with large datasets, like astronomy and bioinformatics, AI-assisted papers are more likely to introduce new concepts than they are in fields with smaller datasets, like cell biology, according to a 2026 analysis in _Research Policy_.\n\nAI also creates unintended consequences, says that study’s lead author, Stefano Bianchini, an economist at the University of Strasbourg in France. As research becomes more complex, scientists tend to specialize, and AI has only hastened that process, he explains. Paradoxically, when scientists become too specialized, machines are more likely to replace them.\n\nThe antidote Bianchini offers is the advice he gives his PhD students: “Be curious about something.” Machines share no appetite to explore the universe or unlock nature’s mysteries; the sense of wonder still resides with humans.\n\nISRAEL G. VARGAS\n\n* * *\n\n### How can journals protect against AI slop?\n\n* * *\n\nWoohoo!\n\n* * *\n\nLLMs accelerate analysis and writing.\n\nBut wait …\n\n* * *\n\nThey also open the floodgates to shoddy papers.\n\nMyat Thet has a prestigious pedigree. He works at St. Bartholomew’s, the oldest hospital in London, while he finishes a PhD at Imperial College. He’s also an entrepreneur. In July 2025, he launched an AI-enabled platform called Metysis and a companion bootcamp; the £995 (around $1,300) program helps a researcher write a publication-ready meta-­analysis, something that usually can take upwards of a year, within two days.\n\nBeyond questions about plagiarism and the ethics of putting a price on authorship, Metysis typifies a burgeoning concern among publishers: It’s increasingly easy to churn out papers.\n\nThe corpus of academic papers constitutes the sum of scientific knowledge, and an increasingly overstretched group of unpaid peer reviewers holds the line against “AI slop,” says Matthew Spick, a biochemist at the University of Surrey and a leading voice in the fight against AI paper mills.\n\nSpick believes that some researchers are feeding open datasets to LLMs and pumping out papers that rest on weak correlations. He noticed a string of nearly identical submissions at _Scientific Reports_, where he serves as an editor. Each connected cardiovascular disease to a marker of insulin resistance using data from the National Health and Nutrition Examination Survey. In all, he identified 341 papers that drew correlations between a single disease and a single health factor. Before 2022, journals published an average of four such studies each year; by 2024, that number had leaped to 190.\n\nWhile Spick did not review every paper for quality—and there is no foolproof way to determine if a paper is AI generated—his team did review 28 of them and found that fewer than half actually produced results that were statistically significant.\n\ncontent frame\n\n**An error has occurred**\n\n[](https://ter.li/GIFT25_HOLIDAYS_ARTICLE?_ptid=%7Bkpdx%7DAAAAwD6DGyDyhAoKV1VPQ05TVWdwdRIQbXh6ZGUxZ3duYzd3b2wxZhoMRVhaRUZDS1VNOFkxIiUxODA3aGpnMGRjLTAwMDAzOGwwNm9rNDJ1YzkyZWJhdjhocW0wKhtzaG93VGVtcGxhdGVJQkw2TUZOSjBRVzRUR0swAToMT1QxVUtHR1lEQUJHQg1PVFZFODgzN1VSVjZTUhJ2LYUA8BhoMTgxcmg0c2NxWgw1LjE4My45MS4xMzFiA2RsY2jpwrHZBnAieAQ)\n\n**SAVE 25%on a gift subscription**\n\nGift the tech enthusiast on your list unlimited access to MIT Technology Review's expert insights on AI, energy, biotech, and more.\n\nGIVE & SAVE 25%\n\nTo ward off the slop, journals including _PLOS_ and _Frontiers_ changed",
    "text_source": "firecrawl",
    "images": [
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/Jenn_BLURPLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268864_Smart_home_photos_HMCRAE52.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TV-PRIVACY.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TV-PRIVACY.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TESLA.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TESLA.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk"
+    "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Spot-2a-thumb.jpg?resize=1200,600",
+    "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Full-1a.jpg",
+    "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
+    "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Spot-1a.jpg?w=840",
+    "https://wp.technologyreview.com/wp-content/uploads/2026/12/xu.png",
+    "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Spot-2a.jpg?w=840"
    ],
    "videos": [],
    "keywords": [
-    "2026"
+    "5"
    ],
-   "searches": []
+   "searches": [
+    "50 cent",
+    "505",
+    "500 graus",
+    "500 miles",
+    "5 da manha",
+    "5 patinhos foram passear"
+   ]
   },
   {
    "id": "policy1060985robloxftcchildsafetylawsuit",
    "title": "FTC sues Roblox for allegedly misleading parents about child safety",
    "source": "The Verge",
    "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
-   "published": "2026-12-22T15:19:40+00:00",
+   "published": "2026-12-22T21:27:12+00:00",
    "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says Roblox's advertised safety protections, like chat filters and COPPA compliance, […]",
-   "score": 5.91,
+   "score": 5.78,
    "why": [
     "2 sites cobrindo"
    ],
@@ -475,67 +357,187 @@
    "keywords": [
     "Roblox"
    ],
-   "searches": []
+   "searches": [
+    "roblox",
+    "roblox story",
+    "roblox account manager",
+    "roblox shaders 2026",
+    "roblox multiple accounts",
+    "roblox multi account"
+   ]
   },
   {
-   "id": "phone16etvphilco60projetorhy320jblbar500",
-   "title": "Ofertas do dia: 8 produtos de tecnologia com até 82% OFF",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/22/reviews/ofertas-dia-mouse-rise-mode-hyperx-cloud-mini-galaxy-a27-intelbras-im7s-iphone-16e-tv-philco-60-projetor-hy320-jbl-bar-500/",
-   "published": "2026-12-22T14:43:03+00:00",
-   "summary": "Nosso ofertas do dia traz oito descontos selecionados em tecnologia: o mouse gamer Rise Mode Laser Pro por R$ 59, o headset infantil HyperX Cloud Mini com limite de volume, o Samsung Galaxy A27 5G, a câmera externa Intelbras iM7 S, o Apple iPhone 16e 128 GB, a Smart TV Philco 60″ 4K, o projetor […] O post Ofertas do dia: 8 produtos de tecnologia com até 82% OFF apareceu primeiro em Olhar Digital .",
-   "score": 4.87,
+   "id": "sale2026pcgamedealssharkchillpillfansale",
+   "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+   "published": "2026-12-22T17:49:44+00:00",
+   "summary": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles both new and old, including some of our favorite games from the past year […]",
+   "score": 5.56,
    "why": [
-    "Tema de alto interesse"
+    "2 sites cobrindo"
    ],
-   "also_in": [],
-   "image": "https://img.odcdn.com.br/wp-content/uploads/2026/12/Mouse-Gamer-Rise-Mode.avif",
-   "text": "# Ofertas do dia: 8 produtos de tecnologia com até 82% OFF\n\nNosso **ofertas do dia** traz oito descontos selecionados em tecnologia: o mouse gamer Rise Mode Laser Pro por R$ 59, o headset infantil HyperX Cloud Mini com limite de volume, o Samsung Galaxy A27 5G, a câmera externa Intelbras iM7 S, o Apple iPhone 16e 128 GB, a Smart TV Philco 60″ 4K, o projetor HY320 Hardline e a soundbar JBL Bar 500 MK2 com Dolby Atmos. Ordenamos pelo maior desconto.\n\n## Mouse Gamer Rise Mode Laser Pro White RGB — 16.000 DPI, 10 Botões\n\nEstá no topo da lista com desconto de 82% — queda de R$ 273 em relação ao preço cheio. O Laser Pro White traz sensor de 16.000 DPI, 10 botões programáveis, iluminação RGB personalizável e acabamento branco. É o tipo de preço que costuma aparecer em marcas chinesas sem nome, mas aqui em um modelo gamer de marca estabelecida. Boa oportunidade para montar ou renovar setup.\n\n- Sensor com sensibilidade de até 16.000 DPI\n- 10 botões programáveis\n- Iluminação RGB personalizável\n- Cabo com conexão USB\n- Design ergonômico para destros\n- Acabamento branco\n\nMouse Gamer Rise Mode Laser Pro White RGB\n\nR$ 333,32R$ 59,99\n\nKabum\n\nIr à loja\n\n## Headset Gamer Infantil HyperX Cloud Mini — Com Fio USB-C e Limitador de Volume\n\nHeadset da HyperX pensado para crianças com corte de 78% — R$ 247 abaixo do preço cheio. O Cloud Mini tem design reduzido para cabeças infantis, limitador de volume fixo para proteger a audição e conexão USB-C com fio (compatível com PC, consoles e celulares com USB-C). Opção para a criança jogar com qualidade de som de marca sem risco de exposição a volumes altos.\n\n- Headset gamer com design reduzido para crianças\n- Limitador de volume fixo para proteção auditiva\n- Conexão com fio USB-C\n- Compatível com PC, consoles e celulares com USB-C\n- Marca HyperX, referência em periféricos gamer\n- Acabamento preto\n\nHeadset Gamer Infantil HyperX Cloud Mini\n\nR$ 317,53R$ 69,99\n\nKabum\n\nIr à loja\n\n## Smartphone Samsung Galaxy A27 5G 128 GB — Preto\n\nNovo intermediário da Samsung com corte de R$ 1.600 — o modelo cai 56%. O Galaxy A27 5G traz tela Super AMOLED de 6,7″, câmera tripla com sensor principal de 50 MP, selfie de 12 MP, bateria de 5.000 mAh, certificação IP64 contra poeira e respingos d’água, NFC e recursos de IA integrados. Opção para quem quer um Samsung novo com 5G por pouco mais de R$ 1.200.\n\n- 128 GB de armazenamento e 6 GB de RAM\n- Tela Super AMOLED de 6,7″\n- Câmera tripla com sensor principal de 50 MP\n- Câmera selfie de 12 MP\n- Bateria de 5.000 mAh\n- Conectividade 5G, NFC e Dual SIM\n- Certificação IP64 contra poeira e respingos d’água\n- Recursos de IA integrados ao sistema\n\nSmartphone Samsung Galaxy A27 5G (128 GB)\n\nR$ 2.855,71R$ 1.255,76\n\nMercado Livre\n\nIr à loja\n\n## Câmera Inteligente Intelbras iM7 S Full Color IP66 Externa\n\nCâmera de segurança externa da Intelbras com corte de 49% — R$ 259 abaixo do preço cheio. A iM7 S tem resolução Full HD, tecnologia Full Color (imagens coloridas mesmo à noite com pouca luz ambiente, em vez de preto e branco com infravermelho) e certificação IP66 contra chuva e poeira. Opção para quem quer monitorar quintal, entrada ou garagem com qualidade de imagem superior em ambientes externos.\n\n- Resolução Full HD\n- Tecnologia Full Color para imagens coloridas à noite\n- Certificação IP66 contra chuva e poeira (uso externo)\n- Conectividade Wi-Fi sem necessidade de DVR\n- Detecção inteligente de movimento com alertas no app\n- Áudio bidirecional\n- Acabamento branco\n\nCâmera Inteligente Intelbras iM7 S\n\nR$ 530,61R$ 271,60\n\nAmazon\n\nIr à loja\n\n## Apple iPhone 16e 128 GB — Preto\n\nO iPhone 16e, que substituiu o iPhone SE como modelo de entrada da linha da Apple, aparece com corte de R$ 2.763 — praticamente metade do preço cheio. Traz chip A18 (mesmo do iPhone 16), tela OLED de 6,1″, Face ID, câmera traseira com sensor de 48 MP e compatibilidade com Apple Intelligence. É a porta de entrada para quem quer entrar no ecossistema Apple mais recente sem gastar os R$ 10 mil dos modelos Pro.\n\n- Chip A18 com suporte a Apple Intelligence\n- Tela OLED Super Retina XDR de 6,1″\n- Câmera traseira única com sensor principal de 48 MP\n- Face ID para desbloqueio e autenticação\n- 128 GB de armazenamento\n- Conector USB-C\n\nApple iPhone 16e (128 GB)\n\nR$ 5.799,00R$ 3.035,08\n\nAmazon\n\nIr à loja\n\n## Smart TV Philco 60″ P60CRB 4K UHD LED Roku\n\nTela grande com corte de R$ 2.371 em relação ao preço cheio — queda de 47%. A Philco de 60″ entrega painel 4K UHD, áudio Dolby e sistema Roku TV embutido — um dos mais fluidos e completos do mercado em apps de streaming. Boa opção para quem quer upgrade de tela sem passar dos R$ 3.000.\n\n- Painel LED de 60″ com resolução 4K UHD\n- Sistema operacional Roku TV com apps de streaming\n- Áudio Dolby integrado\n- Conectividade Wi-Fi\n- Múltiplas entradas HDMI e USB\n- Controle remoto Roku com botões de atalho\n\nSmart TV Philco 60\" P60CRB 4K UHD LED Roku\n\nR$ 4.999,00R$ 2.627,99\n\nMercado Livre\n\nIr à loja\n\n## Projetor HY320 Hardline — Smart TV Android, 390 ANSI, Full HD com Suporte 4K\n\nProjetor portátil da Hardline com desconto de 44% — R$ 160 abaixo do preço cheio. Roda sistema Android com Wi-Fi 6 — o que permite instalar os principais apps de streaming (Netflix, Prime Video, YouTube) sem precisar de aparelho externo. Entrega 390 ANSI lumens, projeção em Full HD com suporte a 4K, Bluetooth e projeção em telas de 85 a 200 polegadas. Opção para transformar a parede da sala em uma tela gigante por pouco mais de R$ 200.\n\n- Projeção em Full HD com suporte a entrada 4K\n- 390 ANSI lumens / 1.200 lumens\n- Sistema Android integrado com apps de streaming\n- Wi-Fi 6 e Bluetooth\n- Projeção em telas de 85 a 200 polegadas\n- Alto-falante integrado\n- Alimentação bivolt\n- Formato portátil com controle remoto\n\nProjetor HY320 Hardline\n\nR$ 365,99R$ 205,13\n\nMercado Livre\n\nIr à loja\n\n## Soundbar JBL Bar 500 MK2 — 5.1 Canais, Dolby Atmos, 375W RMS\n\nSoundbar top de linha da linha Bar da JBL com corte de 30% — R$ 1.200 abaixo do preço cheio. A Bar 500 MK2 entrega 5.1 canais, suporte a Dolby Atmos (áudio imersivo com som vindo de todas as direções), potência de 375W RMS e subwoofer sem fio. Opção para quem quer transformar a sala em um home theater sem instalar caixas pelo teto.\n\n- Soundbar com 5.1 canais\n- Suporte a Dolby Atmos para áudio imersivo\n- Potência total de 375W RMS\n- Subwoofer sem fio incluso\n- Bluetooth integrado\n- Entradas HDMI (com eARC) e óptica\n- Acabamento em preto\n\nSoundbar JBL Bar 500 MK2\n\nR$ 3.999,00R$ 2.799,00\n\nAmazon\n\nIr à loja\n\nOs preços e a disponibilidade são atualizados conforme a loja e podem mudar sem aviso.\n\n_**Aviso:** esta página contém links de afiliados. Ao comprar através deles, o Olhar Digital pode receber uma comissão, sem custo adicional para você. Os preços e a disponibilidade são atualizados conforme a loja e podem mudar sem aviso._\n\nTags: produtos",
+   "also_in": [
+    {
+     "source": "Technologyreview",
+     "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/"
+    }
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Big-Walk-Press-Image-Header.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "text": "# Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026\n\nFrom _Big Walk_ and _Queen’s Domain_ to Bungie’s ever-evolving space shooter, there are plenty of great titles on offer.\n\nFrom _Big Walk_ and _Queen’s Domain_ to Bungie’s ever-evolving space shooter, there are plenty of great titles on offer.\n\nbyBrandon Widder\n\nDec 22, 2026, 12:49 PM EST\n\n1Comment (All New)\n\nIf you buy something from a link, The Verge may earn a commission. See our ethics statement.\n\nBig Walk _, a game in which you walk a lot and talk little._Image: Panic\n\n[](https://www.theverge.com/authors/brandon-widder)\n\nBrandon Widderis a senior editor overseeing deals, gift guides, and commerce. He spent six years spearheading buying guides and consumer tech coverage at Digital Trends.\n\nLike clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles both new and old, including some of our favorite games from the past year (and beyond). Prices vary considerably from one title to the next, and while we have certainly seen some of these titles on sale for less, it’s still a solid opportunity to add to your backlog.\n\n### Related\n\n- The best games of 2026\n- The Verge’s 2026 holiday gift guide\n- Steam’s annual recap is live\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\nAt the top of my personal list are two multiplayer titles, _Big Walk_ ($14.99 ~~$19.99~~) and _Marathon_ ($19.99 ~~$39.99~~), which couldn’t be more different. House House’s _Big Walk_ is a cooperative puzzle game that’s built largely around proximity voice chat, whereas _Marathon_, Bungie’s new-ish live-service title, is an unforgiving extraction shooter obsessed with loot, lore, and tense shootouts. Other 2026 standouts included in the sale are _Resident Evil Requiem_ ($38.99 ~~$69.99~~), _007 First Light_ ($34.99 ~~$69.99~~), _Star Wars: Galactic Racer_ ($41.99 ~~$59.99~~), and _Queens Domain_ ($15.99 ~~$19.99~~), a throwback first-person dungeon crawler.\n\n[](https://go.skimresources.com/?id=87443X1797501&xs=1&url=https%3A%2F%2Fstore.steampowered.com%2Fapp%2F1478500%2FBig_Walk%2F&xcust=__vg1222awD__1060604__1022708__n______________google.com)[](https://go.skimresources.com/?id=87443X1797501&xs=1&url=https%3A%2F%2Fstore.steampowered.com%2Fapp%2F1478500%2FBig_Walk%2F&xcust=__vg1222awD__1060604__1022708__n______________google.com)\n\n### Big Walk\n\n$15$2025% off\n\n$15\n\n$15 at Steam\n\nAs for older games, there’s a lot to choose from. Marvel’s card-based tactics game from ‘22, _Midnight Suns_, is down to $5.99 ($54 off), while _Spyro Reignited Trilogy_ is going for a cool $3.99 ($36 off). You can also grab _Yakuza Kiwami_ and _Yakuza Kiwami 2_ for $1.99 apiece ($18 off), or, if you haven’t visited the sci-fi dystopia that is Night City, you can get the Ultimate Edition of _Cyberpunk 2077_ for $33.10 (about $57 off). Now, here’s hoping you have some time off to play them all.\n\n* * *\n\n## More ways to save today\n\n- If you need a last-minute stocking stuffer, the **CMF Buds Neo** are down to $19.99 ($5 off) at Amazon and Walmart, nearly matching their best price to date. Nothing’s budget-friendly earbuds won’t rival a pair of AirPods or pricier models, but they carry an IP54 rating and offer _a lot_ for the price, including an attractive two-tone design, active noise cancellation, multipoint connectivity, support for Google Fast Pair, and up to 52 hours of playback.\n- If you’re as excited about FromSoftware’s upcoming Switch 2 exclusive as some folks at _The Verge_ are, you still have time to preorder Nintendo’s **_Duskbloods_-themed Switch 2** from Best Buy and Nintendo for $519.999 ahead of the multiplayer game’s March 18th release date. Sure, the limited edition console doesn’t really offer anything other than a slick black-and-red design and some so-called bloodline symbols on the back, but hey, I expect Nintendo’s very goth console will sell out in the coming months.\n- The **ChillPill**, Shark’s new battery-powered fan, is on sale at Amazon and SharkNinja’s online storefront for an all-time low of $119.99 ($30 off), matching its second-best price to date. The personal cooling device is similar to some other imitators we’ve seen lately; however, Shark’s offering also doubles as a dry-touch mister you can wear, clip to a bag, or use on a tabletop. It also packs a “cryo-inspired” metal cooling plate, which you can press directly against your skin like an ice pack that actually stays cool.\n\n1 Comment\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Brandon Widder\n\n## Get the best deals in your inbox\n\nCreate a free account and sign up for Verge Shopping, our newsletter featuring the best deals on products we’ve tested and recommend.\n\nor\n\nAlready have an account? Sign In\n\n## Most Popular\n\nMost Popular\n\n1. Xbox is down, stopping users from signing in and playing games\n\n2. Cheap stuff that doesn’t suck, take 4\n\n3. Anthropic debuts new models with controversial restrictions on AI research\n\n4. The Arc browser is dead. It’s also everywhere\n\n5. Hyrule comes to life in the first Legend of Zelda movie trailer\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\\\n\\",
    "text_source": "firecrawl",
    "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/ofertas-produtos-2212.webp",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Mouse-Gamer-Rise-Mode.avif",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Headset-Gamer-Infantil-HyperX.avif",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Samsung-Galaxy-A27-5G-1.webp",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Camera-Inteligente-iM7.avif",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Apple-iPhone-16e-2.avif",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Smart-Tv-Philco-60-2.webp",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Projetor-HY320-Hardline-Smart-TV.webp",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/JBL-Bar-500-MK2.avif"
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Big-Walk-Press-Image-Header.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Big-Walk-Press-Image-Header.jpg?quality=90&strip=all&crop=0%2C10.719220880748%2C100%2C78.561558238503&w=1200",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Big-Walk-Press-Image-Header.jpg?quality=90&strip=all&crop=0.017519271198317%2C0%2C99.964961457603%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/author_profile_images/195881/BRANDON_WIDDER.0.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/BigWalk_Screenshot_Jun26_01.png?quality=90&strip=all&crop=21.875%2C0%2C56.25%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/BigWalk_Screenshot_Jun26_01.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
+    "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale"
    ],
    "videos": [],
    "keywords": [
-    "8",
-    "82",
-    "OFF"
+    "Winter",
+    "Sale",
+    "2026"
    ],
    "searches": []
   },
   {
-   "id": "corepresentebaratoqueaindachegaateonatal",
-   "title": "Galaxy Buds Core: presente barato que ainda chega até o Natal?",
+   "id": "rrovoadordaembraercompletavooquemudatudo",
+   "title": "Carro voador da Embraer completa voo que \"muda tudo\"",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/fone-de-ouvido/galaxy-buds-core-presente-barato-que-ainda-chega-ate-o-natal/",
-   "published": "2026-12-22T13:31:28+00:00",
-   "summary": "Galaxy Buds Core: presente barato que ainda chega até o Natal? Na correria da compra de presentes de última hora no final do ano, um fone de ouvido Bluetooth muitas vezes é uma boa saída, especialmente pela sua versatilidade. E uma opção com um bom custo-benefício é o Galaxy Buds Core, modelo da Samsung que pode ser encontrado por menos de R$ 180 no varejo online, com entrega prevista para antes d",
-   "score": 4.8,
+   "url": "https://canaltech.com.br/carros/carro-voador-da-embraer-completa-voo-que-muda-tudo/",
+   "published": "2026-12-22T15:02:46+00:00",
+   "summary": "Carro voador da Embraer completa voo que \"muda tudo\" O futuro da mobilidade aérea urbana deu um passo importante em território brasileiro. O carro voador elétrico desenvolvido pela Eve Air Mobility , empresa ligada à Embraer, completou pela primeira vez a transição integral entre o voo vertical e o deslocamento sustentado pelas asas . O teste aconteceu em Gavião Peixoto, no interior de São Paulo ,",
+   "score": 5.38,
+   "why": [
+    "2 sites cobrindo"
+   ],
+   "also_in": [
+    {
+     "source": "Olhar Digital",
+     "url": "https://olhardigital.com.br/2026/12/22/carros-e-tecnologia/carro-voador-da-embraer-completa-teste-inedito-no-brasil/"
+    }
+   ],
+   "image": "https://tl.ctcdn.com.br/yIeclNRraLR2VDR-KOBM2rRmRy4=/1200x675/smart/filters:format(webp):quality(85)/82726acf-aecc-41d5-a183-826d5c9a287b.jpg",
+   "text": "Home\n\nNotícias\n\nTudo sobre Carros\n\n# Carro voador da Embraer completa voo que \"muda tudo\"\n\nPor Paulo Amaral \\| 22/12/2026 às 12:02\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctauto/ \"CT Auto\")\n\n:quality(85)/82726acf-aecc-41d5-a183-826d5c9a287b.jpg)Divulgação/Embraer\n\nO **futuro da mobilidade aérea** urbana deu um passo importante em território brasileiro. O **carro voador elétrico desenvolvido pela Eve Air Mobility**, empresa ligada à Embraer, **completou pela primeira vez** a **transição integral entre o voo vertical e o deslocamento sustentado pelas asas**.\n\nContinua após a publicidade\n\nO teste aconteceu em **Gavião Peixoto, no interior de São Paulo**, e representa uma etapa fundamental para o desenvolvimento do eVTOL. A aeronave conseguiu deixar de depender dos rotores verticais durante o deslocamento e passou a voar como um avião convencional.\n\nO resultado aproxima a empresa de uma fase mais avançada do programa de testes, mas ainda não significa que o modelo esteja pronto para transportar passageiros. Antes disso, será necessário concluir outras avaliações e obter a **certificação da Anac** para iniciar as operações comerciais.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Como funciona o carro voador da Embraer?\n\nO protótipo utiliza **oito rotores elétricos** para decolar e pousar na vertical, sem precisar de uma pista convencional. Depois de ganhar altitude, uma **hélice traseira fornece o impulso necessário** para acelerar e permitir que as asas assumam progressivamente a sustentação.\n\nDurante o teste mais recente, o **eVTOL atingiu** **157 km/h**. Quando entrou em velocidade de cruzeiro, os rotores responsáveis pela decolagem vertical foram desligados. Eles voltaram a funcionar automaticamente durante a preparação para o pouso, repetindo o processo de forma inversa.\n\n## Quando o carro voador poderá transportar passageiros?\n\nA conclusão da transição completa é importante porque valida uma das etapas mais complexas do projeto. A Eve agora poderá utilizar os dados coletados para avançar no desenvolvimento de **seis protótipos de conformidade**, previstos para começar a ser produzidos em 2027. Essas aeronaves serão usadas na campanha de certificação.\n\nA expectativa da empresa é obter a **certificação comercial até o fim de 2028**, abrindo caminho para as primeiras operações. No Brasil, a FlyBIS já assinou um acordo para adquirir até 12 unidades, com planos de conectar cidades de Santa Catarina e do Rio Grande do Sul. Entre os destinos estudados estão Florianópolis, Navegantes e Balneário Camboriú.\n\nContinua após a publicidade\n\nJá que o assunto são carros voadores, aqui vai uma pergunta: será que qualquer um vai poder comprar e voar? O **CT Auto** explica.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/yIeclNRraLR2VDR-KOBM2rRmRy4=/1200x675/smart/filters:format(webp):quality(85)/82726acf-aecc-41d5-a183-826d5c9a287b.jpg",
+    "https://tl.ctcdn.com.br/lzHgFI3sFzkk0-_s4ePlgioWZe8=/216x0/2049b9ce-d7e8-45ff-b814-2fa5bb4fb375.png",
+    "https://tl.ctcdn.com.br/FgEM05Ma7PIB33DvlMmz3onehUU=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Embraer"
+   ],
+   "searches": []
+  },
+  {
+   "id": "genciaartificialcomoclonaravozcomogemini",
+   "title": "Como clonar a voz com o Gemini?",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/inteligencia-artificial/como-clonar-a-voz-com-o-gemini/",
+   "published": "2026-12-22T21:00:02+00:00",
+   "summary": "Como clonar a voz com o Gemini? Agora é possível clonar vozes usando inteligência artificial do Google por meio do Google AI Studio . A tecnologia reproduz a voz de uma pessoa a partir de uma amostra de áudio de apenas 10 a 30 segundos, reproduzindo características, como timbre e tom. O recurso faz parte do Gemini 3.8 Flash TTS, modelo de síntese de voz que consegue transformar textos em áudios co",
+   "score": 4.76,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/8wooFe9116B0th-CrIp8xeTUAI4=/1200x675/smart/filters:format(webp):quality(85)/5b3b57c4-350b-4edf-9cc1-35dcb707be99.jpeg",
-   "text": "Home\n\nArtigos\n\nTudo sobre Fone de Ouvido\n\n# Galaxy Buds Core: presente barato que ainda chega até o Natal?\n\nPor João Melo • Editado por Léo Müller \\| 22/12/2026 às 10:31\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/5b3b57c4-350b-4edf-9cc1-35dcb707be99.jpeg)Ivo Meneghel Jr/Canaltech\n\nNa correria da compra de presentes de última hora no final do ano, um fone de ouvido Bluetooth muitas vezes é uma boa saída, especialmente pela sua versatilidade. E uma opção com um bom custo-benefício é o **Galaxy Buds Core,** modelo da Samsung que pode ser encontrado por menos de R$ 180 no varejo online, com entrega prevista para antes do Natal.\n\nContinua após a publicidade\n\nA procura na semana da festa costuma reduzir as alternativas de eletrônicos abaixo dos R$ 200 com frete rápido, mas consultas realizadas pelo **Canaltech** encontraram o acessório da marca sul-coreana em uma oferta interessante no Magalu.\n\n- Compre o Galaxy Buds Core no Magalu\n\nMesmo se tratando da linha de entrada da marca, o **modelo intra-auricular** preserva recursos procurados na categoria, como o cancelamento ativo de ruído (ANC). O Buds Core também costuma atrair usuários de aparelhos do ecossistema Galaxy pela integração com funções da própria fabricante, inclusive recursos compatíveis de inteligência artificial (IA).\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nAinda assim, a conexão padrão via Bluetooth permite o uso normal do vestível em celulares de outras marcas.\n\n## **Por que o Galaxy Buds Core é considerado um bom custo-benefício?**\n\nPara manter o valor acessível, a Samsung deixou de fora recursos avançados das linhas mais caras, mas preservou o cancelamento ativo de ruído e o **modo de som ambiente**. Na prática, essas funções ajudam a abafar barulhos contínuos ao redor ou ouvir avisos rápidos sem tirar o acessório da orelha.\n\nContinua após a publicidade\n\nO dispositivo vestível entrega uma reprodução sonora equilibrada para a categoria de entrada, com **graves bem trabalhados** pela equalização da fabricante. Outro destaque do conjunto é a autonomia divulgada pela Samsung, estimada em **até 35 horas** **de bateria**.\n\nEssa combinação entrega isolamento eficiente para a categoria e reúne funções que nem sempre aparecem nos fones de entrada. Assim, o consumidor encontra uma boa experiência sonora por valores mais acessíveis do que aqueles encontrados para o Galaxy Buds 3 FE, por exemplo.\n\n## **Qual é a melhor oferta do Galaxy Buds Core para receber até o Natal?**\n\nContinua após a publicidade\n\nA melhor promoção apurada hoje (22) com prazo adequado para o Natal está no **Magalu**, com previsão de **entrega até amanhã (23)** para compras confirmadas ainda nesta terça-feira. O pedido inclui **frete grátis** em simulação feita pelo Canaltech para a cidade de São Paulo, mas entregas para outros locais podem ter condições diferentes.\n\nO menor valor final, de **R$ 173,40**, depende da combinação do cupom **BUDS30**, com R$ 30 de desconto, e do pagamento via **Pix**. Sem o código promocional, o preço total do fone sobe para **R$ 203,40 no Pix** ou **R$ 226,00 em 1x sem juros**.\n\nPara quem prefere pagar no cartão de crédito à vista com o cupom aplicado, o valor aumenta cerca de R$ 23 e fecha em **R$ 196,00**. Também há opção de parcelamento com o desconto promocional em **até 12x de R$ 18,52**.\n\n- Compre o Galaxy Buds Core no Magalu\n\nContinua após a publicidade\n\nNa comparação histórica, a oferta no Pix fica R$ 17,72 acima do menor preço já registrado pelo **Canaltech Ofertas**, de **R$ 155,68** no Mercado Livre na mesma condição de cupom e pagamento instantâneo. Ainda assim, o valor atual segue abaixo da média de R$ 224 do acessório, e se destaca principalmente pelo recebimento a tempo do Natal.\n\nVocê também pode conferir qual é o melhor fone de ouvido para comprar hoje, de acordo com especialistas do **Canaltech**.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
+   "image": "https://tl.ctcdn.com.br/0fqGhz-iV_SnIv-5H2DhHpNZdKg=/1200x675/smart/filters:format(webp):quality(85)/28865af5-183c-4792-88c9-9a57317f5712.png",
+   "text": "Como clonar a voz com o Gemini? Agora é possível clonar vozes usando inteligência artificial do Google por meio do Google AI Studio . A tecnologia reproduz a voz de uma pessoa a partir de uma amostra de áudio de apenas 10 a 30 segundos, reproduzindo características, como timbre e tom. O recurso faz parte do Gemini 3.8 Flash TTS, modelo de síntese de voz que consegue transformar textos em áudios com vozes expressivas e personalizadas. Além de reproduzir vozes existentes, a ferramenta interpreta instruções de atuação frase por frase para controlar a forma como cada trecho será falado. Os comandos podem incluir elementos, como risadas, sussurros, suspiros e interjeições. O modelo também consegue alternar entre duas vozes diferentes em um mesmo roteiro, recurso útil para criar conversas e narrativas com vários personagens. O Gemini 3.8 Flash TTS também cria vozes do zero a partir de descrições de papel, sotaque e outras características da persona vocal . O modelo foi desenvolvido para produzir audiobooks, podcasts e vozes para personagens de jogos. Além disso, todos os áudios gerados recebem a marca d'água imperceptível SynthID e as credenciais C2PA para ajudar a identificar conteúdos sintéticos. Como clonar uma voz com o Gemini 3.8 Flash TTS? Para clonar uma voz com o Gemini 3.8 Flash TTS, é necessário ter uma API paga e acessar o Google AI Studio ( aistudio.google.com ) , plataforma do Google que oferece um ambiente de experimentação para gerar áudios e configurar vozes. O processo utiliza uma gravação de referência com cerca de 30 segundos para reproduzir as características vocais da pessoa . Também é necessário apresentar uma gravação de consentimento verbal do locutor original, como parte dos mecanismos de segurança do Google. Com a voz configurada, o modelo consegue transformar textos em áudios e seguir orientações sobre a interpretação de cada trecho. O Gemini 3.8 Flash TTS foi desenvolvido para a produção de audiobooks, podcasts e vozes para personagens de jogos , com foco em manter a expressividade e a consistência vocal em conteúdos extensos. Se você gostou do conteúdo, talvez também se interesse por conferir “ 7 comandos de voz do Gemini para se manter produtivo e informado ”.",
+   "text_source": "rss",
    "images": [
-    "https://tl.ctcdn.com.br/8wooFe9116B0th-CrIp8xeTUAI4=/1200x675/smart/filters:format(webp):quality(85)/5b3b57c4-350b-4edf-9cc1-35dcb707be99.jpeg",
-    "https://tl.ctcdn.com.br/t8r7mg2Pj8F1CKbCbpQtYrwv9ww=/216x0/89a7f658-cd5f-4037-8cf8-ceb3ae06150d.png",
-    "https://tl.ctcdn.com.br/K5F5OyGbQb5LhIOGB56dTKfFOKY=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/0fqGhz-iV_SnIv-5H2DhHpNZdKg=/1200x675/smart/filters:format(webp):quality(85)/28865af5-183c-4792-88c9-9a57317f5712.png",
+    "https://tl.ctcdn.com.br/U75SLWSekmUd1GiGI4SGG63MNRc=/0x0/filters:format(webp):quality(85)/91d1635b-15e4-4706-8c68-86032e250499.jpg"
    ],
    "videos": [],
    "keywords": [
-    "Buds",
-    "Core",
-    "Natal"
+    "Gemini"
+   ],
+   "searches": []
+  },
+  {
+   "id": "sprotonlancatradutorcomfocoemprivacidade",
+   "title": "Proton lança tradutor com foco em privacidade",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/apps/proton-lanca-tradutor-com-foco-em-privacidade/",
+   "published": "2026-12-22T18:38:10+00:00",
+   "summary": "Proton lança tradutor com foco em privacidade A Proton lançou oficialmente o Proton Translate, um serviço gratuito de tradução online que usa inteligência artificial para traduzir textos, imagens e documentos. A ferramenta já está disponível na web e pode ser utilizada sem criar uma conta ou fornecer dados pessoais. O serviço oferece suporte a 75 idiomas e aceita arquivos nos formatos PDF, Word, P",
+   "score": 4.61,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/LVQLS-AvGMLnZYKTVgGAgQfJ1dg=/1200x675/smart/filters:format(webp):quality(85)/0fd484f8-a644-478e-8780-fc613a411de7.jpg",
+   "text": "Proton lança tradutor com foco em privacidade A Proton lançou oficialmente o Proton Translate, um serviço gratuito de tradução online que usa inteligência artificial para traduzir textos, imagens e documentos. A ferramenta já está disponível na web e pode ser utilizada sem criar uma conta ou fornecer dados pessoais. O serviço oferece suporte a 75 idiomas e aceita arquivos nos formatos PDF, Word, PowerPoint, TXT e Markdown, com preservação da formatação e do layout originais. O principal diferencial está no tratamento dos dados . O conteúdo é criptografado no navegador antes de ser enviado aos servidores da Proton, onde é descriptografado para o processamento da tradução. Antes de retornar ao dispositivo, o material é criptografado novamente. Segundo a empresa, o serviço não mantém registros de solicitações nos servidores, nem armazena documentos ou utiliza os conteúdos enviados para treinar modelos de inteligência artificial. O Proton Translate é alimentado pelo Lumo , assistente de inteligência artificial da própria Proton, desenvolvido com foco em privacidade. A ferramenta aceita traduções por texto, imagens e documentos, além de oferecer ditado por voz . Nesse formato, o usuário pode falar no próprio idioma para que a plataforma transcreva e traduza o conteúdo. Também é possível selecionar manualmente o idioma de origem ou deixar que a IA faça a identificação automática. Em fotos, PDFs e arquivos do Word e PowerPoint, a plataforma mostra o original e a tradução lado a lado , mantendo a disposição dos elementos. Nos documentos mais extensos, a ferramenta identifica termos recorrentes para preservar a consistência das traduções ao longo do conteúdo. A reconstrução do layout é feita pelo navegador, que mantém os dados na memória temporária, sem gravar os arquivos no armazenamento do dispositivo. A plataforma também oferece o Careful Mode (Modo Cuidadoso) , que dá mais tempo para a IA analisar o texto e considerar seu significado antes de gerar a tradução. O processamento fica um pouco mais lento, mas a proposta é aumentar a precisão em conteúdos complexos. Além de ajustar o nível de formalidade, o tom — como literal, informal ou neutro — e as preferências de gênero, o usuário pode fornecer contexto sobre o destinatário e o objetivo da mensagem. É possível, por exemplo, orientar a IA a formular um pedido de maneira educada, mas firme. O serviço também apresenta alternativas de redação para uma mesma frase. A empresa também divulgou resultados de testes cegos realizados com 13 pares de idiomas e 187 comparações diretas. Os participantes avaliaram as traduções em uma escala de 1 a 5, sem saber qual serviço havia produzido cada resultado. Segundo a Proton, as traduções da plataforma foram preferidas mais de duas vezes do que as do Google Tradutor. Para desenvolvedores, a plataforma conta com uma API compatível com as interfaces do Google Translate e do DeepL, o que facilita a integração do serviço a outros aplicativos. Como usar o Proton Translate? O Proton Translate já pode ser acessado gratuitamente pela web ( translate.proton.me ). O limite de tradução varia conforme o tipo de conta: Sem cadastro: até 2.000 caracteres por tradução; Conta gratuita: até 5.000 caracteres por tradução; Planos pagos da Proton: até 10.000 caracteres por tradução. A empresa também aplica limites de uso para evitar abusos. Portanto, traduções com limites maiores exigem uma conta gratuita ou assinatura paga. Quem tem acesso à API do Lumo pode utilizar os créditos disponíveis no serviço para realizar traduções. Segundo a Proton, US$ 5 em créditos são suficientes para traduzir até 1 milhão de caracteres. Apesar de funcionar só na web por enquanto, a empresa afirma que considera desenvolver aplicativos para celulares caso haja interesse suficiente dos usuários. Se você gostou do conteúdo, talvez também se interesse por conferir “ O que é Proton Mail? Conheça o app de e-mail que promete mais privacidade ”.",
+   "text_source": "rss",
+   "images": [
+    "https://tl.ctcdn.com.br/LVQLS-AvGMLnZYKTVgGAgQfJ1dg=/1200x675/smart/filters:format(webp):quality(85)/0fd484f8-a644-478e-8780-fc613a411de7.jpg",
+    "https://tl.ctcdn.com.br/Wx_gN5Oqg5RLh6K36Tw9uDyyO-s=/0x0/filters:format(webp):quality(85)/a5303989-ced4-46f8-befe-8bc92cf1b20b.jpg",
+    "https://tl.ctcdn.com.br/0e0pVJ3cMTq7O9kqoRtQyTYSd2M=/0x0/filters:format(webp):quality(85)/928af5e9-3e75-4e06-969d-6cbbb8bb2cd0.webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Proton",
+    "lança",
+    "tradutor"
+   ],
+   "searches": []
+  },
+  {
+   "id": "ontraiadezuckerbergvazaantesdolancamento",
+   "title": "Arma secreta da Motorola contra IA de Zuckerberg vaza antes do lançamento",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/produtos/arma-secreta-da-motorola-contra-ia-de-zuckerberg-vaza-antes-do-lancamento/",
+   "published": "2026-12-22T16:55:45+00:00",
+   "summary": "Arma secreta da Motorola contra IA de Zuckerberg vaza antes do lançamento A Motorola pode ter encontrado uma forma diferente de disputar espaço com a Meta de Mark Zuckerberg na corrida por dispositivos de inteligência artificial que enxergam o mundo ao redor do usuário. Em vez de colocar câmera com IA dentro de óculos, como acontece com os Ray-Ban Meta, a fabricante estaria preparando um pingente ",
+   "score": 4.5,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/2z89_eQBb0O5D6ktbYGXK-vuFM8=/1200x675/smart/filters:format(webp):quality(85)/b8c8980c-5d48-4720-8028-8b53de9ca273.jpeg",
+   "text": "Arma secreta da Motorola contra IA de Zuckerberg vaza antes do lançamento A Motorola pode ter encontrado uma forma diferente de disputar espaço com a Meta de Mark Zuckerberg na corrida por dispositivos de inteligência artificial que enxergam o mundo ao redor do usuário. Em vez de colocar câmera com IA dentro de óculos, como acontece com os Ray-Ban Meta, a fabricante estaria preparando um pingente eletrônico com câmera 4K e acesso direto à Qira Assistant . A “arma secreta” da Motorola contra os óculos inteligentes e o Muse Charm seria entregar funções parecidas as que a Meta entrega, mas em um aparelho que pode ficar preso à roupa ou pendurado no pescoço. Chamado provisoriamente de Moto AI Pin , o dispositivo conseguiria registrar imagens, interpretar aquilo que está à frente do usuário e responder perguntas usando inteligência artificial sem exigir que o celular saia do bolso. O vazamento ainda revela uma solução interessante para uma das maiores preocupações desse tipo de produto. Quando a câmera não estiver sendo usada, uma cobertura física fecha automaticamente a lente , impedindo que o sensor continue enxergando o ambiente. O dispositivo também teria uma luz para indicar quando a câmera está ativa e criptografia de ponta a ponta para proteger os dados capturados. O Moto AI Pin apareceu antecipadamente em materiais relacionados à CES 2027 com a indicação “Coming Soon”, mas preço e data exata de lançamento ainda não foram revelados. Além do pingente de IA, a Motorola também deve apresentar seu concorrente para o iPhone Duo, chamado \"Razr Flex\" durante a feira em Las Vegas, EUA. Câmera 4K seria os olhos da Qira O aparelho teria um sensor quadrado de 16 MP , capaz de registrar imagens que depois podem ser aproveitadas tanto na vertical quanto na horizontal. Isso é especialmente útil em um dispositivo preso à roupa, já que o usuário não consegue simplesmente girá-lo toda vez que quiser mudar o formato da foto. Também seria possível iniciar registros usando comandos de voz. Para vídeos, o vazamento aponta para gravação em 4K a 30 quadros por segundo , acompanhada de estabilização eletrônica para reduzir as tremidas enquanto a pessoa caminha. A câmera não serviria apenas para fotos e vídeos. Ela funcionaria como uma espécie de “visão” para a Qira , permitindo que a inteligência artificial interprete objetos, textos e situações do mundo real. Dá para mostrar um problema para a IA Com o suposto recurso Qira Live , o usuário poderia conversar com a assistente sem desbloquear o celular e mostrar alguma coisa diretamente pela câmera. Um dos exemplos apresentados no vazamento é apontar o Moto AI Pin para uma mensagem de erro na tela do computador e perguntar à IA o que está acontecendo. Durante uma viagem, o usuário também poderia mostrar uma placa, cardápio ou outro texto em idioma estrangeiro e pedir uma tradução. A lógica é semelhante à dos recursos multimodais presentes em celulares e óculos inteligentes. A diferença é que a câmera fica no peito, pronta para ser acionada sem depender de um smartphone na mão. Isso também muda o enquadramento em relação aos óculos da Meta. Em um produto preso ao rosto, a câmera acompanha naturalmente a direção da cabeça. No pingente, ela registra o que estiver à frente do corpo do usuário. IA também lembraria coisas por você O vazamento ainda revela funções pensadas para tarefas mais simples do dia a dia. Com Remember This , seria possível pedir à Qira para guardar uma informação que apareceu durante uma conversa ou atividade e recuperar aquilo mais tarde. Um exemplo seria registrar a recomendação de um restaurante e pedir à assistente que lembre o usuário posteriormente. Já o Catch Me Up faria um resumo das notificações recebidas enquanto a pessoa ficou longe do celular. Com isso, o Moto AI Pin deixaria de ser apenas uma câmera com inteligência artificial e passaria a funcionar como uma extensão do próprio smartphone, reduzindo a necessidade de olhar para a tela a todo momento. Projeto nasceu de conceito mostrado pela Motorola Apesar de o Moto AI Pin ainda não ter sido anunciado oficialmente, a ideia já vinha sendo trabalhada pela Motorola. Internamente, o projeto seria conhecido pelo codinome Harmony e teria evoluído a partir do Project Maxwell , conceito apresentado pela empresa durante a CES 2026. A nova versão parece aproximar aquela ideia de um produto comercial, adicionando câmera, integração com a Qira e recursos específicos de privacidade. Mas ainda faltam detalhes importantes. Não está claro, por exemplo, se o Moto AI Pin terá conexão própria à internet ou se dependerá de um celular para acessar boa parte das funções de IA. Preço, autonomia de bateria e países em que o produto será vendido também continuam desconhecidos. Enquanto a CES 2027 não chega para revelar os lançamentos da marca, vale notar que o novo top de linha comum da empresa, o Motorola Signature 27 já ganhou suporte a uma versão ultrassegura do Android.",
+   "text_source": "rss",
+   "images": [
+    "https://tl.ctcdn.com.br/2z89_eQBb0O5D6ktbYGXK-vuFM8=/1200x675/smart/filters:format(webp):quality(85)/b8c8980c-5d48-4720-8028-8b53de9ca273.jpeg",
+    "https://tl.ctcdn.com.br/v1f2a_griswhRdugUn66OB3NkPE=/0x0/filters:format(webp):quality(85)/979f8e08-d412-4277-a263-55058fc47856.webp",
+    "https://tl.ctcdn.com.br/C0F9uhKs8BCZmRV3_FnBZiQCWuw=/0x0/filters:format(webp):quality(85)/5efbb64d-bd55-4597-a0ec-ffb008806ed4.webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Motorola",
+    "IA",
+    "Zuckerberg"
+   ],
+   "searches": []
+  },
+  {
+   "id": "ouasempresasem2026eoqueficousonodiscurso",
+   "title": "O que realmente transformou as empresas em 2026 e o que ficou só no discurso",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/mercado/o-que-realmente-transformou-as-empresas-em-2026-e-o-que-ficou-so-no-discurso/",
+   "published": "2026-12-22T16:00:00+00:00",
+   "summary": "O que realmente transformou as empresas em 2026 e o que ficou só no discurso O ano de 2026 consolidou uma mudança importante na relação das empresas com a tecnologia: a discussão deixou de ser sobre a possibilidade de adotar inteligência artificial e passou a envolver como incorporá-la às operações e, principalmente, como transformar esse investimento em resultados. Em poucos meses, vimos organiza",
+   "score": 4.44,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/fylfVIUgak1sYR54YJCdRkw8ky0=/1200x675/smart/filters:format(webp):quality(85)/cb53a18e-5921-460d-9c35-7f078448bb31.jpeg",
+   "text": "Home\n\nColunas\n\nTudo sobre Mercado\n\n# O que realmente transformou as empresas em 2026 e o que ficou só no discurso\n\nPor Rodrigo Resende • Editado por Jones Oliveira \\| 22/12/2026 às 13:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/cb53a18e-5921-460d-9c35-7f078448bb31.jpeg)DC Studio/Freepik\n\nO ano de 2026 consolidou uma mudança importante na relação das empresas com a tecnologia: a discussão deixou de ser sobre a possibilidade de adotar inteligência artificial e passou a envolver como **incorporá-la às operações** e, principalmente, como transformar esse investimento em resultados. Em poucos meses, vimos organizações acelerarem projetos, ampliarem o acesso a ferramentas e experimentarem novas aplicações. Mas a velocidade dessa movimentação também revelou um desafio: a capacidade de implementar uma tecnologia não significa, necessariamente, estar preparado para extrair valor dela.\n\nContinua após a publicidade\n\nA inteligência artificial foi, sem dúvida, o grande destaque desse movimento. O relatório AI Index 2026, da Universidade Stanford, aponta que 88% das organizações pesquisadas já utilizavam IA em 2025. É um avanço expressivo, que demonstra como a tecnologia **deixou de ocupar um espaço experimental para fazer parte da rotina corporativa**. Entretanto, a disseminação das ferramentas não significa que todas essas empresas tenham alcançado o mesmo nível de maturidade.\n\nUm levantamento global da McKinsey, publicado em novembro de 2025, ajuda a entender essa diferença. Embora 88% dos entrevistados afirmem que suas organizações utilizam IA regularmente em pelo menos uma função, aproximadamente dois terços ainda não haviam começado a expandir esses projetos para toda a empresa. Além disso, apenas 39% relataram algum impacto da tecnologia no resultado operacional (EBIT) da organização. Ou seja, muitas empresas passaram a usar inteligência artificial, mas ainda são poucas as que conseguiram transformar essa adoção em resultados concretos para o negócio.\n\nEsse cenário revela um dos principais equívocos de muitas empresas em 2026: **tratar a inteligência artificial como um atalho para a transformação digital.** Em muitos casos, a tecnologia foi incorporada antes mesmo de existir uma definição clara dos problemas que deveriam resolver. Sem indicadores, critérios de priorização e acompanhamento de custos, projetos que pareciam promissores passaram a gerar despesas superiores às estimativas iniciais, sem necessariamente entregar ganhos proporcionais.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nO problema não está na tecnologia, mas na **ausência de uma estratégia** que determine onde e por que utilizá-la. Automatizar uma atividade sem rever seu funcionamento pode apenas acelerar um processo ineficiente. Da mesma forma, implementar ferramentas de IA em diferentes departamentos, sem integração e objetivos compartilhados, pode criar novas camadas de complexidade em vez de simplificar a operação.\n\nÉ justamente por isso que outras frentes da transformação digital continuam tão relevantes. A cibersegurança, a hiperautomação, a integração de plataformas e a modernização da infraestrutura são partes de uma mesma estrutura. A inteligência artificial depende de dados confiáveis, sistemas capazes de trocar informações, ambientes seguros e processos bem definidos. Sem essa base, sua aplicação tende a ficar restrita a ganhos pontuais, sem alcançar o potencial de transformação esperado.\n\nA governança também precisa deixar de ser vista como uma etapa burocrática ou posterior à implementação. Ela deve **orientar as decisões desde o início**, estabelecendo responsabilidades, limites de utilização, critérios de segurança e indicadores de desempenho. Não basta acompanhar quanto uma empresa investe em IA: é necessário entender quanto custa cada aplicação, quais problemas ela resolve e que retorno efetivamente proporciona.\n\nO desafio fica ainda mais evidente quando observamos os próximos passos da tecnologia. O relatório global de IA da Deloitte para 2026 aponta que 81% das lideranças entrevistadas percebem maior velocidade na tomada de decisões e na execução de atividades com o uso da inteligência artificial, mas apenas 25% afirmam estar promovendo uma transformação profunda dos negócios. A diferença mostra que acelerar a operação é apenas uma parte da mudança. **Transformar exige rever processos, responsabilidades e modelos de trabalho.**\n\nPor isso, acredito que 2026 deve ser lembrado muito mais como um **ano de experimentação e aprendizado** do que como o momento em que a inteligência artificial finalmente se tornou a base da transformação digital. A partir de 2027, será necessário fazer uma escolha mais criteriosa: interromper iniciativas que não demonstraram valor, ampliar aquelas que apresentam resultados e, sobretudo, estabelecer modelos de governança capazes de sustentar essa evolução.\n\nO futuro da transformação digital não será definido pela quantidade de tecnologias que uma empresa consegue incorporar, mas pela maturidade com que ela combina essas ferramentas para resolver problemas reais. A inteligência artificial continuará avançando, mas precisará caminhar ao lado da segurança, da automação, da integração e de uma infraestrutura preparada para suportar novas demandas. No fim, inovar não é acompanhar todas as novidades do mercado. É saber quais delas fazem sentido para o negócio e ter capacidade de transformá-las em resultados sustentáveis.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/fylfVIUgak1sYR54YJCdRkw8ky0=/1200x675/smart/filters:format(webp):quality(85)/cb53a18e-5921-460d-9c35-7f078448bb31.jpeg",
+    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
+    "https://tl.ctcdn.com.br/Cna1bbmBH6mip5RwvQvFQ3LI8Aw=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "2026"
    ],
    "searches": []
   }
