@@ -1,52 +1,52 @@
 {
- "generated_at": "2026-12-23T00:54:11.455426+00:00",
+ "generated_at": "2026-12-23T16:08:26.697597+00:00",
  "trends": [
   {
-   "term": "24 de dezembro",
-   "traffic": 1000
-  },
-  {
-   "term": "quina 7193",
-   "traffic": 200
-  },
-  {
-   "term": "toronto raptors",
-   "traffic": 200
-  },
-  {
-   "term": "thunder x pistons",
+   "term": "aeronave",
    "traffic": 500
   },
   {
-   "term": "lotofácil 3861",
-   "traffic": 2000
-  },
-  {
-   "term": "gabriel barbosa",
+   "term": "luisa arraes",
    "traffic": 200
   },
   {
-   "term": "chris hemsworth",
-   "traffic": 1000
+   "term": "taxista",
+   "traffic": 200
   },
   {
-   "term": "polícia",
-   "traffic": 2000
-  },
-  {
-   "term": "andré marques",
+   "term": "ipca-15",
    "traffic": 500
   },
   {
-   "term": "garrett mcnamara",
+   "term": "paulo guedes",
+   "traffic": 1000
+  },
+  {
+   "term": "galaxy fit 4",
+   "traffic": 200
+  },
+  {
+   "term": "zamalek",
+   "traffic": 100
+  },
+  {
+   "term": "al-ahli saudi - al-nassr",
+   "traffic": 200
+  },
+  {
+   "term": "premio da mega sena da virada 2026",
+   "traffic": 200
+  },
+  {
+   "term": "tribunal",
    "traffic": 200
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 234,
-  "used_today": 18,
-  "daily_allowance": 58
+  "used": 241,
+  "used_today": 7,
+  "daily_allowance": 62
  },
  "sources": [
   {
@@ -65,7 +65,7 @@
    "name": "TecMundo",
    "feed": "https://rss.tecmundo.com.br/feed",
    "count": 0,
-   "ok": true
+   "ok": false
   },
   {
    "name": "The Verge",
@@ -82,7 +82,7 @@
   {
    "name": "ScienceDaily",
    "feed": "https://www.sciencedaily.com/rss/top/technology.xml",
-   "count": 5,
+   "count": 3,
    "ok": true
   },
   {
@@ -149,143 +149,192 @@
  "manual": [],
  "stories": [
   {
-   "id": "ubaprecosevendeborealmaisbaratoqueduster",
-   "title": "Renault derruba preços e vende Boreal mais barato que Duster",
+   "id": "axyfit4erevelaprecoevisualdanovapulseira",
+   "title": "Loja dá spoiler do Galaxy Fit 4 e revela preço e visual da nova pulseira",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/carros/renault-derruba-precos-e-vende-boreal-mais-barato-que-duster/",
-   "published": "2026-12-22T20:01:00+00:00",
-   "summary": "Renault derruba preços e vende Boreal mais barato que Duster A Renault criou uma situação curiosa dentro de sua própria linha ao resolver derrubar o preço do Boreal, um SUV médio , e oferecer o utilitário por um valor mais barato que o Duster . Com a combinação de descontos e bônus, a versão de entrada Evolution chega a R$ 149.990 , valor inferior ao preço de tabela do irmão menor. A diferença apa",
-   "score": 9.19,
+   "url": "https://canaltech.com.br/smartwatch/loja-da-spoiler-do-galaxy-fit-4-e-revela-preco-e-visual-da-nova-pulseira/",
+   "published": "2026-12-23T12:59:56+00:00",
+   "summary": "Loja dá spoiler do Galaxy Fit 4 e revela preço e visual da nova pulseira A Galaxy Fit 4 apareceu antes de um anúncio oficial da Samsung em uma loja do Azerbaijão. A Baku Electronics já exibe imagens da pulseira, informações técnicas e até uma opção para adicionar o produto ao carrinho, antecipando detalhes da próxima geração do acessório. As fotos mostram uma versão preta, com corpo retangular de ",
+   "score": 10.36,
    "why": [
-    "Em alta no Google: 24 de dezembro"
+    "Em alta no Google: galaxy fit 4",
+    "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/38qxtarNtWBb6BhNPrRZTrtC-J0=/1200x675/smart/filters:format(webp):quality(85)/699ce4b5-a43a-4e40-ac6f-959996d5ea74.jpeg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Carros\n\n# Renault derruba preços e vende Boreal mais barato que Duster\n\nPor Paulo Amaral \\| 22/12/2026 às 17:01\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctauto/ \"CT Auto\")\n\n:quality(85)/699ce4b5-a43a-4e40-ac6f-959996d5ea74.jpeg)Paulo Amaral/Canaltech\n\nA **Renault** criou uma situação curiosa dentro de sua própria linha ao resolver **derrubar o preço do** **Boreal, um SUV médio**, e oferecer o utilitário por um **valor mais barato que o Duster**. Com a combinação de descontos e bônus, a versão de entrada Evolution chega a **R$ 149.990**, valor inferior ao preço de tabela do irmão menor.\n\nContinua após a publicidade\n\nA diferença aparece mesmo com o Boreal pertencendo a uma categoria superior. O **preço promocional fica cerca de** **R$ 22 mil abaixo dos R$ 171.990** cobrados pelo **Duster Iconic Plus 1.3 turbo** na tabela da fabricante. O Duster, porém, também tem ofertas próprias, que podem reduzir esse valor.\n\nPara chegar ao preço anunciado, o **comprador precisa entregar um carro usado na negociação** e cumprir as regras dos bônus. A campanha contempla unidades 2026/2026 na cor Preto Nacré e está limitada a 50 exemplares, com validade **até 31 de dezembro de 2026** ou enquanto durar o estoque.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Como a Renault derruba o preço do Boreal em R$ 33 mil?\n\nO **desconto total é formado por três parcelas**. A primeira representa **R$ 8 mil de redução direta** sobre o preço de tabela de R$ 182.990. Os outros R$ 25 mil vêm de dois bônus vinculados à negociação do usado: R$ 10 mil pela troca e mais R$ 15 mil da campanha Trade-in Conquista.\n\n**Sem os benefícios** relacionados à entrega do seminovo, o **Boreal Evolution custa R$ 174.990**. A oferta também prevê financiamento com taxa nominal de 0% em 24 meses, mediante entrada de R$ 91.362 e contratação facultativa de serviços de revisão e seguro. Sem esses produtos, valem as taxas convencionais, e o custo efetivo total informado é de 2,66% ao ano.\n\n## O que o Renault Boreal Evolution oferece?\n\nMesmo sendo a versão de entrada, o **Boreal Evolution tem** **motor 1.3 turbo flex de 163 cv e 27,5 kgf/m**, associado ao câmbio automatizado EDC de dupla embreagem banhada a óleo e seis marchas. Segundo a Renault, o SUV acelera de zero a 100 km/h em 9,5 segundos e alcança velocidade máxima de 180 km/h.\n\nA lista de equipamentos inclui **central multimídia de 10 polegadas**, painel digital de 7 polegadas, ar-condicionado automático de duas zonas, carregador de celular por indução e rodas de liga leve de 18 polegadas. Na segurança, são **seis airbags e um pacote com 13 assistentes de condução** (ADAS).\n\nContinua após a publicidade\n\nGostou de ver que o Boreal está em promoção? Então aproveite e confira **3 motivos para comprar e 2 para fugir do SUV francês.**\n\n### Fonte\n\nQuatro Rodas\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "image": "https://tl.ctcdn.com.br/beHtDImolmat2I3KufhL-kh3W_w=/1200x675/smart/filters:format(webp):quality(85)/683cca27-2ea8-4635-9321-b77083070be6.jpeg",
+   "text": "Home\n\nNotícias\n\nTudo sobre Smartwatch\n\n# Loja dá spoiler do Galaxy Fit 4 e revela preço e visual da nova pulseira\n\nPor João Melo \\| 23/12/2026 às 09:59\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/683cca27-2ea8-4635-9321-b77083070be6.jpeg)Divulgação/Seven Space\n\nA **Galaxy Fit 4** apareceu antes de um anúncio oficial da Samsung em uma loja do Azerbaijão. A _Baku Electronics_ já exibe imagens da pulseira, informações técnicas e até uma opção para adicionar o produto ao carrinho, antecipando detalhes da próxima geração do acessório.\n\nContinua após a publicidade\n\nAs fotos mostram uma versão preta, com **corpo retangular de cantos arredondados e pulseira de silicone**. O visual mantém a proposta mais discreta da linha Fit, com uma tela vertical que ocupa boa parte da parte frontal e construção compacta para o uso diário.\n\n- ⌚ Veja as melhores promoções de relógios inteligentes no WhatsApp do CT Ofertas\n\nA listagem também ajuda a dimensionar o que a Samsung prepara para a nova geração. Entre os dados divulgados estão uma tela AMOLED maior, **bateria de 237 mAh** e resistência à água de até 5 ATM, além de um peso de 17,4 gramas.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nMas o anúncio da _Baku Electronics_ não é o único sinal de que o lançamento pode estar próximo. O acessório também foi colocar à venda na varejista _Seven Space_, também no Azerbaijão, com imagens e especificações semelhantes.\n\n## Galaxy Fit 4 terá tela AMOLED de 1,7 polegada\n\nDe acordo com a ficha técnica publicada pela _Baku Electronics_, a Galaxy Fit 4 terá **painel AMOLED de 1,7 polegada**, com resolução de 428 x 258 pixels. A pulseira também aparece com 32 MB de memória RAM, enquanto o **corpo mede 43,5 x 28,4 x 9,9 mm**.\n\nA construção inclui pulseira de silicone substituível, enquanto a tela oferece suporte à exibição de notificações do celular. A ficha ainda indica conectividade Bluetooth, mas **não menciona suporte a Wi-Fi**.\n\nA loja também informa que o pacote inclui um carregador e oferece garantia de um ano. Apesar da quantidade de detalhes, a página **não revela qual será o processador utilizado pela pulseira.**\n\nA presença do produto em lojas e a possibilidade de compra sugerem que a estreia comercial pode estar próxima. Ainda assim, a Samsung **não confirmou oficialmente a Galaxy Fit 4**, nem divulgou uma data para o lançamento em outros mercados.\n\nContinua após a publicidade\n\nA Baku Electronics lista a Galaxy Fit 4 por **159,99 manats azerbaijanos (cerca de R$ 532 na cotação atual)**, com opção de adicionar o produto ao carrinho. A oferta promocional aparece válida até 31 de dezembro de 2026.\n\nE você, na dúvida se vale trocar um smartwatch por uma smartband? O **Canaltech** testou os dois modelos em rotinas reais para te ajudar.\n\n### Fonte\n\nSamMobile\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/38qxtarNtWBb6BhNPrRZTrtC-J0=/1200x675/smart/filters:format(webp):quality(85)/699ce4b5-a43a-4e40-ac6f-959996d5ea74.jpeg",
-    "https://tl.ctcdn.com.br/lzHgFI3sFzkk0-_s4ePlgioWZe8=/216x0/2049b9ce-d7e8-45ff-b814-2fa5bb4fb375.png",
-    "https://tl.ctcdn.com.br/dBc3fQWQE8nKSPCXOT5wPKKs0KA=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/beHtDImolmat2I3KufhL-kh3W_w=/1200x675/smart/filters:format(webp):quality(85)/683cca27-2ea8-4635-9321-b77083070be6.jpeg",
+    "https://tl.ctcdn.com.br/t8r7mg2Pj8F1CKbCbpQtYrwv9ww=/216x0/89a7f658-cd5f-4037-8cf8-ceb3ae06150d.png",
+    "https://tl.ctcdn.com.br/nf2vCtTkfJeDu0_2_3trtI_5Ft0=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "Boreal",
-    "Duster"
+    "Galaxy",
+    "Fit",
+    "4"
    ],
    "searches": [
-    "boreal duster",
-    "boreal ou duster",
-    "boreal x duster",
-    "duster x boreal",
-    "renault duster boreal",
-    "boreal mi duster mı"
+    "galaxy fit 4",
+    "galaxy fit 4 samsung",
+    "galaxy fit 4 review",
+    "galaxy fit 4 unboxing",
+    "galaxy fit 4 pro",
+    "galaxy fit 4 vs huawei band 11"
    ]
   },
   {
-   "id": "umeroseganhadoresdoconcurso7193terca2212",
-   "title": "Resultado da Quina de hoje: veja números e ganhadores do concurso 7193 (terça, 22/12)",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/22/internet-e-redes-sociais/resultado-da-quina-veja-numeros-e-ganhadores-do-concurso-7193-terca-22-12/",
-   "published": "2026-12-22T23:40:00+00:00",
-   "summary": "O sorteio do concurso 7193 da Quina aconteceu na noite desta terça-feira (21), às 21h. O prêmio está estimado em R$ 3 milhões O post Resultado da Quina de hoje: veja números e ganhadores do concurso 7193 (terça, 22/12) apareceu primeiro em Olhar Digital .",
-   "score": 9.07,
+   "id": "ialintelligence1061968friendaipendant999",
+   "title": "Friend’s AI pendant is now $999 per month",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+   "published": "2026-12-23T15:45:35+00:00",
+   "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according […]",
+   "score": 6.68,
    "why": [
-    "Em alta no Google: quina 7193"
+    "2 sites cobrindo",
+    "Tema de alto interesse"
    ],
    "also_in": [
     {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/22/internet-e-redes-sociais/resultado-da-lotofacil-de-hoje-veja-numeros-e-ganhadores-do-concurso-3861-terca-22-12/"
+     "source": "Techcrunch",
+     "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
     }
    ],
-   "image": "",
-   "text": "# Resultado da Quina de hoje: veja números e ganhadores do concurso 7193 (terça, 22/12)\n\n- **Quer saber resultados de todas as loterias? Clique aqui!**\n- **Caixa muda sorteios das loterias e leva concursos de sábado para domingo em 2026**\n\nContinua após a publicidade\n\nO sorteio do **concurso** **7193** da **Quina** acontece na noite desta **terça-feira (22)**, às 21h. O prêmio desta loteria está estimado em **R$ 3 milhões**.\n\nOs números sorteados da **Quina 7193**: **21 – 55 – 57 – 78 – 79**.\n\n## Resultado da Quina 7193\n\nConfira os **números sorteados** da **Quina de hoje** e descubra se o **prêmio milionário acumulou** ou se **teve ganhadores**. Em seguida, explore os **últimos resultados** e as informações sobre o **próximo sorteio**.\n\nLeia também\n\n- \\\n**X fora do ar? Antigo Twitter apresenta instabilidade nesta terça (22)** \\\n\\\nInternet e Redes Sociais2 min\n- \\\n**Jogos de hoje (22/12/26): onde assistir futebol ao vivo e horários das partidas** \\\n\\\nInternet e Redes Sociais2 min\n- \\\n**Notebook de presente: qual Dell 14 ou Dell 15 dar para cada pessoa** \\\n\\\nLounge Dell,Produtos e Reviews7 min\n\n### A Quina de hoje acumulou?\n\nNão, a Quina de hoje **não acumulou**. Uma aposta acertou as cinco dezenas e levou o prêmio de **R$ 2.942.568,41**. A estimativa de prêmio do próximo concurso é de **R$ 600 mil**.\n\n### Teve ganhador na Quina hoje?\n\n**Sim, uma aposta acertou as cinco dezenas** e ganhou R$ 2.942.568,41. Na faixa de quatro acertos, 36 apostas foram premiadas com R$ 9.879,22 cada. Outras 2.516 apostas acertaram três números e ganharam R$ 134,62. Já 66.454 apostas fizeram dois acertos e receberam R$ 5,09 cada.\n\n### Qual é o último resultado da Quina?\n\nO resultado da **Quina 7192** desta **segunda-feira (21)** é: **05 – 23 – 24 – 53 – 59**\n\n### Quando é o próximo sorteio da Quina?\n\nO **próximo sorteio é o 7194** e ele acontece na **quarta-feira, 23 de dezembro de 2026**.\n\n**Leia mais:**\n\n- Como ganhar dinheiro online com estas 7 dicas\n- 5 sites para escolher números para Mega-Sena\n- Como apostar na loteria europeia que paga milhões de euros\n\n## Últimos resultados da Quina\n\nOs **dez últimos resultados** dos sorteios da **Quina** foram:\n\n- **Quina 7192 (21/12/2026):** 05 – 23 – 24 – 53 – 59\n- **Quina 7191 (19/12/2026):** 04 – 24 – 25 – 54 – 66\n- **Quina 7190 (18/12/2026)**: 24 – 38 – 60 – 65 – 67\n- **Quina 7189 (17/12/2026)**: 21 – 33 – 38 – 64 – 75\n- **Quina 7188 (16/12/2026)**: 01 – 02 – 14 – 27 – 50\n- **Quina 7187 (15/12/2026):** 15 – 19 – 44 – 52 – 53\n- **Quina 7186 (14/12/2026):** 22 – 23 – 39 – 41 – 72\n- **Quina 7185 (13/12/2026):** 03 – 27 – 36 – 42 – 79\n- **Quina 7184 (11/12/2026):** 24 – 35 – 40 – 50 – 71\n- **Quina 7183 (10/12/2026):** 24 – 35 – 40 – 50 – 71\n\n## Como resgatar o prêmio da Quina\n\nAo ganhar na Quina, o processo de resgate do seu prêmio é simples e se diferencia principalmente pelo valor a ser recebido. Você tem a opção de fazer o resgate em **qualquer casa lotérica credenciada ou nas agências da Caixa**.\n\nVeja como funciona:\n\n- **Para prêmios brutos de até R$ 2.428,79:** você pode receber seu prêmio em qualquer casa lotérica credenciada ou nas agências da Caixa. Aqui, os ganhadores que apostaram online também podem resgatar o prêmio via transferência ao Mercado Pago.\n- **Para prêmios brutos a partir de R$ 2.428,80:** o pagamento é realizado somente nas agências da Caixa. Será necessário apresentar seu comprovante de identidade original com CPF e o recibo de aposta original e premiado.\n- **Para prêmios de R$ 10.000,00 ou mais:** esses valores são pagos em até dois dias úteis. O prazo começa a contar a partir da apresentação em uma Agência da Caixa.\n\nContinua após a publicidade\n\n## Quais os dias de sorteio da Quina?\n\nOs **sorteios da Quina** acontecem 6 vezes por semana. Eles ocorrem **de segunda a sexta** e no **domingo.**\n\n## Qual o horário do sorteio da Quina?\n\nO sorteio ocorre de segunda a sexta, às 21h, e no domingo, às 11h. Todos no horário de Brasília.\n\n## Onde assistir ao sorteio ao vivo da Quina?\n\nO **sorteio** é transmitido online pelo perfil da Caixa no YouTube e Facebook.\n\n## Como jogar na Quina?\n\nA aposta simples consiste em **marcar 5 números** entre os 80 disponíveis.\n\n## Até que horas é possível apostar na Quina?\n\nNos sorteios de segunda a sexta, as apostas poderão ser feitas até as 20h do mesmo dia. Já nos sorteios de domingo, as apostas poderão ser feitas até as 22h do sábado.\n\nJá a venda de bolões nos canais eletrônicos será finalizada 15 minutos antes do início de cada concurso.\n\n## Com quantos números se ganha na Quina?\n\nO apostador leva prêmio em dinheiro se acertar a partir de 2 números (duque). Ele também ganha com 3 números (terno), 4 números (quadra) e 5 números sorteados.\n\nContinua após a publicidade\n\n## Quantos números posso escolher para apostar na Quina?\n\nNo volante, seja em papel ou digital, há 80 números disponíveis. A menor aposta possível é escolher 5 números e custa R$ 3. Quanto mais números você escolher, maior será sua chance de ganhar.\n\nAna Luiza Figueiredo\n\nAna Figueiredo é editora de tecnologia do Olhar Digital. É formada em Jornalismo pela Universidade Federal de Uberlândia (UFU).\n\nVer todos os artigos →",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "text": "# Friend’s AI pendant is now $999 per month\n\nFor $11,988 per year, Friend’s upgrade gives you better battery life, speaker recognition, and colorful accessories.﻿\n\nFor $11,988 per year, Friend’s upgrade gives you better battery life, speaker recognition, and colorful accessories.﻿\n\nbyJess Weatherbed\n\nDec 23, 2026, 9:03 AM EST\n\n7Comments (All New)\n\n_Who can put a price on friendship?_Image: Friend\n\n[](https://www.theverge.com/authors/jess-weatherbed)\n\nJess Weatherbedis a news writer focused on creative industries, computing, and internet culture. Jess started her career at TechRadar, covering news and hardware reviews.\n\nTrinity Player\n\nListen now\n\nListen to this article now\n\n2 min listen\n\n**Powered by** Trinity Audio\n\nEnglishDeutschFrançaisEspañol中文Italiano\n\n1.0x\n\n0.50.60.70.80.91.01.11.21.31.41.51.61.71.81.92.0\n\nAI wearables and their subscription services are rarely cheap given their niche appeal, but Friend — the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant — is setting a new bar for expensive devices. Friend has now been redesigned as a “much more premium experience,” according to founder Avi Schiffmann, with the software and pendant hardware package now costing users $999 per month. Don’t worry though — existing pendant owners get the first three months for free!\n\nThat’s a whopping $750 jump from its previous price of $249, and it’s worth noting that the pendant originally cost $129 (or $99 for preorders) when it first launched two years ago. The standalone service to talk with Friend’s chatbot via a web portal, without the pendant hardware, has also increased if you go beyond the 50 free monthly messages, jumping from $9.99 to $199 per month.\n\nSo what does that bonkers price hike get you? The Friend service can now browse the internet and make purchases for you, proactively text you first, and overall has “greater intelligence and emotion than before,” according to Schiffmann. The pendant hardware also has some improvements, including 40 hours of battery life, better speaker recognition and onboarding, and five colored accessories, alongside free replacements and upgrades where required.\n\nIs that worth $11,988 per year? That’s for you to decide, but Schiffmann says the interference requirements to make the pendant “actually work properly” are costing the company around $500 to $900 per month for each active user.\n\n“I am confident this is now the most advanced ‘AI wearable’ on the market,” Schiffmann said on X. “I expect inference costs to go down overtime, but I think if someone really wants friend in their life, this is the cost today”\n\n7 Comments\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Jess Weatherbed\n\n## Most Popular\n\nMost Popular\n\n1. Cheap stuff that doesn’t suck, take 4\n\n2. Google admits AI search is making ‘far fewer people’ visit websites\n\n3. The Arc browser is dead. It’s also everywhere\n\n4. Xbox service is ‘back to normal’ after this morning’s outage\n\n5. Hyrule comes to life in the first Legend of Zelda movie trailer\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\\\n\\",
    "text_source": "firecrawl",
    "images": [
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/resultado_quina_concurso_7193.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/03/x_twitter.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2024/06/futebol-streaming.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/IMG_8372-dell-intel.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2022/10/analuiza-150x150.png"
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/author_profile_images/195820/JESSICA_WEATHERBED.0.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
+    "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
    ],
    "videos": [],
    "keywords": [
-    "Quina",
-    "7193",
-    "22"
+    "AI",
+    "999"
    ],
    "searches": []
   },
   {
-   "id": "resaquefez32milligacoesem24hfoibloqueada",
-   "title": "Atende e não fala nada? Empresa que fez 32 mil ligações em 24h foi bloqueada",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/telecom/atende-e-nao-fala-nada-empresa-que-fez-32-mil-ligacoes-em-24h-foi-bloqueada/",
-   "published": "2026-12-22T16:19:13+00:00",
-   "summary": "Atende e não fala nada? Empresa que fez 32 mil ligações em 24h foi bloqueada A Anatel autorizou a Claro a bloquear as ligações de uma administradora de consórcios que fez mais de 32 mil tentativas de chamadas em menos de 24 horas em dezembro, antes mesmo de o recurso sobre o caso ser julgado pelo Conselho Diretor da agência. Isso porque 98,6% das chamadas realizadas pela Canopus Administradora de ",
-   "score": 8.96,
+   "id": "unnelhundredsofmillionstotrumpandhissons",
+   "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+   "published": "2026-12-23T15:30:14+00:00",
+   "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
+   "score": 6.66,
    "why": [
-    "Em alta no Google: 24 de dezembro"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/byMBARM2fp6q5Z6atug2qSZOMlI=/1200x675/smart/filters:format(webp):quality(85)/24b549d7-c576-46da-93ec-049036dd4996.jpeg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Telecom\n\n# Atende e não fala nada? Empresa que fez 32 mil ligações em 24h foi bloqueada\n\nPor Léo Müller \\| 22/12/2026 às 13:19\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/24b549d7-c576-46da-93ec-049036dd4996.jpeg)Gerada por IA\n\nA Anatel autorizou a Claro a bloquear as ligações de uma administradora de consórcios que fez mais de **32 mil tentativas de chamadas em menos de 24 horas** em dezembro, antes mesmo de o recurso sobre o caso ser julgado pelo Conselho Diretor da agência.\n\nContinua após a publicidade\n\nIsso porque **98,6% das chamadas realizadas pela Canopus Administradora de Consórcios foram classificadas como “ligações curtas”**, categoria que inclui chamadas com até seis segundos de duração.\n\nDe acordo com a Anatel, esse tipo de ligação pode ser usado por sistemas automáticos para descobrir quais números estão ativos e quais pessoas costumam atender chamadas desconhecidas. Caso essas informações cheguem às mãos de golpistas, elas podem ajudar na criação de listas de possíveis vítimas para novas tentativas de fraude.\n\nA agência ressalta, entretanto, que **a decisão não acusa a Canopus de praticar golpes ou fraudes**. O processo trata especificamente do uso considerado abusivo das linhas telefônicas.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Foram 32.913 tentativas de ligação em um único dia\n\nO caso que motivou a nova decisão aconteceu em **2 de dezembro**. Naquele dia, a Claro registrou **32.913 tentativas de chamadas** feitas por linhas contratadas pela Canopus. Desse total, praticamente todas (98,6%) se enquadraram na categoria de chamadas curtas.\n\nÉ justamente aquele tipo de ligação em que o telefone toca, você atende e ninguém fala nada antes de a chamada cair. Segundo a Anatel, isso pode acontecer quando uma central automática dispara mais chamadas ao mesmo tempo do que há atendentes disponíveis. O sistema liga para várias pessoas simultaneamente e, quando mais de uma atende, simplesmente abandona parte das chamadas.\n\n## Regra permite bloqueio por 15 dias\n\nUma operadora pode bloquear temporariamente as chamadas de saída quando um mesmo titular ultrapassa, em um único dia, **1.000 chamadas em uma única linha ou 10 mil chamadas somando suas diferentes linhas**, desde que pelo menos **85% delas sejam classificadas como curtas**.\n\nQuando esses critérios são atingidos, as ligações de saída podem ser bloqueadas por **15 dias**. A decisão não impede, porém, que clientes liguem para a empresa. O bloqueio atinge as **chamadas de saída**, então a administradora continua podendo receber telefonemas normalmente.\n\n## Empresa já tinha recebido um primeiro aviso\n\nA história começou antes das mais de 32 mil chamadas de 2 de dezembro. A Anatel já havia suspendido um primeiro bloqueio depois que a Canopus se comprometeu, em **25 de novembro**, a respeitar os limites estabelecidos para chamadas em massa.\n\nContinua após a publicidade\n\nA empresa também foi informada de que, caso o problema se repetisse, as regras de reincidência impediriam uma nova suspensão pelo mesmo procedimento.\n\nDepois disso, porém, novos registros de chamadas consideradas abusivas apareceram em **30 de novembro e nos dias 2 e 5 de dezembro**. A Claro então notificou a Canopus em 9 de dezembro sobre um novo bloqueio previsto para começar no dia 14.\n\nA empresa recorreu da medida e pediu que o bloqueio ficasse suspenso até o julgamento definitivo do caso. O presidente da Anatel, **Alexandre Freire**, negou esse pedido. Na prática, isso significa que a Claro pode aplicar a restrição de 15 dias antes mesmo de o Conselho Diretor da agência analisar o mérito completo do recurso apresentado pela administradora.\n\n## Canopus diz que houve falha técnica\n\nContinua após a publicidade\n\nEm sua defesa, a Canopus afirmou que o volume anormal de chamadas registrado em 2 de dezembro ocorreu por causa de uma **falha técnica** que teria impedido parte das ligações de chegar corretamente aos clientes.\n\nA empresa também alegou que fez ajustes em seu sistema de discagem automática e conseguiu reduzir em aproximadamente **80% o volume de ligações** entre duas notificações. Outro argumento foi que o bloqueio poderia atrapalhar o contato com clientes, principalmente em negociações relacionadas a parcelas de consórcios em atraso.\n\nA Anatel considerou, entretanto, que a administradora não demonstrou de forma suficiente a extensão da suposta falha técnica. A agência também lembrou que **tentativas de chamadas que não são concluídas entram na contagem**, justamente porque os sistemas de discagem em massa podem gerar chamadas que nunca chegam a ser atendidas ou completadas.\n\nSegundo a análise preliminar, mesmo uma eventual revisão dos dados do dia 2 não eliminaria outros registros feitos em dias próximos.\n\nContinua após a publicidade\n\n## Anatel aperta cerco contra chamadas abusivas\n\nA restrição faz parte de uma série de medidas adotadas pela Anatel para tentar reduzir ligações indesejadas e dificultar golpes por telefone. Além de monitorar a quantidade e a duração das chamadas, a agência determina que operadoras **interrompam temporariamente disparos em massa considerados fora dos limites de uso aceitável**.\n\nEm novembro deste ano, a Anatel derrubou uma central telefônica pirata que disparava milhares de SMS de números falsos para aplicar golpes. Outra medida é a autenticação obrigatória para call centers que realizam mais de 500 mil ligações por mês, mecanismo criado para tornar mais difícil que golpistas se passem por empresas conhecidas.\n\nNos casos em que há suspeita de falsificação do número exibido para o consumidor, as operadoras também podem ser obrigadas a rastrear a origem das chamadas e encaminhar as informações às autoridades.\n\nContinua após a publicidade\n\nEnquanto a Anatel e as operadoras não resolvem o problema completamente, você pode conferir esses cinco truques para receber menos ligações de golpistas e SMS suspeitos.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/byMBARM2fp6q5Z6atug2qSZOMlI=/1200x675/smart/filters:format(webp):quality(85)/24b549d7-c576-46da-93ec-049036dd4996.jpeg",
-    "https://tl.ctcdn.com.br/t8r7mg2Pj8F1CKbCbpQtYrwv9ww=/216x0/89a7f658-cd5f-4037-8cf8-ceb3ae06150d.png",
-    "https://tl.ctcdn.com.br/KtkGtp7UuWkqPlzzxUzXFFQrUiQ=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Empresa",
-    "32"
-   ],
-   "searches": []
-  },
-  {
-   "id": "ganha1trailereconfirmaelencocomganondorf",
-   "title": "Filme de The Legend of Zelda ganha 1º trailer e confirma elenco com Ganondorf",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/entretenimento/filme-de-the-legend-of-zelda-ganha-1-trailer-e-confirma-elenco-com-ganondorf/",
-   "published": "2026-12-22T14:36:40+00:00",
-   "summary": "Filme de The Legend of Zelda ganha 1º trailer e confirma elenco com Ganondorf A Nintendo divulgou nesta terça-feira (22) o primeiro trailer do filme The Legend of Zelda , obra baseada em sua franquia de jogos que celebra 40 anos em 2026. Na prévia, é revelado que a adaptação terá elementos inspirados em Ocarina of Time (1998) e Breath of the Wild (2017), apesar de seguir uma história inédita. O ví",
-   "score": 8.36,
-   "why": [
-    "3 sites cobrindo"
+    "2 sites cobrindo",
+    "Tema de alto interesse"
    ],
    "also_in": [
     {
-     "source": "The Verge",
-     "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer"
-    },
-    {
-     "source": "Ars Technica",
-     "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/"
+     "source": "Techcrunch",
+     "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
     }
    ],
-   "image": "https://tl.ctcdn.com.br/1BV7e5doB-RtwX0Bp33deF0rTeI=/1200x675/smart/filters:format(webp):quality(85)/b550de97-ad31-447a-b8d2-3b8e531b9d4d.jpeg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Entretenimento\n\n# Filme de The Legend of Zelda ganha 1º trailer e confirma elenco com Ganondorf\n\nPor Diego Corumba \\| 22/12/2026 às 11:36 • Atualizado 22/12/2026 às 11:42\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/b550de97-ad31-447a-b8d2-3b8e531b9d4d.jpeg)Divulgação/Nintendo\n\nA **Nintendo** divulgou nesta terça-feira (22) o primeiro trailer do filme **The Legend of Zelda**, obra baseada em sua franquia de jogos que celebra 40 anos em 2026. Na prévia, é revelado que a adaptação terá elementos inspirados em **Ocarina of Time** (1998) e **Breath of the Wild** (2017), apesar de seguir uma história inédita.\n\nContinua após a publicidade\n\nO vídeo mostra que serão usados itens e símbolos icônicos como a Triforça, a Espada Mestra e as diversas raças presentes nos games — como os Zoras, os Kokiris, os Sheikahs, os Gorons, os Ritos e até mesmo os pequenos Koroks. A fada Navi também pode ser vista em algumas cenas.\n\nA trama não foi oficialmente divulgada, mas notavelmente levará Link, Zelda e Impa para uma verdadeira jornada por Hyrule. O trailer mostra o castelo destruído pelo grande vilão, o que forçará o grupo a percorrer todo o território em busca de uma forma de reverter a tragédia.\n\nAlém disso, uma das cenas mais emblemáticas foca no protagonista de The Legend of Zelda, vivido por **Benjamin Evan Ainsworth** (A Casa do Dragão e A Maldição da Mansão Bly) nas ilhas celestes — um local clássico da franquia em jogos como Skyward Sword (2011) e Tears of the Kingdom (2023).\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n**O longa-metragem estreará no dia 29 de abril de 2027 nos cinemas brasileiros**, com destaque para o formato IMAX. A produção é dirigida por **Wes Ball** (Planeta dos Macacos: O Reinado e Maze Runner: Correr ou Morrer) e é uma parceria entre Nintendo e **Columbia Pictures**. Confira a prévia:\n\n## O elenco de The Legend of Zelda\n\nUma das grandes novidades é a confirmação de **Uli Latukefu** (Young Rock e Marco Polo) no time de atores, como o grande vilão da saga, Ganondorf, e **Dichen Lachman** (Jurassic World: Domínio e Avatar: O Último Mestre do Ar) como a personagem Impa.\n\nA produção conta com **Sam Neill** (Jurassic Park: Parque dos Dinossauros e O Piano), que faleceu recentemente, e será coprotagonizada por **Bo Bragasson**(Nell, a Renegada e Censor). Confira o elenco completo do longa-metragem:\n\n- Benjamin Evan Ainsworth - Link\n\n- Bo Bragasson - Zelda\n\n- Uli Latukefu - Ganondorf\n\n- Dichen Lachman - Impa\n\n- Sam Neill - Rei Rhoam\n\n- Simon Helberg - Beedle\n\nNão foram reveladas as vozes de suporte para os personagens em computação gráfica, como a Grande Árvore Deko, porém é uma informação que deve ser divulgada mais próximo à estreia de The Legend of Zelda.\n\nPelo visto, o filme usará de inspiração alguns dos 6 jogos da franquia The Legend of Zelda que revolucionaram os games. Resta ver como isso impactará os cinemas e se a obra construirá uma nova saga nas telonas.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-1152x648.jpg",
+   "text": "shocked\n\n# We found the crypto wallets used to funnel hundreds of millions to Trump and his sons\n\nArtificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.\n\nRobert Faturechi, Brandon Roberts, Ben Foldy, Lucas Waldron\n–\nDec 23, 2026 10:30 AM\\| 11\n\n...\n\n...\n\n...\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556.jpg)\n\nCredit:\n\nbaona\n\nCredit:\n\nbaona\n\nDigital records uncovered by ProPublica show how the cryptocurrency firm Donald Trump started with his sons has served as a conduit to rapidly move hundreds of millions of dollars to the president and his family, sometimes from people with checkered pasts or who needed a favorable ruling from his administration.\n\nTrump’s financial disclosure told the world how much he made from the company, World Liberty Financial. But neither the firm nor the president has explained exactly who the funds came from or when they ended up in his pocket.\n\nThe records, a trail of public crypto transactions, detail when investments in World Liberty reached digital accounts ProPublica linked to the Trumps and reveal how the company worked almost like a Venmo account for the president and his sons. Until now, it has been impossible to track how the timing of the payouts aligned with the president’s public statements and actions.\n\nOne example: The records show that three days after an account associated with an obscure fund based in the United Arab Emirates completed an $80 million investment in World Liberty last year, all of it appeared to be paid out to the founders, including $42 million to accounts linked to the president. While the fund’s investment was announced at the time, the digital records appear to now reveal that a cut was quickly delivered to Trump.\n\nIn another instance, a crypto billionaire being sued for fraud by the Securities and Exchange Commission invested $45 million into World Liberty in late 2024 and early 2025. Two weeks after completing the deal, accounts linked to Trump received large transfers from World Liberty. Three weeks after that, the SEC asked a judge to pause the litigation.\n\nIn at least two cases, the Trumps talked up a particular cryptocurrency soon after the records show they were paid in it.\n\nIn February 2025, less than two hours after the Trumps appear to have been paid nearly $200 million worth of one type of digital coin, Eric Trump praised the same coin on social media, telling his followers it was “a great time” to buy. A month later, the president professed his love for the coin as he announced plans to add it to his proposed national crypto reserve, a kind of digital Fort Knox. Its value spiked briefly after the announcement.\n\nThe transactions also show that some of World Liberty’s public statements around the same time may have been misleading, according to experts. On two occasions, the company posted on social media that it was moving funds to maintain a “strong, secure, and efficient treasury.” Very soon after, the transactions show, World Liberty made massive payments to the accounts associated with the Trumps, draining the firm’s main account.\n\nSuch cryptocurrency transactions can be visible on public ledgers. But the funds go into and move through so-called “wallets,” the crypto equivalent of bank accounts, whose owners are typically not disclosed. Our analysis makes it possible to trace the path and timing of some World Liberty transactions that appear to involve Trump, his family members and other founders of the company.\n\nThe wallets analyzed by ProPublica are identified online only by long, alphanumeric codes. They are not labeled with Trump’s name or those of his sons, and, without internal corporate records, it is impossible to know for certain who owns the wallets. But a ProPublica analysis of what is listed online—the dates and amounts of transactions—found that many aspects of the payments precisely matched information released in public disclosures by the president and World Liberty. The digital records show that the wallets ProPublica identified don’t hold the funds for long and are the last visible step in a chain of transactions that ends at Coinbase, the digital exchange where Trump holds his cryptocurrency.\n\nProPublica was tipped off to the payments by a person in the Pacific Northwest who works in the software industry and asked to remain anonymous to protect his privacy. He found them using artificial intelligence to detect patterns across tens of thousands of transactions between dozens of accounts. We validated his findings with the help of cryptocurrency experts.\n\nThe analysis shows $366 million moving to wallets associated with the Trumps, including more than $256 million to the president—about a fifth of the $1.4 billion Trump brought in from crypto in 2025. His overall crypto income also includes money he made from meme coins, novelty digital tokens with no business behind them that he and his wife launched on the eve of his inauguration. It includes other World Liberty-tied income, such as the secret sale of a stake in the business to a company backed by an Abu Dhabi royal last year.\n\nTrump’s crypto earnings have eclipsed his other revenue streams at the same time he has used the presidency to boost the industry, championing legislation to integrate digital coins into the mainstream banking system.\n\nThe government also pulled back from a campaign of enforcement actions started under President Joe Biden against the industry. The SEC has dropped enforcement cases against several crypto-related companies since Trump retook office, including key players involved in the transactions ProPublica identified. Within weeks of Trump’s inauguration, for instance, an inquiry into World Liberty was shut down and a case was dropped against Coinbase, which had been accused of making billions of dollars while running an unlicensed securities exchange. At the time, the SEC said it was dropping the Coinbase case as it tried to come up with a new regulatory framework for the industry.\n\nDemocrats in Congress have said they intend to make Trump’s crypto profits one of their top oversight targets in 2027 and issue subpoenas.\n\nTrump has denied his crypto business poses a conflict, contending in a recent CNBC interview that he isn’t involved. “I could know about it. I didn’t. There’s nothing illegal. There’s nothing wrong with it,” he said.\n\nTrump, his sons and the White House did not respond to requests for comment.\n\nA spokesperson for World Liberty declined to address the specific wallets ProPublica identified, saying, “Publicly linking addresses to named people exposes them to targeted fraud and attacks.” He said all of the company’s token buyers received anti-money laundering and know-your-customer compliance checks. In a letter to ProPublica, lawyers for the company said a purchase of its tokens “does not buy access to, or influence with, anyone in the federal government” and that World Liberty “has never offered, promised, or delivered anything of the kind to any purchaser.”\n\nA spokesperson for Coinbase said the exchange can’t comment on individual accounts or transactions but “follows the law, and impartially serves customers who use our products and services in a lawful manner.” The SEC declined to comment.\n\nVirginia Canter, a former government ethics lawyer who served in Republican and Democratic administrations, said other presidents have taken far more robust measures to insulate themselves from personal business interests that could pose a conflict. “There’s never been a way to funnel money to presidents like this,” Canter said.\n\n“We now know what he’s getting out of it,” she said. The question, she added, is “what does the purchaser want?”\n\n### Tracing the Payouts\n\nWhen World Liberty launched in 2024, it published a paper explaining how the company operates. The paper said the company planned to sell tokens that would give buyers a limited say in the future of the business.\n\nThe disclosures do not say which relatives, but the president’s three sons are the only co-founders who are part of his family, and trusts and LLCs bearing their names and initials are listed as World Liberty owners in legal filings submitted by the company. If proceeds from World Liberty tokens are divided evenly among the sons, Don Jr., Eric and Barron, they’d each get 7.5 percent, or 22.5 percent combined.\n\nFinally, according to World Liberty’s paper, the remaining 25 percent of proceeds went to two other entities. One was linked to Steve Witkoff, who has served as a special envoy for Trump and whose sons were among World Liberty’s founders. (A White House spokesperson said he divested this year; Witkoff and his sons did not respond to requests for comment.) The second entity is owned by the company’s other founders.\n\nOn multiple occasions, World Liberty’s primary wallet simultaneously paid out sums to six wallets in almost precisely these proportions: 52.5 percent, three identical payments of 7.5 percent and two remaining payments that add up to 25 percent.\n\nThe president’s financial disclosure form offers further evidence that the payments to the wallets identified by ProPublica represent payments to Trump. The disclosure values the various types of crypto the president received. The prices of those assets can be volatile, but his disclosure’s valuations closely match their prices on the day the wallets got the payments. (All monetary amounts used in this article were calculated based on the price of each cryptocurrency on the day of the transaction.)\n\n### Inside the Wallets\n\nThe public ledger shows three significant series of payments from World Liberty’s wallet to wallets associated with Trump.\n\nThe first was in January 2025, days before Trump was inaugurated and months after World Liberty had begun selling its WLFI tokens, a type of cryptocurrency.\n\nWorld Liberty sent the wallets associated with the Trump family $38 million worth of Ether, with the account we’ve linked to Trump getting $26 million. At that time, the largest publicly known investment in the company’s tokens was $45 million from Justin Sun, a Chinese-born billionaire who was then facing fraud allegations brought by the SEC under the Biden administration. Sun said then the case “lacks merit.” This year, the SEC dropped its claims against Sun and settled with one of his companies, which paid $10 million. Sun said he was pleased with the outcome.\n\nLater, Sun sued World Liberty, alleging it defrauded him by not allowing him to sell the tokens he bought. World Liberty countersued for defamation, and the litigation is ongoing.\n\nLawyers for World Liberty said the company had no influence on decisions made by the government, and the litigation between Sun and World Liberty is proof of that. “Parties to a corrupt bargain do not sue each other and invite discovery into their dealings,” they said. Sun did not respond to requests for comment.\n\nThe second wave of transactions happened in February 2025. As crypto and financial markets were swinging wildly amid Trump tariff announcements, the wallets associated with Trump and his family received their largest payout—$268 million worth of crypto.\n\nAfter both the January and February payouts, it would have been obvious to anyone looking at World Liberty’s public account that large sums were flowing out of it; the second payout dramatically depleted its crypto holdings.\n\nShortly before each move, the company released a statement on X. “We’re making routine movements of our crypto holdings as part of regular treasury management, and payment of fees and expenses and to address working capital requirements. To be clear, we are not selling tokens—we are simply reallocating assets for ordinary business purposes,” read the statement. “These actions are intended to be part of maintaining a strong, secure, and efficient treasury. No need to speculate.”\n\nAustin Campbell, who heads a firm that advises banks and crypto companies on digital assets, said World Liberty’s tweet may have been technically accurate because it mentioned “payment of fees”—possibly an allusion to the distribution of proceeds Trump and the other founders had the right to. But saying the company was moving funds to maintain a strong treasury would be misleading if it was actually sending funds to Trump and the other founders, he said.\n\n“This was a tweet intended to say the minimum amount to give them covering fire,” Campbell said. “It’s also deeply misleading and unethical conduct.”\n\nWorld Liberty’s spokesperson denied the company had misled anyone. He said World Liberty had always disclosed where its money could go, and it was no secret that its owners have been paid out from the sale of tokens. Lawyers for the company argued in a letter to ProPublica that the statements were not misleading because World Liberty’s disclosures alert prospective buyers they “should have no expectation to profit.”\n\nBecause buyers had no claim on the company’s treasury, the lawyers said, paying the founders out of it took nothing that belonged to them. They said the company’s product development “is fully funded.”\n\nThe February 2025 transfers from World Liberty included $186 million worth of the cryptocurrency Ether to the accounts linked to Trump and his sons. Within hours of the final payment, Eric Trump promoted the coin’s ticker on X. “In my opinion, its a great time to add $ETH. You can thank me later,” he tweeted, later deleting the last sentence.\n\nThe next month, long before the president disclosed how much Ether he owned, Trump made an announcement that sent the cryptocurrency’s value soaring. After unveiling a federal “Crypto Strategic Reserve” that would hold various types of coins, he sent a follow-up post clarifying that Bitcoin and Ether “will be the heart of the Reserve.” “I also love Bitcoin and Ethereum!” he added, referring to Ether. The transactions analyzed by ProPublica show that the accounts associated with Trump had received over $150 million of Ether. Trump’s public disclosure forms, released this year, show he held at least $50 million of Ether at the end of 2025.\n\nA spokesperson for World Liberty said questions about the Trump family’s social media posts should be directed to their representatives but that “there is nothing improper about believing in the long-term value of Ethereum.” Lawyers for the company said Ether has lost roughly half its value since February 2025 and that World Liberty itself lost tens of millions of dollars holding it.\n\nThe last series of payments to the wallets ProPublica identified came a few months later. By that point, World Liberty had stopped selling its tokens to the public. But in June 2025, Aqua1, the little-known fund based in the United Arab Emirates, announced it had bought tens of millions of dollars of World Liberty’s tokens. It’s unclear who the fund’s investors are.\n\nThe man who started Aqua1, Guren “Bobby” Zhou, had operated a crypto company in London that failed",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/1BV7e5doB-RtwX0Bp33deF0rTeI=/1200x675/smart/filters:format(webp):quality(85)/b550de97-ad31-447a-b8d2-3b8e531b9d4d.jpeg",
-    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
-    "https://tl.ctcdn.com.br/LXtO1zq-EUE3fqJ2gsXOObNe31M=/640x360/smart/filters:format(webp"
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-1152x648.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-639x426.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2022/07/ProPublica-monogram-color-2.png",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-500x500.jpg"
    ],
    "videos": [],
    "keywords": [
-    "The",
-    "Legend",
-    "Zelda"
+    "Trump"
    ],
    "searches": [
-    "the legend zelda",
-    "the legend zelda ocarina of time",
-    "the legend zelda breath wild",
-    "the legend zelda minish cap",
-    "the legend zelda wind waker",
-    "the legend zelda skyward sword"
+    "trump",
+    "trump ao vivo",
+    "trump eisenkot",
+    "trump live",
+    "trump lula",
+    "trump eleições brasil"
+   ]
+  },
+  {
+   "id": "tessub25kelectrictruckgoesintoproduction",
+   "title": "Slate starts truck production, says deliveries will start in 2026",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+   "published": "2026-12-23T14:41:35+00:00",
+   "summary": "Now it’s time to see how many of those preorders turn into real orders.",
+   "score": 5.91,
+   "why": [
+    "2 sites cobrindo"
+   ],
+   "also_in": [
+    {
+     "source": "Techcrunch",
+     "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/"
+    }
+   ],
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/slate-visit-chicago-intro-1152x648.jpg",
+   "text": "more than a week left on the clock\n\n# Slate starts truck production, says deliveries will start in 2026\n\nNow it’s time to see how many of those preorders turn into real orders.\n\nJonathan M. Gitlin\n–\nDec 23, 2026 9:41 AM\\| 12\n\n...\n\n...\n\n...\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/10/slate-visit-chicago-intro.jpg)\n\nA prototype Slate Truck in the Chicago Slate showroom\n\nCredit:\n\nEric Bangeman/Ars Technica\n\nA prototype Slate Truck in the Chicago Slate showroom\n\nCredit:\n\nEric Bangeman/Ars Technica\n\nDeadlines are dangerous things. They sound completely reasonable when you set one—the end of 2026, say—and then get on with all the other thing you have to do. Next thing you know, it’s December, 2026 is almost done, but that thing you promised to do? Still not finished yet. But enough about me and the things I was supposed to write. Car companies are unlikely to feel the urge to procrastinate the way writers do, but they set deadlines, too.\n\nLike Slate Auto: It said its affordable electric pickup would begin deliveries before the end of the year. And it looks like it will meet that goal, announcing the start of production at its factory in Warsaw, Indiana, on its social media accounts.\n\nAs a startup, Slate could afford to rethink traditional truck design in pursuit of its $24,950 starting price, something that was no doubt a little more complicated after the Trump administration ended the $7,500 clean vehicle tax credit. But that price—plus a mandatory $1,450 destination charge—will buy a two-door, two-seat pickup truck in black, with a lithium-iron phosphate battery pack with a range of 205 miles (329 km).\n\nYou won’t find an infotainment screen—the backup camera shows up on the small main instrument display that shows your speed—or an embedded modem, unless you pay for and fit the telematics module, mostly meant for fleet operators. But there’s a wide range of customization and add-ons, with most options having been designed to be fitted by the owner. My short drive in a prototype was certainly encouraging.\n\nNow the company has the job of ramping up production. The factory in Warsaw should have an annual capacity of 150,000 units a year, but it takes some time to get a line up to that speed. Meanwhile, Slate is sitting on tens of thousands of $50 preorders; now we’ll see how many of those convert to deliveries.\n\nSlate isn’t the only startup automaker to have set itself a 2026 deadline that had some people asking questions but which it has now met. Last week Rivian announced that the rear-wheel drive $51,990 R2 Premium is now available, with all-wheel drive Premiums available next year.\n\n[](https://arstechnica.com/author/jonathan-m-gitlin/)\n\nJonathan M. Gitlin Automotive Editor\n\nJonathan M. Gitlin Automotive Editor\n\nJonathan is the Automotive Editor at Ars Technica. He has a BSc and PhD in Pharmacology. In 2014 he decided to indulge his lifelong passion for the car by leaving the National Human Genome Research Institute and launching Ars Technica's automotive coverage. He lives in Washington, DC.\n\n12 Comments\n\nComments\n\nForum view\n\nLoading comments...\n\nPrev story\n\nMost Read\n\n1. [](https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/)\n\n1. An 8-year-old Linux kernel flaw gives attackers root access\n\n2. 2. SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas\n\n3. 3. Uh-oh—Congress is no longer reaffirming support for its favorite rocket\n\n4. 4. Live-action Legend of Zelda gets first trailer\n\n5. 5. Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+   "text_source": "firecrawl",
+   "images": [
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/10/slate-visit-chicago-intro-1152x648.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/10/slate-visit-chicago-intro-640x360.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2020/09/jonathan-300x450.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-500x500.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "2026"
+   ],
+   "searches": [
+    "2026",
+    "2026 music",
+    "2026 xmas songs",
+    "2026 seanson",
+    "2026 songs",
+    "2026 world cup song"
+   ]
+  },
+  {
+   "id": "osrelembreprincipaisobrasdoiconedocinema",
+   "title": "Clint Eastwood morre aos 96 anos; relembre principais obras do ícone do cinema",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/entretenimento/clint-eastwood-morre-aos-96-anos-relembre-principais-obras-do-icone-do-cinema/",
+   "published": "2026-12-23T12:01:29+00:00",
+   "summary": "Clint Eastwood morre aos 96 anos; relembre principais obras do ícone do cinema Ícone absoluto do cinema, Clint Eastwood faleceu na tarde de terça-feira (22) aos 96 anos de idade. A morte do ator foi confirmada por um porta-voz da família ao The New York Times, que afirmou que Eastwood morreu em seu rancho na Califórnia, nos Estados Unidos, por causas naturais. Em comunicado oficial a respeito do f",
+   "score": 5.74,
+   "why": [
+    "2 sites cobrindo"
+   ],
+   "also_in": [
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/forbes-life/2026/12/morre-clint-eastwood-lenda-de-hollywood-e-vencedor-do-oscar-aos-96-anos/"
+    }
+   ],
+   "image": "https://tl.ctcdn.com.br/8phqXEGDARukM--IbZiwkD45zU0=/1200x675/smart/filters:format(webp):quality(85)/2e804993-4eb9-4713-811d-38e147157eee.jpg",
+   "text": "Home\n\nNotícias\n\nTudo sobre Entretenimento\n\n# Clint Eastwood morre aos 96 anos; relembre principais obras do ícone do cinema\n\nPor Jaqueline Sousa • Editado por Jones Oliveira \\| 23/12/2026 às 09:01\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/2e804993-4eb9-4713-811d-38e147157eee.jpg)Divulgação/Warner Bros. Pictures\n\nÍcone absoluto do cinema, Clint Eastwood faleceu na tarde de terça-feira (22) aos 96 anos de idade. A morte do ator foi confirmada por um porta-voz da família ao The New York Times, que afirmou que Eastwood morreu em seu rancho na Califórnia, nos Estados Unidos, por causas naturais.\n\nContinua após a publicidade\n\nEm comunicado oficial a respeito do falecimento do astro, a família reforçou que ele “foi uma figura imponente e singular na indústria do entretenimento” e que “deixou um impacto cultural duradouro ao interpretar papéis icônicos de heróis durões, engenhosos e independentes, guiados por seus próprios princípios morais”.\n\nAfastado da indústria cinematográfica desde junho de 2026, Eastwood **marcou a história do cinema** com inúmeros trabalhos reconhecidos que o consagraram como um dos nomes mais importantes da sétima arte. Sua trajetória em Hollywood durou cerca de 70 anos, que o consagraram com quatro estatuetas do Oscar.\n\n## Relembre principais filmes de Clint Eastwood\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nMais conhecido por suas atuações em faroestes clássicos de Hollywood, Clint Eastwood começou sua carreira como ator na década de 1950, mas foi somente nos anos 1960 que ele começou a ganhar notoriedade por interpretar personagens taciturnos e moralmente ambíguos.\n\nEntre os principais trabalhos do astro na época está a famosa **Trilogia dos Dólares**, de Sergio Leone, composta pelos filmes **Por um Punhado de Dólares**(1964), **Por uns Dólares a Mais**(1965) e **Três Homens em Conflito**(1966), este último sendo o mais popular dos três.\n\nNas décadas seguintes, Eastwood continuou incrementando seu currículo com títulos que se tornaram grandes clássicos do cinema, como **Perseguidor Implacável** (1971), **O Estranho sem Nome**(1973) e **O Cavaleiro Solitário** (1985).\n\nCom a carreira de ator consolidada, Eastwood também começou a se aventurar pela direção a partir da década de 1970, atingindo o reconhecimento máximo da indústria após estrelar e dirigir **Os Imperdoáveis**(1992).\n\nOutros destaques de sua jornada como diretor são os filmes **As Pontes de Madison** (1995), **Sobre Meninos e Lobos** (2003), **Menina de Ouro** (2004) e **Cry Macho: O Caminho para Redenção** (2021). Seu último trabalho na direção foi no longa **Jurado Nº 2**, lançado em 2024 e estrelado por Nicholas Hoult.\n\nAproveite também para relembrar os 10 melhores filmes com Clint Eastwood.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/8phqXEGDARukM--IbZiwkD45zU0=/1200x675/smart/filters:format(webp):quality(85)/2e804993-4eb9-4713-811d-38e147157eee.jpg",
+    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
+    "https://tl.ctcdn.com.br/DkwCxvKnvvPFrfyLePl-2Y70laM=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Eastwood",
+    "96"
+   ],
+   "searches": [
+    "eastwood 96",
+    "clint eastwood 96 years",
+    "clint eastwood 96 anos",
+    "clint eastwood 96",
+    "clint eastwood 96th birthday",
+    "clint eastwood 96 birthday"
    ]
   },
   {
@@ -295,7 +344,7 @@
    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
    "published": "2026-12-22T10:00:00+00:00",
    "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
-   "score": 6.47,
+   "score": 5.52,
    "why": [
     "2 sites cobrindo",
     "Tema de alto interesse"
@@ -331,213 +380,169 @@
    ]
   },
   {
-   "id": "policy1060985robloxftcchildsafetylawsuit",
-   "title": "FTC sues Roblox for allegedly misleading parents about child safety",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
-   "published": "2026-12-22T21:27:12+00:00",
-   "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says Roblox's advertised safety protections, like chat filters and COPPA compliance, […]",
-   "score": 5.78,
+   "id": "equeiareduzacessosasitesedepoisapagapost",
+   "title": "Google admite que IA reduz acessos a sites e depois apaga post",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/internet-e-redes-sociais/google-admite-que-ia-reduz-acessos-a-sites-e-depois-apaga-post/",
+   "published": "2026-12-23T15:40:00+00:00",
+   "summary": "Google admite que IA reduz acessos a sites e depois apaga post O Google reconheceu que a I A integrada à busca reduz cliques e acessos aos sites que produziram o conteúdo original . O reconhecimento veio em post no blog do Google Cloud, mas o material foi tirado do ar dias depois. De acordo com o site Search Engine Land, que teve acesso à publicação original, o post ficou disponível entre os dias ",
+   "score": 4.97,
    "why": [
-    "2 sites cobrindo"
+    "Tema de alto interesse"
    ],
-   "also_in": [
-    {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
-    }
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/-92guFDI10UN3lcXV0ZA7VwpVsk=/1200x675/smart/filters:format(webp):quality(85)/fe7ef97f-ed2e-4bb4-ad62-c5c865c3a24f.jpeg",
+   "text": "Home\n\nNotícias\n\nTudo sobre Internet e Redes Sociais\n\n# Google admite que IA reduz acessos a sites e depois apaga post\n\nPor André Lourenti Magalhães • Editado por Jones Oliveira \\| 23/12/2026 às 12:40\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/fe7ef97f-ed2e-4bb4-ad62-c5c865c3a24f.jpeg)Viviane França/Canaltech\n\nO Google reconheceu que a I **A integrada à busca reduz cliques e acessos aos sites que produziram o conteúdo original**. O reconhecimento veio em post no blog do Google Cloud, mas o material foi tirado do ar dias depois.\n\nContinua após a publicidade\n\nDe acordo com o site Search Engine Land, que teve acesso à publicação original, o post ficou disponível entre os dias 15 a 21 de dezembro. Nele, a empresa mencionava a necessidade de adaptar sites aos rastreadores de IA e mencionou uma **“quebra de contrato”** no padrão antigo da internet.\n\n“Por 25 anos, o contrato entre sites e rastreadores era simples: um bot indexava o HTML, classificava contra a concorrência e oferecia dez links azuis para um humano clicar. Isso era o SEO”. Porém, a ascensão dos motores de busca com IA generativa mudou o cenário e **“muito menos pessoas clicam para acessar a fonte original”**.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Google menciona “falha editorial”\n\nEm nota enviada ao site TechCrunch, a Gigante das Buscas argumentou que o post teve uma “falha editorial” e “não reflete as diretrizes da busca do Google”. Por isso, o conteúdo foi removido para evitar confusões.\n\n## Qual o problema entre IAs e acesso a sites?\n\nAinda que o texto tenha sido removido, foi a primeira ocasião em que o Google reconheceu que há um **desequilíbrio no ecossistema da internet causado pela IA**. O Modo IA e as Visões Gerais da Busca extraem informações de sites para gerar um resumo feito inteiramente por inteligência artificial.\n\nQuando isso acontece, a resposta para a pergunta original aparece no próprio buscador, sem a necessidade de clicar num link para ver o resultado. Isso reduz o acesso a sites, que normalmente dependem do tráfego para aumentar a receita, e impacta todo o cenário digital.\n\nNo passado, a Big Tech chegou a argumentar que a IA não afetava o tráfego para se defender de críticas no setor.\n\n### Fonte\n\nTechCrunch\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/-92guFDI10UN3lcXV0ZA7VwpVsk=/1200x675/smart/filters:format(webp):quality(85)/fe7ef97f-ed2e-4bb4-ad62-c5c865c3a24f.jpeg",
+    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
+    "https://tl.ctcdn.com.br/Uggeph57EUY-B12W3VjpiB1qjZs=/640x360/smart/filters:format(webp"
    ],
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24369733/STK146_Roblox.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "text": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says Roblox's advertised safety protections, like chat filters and COPPA compliance, are \"empty promises,\" claiming Roblox and its CEO \"made deliberate design choices that prioritized user interaction and revenue over child safety.\" Roblox is being accused of violating multiple federal and state laws, including the Children's Online Privacy Protection … Read the full story at The Verge.",
+   "videos": [],
+   "keywords": [
+    "IA"
+   ],
+   "searches": []
+  },
+  {
+   "id": "alhoparaabrirosdotscomumsobotaonoandroid",
+   "title": "ChatGPT prepara atalho para abrir os Dots com um só botão no Android",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/inteligencia-artificial/chatgpt-prepara-atalho-para-abrir-os-dots-com-um-so-botao-no-android/",
+   "published": "2026-12-23T14:04:00+00:00",
+   "summary": "ChatGPT prepara atalho para abrir os Dots com um só botão no Android A OpenAI prepara um novo atalho para abrir o assistente pessoal Dot ao manter pressionado o botão de energia do celular Android. A novidade foi identificada pelo site Android Authority em trechos de código da versão mais recente do aplicativo do ChatGPT. O recurso ainda está em desenvolvimento e não foi liberado ao público. Para ",
+   "score": 4.87,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/XUMW5uNFBVEqn5De2fWCoGxxmJg=/1200x675/smart/filters:format(webp):quality(85)/274c29e0-72e0-4720-ae93-e00069bfa94c.png",
+   "text": "Home\n\nNotícias\n\nTudo sobre Inteligência Artificial\n\n# ChatGPT prepara atalho para abrir os Dots com um só botão no Android\n\nPor Viviane França \\| 23/12/2026 às 11:04\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/274c29e0-72e0-4720-ae93-e00069bfa94c.png)Viviane França/Canaltech\n\nA OpenAI prepara um novo atalho para abrir o assistente pessoal Dot ao **manter pressionado o botão de energia do celular** Android. A novidade foi identificada pelo site Android Authority em trechos de código da versão mais recente do aplicativo do ChatGPT.\n\nContinua após a publicidade\n\nO recurso ainda está em desenvolvimento e não foi liberado ao público. Para usar o atalho, será necessário definir o ChatGPT como **assistente digital padrão do Android**. Segundo as mensagens encontradas no código, a função facilitará o acesso ao Dot de qualquer tela do celular, dispensando a abertura do aplicativo e a busca pelo assistente a cada conversa.\n\nEnquanto distribui os Dots globalmente para assinantes do ChatGPT Plus, a OpenAI também testa novas formas de acessar o assistente, como o envio de mensagens de texto pelo Google Messages. No mês passado, outra análise de código identificou referências ao uso de um Dot como assistente padrão e indícios de que o ChatGPT ganharia funções para fazer chamadas, enviar mensagens de texto e interpretar o conteúdo exibido na tela do celular. Mais recentemente, a empresa também confirmou que **testa chamadas telefônicas com os Dots**, em um experimento restrito a um pequeno grupo de usuários.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Quando o atalho para os Dots chega ao Android?\n\nA OpenAI ainda **não anunciou uma data de lançamento** para a função. Também não há confirmação de que o atalho chegará à versão final do aplicativo.\n\nA descoberta foi feita por meio de um processo conhecido como **APK teardown**, que analisa trechos de código ainda em desenvolvimento para antecipar possíveis recursos de um aplicativo. Essas funções, porém, podem sofrer alterações ou até ser descartadas antes de chegar ao público. Nesse caso, a análise envolveu a versão 1.2026.356 do ChatGPT para Android.\n\nSe você gostou do conteúdo, talvez também se interesse por conferir “ 8 maneiras de usar os dots do ChatGPT”.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/XUMW5uNFBVEqn5De2fWCoGxxmJg=/1200x675/smart/filters:format(webp):quality(85)/274c29e0-72e0-4720-ae93-e00069bfa94c.png",
+    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
+    "https://tl.ctcdn.com.br/WuFFmvOOCZqEVVahLcFlMhYkOu8=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Dots",
+    "Android"
+   ],
+   "searches": []
+  },
+  {
+   "id": "menergiaquedatacentersprocuramfaltaregra",
+   "title": "O Brasil tem a energia que os data centers procuram: falta a regra",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/mercado/brasil-tem-energia-que-data-centers-procuram-falta-regra/",
+   "published": "2026-12-23T12:48:57+00:00",
+   "summary": "O Brasil tem a energia que os data centers procuram: falta a regra A Harvard publicou na Nature Sustainability um estudo sobre os 403 maiores data centers dos Estados Unidos. A conclusão que virou manchete é que eles emitiram, em um ano, 25,7 milhões de toneladas de CO2, mais do que a Dinamarca inteira. Lido com calma, o estudo conta outra história. Os pesquisadores não mediram fumaça saindo dos p",
+   "score": 4.79,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/0-99sW0twyP5n4_0jVAygs0ShWg=/1200x675/smart/filters:format(webp):quality(85)/a92b9d2a-21e2-418b-a2bb-f22d0155f62b.jpeg",
+   "text": "O Brasil tem a energia que os data centers procuram: falta a regra A Harvard publicou na Nature Sustainability um estudo sobre os 403 maiores data centers dos Estados Unidos. A conclusão que virou manchete é que eles emitiram, em um ano, 25,7 milhões de toneladas de CO2, mais do que a Dinamarca inteira. Lido com calma, o estudo conta outra história. Os pesquisadores não mediram fumaça saindo dos prédios. O carbono da conta vem das usinas que abastecem a rede elétrica de cada região, e 54% desta eletricidade vem de gás natural e carvão. O que um data center emite por conta própria é pouco. No caso do Google, as emissões diretas ficam abaixo de 1% da pegada de carbono da empresa. Ou seja, o data center é tão limpo quanto a tomada em que está ligado. E é aí que o Brasil entra na conversa. A nossa vantagem Em 2025, as fontes renováveis responderam por 86,8% da eletricidade brasileira, segundo o Balanço Energético Nacional da EPE. Nosso setor elétrico emitiu cerca de 65 kg de CO2 por MWh. A eletricidade que alimenta os data centers do estudo de Harvard emite cerca de 545 kg por MWh. Pela minha conta, o mesmo data center, ligado aqui, emitiria umas oito vezes menos. Poucos países conseguem oferecer isso em escala. Para uma big tech que prometeu zerar emissões e viu o consumo de energia explodir com a inteligência artificial, o Brasil é quase uma resposta pronta. E temos energia limpa sobrando, principalmente no Nordeste, onde parte da geração eólica e solar acaba cortada por falta de demanda e de transmissão. A lei saiu. A regra, não. O governo percebeu a oportunidade. A Lei 15.504, que criou o Redata, foi sancionada em 15 de setembro. Ela suspende tributos federais sobre equipamentos e exige, em troca, energia 100% renovável ou de baixa emissão, eficiência no uso de água, investimento em pesquisa e pelo menos 10% da capacidade oferecida ao mercado interno. O problema é que a lei sozinha não funciona. Segundo especialistas ouvidos pela agência eixos, o Redata tem cerca de vinte pontos que dependem de regulamentação. O decreto era esperado para setembro, escorregou para depois da COP31 e agora, segundo Alckmin, deve ser assinado nas próximas duas semanas. A principal trava é uma disputa entre a Fazenda e o Ministério de Minas e Energia sobre se o gás natural conta como fonte de baixa emissão. Enquanto isso, o mundo não espera. Cada mês sem regra clara é um projeto que pode ir para outro país. Eu defendo que o decreto saia logo, e sem o gás natural. Nossa vantagem competitiva é justamente a energia limpa, e abrir mão dela para resolver um problema de curto prazo seria desperdiçar o melhor argumento que temos. E não depende só do Palácio do Planalto. A Aneel precisa dar previsibilidade ao acesso à rede de transmissão, os estados precisam avançar no Confaz com a redução do ICMS sobre equipamentos, e a ANPD precisa deixar claro como ficam os dados que entram e saem desses centros. E a soberania dos dados? Aqui eu quero propor uma ideia. Muitos dos projetos que o Brasil pode atrair vão processar dados de clientes estrangeiros. Um data center de inteligência artificial treinando modelos para uma empresa americana ou europeia, por exemplo, nem precisa estar ligado à internet brasileira. Basta um link ponto a ponto, por cabo submarino, direto para o país do cliente. Minha proposta é que, nesses casos, os dados sejam tratados como se pertencessem ao país ao qual o data center está diretamente conectado. O prédio, a energia, os empregos e os impostos ficam aqui. Os dados, juridicamente, ficam lá. Conferi o texto da lei, e o Redata não trata disso. Ele exige que o data center seja instalado no território nacional e que ofereça parte da capacidade ao mercado interno, mas não diz nada sobre a jurisdição dos dados processados, a conexão com a internet brasileira ou links internacionais dedicados. A ideia não é tão estranha quanto parece. A Estônia mantém desde 2017 uma \"embaixada de dados\" em Luxemburgo. É um data center comum, mas um acordo entre os dois países garante que as autoridades de Luxemburgo não podem acessar aquelas informações sem autorização da Estônia. O Brasil poderia oferecer algo parecido, em escala comercial. Para quem investe, isso resolve o maior medo, que é ter dados sensíveis sujeitos a uma justiça que não conhece. Para nós, significa exportar energia limpa em forma de processamento, sem mexer na proteção dos dados dos brasileiros, que continuam sob a LGPD. O contra argumento é sério. Alguém vai dizer que isso é abrir mão da soberania dentro do próprio território. A regra dos 10% para o mercado interno também precisaria de ajuste nesses casos, e seria preciso fiscalizar de verdade que o data center não está ligado à rede brasileira. Mas eu vejo de outro jeito. Soberania é decidir as regras do jogo, e oferecer segurança jurídica é uma forma de exercê-la. O que eu proponho Publicar o decreto do Redata já, mantendo a exigência de energia renovável. Dar previsibilidade à conexão na rede de transmissão, priorizando as regiões com sobra de energia limpa. Avançar com o ICMS sobre equipamentos, para que o incentivo federal não seja anulado nos estados. Criar um regime de jurisdição para data centers isolados da internet brasileira e conectados só ao exterior, inspirado nas embaixadas de dados. Tratar os data centers como parceiros da transição energética, e não como vilões.",
    "text_source": "rss",
    "images": [
-    "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24369733/STK146_Roblox.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    "https://tl.ctcdn.com.br/0-99sW0twyP5n4_0jVAygs0ShWg=/1200x675/smart/filters:format(webp):quality(85)/a92b9d2a-21e2-418b-a2bb-f22d0155f62b.jpeg"
    ],
    "videos": [],
    "keywords": [
-    "Roblox"
-   ],
-   "searches": [
-    "roblox",
-    "roblox story",
-    "roblox account manager",
-    "roblox shaders 2026",
-    "roblox multiple accounts",
-    "roblox multi account"
-   ]
-  },
-  {
-   "id": "sale2026pcgamedealssharkchillpillfansale",
-   "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
-   "published": "2026-12-22T17:49:44+00:00",
-   "summary": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles both new and old, including some of our favorite games from the past year […]",
-   "score": 5.56,
-   "why": [
-    "2 sites cobrindo"
-   ],
-   "also_in": [
-    {
-     "source": "Technologyreview",
-     "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/"
-    }
-   ],
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Big-Walk-Press-Image-Header.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "text": "# Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026\n\nFrom _Big Walk_ and _Queen’s Domain_ to Bungie’s ever-evolving space shooter, there are plenty of great titles on offer.\n\nFrom _Big Walk_ and _Queen’s Domain_ to Bungie’s ever-evolving space shooter, there are plenty of great titles on offer.\n\nbyBrandon Widder\n\nDec 22, 2026, 12:49 PM EST\n\n1Comment (All New)\n\nIf you buy something from a link, The Verge may earn a commission. See our ethics statement.\n\nBig Walk _, a game in which you walk a lot and talk little._Image: Panic\n\n[](https://www.theverge.com/authors/brandon-widder)\n\nBrandon Widderis a senior editor overseeing deals, gift guides, and commerce. He spent six years spearheading buying guides and consumer tech coverage at Digital Trends.\n\nLike clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles both new and old, including some of our favorite games from the past year (and beyond). Prices vary considerably from one title to the next, and while we have certainly seen some of these titles on sale for less, it’s still a solid opportunity to add to your backlog.\n\n### Related\n\n- The best games of 2026\n- The Verge’s 2026 holiday gift guide\n- Steam’s annual recap is live\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\nAt the top of my personal list are two multiplayer titles, _Big Walk_ ($14.99 ~~$19.99~~) and _Marathon_ ($19.99 ~~$39.99~~), which couldn’t be more different. House House’s _Big Walk_ is a cooperative puzzle game that’s built largely around proximity voice chat, whereas _Marathon_, Bungie’s new-ish live-service title, is an unforgiving extraction shooter obsessed with loot, lore, and tense shootouts. Other 2026 standouts included in the sale are _Resident Evil Requiem_ ($38.99 ~~$69.99~~), _007 First Light_ ($34.99 ~~$69.99~~), _Star Wars: Galactic Racer_ ($41.99 ~~$59.99~~), and _Queens Domain_ ($15.99 ~~$19.99~~), a throwback first-person dungeon crawler.\n\n[](https://go.skimresources.com/?id=87443X1797501&xs=1&url=https%3A%2F%2Fstore.steampowered.com%2Fapp%2F1478500%2FBig_Walk%2F&xcust=__vg1222awD__1060604__1022708__n______________google.com)[](https://go.skimresources.com/?id=87443X1797501&xs=1&url=https%3A%2F%2Fstore.steampowered.com%2Fapp%2F1478500%2FBig_Walk%2F&xcust=__vg1222awD__1060604__1022708__n______________google.com)\n\n### Big Walk\n\n$15$2025% off\n\n$15\n\n$15 at Steam\n\nAs for older games, there’s a lot to choose from. Marvel’s card-based tactics game from ‘22, _Midnight Suns_, is down to $5.99 ($54 off), while _Spyro Reignited Trilogy_ is going for a cool $3.99 ($36 off). You can also grab _Yakuza Kiwami_ and _Yakuza Kiwami 2_ for $1.99 apiece ($18 off), or, if you haven’t visited the sci-fi dystopia that is Night City, you can get the Ultimate Edition of _Cyberpunk 2077_ for $33.10 (about $57 off). Now, here’s hoping you have some time off to play them all.\n\n* * *\n\n## More ways to save today\n\n- If you need a last-minute stocking stuffer, the **CMF Buds Neo** are down to $19.99 ($5 off) at Amazon and Walmart, nearly matching their best price to date. Nothing’s budget-friendly earbuds won’t rival a pair of AirPods or pricier models, but they carry an IP54 rating and offer _a lot_ for the price, including an attractive two-tone design, active noise cancellation, multipoint connectivity, support for Google Fast Pair, and up to 52 hours of playback.\n- If you’re as excited about FromSoftware’s upcoming Switch 2 exclusive as some folks at _The Verge_ are, you still have time to preorder Nintendo’s **_Duskbloods_-themed Switch 2** from Best Buy and Nintendo for $519.999 ahead of the multiplayer game’s March 18th release date. Sure, the limited edition console doesn’t really offer anything other than a slick black-and-red design and some so-called bloodline symbols on the back, but hey, I expect Nintendo’s very goth console will sell out in the coming months.\n- The **ChillPill**, Shark’s new battery-powered fan, is on sale at Amazon and SharkNinja’s online storefront for an all-time low of $119.99 ($30 off), matching its second-best price to date. The personal cooling device is similar to some other imitators we’ve seen lately; however, Shark’s offering also doubles as a dry-touch mister you can wear, clip to a bag, or use on a tabletop. It also packs a “cryo-inspired” metal cooling plate, which you can press directly against your skin like an ice pack that actually stays cool.\n\n1 Comment\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Brandon Widder\n\n## Get the best deals in your inbox\n\nCreate a free account and sign up for Verge Shopping, our newsletter featuring the best deals on products we’ve tested and recommend.\n\nor\n\nAlready have an account? Sign In\n\n## Most Popular\n\nMost Popular\n\n1. Xbox is down, stopping users from signing in and playing games\n\n2. Cheap stuff that doesn’t suck, take 4\n\n3. Anthropic debuts new models with controversial restrictions on AI research\n\n4. The Arc browser is dead. It’s also everywhere\n\n5. Hyrule comes to life in the first Legend of Zelda movie trailer\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\\\n\\",
-   "text_source": "firecrawl",
-   "images": [
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Big-Walk-Press-Image-Header.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Big-Walk-Press-Image-Header.jpg?quality=90&strip=all&crop=0%2C10.719220880748%2C100%2C78.561558238503&w=1200",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Big-Walk-Press-Image-Header.jpg?quality=90&strip=all&crop=0.017519271198317%2C0%2C99.964961457603%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/author_profile_images/195881/BRANDON_WIDDER.0.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/BigWalk_Screenshot_Jun26_01.png?quality=90&strip=all&crop=21.875%2C0%2C56.25%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/BigWalk_Screenshot_Jun26_01.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
-    "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale"
-   ],
-   "videos": [],
-   "keywords": [
-    "Winter",
-    "Sale",
-    "2026"
+    "Brasil"
    ],
    "searches": []
   },
   {
-   "id": "rrovoadordaembraercompletavooquemudatudo",
-   "title": "Carro voador da Embraer completa voo que \"muda tudo\"",
+   "id": "arniveldebateriaeatequilometragemdocarro",
+   "title": "Samsung Wallet vai informar nível de bateria e até quilometragem do carro",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/carros/carro-voador-da-embraer-completa-voo-que-muda-tudo/",
-   "published": "2026-12-22T15:02:46+00:00",
-   "summary": "Carro voador da Embraer completa voo que \"muda tudo\" O futuro da mobilidade aérea urbana deu um passo importante em território brasileiro. O carro voador elétrico desenvolvido pela Eve Air Mobility , empresa ligada à Embraer, completou pela primeira vez a transição integral entre o voo vertical e o deslocamento sustentado pelas asas . O teste aconteceu em Gavião Peixoto, no interior de São Paulo ,",
-   "score": 5.38,
+   "url": "https://canaltech.com.br/apps/samsung-wallet-vai-informar-nivel-de-bateria-e-ate-quilometragem-do-carro/",
+   "published": "2026-12-23T12:39:11+00:00",
+   "summary": "Samsung Wallet vai informar nível de bateria e até quilometragem do carro O Samsung Wallet pode ganhar uma função para consultar informações do carro pelo celular . Segundo uma descoberta do site SammyGuru, o aplicativo prepara uma seção chamada “Status do veículo”, integrada às chaves digitais armazenadas na carteira. A novidade ainda está em desenvolvimento e não foi liberada para o público. O r",
+   "score": 4.78,
    "why": [
-    "2 sites cobrindo"
+    "Tema de alto interesse"
    ],
-   "also_in": [
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/22/carros-e-tecnologia/carro-voador-da-embraer-completa-teste-inedito-no-brasil/"
-    }
-   ],
-   "image": "https://tl.ctcdn.com.br/yIeclNRraLR2VDR-KOBM2rRmRy4=/1200x675/smart/filters:format(webp):quality(85)/82726acf-aecc-41d5-a183-826d5c9a287b.jpg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Carros\n\n# Carro voador da Embraer completa voo que \"muda tudo\"\n\nPor Paulo Amaral \\| 22/12/2026 às 12:02\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctauto/ \"CT Auto\")\n\n:quality(85)/82726acf-aecc-41d5-a183-826d5c9a287b.jpg)Divulgação/Embraer\n\nO **futuro da mobilidade aérea** urbana deu um passo importante em território brasileiro. O **carro voador elétrico desenvolvido pela Eve Air Mobility**, empresa ligada à Embraer, **completou pela primeira vez** a **transição integral entre o voo vertical e o deslocamento sustentado pelas asas**.\n\nContinua após a publicidade\n\nO teste aconteceu em **Gavião Peixoto, no interior de São Paulo**, e representa uma etapa fundamental para o desenvolvimento do eVTOL. A aeronave conseguiu deixar de depender dos rotores verticais durante o deslocamento e passou a voar como um avião convencional.\n\nO resultado aproxima a empresa de uma fase mais avançada do programa de testes, mas ainda não significa que o modelo esteja pronto para transportar passageiros. Antes disso, será necessário concluir outras avaliações e obter a **certificação da Anac** para iniciar as operações comerciais.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Como funciona o carro voador da Embraer?\n\nO protótipo utiliza **oito rotores elétricos** para decolar e pousar na vertical, sem precisar de uma pista convencional. Depois de ganhar altitude, uma **hélice traseira fornece o impulso necessário** para acelerar e permitir que as asas assumam progressivamente a sustentação.\n\nDurante o teste mais recente, o **eVTOL atingiu** **157 km/h**. Quando entrou em velocidade de cruzeiro, os rotores responsáveis pela decolagem vertical foram desligados. Eles voltaram a funcionar automaticamente durante a preparação para o pouso, repetindo o processo de forma inversa.\n\n## Quando o carro voador poderá transportar passageiros?\n\nA conclusão da transição completa é importante porque valida uma das etapas mais complexas do projeto. A Eve agora poderá utilizar os dados coletados para avançar no desenvolvimento de **seis protótipos de conformidade**, previstos para começar a ser produzidos em 2027. Essas aeronaves serão usadas na campanha de certificação.\n\nA expectativa da empresa é obter a **certificação comercial até o fim de 2028**, abrindo caminho para as primeiras operações. No Brasil, a FlyBIS já assinou um acordo para adquirir até 12 unidades, com planos de conectar cidades de Santa Catarina e do Rio Grande do Sul. Entre os destinos estudados estão Florianópolis, Navegantes e Balneário Camboriú.\n\nContinua após a publicidade\n\nJá que o assunto são carros voadores, aqui vai uma pergunta: será que qualquer um vai poder comprar e voar? O **CT Auto** explica.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/uWwbYgTbPHHLFrGh4a8u6u_0TzY=/1200x675/smart/filters:format(webp):quality(85)/b64063a8-0323-4374-ac88-dea3c9ed8269.png",
+   "text": "Samsung Wallet vai informar nível de bateria e até quilometragem do carro O Samsung Wallet pode ganhar uma função para consultar informações do carro pelo celular . Segundo uma descoberta do site SammyGuru, o aplicativo prepara uma seção chamada “Status do veículo”, integrada às chaves digitais armazenadas na carteira. A novidade ainda está em desenvolvimento e não foi liberada para o público. O recurso dependerá da integração entre o Samsung Wallet e a plataforma de casa inteligente SmartThings. Ao adicionar uma chave digital, o usuário poderá associá-la ao automóvel cadastrado no SmartThings pela opção “Vincular ao carro no SmartThings” . O comando também ficará disponível no menu da própria chave, em que será possível desfazer a conexão a qualquer momento. Depois da vinculação, o aplicativo vai mostrar a autonomia estimada do veículo, a quilometragem registrada no odômetro e, no caso de carros elétricos, o nível atual da bateria em porcentagem. Ao desconectar o automóvel, essas informações deixarão de aparecer no Wallet. Com a novidade, os motoristas poderão acompanhar dados do veículo pela carteira digital, sem precisar recorrer ao aplicativo da montadora para consultar informações. Atualmente, essa consulta depende dos aplicativos oficiais das fabricantes ou de seus widgets, especialmente no caso de carros elétricos. O Samsung Wallet também poderá avisar sobre problemas identificados pelo SmartThings . Quando a plataforma registrar algum alerta relacionado ao automóvel, a carteira digital vai exibir uma mensagem com a opção de abrir o SmartThings para consultar o status do veículo. Antes de oferecer a vinculação, o aplicativo verificará se os dados da chave digital, como identificação do veículo, marca e modelo, correspondem ao automóvel cadastrado na plataforma. A novidade foi encontrada na versão 1.5.50.5 do Samsung Wallet Digital Key , que também apresenta mudanças no gerenciamento e no compartilhamento de chaves, como avisos mais enfáticos sobre a exclusão de chaves digitais caso o usuário não entre na conta Samsung em até cinco minutos. O aplicativo também informa que uma chave precisa ser utilizada ao menos uma vez para dar partida no motor antes de ser compartilhada com outra pessoa. Quando o recurso chega ao Samsung Wallet? A Samsung ainda não anunciou uma data de lançamento para a consulta de informações do veículo. A novidade foi identificada em uma APK teardown da versão 1.5.50.5 do aplicativo. Esse tipo de análise utiliza engenharia reversa para examinar o código de uma atualização e encontrar funções, arquivos e elementos que ainda não foram liberados aos usuários. A presença dos recursos indica que a Samsung já trabalha na estrutura técnica da novidade, mas não confirma que ela chegará ao público. Também não há garantia de que a função será lançada ou de que manterá todas as características encontradas durante a análise. O Samsung Wallet oferece suporte a chaves digitais de modelos selecionados da GM nos Estados Unidos e no Canadá, veículos elétricos da Volkswagen e carros da Rivian. Hyundai e Kia também têm integração com o SmartThings. No entanto, o código analisado não especifica quais montadoras serão compatíveis com a consulta de bateria, autonomia e quilometragem quando a novidade for lançada. Se você gostou do conteúdo, talvez também se interesse por conferir “ Como fazer Pix com o Samsung Wallet, sem abrir o app do banco ”.",
+   "text_source": "rss",
    "images": [
-    "https://tl.ctcdn.com.br/yIeclNRraLR2VDR-KOBM2rRmRy4=/1200x675/smart/filters:format(webp):quality(85)/82726acf-aecc-41d5-a183-826d5c9a287b.jpg",
-    "https://tl.ctcdn.com.br/lzHgFI3sFzkk0-_s4ePlgioWZe8=/216x0/2049b9ce-d7e8-45ff-b814-2fa5bb4fb375.png",
-    "https://tl.ctcdn.com.br/FgEM05Ma7PIB33DvlMmz3onehUU=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/uWwbYgTbPHHLFrGh4a8u6u_0TzY=/1200x675/smart/filters:format(webp):quality(85)/b64063a8-0323-4374-ac88-dea3c9ed8269.png",
+    "https://tl.ctcdn.com.br/W38XWqaN-5hTwwRQajIuBS9ljto=/0x0/filters:format(webp):quality(85)/033e1772-dec3-451e-a04b-5bdc35b0e2bd.jpg"
    ],
    "videos": [],
    "keywords": [
-    "Embraer"
+    "Wallet"
    ],
    "searches": []
   },
   {
-   "id": "genciaartificialcomoclonaravozcomogemini",
-   "title": "Como clonar a voz com o Gemini?",
+   "id": "omiadaasuspercebesuapresencaefalacomvoce",
+   "title": "\"Labubu robótica\" com IA da Asus percebe sua presença e fala com você",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/inteligencia-artificial/como-clonar-a-voz-com-o-gemini/",
-   "published": "2026-12-22T21:00:02+00:00",
-   "summary": "Como clonar a voz com o Gemini? Agora é possível clonar vozes usando inteligência artificial do Google por meio do Google AI Studio . A tecnologia reproduz a voz de uma pessoa a partir de uma amostra de áudio de apenas 10 a 30 segundos, reproduzindo características, como timbre e tom. O recurso faz parte do Gemini 3.8 Flash TTS, modelo de síntese de voz que consegue transformar textos em áudios co",
+   "url": "https://canaltech.com.br/produtos/labubu-robotica-com-ia-da-asus-percebe-sua-presenca-e-fala-com-voce/",
+   "published": "2026-12-23T12:14:40+00:00",
+   "summary": "\"Labubu robótica\" com IA da Asus percebe sua presença e fala com você Uma pelúcia que não precisa esperar alguém apertar um botão para começar a interagir é a nova aposta da ASUS no mercado de dispositivos com inteligência artificial (IA) . O Adol Smart AI Doll chega com design \"estilo Labubu\", e consegue perceber quando uma pessoa se aproxima e iniciar uma conversa por conta própria. Com visual a",
    "score": 4.76,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/0fqGhz-iV_SnIv-5H2DhHpNZdKg=/1200x675/smart/filters:format(webp):quality(85)/28865af5-183c-4792-88c9-9a57317f5712.png",
-   "text": "Como clonar a voz com o Gemini? Agora é possível clonar vozes usando inteligência artificial do Google por meio do Google AI Studio . A tecnologia reproduz a voz de uma pessoa a partir de uma amostra de áudio de apenas 10 a 30 segundos, reproduzindo características, como timbre e tom. O recurso faz parte do Gemini 3.8 Flash TTS, modelo de síntese de voz que consegue transformar textos em áudios com vozes expressivas e personalizadas. Além de reproduzir vozes existentes, a ferramenta interpreta instruções de atuação frase por frase para controlar a forma como cada trecho será falado. Os comandos podem incluir elementos, como risadas, sussurros, suspiros e interjeições. O modelo também consegue alternar entre duas vozes diferentes em um mesmo roteiro, recurso útil para criar conversas e narrativas com vários personagens. O Gemini 3.8 Flash TTS também cria vozes do zero a partir de descrições de papel, sotaque e outras características da persona vocal . O modelo foi desenvolvido para produzir audiobooks, podcasts e vozes para personagens de jogos. Além disso, todos os áudios gerados recebem a marca d'água imperceptível SynthID e as credenciais C2PA para ajudar a identificar conteúdos sintéticos. Como clonar uma voz com o Gemini 3.8 Flash TTS? Para clonar uma voz com o Gemini 3.8 Flash TTS, é necessário ter uma API paga e acessar o Google AI Studio ( aistudio.google.com ) , plataforma do Google que oferece um ambiente de experimentação para gerar áudios e configurar vozes. O processo utiliza uma gravação de referência com cerca de 30 segundos para reproduzir as características vocais da pessoa . Também é necessário apresentar uma gravação de consentimento verbal do locutor original, como parte dos mecanismos de segurança do Google. Com a voz configurada, o modelo consegue transformar textos em áudios e seguir orientações sobre a interpretação de cada trecho. O Gemini 3.8 Flash TTS foi desenvolvido para a produção de audiobooks, podcasts e vozes para personagens de jogos , com foco em manter a expressividade e a consistência vocal em conteúdos extensos. Se você gostou do conteúdo, talvez também se interesse por conferir “ 7 comandos de voz do Gemini para se manter produtivo e informado ”.",
+   "image": "https://tl.ctcdn.com.br/eoWu6tPu4Dr7_4Geo6KxhX0XicI=/1200x675/smart/filters:format(webp):quality(85)/1c964be9-69e8-458d-8f69-a0989e01faf3.jpeg",
+   "text": "\"Labubu robótica\" com IA da Asus percebe sua presença e fala com você Uma pelúcia que não precisa esperar alguém apertar um botão para começar a interagir é a nova aposta da ASUS no mercado de dispositivos com inteligência artificial (IA) . O Adol Smart AI Doll chega com design \"estilo Labubu\", e consegue perceber quando uma pessoa se aproxima e iniciar uma conversa por conta própria. Com visual arredondado, olhos grandes e revestimento felpudo, o brinquedo reúne sensores de presença , pontos de toque e componentes capazes de identificar movimentos para transformar contatos físicos em respostas. ✨ Acompanhe o Canaltech Ofertas no WhatsApp para saber das promoções A proposta é colocar a IA em um objeto que faz parte do ambiente, em vez de limitar a tecnologia a celulares, computadores e assistentes de voz. Com isso, o boneco pode reagir a diferentes situações mesmo sem receber um comando verbal . A ASUS direciona o produto a pessoas com 16 anos ou mais. A experiência combina respostas faladas com luzes e vibrações , criando diferentes maneiras de interagir com a pelúcia. Brinquedo pesa apenas 230 gramas Com 143 x 136 x 140 mm e peso de 230 gramas , o Adol Smart AI Doll tem um radar que identifica quando alguém se aproxima. A detecção permite que ele cumprimente a pessoa automaticamente, sem depender de uma palavra de ativação ou de um comando manual. A interação também acontece por meio de cinco sensores de toque , distribuídos entre a testa, as mãos e os pés. Já o sensor de movimento de seis eixos reconhece quando o brinquedo é levantado, colocado de volta sobre uma superfície ou balançado. Cada contato pode provocar uma resposta diferente por meio de três recursos: motor de vibração, emissão de sons e iluminação RGB nos olhos e na antena. Assim, a pelúcia não fica restrita a responder perguntas , pois também reage a estímulos físicos. IA na nuvem conduz conversas e exige conexão constante A parte conversacional depende de dois modelos de inteligência artificial hospedados na nuvem. A ASUS utiliza um modelo de linguagem da Alibaba Cloud para formular as respostas e uma tecnologia de voz da MiniMax para transformá-las em áudio. Essa dependência de processamento externo exige conexão permanente com a internet. Para isso, o boneco oferece Wi-Fi de 2,4 GHz, suporte a redes móveis 4G Cat.1 e Bluetooth 5.2. O conjunto funciona com uma bateria de 3.200 mAh , que promete até oito horas de uso ativo ou 48 horas em espera. Quando a carga termina, o dispositivo pode ser recarregado por uma base magnética sem fio de 25 W, projetada com formato de flor. O Adol Smart AI Doll já está disponível na plataforma JD.com, na China, por 499 yuans (cerca de R$ 419 na cotação atual) . O valor inclui um ano de assinatura do serviço de IA, que permite conversas ilimitadas e normalmente custa 199 yuans (cerca de R$ 167) , mas a ASUS ainda não anunciou planos de lançamento no Brasil.",
    "text_source": "rss",
    "images": [
-    "https://tl.ctcdn.com.br/0fqGhz-iV_SnIv-5H2DhHpNZdKg=/1200x675/smart/filters:format(webp):quality(85)/28865af5-183c-4792-88c9-9a57317f5712.png",
-    "https://tl.ctcdn.com.br/U75SLWSekmUd1GiGI4SGG63MNRc=/0x0/filters:format(webp):quality(85)/91d1635b-15e4-4706-8c68-86032e250499.jpg"
+    "https://tl.ctcdn.com.br/eoWu6tPu4Dr7_4Geo6KxhX0XicI=/1200x675/smart/filters:format(webp):quality(85)/1c964be9-69e8-458d-8f69-a0989e01faf3.jpeg",
+    "https://tl.ctcdn.com.br/tF9IJ-aAri1VzA3rgfudWfpsOc0=/0x0/filters:format(webp):quality(85)/f1d4f63b-64f4-4a32-8898-9f170bd6d85d.jpeg",
+    "https://tl.ctcdn.com.br/wD97yAsfrPD6CJzF5ZfaeSjYdes=/0x0/filters:format(webp):quality(85)/708e06b7-55f1-40cc-8bcd-ab36d8aa1a23.jpeg"
    ],
    "videos": [],
    "keywords": [
-    "Gemini"
-   ],
-   "searches": []
-  },
-  {
-   "id": "sprotonlancatradutorcomfocoemprivacidade",
-   "title": "Proton lança tradutor com foco em privacidade",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/apps/proton-lanca-tradutor-com-foco-em-privacidade/",
-   "published": "2026-12-22T18:38:10+00:00",
-   "summary": "Proton lança tradutor com foco em privacidade A Proton lançou oficialmente o Proton Translate, um serviço gratuito de tradução online que usa inteligência artificial para traduzir textos, imagens e documentos. A ferramenta já está disponível na web e pode ser utilizada sem criar uma conta ou fornecer dados pessoais. O serviço oferece suporte a 75 idiomas e aceita arquivos nos formatos PDF, Word, P",
-   "score": 4.61,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/LVQLS-AvGMLnZYKTVgGAgQfJ1dg=/1200x675/smart/filters:format(webp):quality(85)/0fd484f8-a644-478e-8780-fc613a411de7.jpg",
-   "text": "Proton lança tradutor com foco em privacidade A Proton lançou oficialmente o Proton Translate, um serviço gratuito de tradução online que usa inteligência artificial para traduzir textos, imagens e documentos. A ferramenta já está disponível na web e pode ser utilizada sem criar uma conta ou fornecer dados pessoais. O serviço oferece suporte a 75 idiomas e aceita arquivos nos formatos PDF, Word, PowerPoint, TXT e Markdown, com preservação da formatação e do layout originais. O principal diferencial está no tratamento dos dados . O conteúdo é criptografado no navegador antes de ser enviado aos servidores da Proton, onde é descriptografado para o processamento da tradução. Antes de retornar ao dispositivo, o material é criptografado novamente. Segundo a empresa, o serviço não mantém registros de solicitações nos servidores, nem armazena documentos ou utiliza os conteúdos enviados para treinar modelos de inteligência artificial. O Proton Translate é alimentado pelo Lumo , assistente de inteligência artificial da própria Proton, desenvolvido com foco em privacidade. A ferramenta aceita traduções por texto, imagens e documentos, além de oferecer ditado por voz . Nesse formato, o usuário pode falar no próprio idioma para que a plataforma transcreva e traduza o conteúdo. Também é possível selecionar manualmente o idioma de origem ou deixar que a IA faça a identificação automática. Em fotos, PDFs e arquivos do Word e PowerPoint, a plataforma mostra o original e a tradução lado a lado , mantendo a disposição dos elementos. Nos documentos mais extensos, a ferramenta identifica termos recorrentes para preservar a consistência das traduções ao longo do conteúdo. A reconstrução do layout é feita pelo navegador, que mantém os dados na memória temporária, sem gravar os arquivos no armazenamento do dispositivo. A plataforma também oferece o Careful Mode (Modo Cuidadoso) , que dá mais tempo para a IA analisar o texto e considerar seu significado antes de gerar a tradução. O processamento fica um pouco mais lento, mas a proposta é aumentar a precisão em conteúdos complexos. Além de ajustar o nível de formalidade, o tom — como literal, informal ou neutro — e as preferências de gênero, o usuário pode fornecer contexto sobre o destinatário e o objetivo da mensagem. É possível, por exemplo, orientar a IA a formular um pedido de maneira educada, mas firme. O serviço também apresenta alternativas de redação para uma mesma frase. A empresa também divulgou resultados de testes cegos realizados com 13 pares de idiomas e 187 comparações diretas. Os participantes avaliaram as traduções em uma escala de 1 a 5, sem saber qual serviço havia produzido cada resultado. Segundo a Proton, as traduções da plataforma foram preferidas mais de duas vezes do que as do Google Tradutor. Para desenvolvedores, a plataforma conta com uma API compatível com as interfaces do Google Translate e do DeepL, o que facilita a integração do serviço a outros aplicativos. Como usar o Proton Translate? O Proton Translate já pode ser acessado gratuitamente pela web ( translate.proton.me ). O limite de tradução varia conforme o tipo de conta: Sem cadastro: até 2.000 caracteres por tradução; Conta gratuita: até 5.000 caracteres por tradução; Planos pagos da Proton: até 10.000 caracteres por tradução. A empresa também aplica limites de uso para evitar abusos. Portanto, traduções com limites maiores exigem uma conta gratuita ou assinatura paga. Quem tem acesso à API do Lumo pode utilizar os créditos disponíveis no serviço para realizar traduções. Segundo a Proton, US$ 5 em créditos são suficientes para traduzir até 1 milhão de caracteres. Apesar de funcionar só na web por enquanto, a empresa afirma que considera desenvolver aplicativos para celulares caso haja interesse suficiente dos usuários. Se você gostou do conteúdo, talvez também se interesse por conferir “ O que é Proton Mail? Conheça o app de e-mail que promete mais privacidade ”.",
-   "text_source": "rss",
-   "images": [
-    "https://tl.ctcdn.com.br/LVQLS-AvGMLnZYKTVgGAgQfJ1dg=/1200x675/smart/filters:format(webp):quality(85)/0fd484f8-a644-478e-8780-fc613a411de7.jpg",
-    "https://tl.ctcdn.com.br/Wx_gN5Oqg5RLh6K36Tw9uDyyO-s=/0x0/filters:format(webp):quality(85)/a5303989-ced4-46f8-befe-8bc92cf1b20b.jpg",
-    "https://tl.ctcdn.com.br/0e0pVJ3cMTq7O9kqoRtQyTYSd2M=/0x0/filters:format(webp):quality(85)/928af5e9-3e75-4e06-969d-6cbbb8bb2cd0.webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Proton",
-    "lança",
-    "tradutor"
-   ],
-   "searches": []
-  },
-  {
-   "id": "ontraiadezuckerbergvazaantesdolancamento",
-   "title": "Arma secreta da Motorola contra IA de Zuckerberg vaza antes do lançamento",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/produtos/arma-secreta-da-motorola-contra-ia-de-zuckerberg-vaza-antes-do-lancamento/",
-   "published": "2026-12-22T16:55:45+00:00",
-   "summary": "Arma secreta da Motorola contra IA de Zuckerberg vaza antes do lançamento A Motorola pode ter encontrado uma forma diferente de disputar espaço com a Meta de Mark Zuckerberg na corrida por dispositivos de inteligência artificial que enxergam o mundo ao redor do usuário. Em vez de colocar câmera com IA dentro de óculos, como acontece com os Ray-Ban Meta, a fabricante estaria preparando um pingente ",
-   "score": 4.5,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/2z89_eQBb0O5D6ktbYGXK-vuFM8=/1200x675/smart/filters:format(webp):quality(85)/b8c8980c-5d48-4720-8028-8b53de9ca273.jpeg",
-   "text": "Arma secreta da Motorola contra IA de Zuckerberg vaza antes do lançamento A Motorola pode ter encontrado uma forma diferente de disputar espaço com a Meta de Mark Zuckerberg na corrida por dispositivos de inteligência artificial que enxergam o mundo ao redor do usuário. Em vez de colocar câmera com IA dentro de óculos, como acontece com os Ray-Ban Meta, a fabricante estaria preparando um pingente eletrônico com câmera 4K e acesso direto à Qira Assistant . A “arma secreta” da Motorola contra os óculos inteligentes e o Muse Charm seria entregar funções parecidas as que a Meta entrega, mas em um aparelho que pode ficar preso à roupa ou pendurado no pescoço. Chamado provisoriamente de Moto AI Pin , o dispositivo conseguiria registrar imagens, interpretar aquilo que está à frente do usuário e responder perguntas usando inteligência artificial sem exigir que o celular saia do bolso. O vazamento ainda revela uma solução interessante para uma das maiores preocupações desse tipo de produto. Quando a câmera não estiver sendo usada, uma cobertura física fecha automaticamente a lente , impedindo que o sensor continue enxergando o ambiente. O dispositivo também teria uma luz para indicar quando a câmera está ativa e criptografia de ponta a ponta para proteger os dados capturados. O Moto AI Pin apareceu antecipadamente em materiais relacionados à CES 2027 com a indicação “Coming Soon”, mas preço e data exata de lançamento ainda não foram revelados. Além do pingente de IA, a Motorola também deve apresentar seu concorrente para o iPhone Duo, chamado \"Razr Flex\" durante a feira em Las Vegas, EUA. Câmera 4K seria os olhos da Qira O aparelho teria um sensor quadrado de 16 MP , capaz de registrar imagens que depois podem ser aproveitadas tanto na vertical quanto na horizontal. Isso é especialmente útil em um dispositivo preso à roupa, já que o usuário não consegue simplesmente girá-lo toda vez que quiser mudar o formato da foto. Também seria possível iniciar registros usando comandos de voz. Para vídeos, o vazamento aponta para gravação em 4K a 30 quadros por segundo , acompanhada de estabilização eletrônica para reduzir as tremidas enquanto a pessoa caminha. A câmera não serviria apenas para fotos e vídeos. Ela funcionaria como uma espécie de “visão” para a Qira , permitindo que a inteligência artificial interprete objetos, textos e situações do mundo real. Dá para mostrar um problema para a IA Com o suposto recurso Qira Live , o usuário poderia conversar com a assistente sem desbloquear o celular e mostrar alguma coisa diretamente pela câmera. Um dos exemplos apresentados no vazamento é apontar o Moto AI Pin para uma mensagem de erro na tela do computador e perguntar à IA o que está acontecendo. Durante uma viagem, o usuário também poderia mostrar uma placa, cardápio ou outro texto em idioma estrangeiro e pedir uma tradução. A lógica é semelhante à dos recursos multimodais presentes em celulares e óculos inteligentes. A diferença é que a câmera fica no peito, pronta para ser acionada sem depender de um smartphone na mão. Isso também muda o enquadramento em relação aos óculos da Meta. Em um produto preso ao rosto, a câmera acompanha naturalmente a direção da cabeça. No pingente, ela registra o que estiver à frente do corpo do usuário. IA também lembraria coisas por você O vazamento ainda revela funções pensadas para tarefas mais simples do dia a dia. Com Remember This , seria possível pedir à Qira para guardar uma informação que apareceu durante uma conversa ou atividade e recuperar aquilo mais tarde. Um exemplo seria registrar a recomendação de um restaurante e pedir à assistente que lembre o usuário posteriormente. Já o Catch Me Up faria um resumo das notificações recebidas enquanto a pessoa ficou longe do celular. Com isso, o Moto AI Pin deixaria de ser apenas uma câmera com inteligência artificial e passaria a funcionar como uma extensão do próprio smartphone, reduzindo a necessidade de olhar para a tela a todo momento. Projeto nasceu de conceito mostrado pela Motorola Apesar de o Moto AI Pin ainda não ter sido anunciado oficialmente, a ideia já vinha sendo trabalhada pela Motorola. Internamente, o projeto seria conhecido pelo codinome Harmony e teria evoluído a partir do Project Maxwell , conceito apresentado pela empresa durante a CES 2026. A nova versão parece aproximar aquela ideia de um produto comercial, adicionando câmera, integração com a Qira e recursos específicos de privacidade. Mas ainda faltam detalhes importantes. Não está claro, por exemplo, se o Moto AI Pin terá conexão própria à internet ou se dependerá de um celular para acessar boa parte das funções de IA. Preço, autonomia de bateria e países em que o produto será vendido também continuam desconhecidos. Enquanto a CES 2027 não chega para revelar os lançamentos da marca, vale notar que o novo top de linha comum da empresa, o Motorola Signature 27 já ganhou suporte a uma versão ultrassegura do Android.",
-   "text_source": "rss",
-   "images": [
-    "https://tl.ctcdn.com.br/2z89_eQBb0O5D6ktbYGXK-vuFM8=/1200x675/smart/filters:format(webp):quality(85)/b8c8980c-5d48-4720-8028-8b53de9ca273.jpeg",
-    "https://tl.ctcdn.com.br/v1f2a_griswhRdugUn66OB3NkPE=/0x0/filters:format(webp):quality(85)/979f8e08-d412-4277-a263-55058fc47856.webp",
-    "https://tl.ctcdn.com.br/C0F9uhKs8BCZmRV3_FnBZiQCWuw=/0x0/filters:format(webp):quality(85)/5efbb64d-bd55-4597-a0ec-ffb008806ed4.webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Motorola",
     "IA",
-    "Zuckerberg"
+    "Asus"
    ],
    "searches": []
   },
   {
-   "id": "ouasempresasem2026eoqueficousonodiscurso",
-   "title": "O que realmente transformou as empresas em 2026 e o que ficou só no discurso",
+   "id": "etflixemjaneirode2027saibaquandoassistir",
+   "title": "Feito Pipa estreia na Netflix em janeiro de 2027; saiba quando assistir",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/mercado/o-que-realmente-transformou-as-empresas-em-2026-e-o-que-ficou-so-no-discurso/",
-   "published": "2026-12-22T16:00:00+00:00",
-   "summary": "O que realmente transformou as empresas em 2026 e o que ficou só no discurso O ano de 2026 consolidou uma mudança importante na relação das empresas com a tecnologia: a discussão deixou de ser sobre a possibilidade de adotar inteligência artificial e passou a envolver como incorporá-la às operações e, principalmente, como transformar esse investimento em resultados. Em poucos meses, vimos organiza",
-   "score": 4.44,
+   "url": "https://canaltech.com.br/entretenimento/feito-pipa-estreia-na-netflix-em-janeiro-de-2027-saiba-quando-assistir/",
+   "published": "2026-12-22T20:02:00+00:00",
+   "summary": "Feito Pipa estreia na Netflix em janeiro de 2027; saiba quando assistir Feito Pipa , filme brasileiro estrelado por Lázaro Ramos, já tem data para chegar ao streaming. Após emocionar o público nacional nas telonas, o longa-metragem do diretor Allan Deberton será disponibilizado na Netflix em janeiro de 2027 . Vencedor de dois prêmios no Festival de Cinema de Berlim, o longa se destacou no circuito",
+   "score": 4.74,
    "why": [
-    "Tema de alto interesse"
+    "2 sites cobrindo"
    ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/fylfVIUgak1sYR54YJCdRkw8ky0=/1200x675/smart/filters:format(webp):quality(85)/cb53a18e-5921-460d-9c35-7f078448bb31.jpeg",
-   "text": "Home\n\nColunas\n\nTudo sobre Mercado\n\n# O que realmente transformou as empresas em 2026 e o que ficou só no discurso\n\nPor Rodrigo Resende • Editado por Jones Oliveira \\| 22/12/2026 às 13:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/cb53a18e-5921-460d-9c35-7f078448bb31.jpeg)DC Studio/Freepik\n\nO ano de 2026 consolidou uma mudança importante na relação das empresas com a tecnologia: a discussão deixou de ser sobre a possibilidade de adotar inteligência artificial e passou a envolver como **incorporá-la às operações** e, principalmente, como transformar esse investimento em resultados. Em poucos meses, vimos organizações acelerarem projetos, ampliarem o acesso a ferramentas e experimentarem novas aplicações. Mas a velocidade dessa movimentação também revelou um desafio: a capacidade de implementar uma tecnologia não significa, necessariamente, estar preparado para extrair valor dela.\n\nContinua após a publicidade\n\nA inteligência artificial foi, sem dúvida, o grande destaque desse movimento. O relatório AI Index 2026, da Universidade Stanford, aponta que 88% das organizações pesquisadas já utilizavam IA em 2025. É um avanço expressivo, que demonstra como a tecnologia **deixou de ocupar um espaço experimental para fazer parte da rotina corporativa**. Entretanto, a disseminação das ferramentas não significa que todas essas empresas tenham alcançado o mesmo nível de maturidade.\n\nUm levantamento global da McKinsey, publicado em novembro de 2025, ajuda a entender essa diferença. Embora 88% dos entrevistados afirmem que suas organizações utilizam IA regularmente em pelo menos uma função, aproximadamente dois terços ainda não haviam começado a expandir esses projetos para toda a empresa. Além disso, apenas 39% relataram algum impacto da tecnologia no resultado operacional (EBIT) da organização. Ou seja, muitas empresas passaram a usar inteligência artificial, mas ainda são poucas as que conseguiram transformar essa adoção em resultados concretos para o negócio.\n\nEsse cenário revela um dos principais equívocos de muitas empresas em 2026: **tratar a inteligência artificial como um atalho para a transformação digital.** Em muitos casos, a tecnologia foi incorporada antes mesmo de existir uma definição clara dos problemas que deveriam resolver. Sem indicadores, critérios de priorização e acompanhamento de custos, projetos que pareciam promissores passaram a gerar despesas superiores às estimativas iniciais, sem necessariamente entregar ganhos proporcionais.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nO problema não está na tecnologia, mas na **ausência de uma estratégia** que determine onde e por que utilizá-la. Automatizar uma atividade sem rever seu funcionamento pode apenas acelerar um processo ineficiente. Da mesma forma, implementar ferramentas de IA em diferentes departamentos, sem integração e objetivos compartilhados, pode criar novas camadas de complexidade em vez de simplificar a operação.\n\nÉ justamente por isso que outras frentes da transformação digital continuam tão relevantes. A cibersegurança, a hiperautomação, a integração de plataformas e a modernização da infraestrutura são partes de uma mesma estrutura. A inteligência artificial depende de dados confiáveis, sistemas capazes de trocar informações, ambientes seguros e processos bem definidos. Sem essa base, sua aplicação tende a ficar restrita a ganhos pontuais, sem alcançar o potencial de transformação esperado.\n\nA governança também precisa deixar de ser vista como uma etapa burocrática ou posterior à implementação. Ela deve **orientar as decisões desde o início**, estabelecendo responsabilidades, limites de utilização, critérios de segurança e indicadores de desempenho. Não basta acompanhar quanto uma empresa investe em IA: é necessário entender quanto custa cada aplicação, quais problemas ela resolve e que retorno efetivamente proporciona.\n\nO desafio fica ainda mais evidente quando observamos os próximos passos da tecnologia. O relatório global de IA da Deloitte para 2026 aponta que 81% das lideranças entrevistadas percebem maior velocidade na tomada de decisões e na execução de atividades com o uso da inteligência artificial, mas apenas 25% afirmam estar promovendo uma transformação profunda dos negócios. A diferença mostra que acelerar a operação é apenas uma parte da mudança. **Transformar exige rever processos, responsabilidades e modelos de trabalho.**\n\nPor isso, acredito que 2026 deve ser lembrado muito mais como um **ano de experimentação e aprendizado** do que como o momento em que a inteligência artificial finalmente se tornou a base da transformação digital. A partir de 2027, será necessário fazer uma escolha mais criteriosa: interromper iniciativas que não demonstraram valor, ampliar aquelas que apresentam resultados e, sobretudo, estabelecer modelos de governança capazes de sustentar essa evolução.\n\nO futuro da transformação digital não será definido pela quantidade de tecnologias que uma empresa consegue incorporar, mas pela maturidade com que ela combina essas ferramentas para resolver problemas reais. A inteligência artificial continuará avançando, mas precisará caminhar ao lado da segurança, da automação, da integração e de uma infraestrutura preparada para suportar novas demandas. No fim, inovar não é acompanhar todas as novidades do mercado. É saber quais delas fazem sentido para o negócio e ter capacidade de transformá-las em resultados sustentáveis.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
+   "also_in": [
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/forbes-money/2026/12/o-que-esperar-da-inflacao-em-2027/"
+    },
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/forbes-money/2026/12/previa-da-inflacao-acelera-para-067-em-dezembro-e-fecha-2026-em-508/"
+    }
+   ],
+   "image": "https://tl.ctcdn.com.br/h4n4CNQ_lhNWc4dcQjLzdp3C9GA=/1200x675/smart/filters:format(webp):quality(85)/fea16ed7-208e-4626-aa6e-83b48efb7e69.jpg",
+   "text": "Feito Pipa estreia na Netflix em janeiro de 2027; saiba quando assistir Feito Pipa , filme brasileiro estrelado por Lázaro Ramos, já tem data para chegar ao streaming. Após emocionar o público nacional nas telonas, o longa-metragem do diretor Allan Deberton será disponibilizado na Netflix em janeiro de 2027 . Vencedor de dois prêmios no Festival de Cinema de Berlim, o longa se destacou no circuito internacional e chamou a atenção dos brasileiros por ter sido escolhido pela Academia Brasileira de Cinema para representar o país na disputa por uma vaga no Oscar 2027. Apesar da expectativa para que o Brasil voltasse a marcar presença na cerimônia depois do feito histórico de Ainda Estou Aqui (2024) e do sucesso de O Agente Secreto (2025), Feito Pipa acabou ficando de fora da shortlist da premiação, uma pré-lista que funciona como uma “peneira” antes do anúncio final de indicados. Jornada de autodescoberta e memória Feito Pipa pode ter saído da disputa pelo Oscar 2027, mas isso não diminui o prestígio do longa, que conquistou o coração do público brasileiro com uma trama emocionante ambientada no interior do Ceará. Na trama, acompanhamos a jornada de Gugu (Yuri Gomes), um garoto de 12 anos que é apaixonado por cultura pop, maquiagem e futebol. Seus dias são vividos ao lado da avó Dilma (Teca Pereira), uma professora aposentada que cria o menino sozinha de maneira afetuosa. Mas tudo muda na vida dos dois quando a saúde de Dilma começa a se fragilizar, fazendo com que Gugu precise encarar a possibilidade de deixar a casa onde cresceu para viver com o pai, Batista (Ramos), com quem mantém uma relação complicada diante da ausência e de conflitos voltados ao passado de sua mãe. Quando Feito Pipa estreia na Netflix? Caso você ainda não tenha assistido ao filme e queira aproveitar o começo do ano para acompanhar uma história emocionante, Feito Pipa chegará ao catálogo da Netflix ainda na primeira semana completa do ano. O filme estreia com exclusividade no streaming no dia 4 de janeiro , a primeira segunda-feira de 2027. Aproveite também para mergulhar no cinema nacional conhecendo os 10 filmes brasileiros mais premiados da história . Assistir ao vídeo",
+   "text_source": "rss",
    "images": [
-    "https://tl.ctcdn.com.br/fylfVIUgak1sYR54YJCdRkw8ky0=/1200x675/smart/filters:format(webp):quality(85)/cb53a18e-5921-460d-9c35-7f078448bb31.jpeg",
-    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
-    "https://tl.ctcdn.com.br/Cna1bbmBH6mip5RwvQvFQ3LI8Aw=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/h4n4CNQ_lhNWc4dcQjLzdp3C9GA=/1200x675/smart/filters:format(webp):quality(85)/fea16ed7-208e-4626-aa6e-83b48efb7e69.jpg",
+    "https://i.ytimg.com/vi/F8tFWtLvL64/hqdefault.jpg"
    ],
-   "videos": [],
+   "videos": [
+    "https://www.youtube.com/watch?v=F8tFWtLvL64"
+   ],
    "keywords": [
-    "2026"
+    "Pipa",
+    "Netflix",
+    "2027"
    ],
    "searches": []
   }
