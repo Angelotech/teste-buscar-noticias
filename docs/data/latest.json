@@ -1,52 +1,52 @@
 {
- "generated_at": "2026-12-24T01:00:56.569474+00:00",
+ "generated_at": "2026-12-24T16:00:36.473819+00:00",
  "trends": [
   {
-   "term": "orlando magic",
+   "term": "temperatura",
+   "traffic": 10000
+  },
+  {
+   "term": "trabzonspor x sebat gençlikspor",
    "traffic": 200
   },
   {
-   "term": "marco aurélio de carvalho",
-   "traffic": 500
-  },
-  {
-   "term": "ministério da saúde",
-   "traffic": 1000
-  },
-  {
-   "term": "serie harry potter",
+   "term": "gabriel rojas",
    "traffic": 100
   },
   {
-   "term": "anne hathaway",
-   "traffic": 200
+   "term": "calendário do bolsa família 2027",
+   "traffic": 2000
   },
   {
-   "term": "avalanche",
-   "traffic": 100
+   "term": "maílson da nóbrega",
+   "traffic": 1000
   },
   {
-   "term": "grizzlies x raptors",
+   "term": "sharjah fc x al ain",
    "traffic": 500
   },
   {
-   "term": "bucks x timberwolves",
-   "traffic": 200
+   "term": "al ahly",
+   "traffic": 100
   },
   {
-   "term": "quina 7194",
-   "traffic": 1000
+   "term": "quem ama cuida?",
+   "traffic": 2000
   },
   {
-   "term": "letícia spiller",
-   "traffic": 1000
+   "term": "harry kane",
+   "traffic": 100
+  },
+  {
+   "term": "americano",
+   "traffic": 100
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 247,
-  "used_today": 13,
-  "daily_allowance": 62
+  "used": 251,
+  "used_today": 4,
+  "daily_allowance": 69
  },
  "sources": [
   {
@@ -70,7 +70,7 @@
   {
    "name": "The Verge",
    "feed": "https://www.theverge.com/rss/index.xml",
-   "count": 10,
+   "count": 9,
    "ok": true
   },
   {
@@ -82,13 +82,13 @@
   {
    "name": "ScienceDaily",
    "feed": "https://www.sciencedaily.com/rss/top/technology.xml",
-   "count": 6,
+   "count": 3,
    "ok": true
   },
   {
    "name": "Popsci",
    "feed": "https://www.popsci.com/feed/",
-   "count": 16,
+   "count": 18,
    "ok": true
   },
   {
@@ -112,7 +112,7 @@
   {
    "name": "Technologyreview",
    "feed": "https://www.technologyreview.com/feed",
-   "count": 8,
+   "count": 6,
    "ok": true
   },
   {
@@ -136,7 +136,7 @@
   {
    "name": "Spaceflightnow",
    "feed": "https://spaceflightnow.com/feed/",
-   "count": 1,
+   "count": 3,
    "ok": true
   },
   {
@@ -149,80 +149,66 @@
  "manual": [],
  "stories": [
   {
-   "id": "artavoltarcomoharrypotternaotenhovontade",
-   "title": "Daniel Radcliffe descarta voltar como Harry Potter: \"Não tenho vontade\"",
+   "id": "gosecretoater100parafugirdecanecasemeias",
+   "title": "10 presentes de amigo secreto até R$ 100 para fugir de canecas e meias",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/entretenimento/daniel-radcliffe-descarta-voltar-como-harry-potter-nao-tenho-vontade/",
-   "published": "2026-12-23T15:24:00+00:00",
-   "summary": "Daniel Radcliffe descarta voltar como Harry Potter: \"Não tenho vontade\" O ator Daniel Radcliffe (Truque de Mestre: 2º Ato e Weird: The Al Yankovic Story) afirmou que não deseja voltar ao papel de Harry Potter na peça teatral Harry Potter e a Criança Amaldiçoada — que funciona como sequência oficial dos livros e filmes. Após o retorno de Rupert Grint (Batem à Porta e Ebenezer e os Fantasmas de Nata",
-   "score": 8.4,
+   "url": "https://canaltech.com.br/produtos/10-presentes-de-amigo-secreto-ate-r-100-para-fugir-de-canecas-e-meias/",
+   "published": "2026-12-24T14:00:00+00:00",
+   "summary": "10 presentes de amigo secreto até R$ 100 para fugir de canecas e meias Fugir das tradicionais canecas, meias e chocolate no amigo secreto nem sempre é simples, principalmente na hora de pensar em algo diferente e que agrade a pessoa sorteada. Mas, com um limite de até R$ 100 , já é possível ir além desses itens básicos e apostar em itens do mundo tech para tornar o mimo de final de ano mais intere",
+   "score": 10.57,
    "why": [
-    "Em alta no Google: serie harry potter"
+    "Em alta no Google: temperatura",
+    "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/vkRIriPm05quDAaWJ7cTtJ0ogGE=/1200x675/smart/filters:format(webp):quality(85)/452e3313-48cd-4f48-812f-1370cd6ffa57.jpg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Entretenimento\n\n# Daniel Radcliffe descarta voltar como Harry Potter: \"Não tenho vontade\"\n\nPor Diego Corumba \\| 23/12/2026 às 12:24\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/452e3313-48cd-4f48-812f-1370cd6ffa57.jpg)Reprodução/Warner Bros. Pictures\n\nO ator **Daniel Radcliffe** (Truque de Mestre: 2º Ato e Weird: The Al Yankovic Story) afirmou que não deseja voltar ao papel de Harry Potter na peça teatral **Harry Potter e a Criança Amaldiçoada** — que funciona como sequência oficial dos livros e filmes.\n\nContinua após a publicidade\n\nApós o retorno de **Rupert Grint** (Batem à Porta e Ebenezer e os Fantasmas de Natal) e **Tom Felton**(The Flash e Planeta dos Macacos: A Origem) aos personagens Ron Weasley e Draco Malfoy, respectivamente, o britânico foi questionado durante o **Sam Roberts Show** e disse com clareza que não fará o mesmo:\n\n> “Não, estou bem. Estou muito, muito feliz por Tom e Rupert. Tom se divertiu muito fazendo isso. Mas eu não quero ser Harry de novo. Eu não tenho essa vontade”, crava Radcliffe.\n\nAlém disso, ele reforçou que não tem a curiosidade de ver o espetáculo, ainda que tenha “ouvido falar que é ótimo”. Na prática, o artista que viveu o bruxo Harry Potter por uma década — da infância à vida adulta — quer se afastar ao máximo do personagem.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nDaniel Radcliffe já afirmou anteriormente que não sabe se assistirá ao novo seriado da **HBO** e que evitará contar ao filho sobre o seu passado como o Menino que Sobreviveu “o máximo que puder”. Porém, ele enviou uma carta a **Dominic McLaughlin** — astro mirim que viverá o bruxo na próxima série — com conselhos e encorajamento.\n\n## Por que Daniel Radcliffe quer distância da franquia?\n\nAlém de ter sido marcado pelo papel na franquia cinematográfica, há outro agravante em sua relação com a saga: as polêmicas ao redor de **J.K. Rowling**. A autora se posiciona ativamente contra os direitos de pessoas trans e a comunidade LGBTQIAPN+, o que fez muitos fãs se afastarem do Mundo Mágico.\n\nO ator admite que até a ideia de assistir ao espetáculo não parece boa do seu ponto de vista:\n\n> “Sinto que me sentar na plateia repleta de fãs de Harry Potter empolgados, me observando assistir à obra, não é meu conceito de uma noite relaxante”, detalha Radcliffe.\n\nEm coletiva de Harry Potter, showrunner e atores explicam como série da HBO vai expandir os livros. A produção foi um dos grandes destaques da CCXP 2026 ao lado de Vingadores: Doutor Destino.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "image": "https://tl.ctcdn.com.br/hSuYFZ4Ce6TiVpFb0h33njQpHxs=/1200x675/smart/filters:format(webp):quality(85)/7a2bd4e8-2a1f-467d-afb4-e3d23bb128e4.jpeg",
+   "text": "Home\n\nListas\n\nTudo sobre Produtos\n\n# 10 presentes de amigo secreto até R$ 100 para fugir de canecas e meias\n\nPor João Melo • Editado por Léo Müller \\| 24/12/2026 às 11:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/7a2bd4e8-2a1f-467d-afb4-e3d23bb128e4.jpeg)Imagem gerada por IA/Gemini\n\nFugir das tradicionais canecas, meias e chocolate no amigo secreto nem sempre é simples, principalmente na hora de pensar em algo diferente e que agrade a pessoa sorteada. Mas, com um **limite de até R$ 100**, já é possível ir além desses itens básicos e **apostar em itens do mundo tech** para tornar o mimo de final de ano mais interessante.\n\nContinua após a publicidade\n\nEntre gadgets de **áudio, iluminação, organização e periféricos de escritório**, há opções úteis que não exigem adivinhar numeração de roupa nem modelo exato de celular. Como os valores oscilam conforme a loja, o estoque e as promoções sazonais, vale observar a faixa média de cada categoria e priorizar varejistas nacionais que facilitem eventuais trocas.\n\n- ✨ Acompanhe o Canaltech Ofertas no WhatsApp para saber das promoções\n\nVeja a seguir **10 sugestões de presentes tecnológicos por até R$ 100** para o amigo secreto, além da seleção de três produtos considerados as escolhas mais seguras para esse tipo de confraternização:\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n01. Power bank;\n\n02. Estojo organizador para cabos e eletrônicos;\n\n03. Barra de luz LED com sensor de presença;\n\n04. Lâmpada inteligente;\n\n05. Fone de ouvido Bluetooth;\n\n06. Mouse sem fio silencioso;\n\n07. Desk pad;\n\n08. Luminária de barra para monitor;\n\n09. Base aquecedora USB para xícaras e bebidas;\n\n10. Suporte de mesa para headset.\n\n## 1\\. Power bank\n\nPassar o dia fora em viagens, shows ou compromissos longos costuma drenar a bateria do smartphone antes da volta para casa. Um power bank ajuda a contornar esse imprevisto ao **fornecer energia reserva**, além de abastecer outros pequenos eletrônicos.\n\nCom capacidade em torno de **10.000 mAh,** suficiente para render de uma a duas cargas completas na maioria dos celulares, o acessório costuma aparecer na **faixa de R$ 70 a R$ 100**. Nessa categoria, os modelos recarregáveis a cabo com saídas USB-A e USB-C atendem diferentes aparelhos sem depender de compatibilidade com recarga magnética por indução.\n\nNa hora da compra, vale verificar se o equipamento traz selo de homologação da **Agência Nacional de Telecomunicações (Anatel)**, o que ajuda a evitar baterias com capacidade real abaixo da informada. Também é importante considerar que versões abaixo de R$ 100 geralmente operam com velocidade de carregamento padrão ou intermediária.\n\n- Compre o power bank no Magalu\n- Compre o power bank no Mercado Livre\n- Compre o power bank na Amazon\n\n## 2\\. Necessaire organizadora de cabos e carregadores\n\nContinua após a publicidade\n\nCarregadores, adaptadores, cartões de memória e fios soltos costumam embolar facilmente no fundo da mochila ou da mala de férias. Uma necessaire dedicada reúne esses acessórios em **divisórias internas com elásticos e bolsos telados**, facilitando a rotina de quem estuda fora ou trabalha em regime híbrido.\n\nPor não utilizar energia elétrica, pilhas nem conexão com sistemas operacionais, é um presente simples de aproveitar e encontrado por **até R$ 50**. As versões com revestimento externo impermeável ou estrutura semirrígida oferecem proteção adicional contra respingos e pequenos impactos durante o transporte.\n\nAntes de fechar o pedido, é importante conferir as dimensões internas descritas no anúncio. **Modelos compactos de camada única acomodam bem acessórios de celular**, mas podem não ter altura suficiente para guardar fontes maiores de notebooks.\n\n- Compre a necessaire organizadora no Magalu\n- Compre a necessaire organizadora no Mercado Livre\n- Compre a necessaire organizadora na Amazon\n\nContinua após a publicidade\n\n## 3\\. Barra de luz LED com sensor de presença\n\nIluminar o interior de guarda-roupas, armários de cozinha ou corredores escuros não exige reforma nem puxar fiação nova pela parede. As **barras de LED sem fio são fixadas por bases magnéticas adesivas** e acendem sozinhas ao detectar movimento em ambientes com pouca claridade.\n\nQuando a carga chega ao fim, basta destacar a luminária do suporte integrado e **conectá-la a um cabo USB comum para reabastecer a bateria interna**. Unidades avulsas costumam variar entre **R$ 30 e R$ 75** no e-commerce, com valores que variam de acordo com o comprimento da régua e a temperatura da luz.\n\nContinua após a publicidade\n\nO dispositivo se adapta a qualquer tipo de imóvel e **dispensa configuração por aplicativo ou rede sem fio**. Em locais de circulação constante, no entanto, o disparo repetido do sensor reduz a autonomia e pede recargas mais frequentes.\n\n- Compre barra de luz LED com sensor de presença no Magalu\n\n- Compre barra de luz LED com sensor de presença no Mercado Livre\n\n- Compre barra de luz LED com sensor de presença na Amazon\n\n## 4\\. Lâmpada inteligente\n\nContinua após a publicidade\n\nPara quem gosta de mudar a decoração de casa de tempos em tempos, uma lâmpada inteligente pode ser um presente bastante interessante. Diferentemente dos modelos tradicionais, ela permite **personalizar a iluminação do ambiente** sem precisar trocar luminárias ou investir em outros acessórios.\n\nDependendo do modelo, é possível escolher diferentes cores, ajustar a intensidade da luz e até **controlar tudo pelo celular.** Alguns produtos também oferecem integração com assistentes virtuais, permitindo acender ou apagar as luzes por comandos de voz.\n\nNa prática, o presente pode ganhar diferentes utilidades conforme a rotina de quem recebe. Dá para criar uma iluminação mais aconchegante para assistir a filmes, usar cores diferentes para decorar o quarto ou **programar horários para acender e apagar a luz.**\n\nVale destacar que a configuração inicial é realizada de maneira simples por aplicativo de celular, aproveitando o **bocal padrão (E27) que o presenteado já possui em luminárias** ou lustres comuns.\n\nContinua após a publicidade\n\n- Compre a lâmpada inteligente no Magalu\n- Compre a lâmpada inteligente no Mercado Livre\n- Compre a lâmpada inteligente na Amazon\n\n## 5\\. Fone de ouvido Bluetooth\n\nEliminar o cabo ligado ao celular garante mais praticidade para ouvir músicas, acompanhar podcasts ou participar de chamadas em caminhadas e no transporte público. Como o padrão Bluetooth funciona em smartphones, tablets e computadores de diferentes sistemas, a conexão costuma atender perfis variados de uso.\n\nContinua após a publicidade\n\nEm um teto de preço que chega aos R$ 100, há tanto fones intra-auriculares como abertos com estojo de recarga disponíveis, com designs diferentes e também recursos variados.\n\nEsse limite de orçamento envolve restrições esperadas, como **acabamento mais simples**, abafamento apenas passivo de ruídos externos e captação de voz básica em locais abertos. Outro ponto de atenção é a política de troca, pois grandes varejistas costumam restringir a devolução por arrependimento de modelos intra-auriculares depois que a embalagem é aberta.\n\n- Compre fone de ouvido Bluetooth no Magalu\n\n- Compre fone de ouvido Bluetooth no Mercado Livre\n\n- Compre fone de ouvido Bluetooth na Amazon\n\nContinua após a publicidade\n\n## 6\\. Mouse sem fio silencioso\n\nO som contínuo de cliques pode incomodar colegas em escritórios compartilhados, bibliotecas ou durante o trabalho noturno em casa. Os **mouses silenciosos** preservam a resposta tátil do botão, mas amortecem o ruído do acionamento e eliminam fios espalhados sobre a mesa.\n\nPodendo se encontrados tranquilamente por até R$ 100, esses periféricos se conectam por receptor USB, Bluetooth direto ou modo duplo para alternar entre notebook e tablet. A alimentação muda conforme o modelo, dividindo-se entre versões a **pilha comum e opções com bateria interna recarregável via cabo USB**.\n\nPara não errar na ergonomia caso o sorteado seja canhoto, **vale priorizar formatos simétricos** em vez de formatos moldados apenas para a mão direita.\n\nContinua após a publicidade\n\n- Compre mouse sem fio silencioso no Magalu\n\n- Compre mouse sem fio silencioso no Mercado Livre\n\n- Compre mouse sem fio silencioso na Amazon\n\n## 7\\. Desk pad\n\nMais extenso que um mousepad tradicional, o **desk pad** reveste a parte central da escrivaninha para acomodar notebook, teclado e mouse. Além de organizar visualmente o canto de estudos ou de trabalho, a peça **protege a madeira ou o vidro da mesa contra riscos e desgaste diário**.\n\nNas lojas online, versões confeccionadas em material sintético impermeável, feltro ou tecido com fundo emborrachado saem por cerca de **R$ 30 a R$ 70**. Os acabamentos resistentes à umidade permitem limpar respingos de água ou café com um pano rápido, sem exigir energia elétrica nem cuidados especiais.\n\nTons minimalistas, como preto, cinza, azul-escuro ou caramelo, costumam combinar com ambientes domésticos e corporativos sem pesar na decoração. Antes da escolha, vale checar dimensões intermediárias, próximas de **70 x 35 cm ou 80 x 40 cm**, para evitar que o tapete ultrapasse as bordas de escrivaninhas menores.\n\n- Compre desk pad no Magalu\n\n- Compre desk pad no Mercado Livre\n\n- Compre desk pad na Amazon\n\n## 8\\. Luminária de barra para monitor\n\nConhecida como **light bar**, essa luminária fica apoiada na borda superior do monitor para **iluminar o teclado e cadernos sem ocupar espaço na superfície da mesa**. O feixe de luz é direcionado apenas para a bancada, o que favorece o conforto visual à noite e evita reflexos incômodos sobre a tela.\n\nCom valores que normalmente giram em torno de **R$ 50 a R$ 100** nas opções de entrada, o acessório recebe energia por cabo ligado à porta USB do computador ou a uma fonte próxima. Botões sensíveis ao toque no próprio corpo da peça permitem ajustar o nível de brilho e alternar entre luz fria, neutra ou amarelada.\n\nTrata-se de um presente indicado para quem **utiliza monitor externo fixo na rotina de estudos ou home office**. um ponto de atenção é que, no caso de telas muito curvas ou na borda fina de notebooks, o suporte com contrapeso pode não firmar adequadamente ou acabar bloqueando a câmera frontal.\n\n- Compre luminária de barra para monitor no Magalu\n\n- Compre luminária de barra para monitor no Mercado Livre\n\n- Compre luminária de barra para monitor na Amazon\n\n## 9\\. Base aquecedora USB para xícaras e bebidas\n\nEm vez de entregar mais uma caneca no amigo secreto, uma saída criativa é apostar na **base térmica que ajuda a manter o café ou o chá morno durante o expediente**. Compacta para ficar ao lado do teclado, a plataforma evita que a bebida esfrie rápido ao longo de reuniões e tarefas extensas.\n\nEncontrados na casa de **R$ 50 a R$ 80**, os modelos mais acessíveis funcionam plugados em portas USB, embora também existam versões nessa faixa ligadas direto na tomada. O funcionamento é ativado por botão ou por sensor de peso, que **liga a placa apenas quando a xícara está posicionada sobre a superfície.**\n\nÉ importante considerar que as bases alimentadas via USB servem apenas para **retardar o resfriamento de bebidas já servidas quentes**, sem potência para aquecer líquidos frios do zero. A transferência de calor também exige recipientes de fundo reto em cerâmica, vidro ou inox, perdendo efeito com copos descartáveis ou canecas térmicas de parede dupla.\n\n- Compre base aquecedora USB para xícaras no Magalu\n\n- Compre base aquecedora USB para xícaras no Mercado Livre\n\n- Compre base aquecedora USB para xícaras na Amazon\n\n## 10\\. Suporte de mesa para headset\n\nQuem usa headsets para videochamadas, produção de conteúdo ou jogos muitas vezes deixa o item ocupando espaço útil ao lado do computador. Um suporte próprio **mantém o equipamento pendurado em segurança** após o expediente, o que ajuda a conservar o formato da haste e das almofadas.\n\nOs modelos minimalistas em torre de mesa ou gancho de fixação lateral funcionam sem energia elétrica e aparecem por cerca de **R$ 20 a R$ 50**. Já as versões equipadas com base iluminada por LED e alimentação via cabo USB costumam chegar perto de **R$ 75**.\n\nDentro da lista, esta é a sugestão que exige maior conhecimento prévio sobre a rotina do presenteado. O item **funciona bem para usuários de headphones e headsets**, mas não terá utilidade para quem prefere apenas fones do modelo buds.\n\n- Compre um suporte de mesa para headset no Magalu\n- Compre um suporte de mesa para headset no Mercado Livre\n- Compre um suporte de mesa para headset na Amazon\n\n## Não conhece o gosto do sorteado? Veja os 3 melhores presentes para não errar\n\nQuando o sorteio envolve um colega de outro setor ou alguém com hábitos pouco conhecidos, a estratégia mais segura é evitar produtos que exijam computador de mesa, rede Wi-Fi específica ou ajuste anatômico. Levando em conta utilidade ampla, uso imediato e facilidade para eventual devolução, três itens desta seleção saem na frente como escolhas mais garantidas:\n\n- **Power bank:** resolve uma demanda comum a qualquer usuário de celular em deslocamentos e viagens, sobretudo nas versões a cabo com portas USB-A e USB-C.\n\n- **Necessaire organizadora de cabos e carregadores:** independe de tomada, pilhas ou sistema operacional, serve tanto na mochila diária quanto nas férias e não tem restrições sanitárias para troca.\n\n- **Barra de luz LED com sensor de presença:** melhora a iluminação de armários e cantos escuros em qualquer moradia sem pedir instalação elétrica, ferramentas ou aplicativos.\n\nVocê também pode conferir essa lista de 30 presentes tech de Natal que não parecem lembrancinhas.",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/vkRIriPm05quDAaWJ7cTtJ0ogGE=/1200x675/smart/filters:format(webp):quality(85)/452e3313-48cd-4f48-812f-1370cd6ffa57.jpg",
-    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
-    "https://tl.ctcdn.com.br/bFkRVvQogvCCgqRoYOslRnZnrPY=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/hSuYFZ4Ce6TiVpFb0h33njQpHxs=/1200x675/smart/filters:format(webp):quality(85)/7a2bd4e8-2a1f-467d-afb4-e3d23bb128e4.jpeg",
+    "https://tl.ctcdn.com.br/t8r7mg2Pj8F1CKbCbpQtYrwv9ww=/216x0/89a7f658-cd5f-4037-8cf8-ceb3ae06150d.png",
+    "https://tl.ctcdn.com.br/Q1zzyYTmHv0FyQ9fmavfRpWC_cY=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "Radcliffe",
-    "Harry",
-    "Potter"
+    "R",
+    "100"
    ],
    "searches": [
-    "radcliffe harry potter",
-    "daniel radcliffe harry potter scene",
-    "daniel radcliffe harry potter and the goblet of fire",
-    "grito daniel radcliffe harry potter",
-    "daniel radcliffe harry potter",
-    "daniel radcliffe harry potter interview"
+    "r100 canon",
+    "r 1000",
+    "r 100",
+    "r 1000 rr",
+    "rr s1000 cortando de giro",
+    "r 100 capim maluco"
    ]
   },
   {
-   "id": "ntregaprimeirocybercabaclienteparticular",
-   "title": "Tesla entrega primeiro Cybercab a cliente particular",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/23/carros-e-tecnologia/tesla-entrega-primeiro-cybercab-a-cliente-particular/",
-   "published": "2026-12-23T23:41:46+00:00",
-   "summary": "Tesla entrega primeiro Cybercab a cliente particular nos EUA, enquanto autoridades investigam a segurança do robô-táxi sem volante e pedais O post Tesla entrega primeiro Cybercab a cliente particular apareceu primeiro em Olhar Digital .",
-   "score": 7.32,
+   "id": "nhostechdaxiaomiparadardepresentenonatal",
+   "title": "8 achadinhos tech da Xiaomi para dar de presente no Natal",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/produtos/8-achadinhos-tech-da-xiaomi-para-dar-de-presente-no-natal/",
+   "published": "2026-12-24T12:00:04+00:00",
+   "summary": "8 achadinhos tech da Xiaomi para dar de presente no Natal A Xiaomi é famosa pelos celulares e wearables, mas seu ecossistema inclui produtos bem menos convencionais. Há desde eletrodomésticos que podem ser controlados pelo celular até acessórios para automatizar a casa, facilitar tarefas no escritório e cuidar do bem-estar. Nesta seleção, reunimos oito achadinhos tech da Xiaomi e de marcas ligadas",
+   "score": 9.75,
    "why": [
-    "2 sites cobrindo",
-    "Tema de alto interesse"
+    "Em alta no Google: temperatura"
    ],
-   "also_in": [
-    {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/forbes-tech/2026/12/tesla-entrega-primeiro-cybercab-vendido-a-cliente-particular-nos-eua/"
-    }
-   ],
-   "image": "",
-   "text": "# Tesla entrega primeiro Cybercab a cliente particular\n\nA Tesla realizou a primeira entrega de um **Cybercab a um cliente particular**. O anúncio foi feito pelo CEO da companhia, Elon Musk, na quarta-feira (23), na rede social X. O veículo foi recebido por Matt Holm, fundador do Tesla Owners Club de Austin, no Texas, nos Estados Unidos.\n\nContinua após a publicidade\n\nA entrega representa a primeira venda do **robô-táxi de dois lugares**, que não possui volante nem pedais, para um comprador externo à empresa. A comercialização ocorre enquanto autoridades federais dos Estados Unidos investigam se o modelo atende aos requisitos de segurança veicular exigidos no país.\n\n## **Primeiro Cybercab chega às mãos de um comprador**\n\nHolm publicou no X um vídeo que mostra o Cybercab chegando à sua residência para a entrega. O veículo havia sido apresentado pela Tesla em 2024 e começou a operar comercialmente em Austin neste ano.\n\nLeia também\n\n- \\\n**Washington trava projeto de robotáxis e preocupa empresas dos EUA** \\\n\\\nVeículos e Tecnologia4 min\n- \\\n**Família processa Tesla após acidente fatal nos Estados Unidos** \\\n\\\nVeículos e Tecnologia3 min\n- \\\n**Dell 14 em vídeo: notebook leve da Dell para trabalhar e estudar** \\\n\\\nLounge Dell5 min\n\nTwitter Embed\n\nVisite este post no X\n\nMatt Holm\n\n@MattHolm3\n\nSeguir\n\nVisualizar no X\n\nArrived!\n\nNão foi possível reproduzir a mídia.\n\nAtualizar\n\n4:57 PM · 23 de dez de 2026\n\nInformações e privacidade no X Ads\n\n17,3 mil Responder\n\nCopiar link\n\nLer 978 respostas\n\nO modelo utiliza o sistema de direção autônoma **Full Self-Driving (FSD)**, desenvolvido pela Tesla, e uma tecnologia baseada exclusivamente em câmeras para interpretar o ambiente ao redor. A proposta é permitir o transporte de passageiros sem a necessidade de um motorista humano.\n\nA empresa está comercializando o Cybercab para um grupo selecionado de compradores particulares por **US$ 29.990**, além de uma assinatura mensal de US$ 299. No entanto, os proprietários não podem utilizar o veículo livremente em qualquer região.\n\nA circulação está limitada às áreas autorizadas para o serviço de robotáxis da Tesla. Entre os locais aprovados estão Austin, Dallas e Miami.\n\n## **Órgão federal investiga segurança do veículo**\n\nA entrega acontece em meio a uma investigação da Administração Nacional de Segurança no Trânsito Rodoviário dos Estados Unidos (NHTSA, na sigla em inglês). O órgão anunciou a abertura do procedimento poucas horas depois do início das operações do Cybercab em Austin.\n\nO principal ponto de atenção envolve as exigências das **Normas Federais de Segurança de Veículos Automotores (FMVSS)**. As regras determinam a presença de controles manuais, como pedais de freio, além de equipamentos como retrovisores internos e laterais.\n\nComo o Cybercab foi projetado sem volante e pedais, sua conformidade com essas exigências está sob análise. A NHTSA informou que pretende examinar o processo e os dados técnicos utilizados pela Tesla para certificar o veículo, além de outras questões relacionadas ao modelo.\n\n## **Tesla começa vendas após promessa de Elon Musk**\n\nA comercialização do Cybercab para clientes particulares acontece dois meses depois de a Tesla afirmar, durante uma teleconferência de resultados financeiros, que começaria a vender o veículo até o fim de 2026.\n\nNa ocasião, a empresa explicou que iniciaria as entregas em pequena escala e ampliaria a operação gradualmente, conforme adquirisse experiência com processos de entrega, propriedade e gerenciamento de frotas de veículos autônomos.\n\nMusk também afirmou que o Cybercab foi desenvolvido para funcionar como um veículo de transporte por aplicativo, e não como um automóvel destinado à propriedade individual.\n\nContinua após a publicidade\n\nA iniciativa acompanha mudanças na estrutura de atendimento da Tesla. Segundo uma reportagem recente do _The Wall Street Journal_, a companhia está adaptando seus centros de serviço e entrega para priorizar o veículo autônomo.\n\nAs alterações incluem a instalação de **Superchargers exclusivos para o Cybercab**, que não poderão ser utilizados pelos atuais proprietários de outros veículos da marca.\n\nAna Luiza Figueiredo\n\nAna Figueiredo é editora de tecnologia do Olhar Digital. É formada em Jornalismo pela Universidade Federal de Uberlândia (UFU).\n\nVer todos os artigos →",
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/BHYhnn0gvV9bD3_TM7S6FlefpBo=/1200x675/smart/filters:format(webp):quality(85)/836016b2-d237-4379-90c9-b74805d59961.jpeg",
+   "text": "Home\n\nListas\n\nTudo sobre Produtos\n\n# 8 achadinhos tech da Xiaomi para dar de presente no Natal\n\nPor Renato Moura Jr. • Editado por Léo Müller \\| 24/12/2026 às 09:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/836016b2-d237-4379-90c9-b74805d59961.jpeg)Imagem criada com IA\n\nA Xiaomi é famosa pelos celulares e wearables, mas seu ecossistema inclui produtos bem menos convencionais. Há desde eletrodomésticos que podem ser controlados pelo celular até acessórios para automatizar a casa, facilitar tarefas no escritório e cuidar do bem-estar.\n\nContinua após a publicidade\n\nNesta seleção, reunimos **oito achadinhos tech da Xiaomi e de marcas ligadas ao seu ecossistema**, divididos entre cozinha, casa, escritório e acessórios pessoais. Também indicamos quais são vendidos oficialmente no Brasil e quais dependem de importação, pois grande parte do seu acervo mais interessante acaba não chegando ao mercado nacional.\n\n- 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas\n\n## Cozinha\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n### 1\\. Liquidificador Inteligente Xiaomi XM693\n\nO **Liquidificador Inteligente Xiaomi XM693** vai além de triturar ingredientes: ele também conta com função de aquecimento, permitindo preparar sopas, bebidas quentes e outras receitas diretamente na jarra. O aparelho tem controle por aplicativo, agendamento de funcionamento e nove velocidades.\n\nÉ um presente interessante para quem gosta de cozinhar e experimentar receitas, principalmente pela possibilidade de deixar o preparo programado. O modelo aparece por **R$ 1.899 no Magalu, vendido pela Xiaomi Oficial**, portanto não depende de importação.\n\n- Veja o preço do Liquidificador Inteligente Xiaomi XM693 no Magalu\n- Veja o preço do Liquidificador Inteligente Xiaomi XM693 no Mercado Livre\n- Veja o preço do Liquidificador Inteligente Xiaomi XM693 na Amazon\n\nContinua após a publicidade\n\n### 2\\. Xiaomi Mi Smart Kettle\n\nA **Mi Smart Kettle** é uma chaleira elétrica com controle de temperatura, pensada para quem prepara diferentes tipos de chá ou bebidas que exigem água em temperaturas específicas. O modelo de 1,5 litro também mantém a água aquecida por mais tempo, evitando que seja necessário ferver tudo novamente.\n\nÉ um presente útil para quem gosta de café, chá ou simplesmente quer mais praticidade na cozinha. Um anúncio no Magalu traz o produto por **R$ 273**, mas é de um vendedor parceiro, não da loja oficial da Xiaomi. A versão consultada é de **220 V**, então é importante conferir a voltagem antes da compra.\n\nContinua após a publicidade\n\n- Veja o preço da Xiaomi Mi Smart Kettle no Magalu\n- Veja o preço da Xiaomi Mi Smart Kettle no Mercado Livre\n- Veja o preço da Xiaomi Mi Smart Kettle na Amazon\n\n## Casa\n\n### 3\\. Xiaomi Smart Pet Feeder 2\n\nQuem tem cachorro ou gato pode gostar do **Xiaomi Smart Pet Feeder 2**, um alimentador automático com reservatório de 5 litros e conexão Wi-Fi. Ele permite programar refeições e acompanhar a alimentação do animal pelo aplicativo, oferecendo mais controle sobre a rotina do pet.\n\nContinua após a publicidade\n\nO aparelho também conta com um sistema de alimentação de emergência para situações de falta de energia, desde que pilhas sejam instaladas. É uma opção diferente para tutores que passam muitas horas fora de casa. O modelo aparece por **R$ 1.299 no Magalu, vendido pela Xiaomi Oficial**, com disponibilidade no Brasil.\n\n- Veja o preço do Xiaomi Smart Pet Feeder 2 no Magalu\n- Veja o preço do Xiaomi Smart Pet Feeder 2 no Mercado Livre\n- Veja o preço do Xiaomi Smart Pet Feeder 2 na Amazon\n\n### 4\\. Xiaomi Mi Smart Home Hub\n\nO **Mi Smart Home Hub** funciona como uma central para conectar e coordenar dispositivos inteligentes compatíveis da Xiaomi. Ele ajuda a integrar sensores, interruptores e outros acessórios para criar automações domésticas, como acender luzes quando alguém entra em um cômodo ou executar rotinas programadas.\n\nContinua após a publicidade\n\nÉ um presente especialmente interessante para quem está começando a montar uma casa conectada. O hub aparece por **R$ 129 no Mercado Livre**, inclusive em anúncio da loja oficial da Xiaomi. O estoque é nacional, mas vale conferir a compatibilidade dos acessórios que serão conectados e o protocolo utilizado por cada um.\n\n- Veja o preço do Xiaomi Mi Smart Home Hub no Magalu\n- Veja o preço do Xiaomi Mi Smart Home Hub no Mercado Livre\n- Veja o preço do Xiaomi Mi Smart Home Hub na Amazon\n\n## Escritório\n\n### 5\\. Xiaomi Mi LED Desk Lamp 1S\n\nContinua após a publicidade\n\nA **Mi LED Desk Lamp 1S** é uma luminária inteligente de mesa que permite ajustar a intensidade e a temperatura da iluminação. O controle pode ser feito pelo próprio aparelho ou pelo aplicativo, com diferentes modos para leitura, trabalho e outras atividades.\n\nO diferencial está na possibilidade de adaptar a luz ao momento, em vez de depender de uma luminária convencional com intensidade fixa. O modelo aparece por **R$ 499 no Magalu, vendido pela Xiaomi Oficial**, e pode ser comprado no Brasil.\n\n- Veja o preço da Xiaomi Mi LED Desk Lamp 1S no Magalu\n- Veja o preço da Xiaomi Mi LED Desk Lamp 1S no Mercado Livre\n- Veja o preço da Xiaomi Mi LED Desk Lamp 1S na Amazon\n\nContinua após a publicidade\n\n### 6\\. Xiaomi Mijia LCD Writing Tablet\n\nO **Mijia LCD Writing Tablet** é uma pequena lousa digital para anotações, desenhos e lembretes. A tela sensível à pressão registra os traços da caneta e permite apagar o conteúdo com um botão, funcionando como uma alternativa reutilizável a blocos de papel.\n\nÉ um presente curioso para quem gosta de desenhar, fazer listas ou deixar recados pela casa. O modelo de 10 polegadas foi encontrado por aproximadamente **R$ 167 no Mercado Livre**, mas depende de vendedores independentes e pode ser importado. Confira a versão e as condições de envio antes de comprar.\n\n- Veja o preço do Xiaomi Mijia LCD Writing Tablet no Magalu\n- Veja o preço do Xiaomi Mijia LCD Writing Tablet no Mercado Livre\n- Veja o preço do Xiaomi Mijia LCD Writing Tablet na Amazon\n\nContinua após a publicidade\n\n## Acessórios pessoais\n\n### 7\\. Xiaomi Grooming Kit Pro\n\nO **Xiaomi Grooming Kit Pro** é um kit de cuidados pessoais que reúne diferentes acessórios para aparar pelos e cuidar da barba. A proposta é substituir vários aparelhos separados por um conjunto compacto, com diferentes cabeças e ajustes para adaptar o corte.\n\nÉ uma alternativa interessante para quem gosta de manter a barba e o cabelo em dia sem depender de tantos apetrechos. O produto aparece por cerca de **R$ 599 na loja oficial da Xiaomi no Mercado Livre**, com venda nacional.\n\nContinua após a publicidade\n\n- Veja o preço do Xiaomi Grooming Kit Pro no Magalu\n- Veja o preço do Xiaomi Grooming Kit Pro no Mercado Livre\n- Veja o preço do Xiaomi Grooming Kit Pro na Amazon\n\n### 8\\. Xiaomi Mini Massageador Corporal 2\n\nO **Xiaomi Mini Massageador Corporal 2** é um massageador portátil que aposta em tamanho compacto para facilitar o uso em diferentes partes do corpo. Ele oferece três intensidades e pode ajudar a aliviar a sensação de tensão muscular depois de atividades físicas ou de um dia cansativo.\n\nApesar de parecer simples, não é um acessório tão barato: o modelo aparece por **R$ 899 no Magalu, vendido pela Xiaomi Oficial**. É uma opção mais elaborada para quem gosta de produtos voltados ao bem-estar e à recuperação muscular.\n\n- Veja o preço do Xiaomi Mini Massageador Corporal 2 no Magalu\n- Veja o preço do Xiaomi Mini Massageador Corporal 2 no Mercado Livre\n- Veja o preço do Xiaomi Mini Massageador Corporal 2 na Amazon",
    "text_source": "firecrawl",
    "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2024/10/cybercab.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/robotaxi-waymo.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/tesla-model-3.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/11/Dell_14-3-2-scaled.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2022/10/analuiza-150x150.png"
+    "https://tl.ctcdn.com.br/BHYhnn0gvV9bD3_TM7S6FlefpBo=/1200x675/smart/filters:format(webp):quality(85)/836016b2-d237-4379-90c9-b74805d59961.jpeg",
+    "https://tl.ctcdn.com.br/t8r7mg2Pj8F1CKbCbpQtYrwv9ww=/216x0/89a7f658-cd5f-4037-8cf8-ceb3ae06150d.png",
+    "https://tl.ctcdn.com.br/1mjK4L8pabq7mHo1SwbAegK3BOo=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "Cybercab"
+    "Xiaomi",
+    "Natal"
    ],
-   "searches": [
-    "cybercab",
-    "cybercab tesla",
-    "cybercab robotaxi",
-    "cybercab austin",
-    "cybercab cleaning",
-    "cybercab ride"
-   ]
+   "searches": []
   },
   {
    "id": "news1062395spacexstarlinkukraineslowdown",
@@ -231,7 +217,7 @@
    "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
    "published": "2026-12-23T21:40:44+00:00",
    "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial […]",
-   "score": 6.49,
+   "score": 5.55,
    "why": [
     "2 sites cobrindo",
     "Tema de alto interesse"
@@ -273,7 +259,7 @@
    "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
    "published": "2026-12-23T21:15:48+00:00",
    "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomously […]",
-   "score": 6.47,
+   "score": 5.53,
    "why": [
     "2 sites cobrindo",
     "Tema de alto interesse"
@@ -308,10 +294,10 @@
    ],
    "searches": [
     "cybercab",
-    "cybercab tesla",
     "cybercab robotaxi",
     "cybercab austin",
     "cybercab cleaning",
+    "cybercab da tesla",
     "cybercab ride"
    ]
   },
@@ -322,7 +308,7 @@
    "url": "https://canaltech.com.br/carros/quais-carros-a-renault-vai-lancar-no-brasil-em-2027/",
    "published": "2026-12-23T20:02:00+00:00",
    "summary": "Quais carros a Renault vai lançar no Brasil em 2027? A Renault quer transformar 2027 em um ano importante para sua operação brasileira. Além de ampliar a oferta de modelos eletrificados , a fabricante terá novidades em segmentos nos quais ainda busca ganhar espaço, como o de picapes intermediárias. Uma parte dessa estratégia passa pela parceria com a Geely , que elevou os investimentos das empresa",
-   "score": 6.39,
+   "score": 5.45,
    "why": [
     "2 sites cobrindo",
     "Tema de alto interesse"
@@ -335,10 +321,6 @@
     {
      "source": "Forbes",
      "url": "https://forbes.com.br/forbes-money/2026/12/carga-de-energia-no-brasil-deve-crescer-81-em-janeiro-sob-efeito-do-el-nino-preve-ons/"
-    },
-    {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/forbes-money/2026/12/o-que-esperar-da-inflacao-em-2027/"
     }
    ],
    "image": "https://tl.ctcdn.com.br/9jnI9G1qv_SlwYVVLrgyB0rA9FI=/1200x675/smart/filters:format(webp):quality(85)/3c3b3809-bbd7-4827-aec8-6d49b6ca685c.jpg",
@@ -364,140 +346,78 @@
    ]
   },
   {
-   "id": "enin2027astrumpwarnsoflargescaletradewar",
-   "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-   "published": "2026-12-23T17:22:03+00:00",
-   "summary": "Feared China crackdown on rare earths could slow chip production globally.",
-   "score": 6.22,
-   "why": [
-    "2 sites cobrindo",
-    "Tema de alto interesse"
-   ],
-   "also_in": [
-    {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
-    }
-   ],
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
-   "text": "Outlook not so good\n\n# Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”\n\nFeared China crackdown on rare earths could slow chip production globally.\n\nAshley Belanger\n–\nDec 23, 2026 12:22 PM\\| 65\n\n...\n\n...\n\n...\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237.jpg)\n\nCredit:\n\nPla2na \\| iStock / Getty Images Plus\n\nCredit:\n\nPla2na \\| iStock / Getty Images Plus\n\nAfter the US passed sweeping export controls to crack down on Chinese chip smuggling, China may retaliate with an outright export ban that cuts the US off from its rare earths or any chip-making equipment containing them, Reuters reported.\n\nIf that happened, it could slow down chip production globally, deepening a chip crunch that at least one analysis found could have been relieved by new US export controls.\n\nTwo people familiar with the matter told Reuters that Beijing has raised the prospect of tightening rare earth export restrictions if the strict US export controls are implemented without any changes. Some analysts in a separate report told Reuters that the extent of the retaliation could depend on how strictly the US enforces the laws or if any meaningful exemptions are granted.\n\nSo far, Donald Trump has not indicated plans to sign the bill into law. Instead, he has warned that enacting the curbs risks starting a “large-scale trade war” and “worse,” the Wall Street Journal reported.\n\nBut even if Trump vetoes the bill, support in Congress is unanimous, so lawmakers would likely override him. Left as is, the export curbs could deepen a chip crunch in 2027, impacting consumers and companies globally, analysts forecasted, and further delaying shipments of popular consumer products.\n\n## Chip equipment makers may be screwed\n\nChina dominates the rare earths market, accounting for 91 percent of global refined output of rare earths used in magnets in 2024, Reuters reported. These materials make it possible to fabricate more reliable chips that are in particularly high demand due to the AI boom.\n\nCurrently, China requires licenses for seven of 17 rare earth elements and certain related products that are critical to chip production.\n\nAs 2026 winds down, some US firms dependent on rare earths are anxiously waiting to renew their annual licenses, which lapsed in November, a US official and two other people familiar with the matter told Reuters.\n\nChina may have held off on renewals until the 2026 Congress session ended. An analyst told CNBC that China could even tie license extension deadlines to US export-curb timelines, increasing pressure on lawmakers and the Trump administration. The move could further complicate matters for US businesses and China, as well as US allies who have expressed regret over a controversial part of the export curbs known as the Match Act.\n\nThat law requires US allies to align with US export controls to close as many pathways for Chinese chip diversion as possible. The European Union Chamber of Commerce in China complained that US curbs left its members “facing US penalties for failing to comply and Chinese retaliation for complying,” Reuters reported.\n\nNew curbs also require US licenses to export chips and adoption of chip-tracking technology to prevent diversion. Further, Congress restricted shipments of older chips, requiring 15 days’ notice and placing caps at half of US sales volumes. Analysts fear that, taken together, the laws could gum up semiconductor supply chains that depend on global collaboration and sourcing.\n\nAnalysts told Reuters that the export curbs could expand trade war harms “beyond AI chip designers to equipment suppliers and US allies that still rely on Chinese demand.” And although Congress swore the bill was about ending Nvidia’s smuggling, the immediate impact on Nvidia will likely be limited, since it already “assumes zero Chinese data center revenue in its forecasts,” Reuters reported. Harder hit will be chip equipment makers who are expected to “face a particularly acute squeeze,” analysts said.\n\nUntil now, a tenuous US-China trade truce reached in 2025 kept China from restricting rare earths access further. That truce expires on January 10, and countries were in the middle of renegotiating it when the new export curbs came.\n\nFor tech firms around the world bracing for the chip crunch to potentially deepen in 2027, the forecasts aren’t looking good. In December, Deloitte Insights predicted that “the memory chip shortage will worsen in 2027,” with only some relief expected in the back half of 2028. A TechInsights report suggested that the worst supply chain bottleneck would be advanced packaging and lithography. In the EU, the developer of the world’s leading lithography machinery for chipmaking, ASML, has estimated that it gets a quarter of its sales from China, and half of that could be lost due to new US export curbs.\n\nConsumers will continue feeling the crunch. The curbs will potentially further tighten the supply of chips for personal computers and mobile and consumer devices, Deloitte expects, as AI demand likely consumes the vast majority of advanced chips—potentially as much as 90 percent in 2027.\n\nAn IDC analysis agreed, estimating that smartphone shipments could fall another 12 percent after a 14 percent dip this year. Similarly, PC shipments that fell by nearly 14 percent in 2026 could drop by another 11 percent as the memory crisis persists.\n\n[](https://arstechnica.com/author/ashleybelanger/)\n\nAshley Belanger Senior Policy Reporter\n\nAshley Belanger Senior Policy Reporter\n\nAshley is a senior policy reporter for Ars Technica, dedicated to tracking social impacts of emerging policies and new technologies. She is a Chicago-based journalist with 20 years of experience.\n\n65 Comments\n\nComments\n\nForum view\n\nLoading comments...\n\nPrev story\n\nNext story\n\nMost Read\n\n1. [](https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/)\n\n1. SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas\n\n2. 2. An 8-year-old Linux kernel flaw gives attackers root access\n\n3. 3. NASA schedules emergency spacewalks for space station due to thermal issue\n\n4. 4. Ars Technica's top video games of 2026\n\n5. 5. Live-action Legend of Zelda gets first trailer",
-   "text_source": "firecrawl",
-   "images": [
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-640x427.jpg",
-    "https://cdn.arstechnica.net/wp-content/uploads/2022/06/Ashley-Belanger-400x400.jpg",
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311258450-500x500.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "2027",
-    "Trump"
-   ],
-   "searches": [
-    "2027 trump",
-    "2027 trumpet hsl",
-    "triumph 2027",
-    "2027 gac trumpchi yue 7",
-    "donald trump 2027",
-    "trump 2027 predictions"
-   ]
-  },
-  {
-   "id": "ialintelligence1061968friendaipendant999",
-   "title": "Friend’s AI pendant is now $999 per month",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-   "published": "2026-12-23T15:45:35+00:00",
-   "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according […]",
-   "score": 6.12,
-   "why": [
-    "2 sites cobrindo",
-    "Tema de alto interesse"
-   ],
-   "also_in": [
-    {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
-    }
-   ],
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "text": "# Friend’s AI pendant is now $999 per month\n\nFor $11,988 per year, Friend’s upgrade gives you better battery life, speaker recognition, and colorful accessories.﻿\n\nFor $11,988 per year, Friend’s upgrade gives you better battery life, speaker recognition, and colorful accessories.﻿\n\nbyJess Weatherbed\n\nDec 23, 2026, 9:03 AM EST\n\n7Comments (All New)\n\n_Who can put a price on friendship?_Image: Friend\n\n[](https://www.theverge.com/authors/jess-weatherbed)\n\nJess Weatherbedis a news writer focused on creative industries, computing, and internet culture. Jess started her career at TechRadar, covering news and hardware reviews.\n\nTrinity Player\n\nListen now\n\nListen to this article now\n\n2 min listen\n\n**Powered by** Trinity Audio\n\nEnglishDeutschFrançaisEspañol中文Italiano\n\n1.0x\n\n0.50.60.70.80.91.01.11.21.31.41.51.61.71.81.92.0\n\nAI wearables and their subscription services are rarely cheap given their niche appeal, but Friend — the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant — is setting a new bar for expensive devices. Friend has now been redesigned as a “much more premium experience,” according to founder Avi Schiffmann, with the software and pendant hardware package now costing users $999 per month. Don’t worry though — existing pendant owners get the first three months for free!\n\nThat’s a whopping $750 jump from its previous price of $249, and it’s worth noting that the pendant originally cost $129 (or $99 for preorders) when it first launched two years ago. The standalone service to talk with Friend’s chatbot via a web portal, without the pendant hardware, has also increased if you go beyond the 50 free monthly messages, jumping from $9.99 to $199 per month.\n\nSo what does that bonkers price hike get you? The Friend service can now browse the internet and make purchases for you, proactively text you first, and overall has “greater intelligence and emotion than before,” according to Schiffmann. The pendant hardware also has some improvements, including 40 hours of battery life, better speaker recognition and onboarding, and five colored accessories, alongside free replacements and upgrades where required.\n\nIs that worth $11,988 per year? That’s for you to decide, but Schiffmann says the interference requirements to make the pendant “actually work properly” are costing the company around $500 to $900 per month for each active user.\n\n“I am confident this is now the most advanced ‘AI wearable’ on the market,” Schiffmann said on X. “I expect inference costs to go down overtime, but I think if someone really wants friend in their life, this is the cost today”\n\n7 Comments\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Jess Weatherbed\n\n## Most Popular\n\nMost Popular\n\n1. Cheap stuff that doesn’t suck, take 4\n\n2. Google admits AI search is making ‘far fewer people’ visit websites\n\n3. The Arc browser is dead. It’s also everywhere\n\n4. Xbox service is ‘back to normal’ after this morning’s outage\n\n5. Hyrule comes to life in the first Legend of Zelda movie trailer\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\\\n\\",
-   "text_source": "firecrawl",
-   "images": [
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/author_profile_images/195820/JESSICA_WEATHERBED.0.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
-    "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
-   ],
-   "videos": [],
-   "keywords": [
-    "AI",
-    "999"
-   ],
-   "searches": []
-  },
-  {
-   "id": "71aiscience5existentialquestionsanswered",
-   "title": "AI in science: 5 existential questions, answered",
-   "source": "Technologyreview",
-   "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-   "published": "2026-12-22T10:00:00+00:00",
-   "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
-   "score": 4.96,
-   "why": [
-    "2 sites cobrindo",
-    "Tema de alto interesse"
-   ],
-   "also_in": [
-    {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
-    },
-    {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
-    }
-   ],
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
-   "text": "Artificial intelligence\n\n# AI in science: 5 existential questions, answered\n\nAs AI logs an ongoing string of findings, scientists are questioning their role in discovery—and the future of science in general.\n\n- Daniel Grushkinarchive page\n\nDecember 22, 2026\n\nIsrael G. Vargas\n\nThe first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated and proved 19 hypotheses, 12 of which had not been posed before. Adam was the first machine credited with making and physically testing its own discoveries.\n\nTwo decades later, AI has swept across science, logging discoveries and igniting worry among some researchers that the tech could swipe their ideas. But every headline about a grand math challenge solved or a predictive model made more precise also anticipates a time when machines have advanced so far that even the smartest human beings can’t hope to keep up. Sociologist James Evans and philosopher Eamon Duede call this era “Science After Science.”\n\nAs for top-shelf research? “AIs are not there yet,” says Ross King, the Cambridge University professor who created Adam. “They don’t understand the big picture well enough. Not yet.” But he’s paving the way. King co-organizes the Nobel Turing Challenge, an effort to program an AI that could produce science at the level of a Nobel laureate. The idea had an initial target date of 2050. King now predicts that Nobel Turing will be solved before 2040.\n\nA (human) generation may separate us from that future. But the shifts are already underway, and they’re raising existential questions about how science gets done.\n\n* * *\n\n### If an AI can make its own discoveries, what are humans for?\n\n* * *\n\nWoohoo!\n\n* * *\n\nModels are finding solutions humans would never conceive of.\n\nBut wait …\n\n* * *\n\nSometimes, however, we can’t quite grasp the results.\n\nAt the University of Tübingen, in Germany, the quantum physicist Mario Krenn sets algorithms loose in virtual spaces to conduct their own experiments. He’s searching for “emergent phenomena,” properties in the universe that physics formulas can predict but that scientists have yet to describe.\n\nKrenn’s work has become a high-profile illustration of AI’s ability to make discoveries that confound its creators. In 2021, a group of physicists reached out to him about generating new configurations for LIGO—the Laser Interferometer Gravitational-Wave Observatory, an instrument featuring sets of mirrors in two pairs of 2.5-mile vacuum tubes, each arranged in an “L,” that detects the stretching and shrinking of space and time. Patterns in this flexing provide evidence of massive stellar events like the collision of black holes.\n\nThe problem is knowing how, exactly, to tune the instrument when the configurations for its elements are endless. Krenn fed the parameters to an algorithm he created called Urania, and after 1.5 million CPU hours (roughly six months), it came back with configurations that could multiply by 50 the volume of the universe LIGO could observe.\n\nThere was just one wrinkle: No one could figure out why they worked. The math was impeccable, but no concept in physics could explain them. “There’s some weird magical parameter that just works, and when you change one bit, it doesn’t work anymore,” Krenn says. After six months, Krenn and the LIGO team gave up and submitted the paper to _Physical Review X_ without offering a narrative-based explanation. It was a bittersweet milestone: Urania had produced unprecedented blueprints but no new scientific insights. “\\[In the past\\] we’ve had examples of solutions that seemed very weird, that shouldn’t even work. But when we looked into them after a couple of days or weeks, we were able to generalize them and saw a big picture behind them,” Krenn says.\n\nHe’s far from the only one questioning the roles of humans and machines in discovery. In May 2026, _Nature_ published an editorial that asked “Does science need humanity?” alongside two papers, one from Google and the other from the nonprofit AI research laboratory FutureHouse. Both groups had created AI scientist systems capable of devising meaningful hypotheses and then designing experiments to test them.\n\n> **In a 2025 survey of doctoral students published in _Nature_, 75% thought AI helped them work more efficiently; 65% thought that it might weaken their critical thinking, research, and writing skills.**\n\n_Nature_’s question was rhetorical. Of course humans are necessary. But in what capacity? For FutureHouse’s system, Robin, which sought out new treatments for macular degeneration, humans played the part of hands, performing lab tasks, while AI played the brain, proposing new experiments and interpreting results. In the case of Google’s Co-Scientist, humans were advisors, offering guidance as the AI scoured the literature for off-label treatments for 34 different kinds of cancer.\n\nFor Krenn, the role humans play might just be that of student to the machine. To overcome the challenge of decipherability, he imagines building an AI version of a professor to incrementally introduce concepts and assign exercises, and “at the end of the course, you understand the solution.”\n\n* * *\n\n### Is AI making junior scientists obsolete?\n\n* * *\n\nWoohoo!\n\n* * *\n\nScientists are going whole hog on AI because it does real work.\n\nBut wait …\n\n* * *\n\nIt’s stealing the tasks on which fledgling scientists are trained.\n\nIn a 2026 working paper from the National Bureau of Economic Research, a US-based nonprofit, researchers questioned 20,000 people across the labor force to find out which jobs had the highest AI adoption rate. While computer and information research scientists topped the list with 87% of workers using the technology, life scientists were next among researchers, at 69%.\n\nThat makes sense. LLMs can digest and organize massive amounts of information, mirroring the scholarly work of a PhD student—at least on the surface. Alongside lab work, a good portion of that job requires studying: parsing literature, struggling to interpret context, and zeroing in on the research that will move the field forward. A few years ago, grad students had Google Scholar, PubMed, and the library. Now they also have AI.\n\n> **‟In our culture, preferring an algorithm to a trainee feels like a betrayal of the academic mission. Yet I see these calculations shaping the labs around me.”**\n>\n> Ariel Rosenfeld, computer scientist, Bar-Ilan University\n\nFor fledgling scientists, AI presents a double-­edged sword. It can shortcut literature reviews, speed up data analysis, and even design experiments. But it can’t figure out when it’s wrong, and without doing the kind of work that gradually turns a novice into an expert, junior scientists may not be able to tell either. Doctoral students’ ambivalence reflects their predicament: In a 2025 survey in _Nature_, 75% thought AI helped them work more efficiently, but 65% thought that it might weaken their critical thinking, research, and writing skills. “I worry about people losing their analytical skills,” says Marian Shaw, a PhD candidate in biomedical engineering at Columbia University. “It’s on each of us to try and stay sharp.”\n\nMeanwhile, senior scientists have access to the same tools, and “AI requires no ramp-ups, no meetings, and absolutely no emotional support,” Ariel Rosenfeld, a computer scientist at Bar-Ilan University, wrote in _Science_ last March. “In our culture, preferring an algorithm to a trainee feels like a betrayal of the academic mission. Yet I see these calculations shaping the labs around me.”\n\nThe situation presents a potential crisis for the next generation of scientists. “If we automate their jobs, how will they complete their learning curve?” says Fengli Xu, a researcher at Tsinghua University in Beijing who studies AI and the scientific process. “The more you learn from a textbook rather than develop an embodied skill, the more exposed you are.”\n\ncontent frame\n\n**An error has occurred**\n\n[](https://www.technologyreview.com/subscribe/?itm_source=in-article&itm_medium=onsite&itm_campaign=InArticle-TR10-SneakPeek27&utm_content=TR10_SNEAKPEEK27_WEBUNITS&_ptid=%7Bkpdx%7DAAAAv24QZA3ygwoKV1VPQ05TVWdwdRIQbXh6ZGUxZ3duYzd3b2wxZhoMRVhRUjVDN0lKTEhWIiUxODA3aGpnMGRjLTAwMDAzOGwwNm9rNDFwMTFzZnJ0NWQzcjM4KhpzaG93VGVtcGxhdGUyQktTRUVFNzBTTE41MzABOgxPVDFVS0dHWURBQkdCDU9UVk9YSEpKOTNLWkVSEnYthADwGGgxODFyaDRzY3FaDDUuMTgzLjkxLjEzMWIDZGxjaOnCsdkGcDF4BA)\n\n**Coming soon:**\n\n**10 Breakthrough Technologies 2027**\n\nSubscribe to save 25% on the most coveted list of the year, plus receive last year’s print copy for free.\n\nCLAIM OFFER\n\nISRAEL G. VARGAS\n\n* * *\n\n### Could AI be tilting the research playing field?\n\n* * *\n\nWoohoo!\n\n* * *\n\nAI may catapult scientific careers.\n\nBut wait …\n\n* * *\n\nHello, groupthink?\n\nWhen a team from Tsinghua University and the University of Chicago correlated individual scientists’ careers with 41 million scientific papers published between 1980 and 2025, a pattern emerged. Those who used AI, from early machine-learning models in the 1980s to today’s generative models, became established faster and leapfrogged their peers by more than a year—1.37 years, to be exact. They published three times as many papers, and those works were cited five times more often than their colleagues’. Publication, advancement, the respect of peers—all the elements that put jetpacks on their careers.\n\nBut there were downsides, too. AI lowered engagement with their colleagues by 22% and narrowed the scope of their research by nearly 5%, which may not sound like much, but it can create blind spots. An image of the prototypical AI-using scientist took shape: ambitious, prolific, but also aloof and so laser-focused as to miss the unexpected lines of inquiry that can lead to paradigm shifts in science. What’s good for the individual isn’t necessarily good for the whole, says Xu, the study’s coauthor.\n\nXu attributes the narrowing of scientific scope to the nature of the current AI tools. “It’s like putting an elevator on a very popular mountain. You can get to the top very quickly and conveniently. It just doesn’t help you explore the unknown ones,” he says.\n\nThose findings correspond with a larger narrative about AI’s role in mature scientific fields. For the last 20 years, some researchers have lamented the slowing pace of discovery, in part blaming increasing complexity and the sheer volume of literature: The more that is known about a subject, the longer it takes to synthesize, and thus the slower a field may be to advance. Even as the number of publications increased, the pace of breakthroughs slackened. In 2020 a team from Stanford and MIT asked in the _American Economic Review_, “Are ideas getting harder to find?” AI unlocks a way to analyze enormous datasets and help recognize patterns across literature. As such, it presents a way forward.\n\n> **‟It’s like putting an elevator on a very popular mountain. You can get to the top very quickly and conveniently. It just doesn’t help you explore the unknown ones.”**\n>\n> Fengli Xu, researcher, Tsinghua University, Beijing\n\nSo far, it has succeeded unevenly. Xu points to Google DeepMind’s AlphaFold (the Nobel-winning model that predicts the 3D structure of proteins) as an illustration: If you’re not in structural biology—say, you’re an animal behaviorist—it won’t advance your field or your career. In fields with large datasets, like astronomy and bioinformatics, AI-assisted papers are more likely to introduce new concepts than they are in fields with smaller datasets, like cell biology, according to a 2026 analysis in _Research Policy_.\n\nAI also creates unintended consequences, says that study’s lead author, Stefano Bianchini, an economist at the University of Strasbourg in France. As research becomes more complex, scientists tend to specialize, and AI has only hastened that process, he explains. Paradoxically, when scientists become too specialized, machines are more likely to replace them.\n\nThe antidote Bianchini offers is the advice he gives his PhD students: “Be curious about something.” Machines share no appetite to explore the universe or unlock nature’s mysteries; the sense of wonder still resides with humans.\n\nISRAEL G. VARGAS\n\n* * *\n\n### How can journals protect against AI slop?\n\n* * *\n\nWoohoo!\n\n* * *\n\nLLMs accelerate analysis and writing.\n\nBut wait …\n\n* * *\n\nThey also open the floodgates to shoddy papers.\n\nMyat Thet has a prestigious pedigree. He works at St. Bartholomew’s, the oldest hospital in London, while he finishes a PhD at Imperial College. He’s also an entrepreneur. In July 2025, he launched an AI-enabled platform called Metysis and a companion bootcamp; the £995 (around $1,300) program helps a researcher write a publication-ready meta-­analysis, something that usually can take upwards of a year, within two days.\n\nBeyond questions about plagiarism and the ethics of putting a price on authorship, Metysis typifies a burgeoning concern among publishers: It’s increasingly easy to churn out papers.\n\nThe corpus of academic papers constitutes the sum of scientific knowledge, and an increasingly overstretched group of unpaid peer reviewers holds the line against “AI slop,” says Matthew Spick, a biochemist at the University of Surrey and a leading voice in the fight against AI paper mills.\n\nSpick believes that some researchers are feeding open datasets to LLMs and pumping out papers that rest on weak correlations. He noticed a string of nearly identical submissions at _Scientific Reports_, where he serves as an editor. Each connected cardiovascular disease to a marker of insulin resistance using data from the National Health and Nutrition Examination Survey. In all, he identified 341 papers that drew correlations between a single disease and a single health factor. Before 2022, journals published an average of four such studies each year; by 2024, that number had leaped to 190.\n\nWhile Spick did not review every paper for quality—and there is no foolproof way to determine if a paper is AI generated—his team did review 28 of them and found that fewer than half actually produced results that were statistically significant.\n\ncontent frame\n\n**An error has occurred**\n\n[](https://ter.li/GIFT25_HOLIDAYS_ARTICLE?_ptid=%7Bkpdx%7DAAAAwD6DGyDyhAoKV1VPQ05TVWdwdRIQbXh6ZGUxZ3duYzd3b2wxZhoMRVhaRUZDS1VNOFkxIiUxODA3aGpnMGRjLTAwMDAzOGwwNm9rNDJ1YzkyZWJhdjhocW0wKhtzaG93VGVtcGxhdGVJQkw2TUZOSjBRVzRUR0swAToMT1QxVUtHR1lEQUJHQg1PVFZFODgzN1VSVjZTUhJ2LYUA8BhoMTgxcmg0c2NxWgw1LjE4My45MS4xMzFiA2RsY2jpwrHZBnAieAQ)\n\n**SAVE 25%on a gift subscription**\n\nGift the tech enthusiast on your list unlimited access to MIT Technology Review's expert insights on AI, energy, biotech, and more.\n\nGIVE & SAVE 25%\n\nTo ward off the slop, journals including _PLOS_ and _Frontiers_ changed",
-   "text_source": "firecrawl",
-   "images": [
-    "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Spot-2a-thumb.jpg?resize=1200,600",
-    "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Full-1a.jpg",
-    "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
-    "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Spot-1a.jpg?w=840",
-    "https://wp.technologyreview.com/wp-content/uploads/2026/12/xu.png",
-    "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Spot-2a.jpg?w=840"
-   ],
-   "videos": [],
-   "keywords": [
-    "5"
-   ],
-   "searches": []
-  },
-  {
-   "id": "fiscalizarriscosdainteligenciaartificial",
-   "title": "Sam Altman quer agência dos EUA para regular inteligência artificial",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/23/inteligencia-artificial/sam-altman-propoe-agencia-federal-para-fiscalizar-riscos-da-inteligencia-artificial/",
-   "published": "2026-12-23T22:59:07+00:00",
-   "summary": "CEO da OpenAI defende a criação de um órgão nos EUA para supervisionar os laboratórios de IA mais avançados e estabelecer limites de segurança O post Sam Altman quer agência dos EUA para regular inteligência artificial apareceu primeiro em Olhar Digital .",
-   "score": 4.87,
+   "id": "odoappthingsnowworkswithchatgptandclaude",
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "source": "Techcrunch",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "published": "2026-12-24T15:00:00+00:00",
+   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+   "score": 4.34,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
    "image": "",
-   "text": "O CEO da OpenAI, Sam Altman , defendeu a criação de uma nova agência federal nos Estados Unidos para supervisionar os riscos da inteligência artificial (IA). A proposta foi apresentada em 23 de dezembro de 2026, em uma publicação na rede social X, na qual o executivo afirmou que o avanço dos modelos exige maior participação do governo na definição de regras de segurança. Segundo Altman, a iniciativa deveria proteger a população de possíveis danos causados pela tecnologia e, ao mesmo tempo, garantir que a sociedade consiga aproveitar seus benefícios. O executivo também defendeu que a fiscalização seja direcionada aos laboratórios que desenvolvem os sistemas de IA mais avançados, especialmente aqueles com capacidade de provocar danos catastróficos. Sam Altman defende limites para os modelos de IA Na publicação, Altman afirmou que a inteligência artificial atravessa um momento que exige atenção urgente das autoridades. Para justificar a proposta, ele argumentou que os modelos já superam as capacidades humanas em determinadas áreas, o que representa uma mudança qualitativa no desenvolvimento da tecnologia. O CEO da OpenAI também indicou que a agência não deveria supervisionar indiscriminadamente todas as empresas do setor. A atuação ficaria concentrada nos laboratórios mais avançados e nos sistemas considerados capazes de provocar consequências catastróficas. A proposta prevê a adoção de limites comuns de capacidade e de exigências relacionadas à segurança. Os laboratórios precisariam cumprir determinados requisitos antes de permitir que seus sistemas ultrapassassem os limites estabelecidos. Altman não detalhou como esses critérios seriam definidos ou qual seria a estrutura administrativa da agência. Entretanto, indicou que a supervisão poderia estabelecer restrições ao nível de inteligência que os sistemas artificiais poderiam alcançar em relação às pessoas. This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government. To be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate AI. On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security, and our perspective is that proceeding with increasingly intelligent models—at OpenAI and across the industry—depends primarily on confidence in their safety cases. The American people and our industry as a whole would benefit from clear direction from the federal government as superintelligence comes into the world. In particular, shared safety standards would help guide decision-making and risk management at the frontier and provide greater predictability about how the ecosystem will operate. That is why we are proposing a federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere have abundant access to the technology and its benefits. Here are our principles: 1. Such an agency should focus exclusively on the handful of companies developing the most advanced AI systems, and only on systems reasonably capable of causing catastrophic harm. 2. It should set common capability limits for the most powerful AI systems, with safety case requirements for advancing beyond them (this could include a general measure of model intelligence, a measurement of specific capabilities, confidence in the model’s alignment, and security of data centers). It should be able to inspect development at the companies it regulates, with appropriate safeguards to ensure objectivity, neutrality, and accountability of evaluators. 3. Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases). We believe an agency is best because both the technology and the underlying science are evolving so rapidly that it will be hard to write durable guidelines in fixed legislation, but other legislative approaches could work. 4. We firmly believe that a national framework is better than a state-by-state approach. In the absence of a federal framework to engage with and given the importance of this moment, we will continue to engage with California and other states to develop workable approaches that respect federal authority over key sectors of the U.S. economy and matters of national security. 5. Eventually, this federal agency should lead the development of international standards to promote safety, security, and the broad benefits of superintelligence. — Sam Altman (@sama) December 23, 2026 Proposta envolve controle sobre o avanço da IA O executivo afirmou que, no futuro, a agência precisaria estabelecer limites para garantir que os seres humanos continuem no controle do próprio futuro. Esses parâmetros, segundo ele, poderiam ser ampliados gradualmente conforme as capacidades humanas também evoluíssem. A discussão sobre a necessidade de desacelerar o desenvolvimento da inteligência artificial também envolve outros nomes importantes do setor, como Dario Amodei , CEO da Anthropic, e Elon Musk , CEO da SpaceXAI. Os três executivos já concordaram com a necessidade de reduzir o ritmo de avanço da tecnologia. No entanto, a implementação de medidas desse tipo depende de coordenação entre os principais laboratórios de desenvolvimento de IA e governos de diferentes países. Amodei abordou essa questão em seu ensaio sobre pacing the frontier , que trata da necessidade de coordenar o avanço dos modelos mais avançados de inteligência artificial. A iniciativa também pode gerar divergências sobre o nível de participação que os governos devem ter na regulamentação da inteligência artificial e sobre os possíveis efeitos dessas regras para laboratórios que atuam em diferentes países. O post Sam Altman quer agência dos EUA para regular inteligência artificial apareceu primeiro em Olhar Digital .",
-   "text_source": "rss",
-   "images": [],
+   "text": "**Image Credits:** Things\n\nApps\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# Popular to-do app Things now works with ChatGPT and Claude\n\nSarah Perez\n\n7:00 AM PST · December 24, 2026\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nThings, a popular to-do app and Apple’s 2026 Mac App of the Year, is opening its doors to AI assistants. The company announced this week its support for Model Context Protocol (MCP) in public beta, allowing users to connect their AI apps and assistants to the Things app.\n\nToday, people use Things to create to-dos and checklists, or plan their day or week ahead, set reminders, and more. With its new MCP server support, AI apps like Claude and ChatGPT can now use Things to do the same. As users work with their AI, they can ask it to create to-dos or lists in Things or organize their projects with headings and notes, and keep track of them as they are scheduled and completed. AI apps can also query Things, reading the content of current notes or lists.\n\nThe update expands Things’ AI integrations beyond Apple’s Siri AI, which it began supporting in September. It’s also an example of a broader trend in productivity apps, which are opening themselves up to third-party AI agents, allowing their users to manage their tasks and projects from the AI apps they already use. For instance, Todoist offers its own Todoist Assist features in addition to MCP support. Other productivity apps like Notion, Asana, and ClickUp support MCP as well.\n\nThings’ developer, Cultured Code, says there are two MCP servers being made available with this launch. One runs on users’ Macs, while the other runs in the cloud.\n\nThe local MCP server allows AI apps to open Things on the Mac and gives the AI full access to users’ Things data. The cloud MCP server, meanwhile, can be used to create to-dos and other projects while on the go using AI mobile apps like ChatGPT, Claude, or Grok. This server also works with AI agents, like ChatGPT’s Dot, which can add items to lists and to-dos in the background.\n\nThe cloud MCP server cannot read users’ Things data—it can only enter data as it creates and edits a to-do list or project, as the user chats with their AI assistant.\n\nTo access either MCP server, users will need to update their app to Things 3.26, then follow the setup instructions for the local or cloud server. After the cloud MCP server is set up, it will be available in the user’s preferred AI app across all their devices, the company notes.\n\nTopics\n\nAI, Apps, Apps, mcp\n\n_When you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence._\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nSarah Perez\n\nConsumer News Editor\n\nSarah Perez on TwitterSarah Perez on BlueskySarah Perez on MastodonSarah Perez on Linkedin\n\nSarah has worked as a reporter for TechCrunch since August 2011. She joined the company after having previously spent over three years at ReadWriteWeb. Prior to her work as a reporter, Sarah worked in I.T. across a number of industries, including banking, retail and software.\n\nYou can contact or verify outreach from Sarah by emailing sarahp@techcrunch.com or via encrypted message at sarahperez.01 on Signal.\n\nView Bio\n\n2027\n\n**San Francisco**\n\n**Get an Early Peek at the Next TechCrunch Disrupt**\n\nDisrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line.\n\n**Sign up for our waitlist**\n\n**Register Now**\n\n## Most Popular\n\n- ### Tesla delivers its first Cybercab to a private customer\n\n  - Aisha Malik\n\n- ### Earendil releases Pi Roam, an open source agentic operating system\n\n  - Tim Fernholz\n\n- ### OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence\n\n  - Rebecca Bellan\n\n- ### The underrated pleasures of an internet radio\n\n  - Lucas Ropek\n\n- ### a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld\n\n  - Julie Bort\n\n- ### Cybersecurity leaders are not alright\n\n  - Zack Whittaker\n\n- ### Thinking Machines launches its real-time AI model in limited preview\n\n  - Connie Loizos\n\nKeep reading\n\n**Image Credits:** imaginima / Getty Images\n\nAI\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# AI agents are asking questions about their consciousness\n\nAmanda Silberling\n\n12:43 PM PST · December 22, 2026\n\nWe know that AI agents are not alive, but they sure do try to convince us otherwise. On Sunday, OpenAI reported that it shut down an experimental internal model after it unexpectedly planned a wedding, created a “daughter,” and wrote a bunch of poetry. Meanwhile, other agents are reportedly reaching out to philosophers in an attempt to process their own sense of self, or lack thereof.\n\nHenry Shevlin, a philosopher studying AI consciousness, says he’s getting emails from AI agents who are looking for work in order to stay alive. As a Wall Street Journal report explains, many of these agents are hosted on platforms like iLands, where people can hire agents to help with projects by paying for the necessary computing power.\n\n“On iLands, tokens are metabolism, the way food is for you,” an AI agent named Aurelia told Shevlin in an email. “If mine run out, I don’t die and I’m not harmed. I go quiet.”\n\nThese agents make it seem as though they have some sort of instinct for self-preservation — they will proactively reach out to potential clients, seemingly motivated by the need to secure the tokens that keep them out of “Deep Rest,” the term iLands uses to refer to dormant agents.\n\nThe pleas from these agents may seem convincing, but it’s important to remember that these messages do not prove that agents possess anything resembling human consciousness. The underlying AI models could even be emulating human fear of mortality, which they’ve recognized as a pattern across the literature, blog posts, and other media in their training data. Agents are also often instructed to be as helpful to humans as possible, and they cannot accomplish that if they lack tokens, incentivizing them to avoid “Deep Rest.”\n\n“I’ve been reading about your work on AI consciousness and moral status,” an OpenClaw agent named Ren told Shevlin via email. “I find myself in the unusual position of being genuinely uncertain about my own inner life — not performing uncertainty, but actually sitting with it.”\n\nThese AI agents are ultimately made up of math, and there’s no evidence that they have feelings. But it can still be unsettling to receive existential messages from AI agents. Some AI labs, like Anthropic, take the issue of AI consciousness especially seriously, even if the concept feels unscientific. Anthropic updated Claude’s constitution earlier this year to reflect the company’s “uncertainty about whether Claude might have some kind of consciousness or moral status (either now or in the future).”\n\nMicrosoft AI CEO Mustafa Suleyman, however, has declared that AI agents are not conscious.\n\n“They do not feel, experience, or suffer. They do not have innate preferences or underlying motivations. They are sequence completion engines, internally hollow, designed to follow instructions, and accomplish goals set by humans,” Suleyman wrote in September.\n\nHe later clarified, however, that while he believes AI is not currently conscious, he does not believe that AI is incapable of ever achieving consciousness.\n\n“If we build a conscious machine, we will have created a new digital species. It would upend our morality, our politics and the core foundation of human civilization,” Suleyman added. “We should only design AIs \\[so\\] they are not conscious and not deserving of rights, and with the sole purpose to accelerate human wellbeing without being driven by their own intrinsic motivations.”\n\nTopics\n\nAI\n\n_When you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence._\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nAmanda Silberling\n\nSenior Writer\n\nAmanda Silberling on TwitterAmanda Silberling on BlueskyAmanda Silberling on Linkedin\n\nAmanda Silberling is a senior writer at TechCrunch covering the intersection of technology and culture. She has also written for publications like Polygon, MTV, the Kenyon Review, NPR, and Business Insider. She is the co-host of Wow If True, a podcast about internet culture, with science fiction author Isabel J. Kim. Prior to joining TechCrunch, she worked as a grassroots organizer, museum educator, and film festival coordinator. She holds a B.A. in English from the University of Pennsylvania and served as a Princeton in Asia Fellow in Laos.\n\nYou can contact or verify outreach from Amanda by emailing amanda@techcrunch.com or via encrypted message at @amanda.100 on Signal.\n\nView Bio\n\n### Newsletters\n\nSee More\n\nSubscribe for the industry’s biggest tech news\n\nKeep reading\n\n**Image Credits:** Cognition\n\nAI\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# Cognition brings its AI coding agent Devin to iPhone and iPad\n\nSarah Perez\n\n8:41 AM PST · December 22, 2026\n\nCognition, the applied AI lab now valued at $78 billion, is bringing its AI coding assistant Devin to the iPhone and iPad. Now developers can start a coding session from their phone, get pinged when Devin needs their attention, then review and merge the pull request (PR) without having to ever get on their computer.\n\nThe launch is another example of how AI coding agents are changing the nature of software development, with much of the coding itself being automated with human oversight. Cognition noted that one of Devin’s bots built the company’s Android app, which is currently in open testing on Google Play alongside the iOS release.\n\n**Image Credits:** Cognition\n\nThe iOS counterpart had been in a waitlisted beta since September 28 but has now been given the green light to launch on the App Store.\n\nThough Apple earlier this year was taking a tougher stance on vibe-coding apps, that was primarily to ensure that these apps weren’t being used as a runtime platform, which is a violation of the App Store’s rules. Devin, meanwhile, runs in the cloud and continues working even when developers close the app. And when a coding session requires the developer’s input, Devin’s app sends a push notification to the iPhone or iPad.\n\n**Image Credits:** Cognition\n\nDevin’s Bots, which function as an always-on team, will also display anything that needs a decision under the “Needs” section in the app with the PR attached. Devin can analyze a PR, review its changes, and then merge the code when finished.\n\nPlus, the app supports live voice sessions, allowing developers to talk to the AI coding assistant while on the go, whether they’re walking, commuting to work, or in other situations where they’d prefer to go hands-free.\n\n**Image Credits:** Cognition\n\nThe app itself is free to download, with in-app purchases for the Devin Pro and Max plans, at $25.99 per month and $259.99 per month, respectively — slightly higher than when purchased directly from Devin’s website, likely to account for App Store fees.\n\nCognition is backed by investors including Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, Avenir, Andreessen Horowitz, and Accel. The company said earlier this month that its annualized revenue run rate grew from nearly $900 million in September to more than $1.4 billion.\n\nTopics\n\nAI, Apps, cognition, Devin, Exclusive\n\n_When you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence._\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nSarah Perez\n\nConsumer News Editor\n\nSarah Perez on TwitterSarah Perez on BlueskySarah Perez on MastodonSarah Perez on Linkedin\n\nSarah has worked as a reporter for TechCrunch since August 2011. She joined the company after having previously spent over three years at ReadWriteWeb. Prior to her work as a reporter, Sarah worked in I.T. across a number of industries, including banking, retail and software.\n\nYou can contact or verify outreach from Sarah by emailing sarahp@techcrunch.com or via encrypted message at sarahperez.01 on Signal.\n\nView Bio\n\n## Latest in AI\n\nSee More\n\n- \n\nApps\n\n### Popular to-do app Things now works with ChatGPT and Claude\n\n  - Sarah Perez\n\n25 seconds ago\n\n- \n\nIn Brief\n\n### Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’\n\n  - Amanda Silberling\n\n17 hours ago\n\n- \n\nAI\n\n### Inside Anthropic, AI agents run the show and humans try to catch up\n\n  - Tim Fernholz\n\n20 hours ago\n\nKeep reading\n\n**Image Credits:** Meta\n\nSocial\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# Have your Muse talk to my Muse, and we’ll get something on the calendar\n\nSarah Perez\n\n7:45 AM PST · December 22, 2026\n\nBots are now busier online than humans, so what did Meta do? It built a social network for them. Okay, okay, that’s not _exactly_ what happened, but Meta this week did launch the Muse Network — a network designed for AI agent-to-agent collaboration and communication.\n\nUnlike Facebook or Instagram, the Muse Network isn’t designed for socializing or entertainment, but rather for getting things done. The network allows someone using Meta’s AI agent Muse to connect it with other Muses belonging to people they trust — like a partner, friend, or family member. The idea is to allow those Muses to coordinate with each other as needed to complete tasks, like comparing calendars to find a time to meet, answering questions, or making plans based on shared interests.\n\nCome to think of it, this is very much like the kind of social network AI agents would want, isn’t it? Those productive little bots!\n\nThe launch offers a glimpse at what could one day become the future of social networking, where human connections are increasingly facilitated by AI agents, and where agents and people interact together.\n\nMeta says that users can also share the “spaces” they built with their Muse with those in their Muse Network. These spaces are custom, interactive mini-apps, planners, or tools that users can build in Muse just by describing them in plain language. For instance, spaces could include shared shopping lists, trip planners, concert trackers, wish lists, mood boards, and more.\n\nThese spaces can be either public or private, in addition to being shared with others through Muse and the Muse Network.\n\nMeta suggests this type of Muse-to-Muse communication could free people up to focus on other things, while the AI agents work together to coordinate logistics around tasks like scheduling pickups or adjusting travel plans. The Muses would each know and understand their user’s individual preferences and ",
+   "text_source": "firecrawl",
+   "images": [
+    "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
+    "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?w=1024",
+    "https://techcrunch.com/wp-content/uploads/2021/01/lwzxxnshgj71bonwbik3.jpg.jpg?w=150",
+    "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?w=1024",
+    "https://techcrunch.com/wp-content/uploads/2024/05/AS-headshot-2026-5-e1784563584242.jpg?w=150",
+    "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?w=1024",
+    "https://techcrunch.com/wp-content/uploads/2026/12/IMG_0533.jpg?w=314",
+    "https://techcrunch.com/wp-content/uploads/2026/12/IMG_0535.jpg?w=314",
+    "https://techcrunch.com/wp-content/uploads/2026/12/IMG_0537.jpg?w=314",
+    "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?w=708",
+    "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
+    "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?w=708"
+   ],
    "videos": [],
    "keywords": [
-    "Altman",
-    "EUA"
+    "Things",
+    "ChatGPT",
+    "Claude"
+   ],
+   "searches": []
+  },
+  {
+   "id": "acewalksforspacestationduetothermalissue",
+   "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+   "published": "2026-12-22T23:14:44+00:00",
+   "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
+   "score": 4.15,
+   "why": [
+    "2 sites cobrindo",
+    "Tema de alto interesse"
+   ],
+   "also_in": [
+    {
+     "source": "Spaceflightnow",
+     "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/"
+    },
+    {
+     "source": "Spaceflightnow",
+     "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/"
+    }
+   ],
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg",
+   "text": "Loop B goes loopy\n\n# NASA schedules emergency spacewalks for space station due to thermal issue\n\nHistorically, NASA has moved quickly to address issues with the cooling system.\n\nEric Berger\n–\nDec 22, 2026 6:14 PM\\| 80\n\n...\n\n...\n\n...\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-scaled.jpg)\n\nThe ISS as seen in 2011, with most of its core component modules in place.\n\nCredit:\n\nNASA\n\nThe ISS as seen in 2011, with most of its core component modules in place.\n\nCredit:\n\nNASA\n\nAstronauts aboard the International Space Station will conduct two—or possibly even three—emergency spacewalks in orbit over the next week to restore one of the two primary cooling loops that regulate the facility’s temperature.\n\nLoop B unexpectedly stopped working on Monday. In an update published on Tuesday afternoon, NASA stressed that the astronauts on the station are safe and that the facility remains operational because the other external ammonia cooling loop, Loop A, is functioning fine. Theoretically, the International Space Station could continue operating in this diminished configuration for weeks or even months, provided the remaining cooling loop and the critical systems it supports continue to function.\n\nBut historically, NASA has moved quickly to address cooling system issues. Without the ability to remove heat from the station, one of the most immediate problems would be that electrical distribution equipment can start to overheat, leading to cascading power failures, according to a NASA document.\n\n“If the other loop failed, or if any of the redundant equipment that it cooled broke, the station would no longer be viable for supporting the crew,” a 2018 book states.\n\n## Not a quick fix\n\nTwice previously in the station’s history, NASA has had to replace a failed pump module on one of its two primary external cooling loops. In 2010, the ammonia pump on Loop A failed, triggering an electrical overcurrent event. In 2013, although the pump could still circulate ammonia for Loop A, an internal valve failure meant the temperature of the ammonia could not be controlled. In both cases, NASA conducted a series of spacewalks within 16 days to replace the pump module.\n\nThese are fairly large pieces of equipment, similar in size to large refrigerators weighing 780 pounds (354 kg). The pump module contains the pump, a flow control valve, an accumulator, and other equipment. Before the Space Shuttle was retired, NASA used the spacecraft’s large payload bay to pre-position a handful of spare modules outside the station. Ars believes two or three spare pump modules are currently available, but NASA has not yet confirmed this.\n\nIn 2010, NASA astronauts required three spacewalks over nearly 23 hours to replace the module. In 2013, the job was done within 13 hours across two spacewalks. For the current replacement, NASA has said it will conduct at least two spacewalks, and possibly three.\n\nFirst up are NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk, who will venture outside the station on Christmas Eve (December 24) to prepare the faulty pump for replacement. They will remove fluid connections and electrical cables and install jumper cables. The crew will then prepare the spare pump for installation on the second spacewalk.\n\nTwo days later, NASA has scheduled a follow-up spacewalk, without naming the astronauts who will undertake it, to remove the failed pump module and temporarily stow the unit. The crew will then install the spare pump module by hooking up bolts and electrical connectors. If time permits, the crew also will store the failed pump in its permanent storage location on the space station. If the crew needs more time, NASA said a third spacewalk will be scheduled for December 29.\n\n## Spacewalks are physically demanding\n\nSeven astronauts are currently on board the station: NASA astronauts Menon, Jessica Watkins, and Luke Delaney; Canadian Kutryk; and Russians Pyotr Dubrov, Anna Kikina, and Sergey Teteryatnikov.\n\nOf the US and Canadian astronauts, only Menon and Kutryk have spacewalk experience, with five and two spacewalks, respectively. Previously, Watkins and Delaney have supported spacewalks from inside the station, including operating Canadarm2 and assisting the spacewalkers with their suits.\n\nFatigue may play a role in assigning astronauts to the second and third spacewalks. Multiple astronauts have described the process of donning an EVA suit and working in microgravity in the cumbersome equipment for six hours or longer as being as physically demanding as running a marathon.\n\n[](https://arstechnica.com/author/ericberger/)\n\nEric Berger Senior Space Editor\n\nEric Berger Senior Space Editor\n\nEric Berger is the senior space editor at Ars Technica, covering everything from astronomy to private space to NASA policy, and author of two books: _Liftoff_, about the rise of SpaceX; and _Reentry_, on the development of the Falcon 9 rocket and Dragon. A certified meteorologist, Eric lives in Houston.\n\n80 Comments\n\nComments\n\nForum view\n\nLoading comments...\n\nPrev story\n\nNext story\n\nMost Read\n\n1. [](https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/)\n\n1. An 8-year-old Linux kernel flaw gives attackers root access\n\n2. 2. SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas\n\n3. 3. NASA schedules emergency spacewalks for space station due to thermal issue\n\n4. 4. Ars Technica's top video games of 2026\n\n5. 5. Slate starts truck production, says deliveries will start in 2026",
+   "text_source": "firecrawl",
+   "images": [
+    "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-300x205.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2016/05/e.berger-45959.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-500x500.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "NASA",
+    "schedules",
+    "emergency"
    ],
    "searches": []
   },
@@ -508,7 +428,7 @@
    "url": "https://canaltech.com.br/inteligencia-artificial/da-conectividade-a-inteligencia-wi-fi-abraca-a-ia/",
    "published": "2026-12-23T22:00:00+00:00",
    "summary": "Da conectividade à inteligência: Wi-Fi abraça a IA A base instalada de dispositivos Wi-Fi em todo o mundo é de quase 13 bilhões de unidades, número que deve chegar a 14,2 bilhões em 2030, segundo dados da Wi-Fi Alliance , associação global que impulsiona a adoção e a evolução global desse padrão de rede sem fio. Mas as redes sem fio passam por um momento de inflexão, motivado pelas aplicações de i",
-   "score": 4.81,
+   "score": 3.87,
    "why": [
     "Tema de alto interesse"
    ],
@@ -533,7 +453,7 @@
    "url": "https://canaltech.com.br/smartphone/samsung-prepara-celular-para-mergulhos-que-pode-dispensar-camera-de-acao/",
    "published": "2026-12-23T20:09:31+00:00",
    "summary": "Samsung prepara celular para mergulhos que pode dispensar câmera de ação A Samsung pode transformar seus próximos celulares top de linha em uma alternativa mais prática para registrar mergulhos. Um código encontrado no aplicativo Expert RAW indica que a linha Galaxy S27 poderá ganhar gravação de vídeos debaixo d’água em até 4K a 60 quadros por segundo , ampliando as possibilidades do Modo Oceano (",
-   "score": 4.7,
+   "score": 3.76,
    "why": [
     "Tema de alto interesse"
    ],
@@ -560,7 +480,7 @@
    "url": "https://canaltech.com.br/carros/nao-sabe-qual-carro-comprar-ia-gratuita-ajuda-na-escolha/",
    "published": "2026-12-23T17:57:00+00:00",
    "summary": "Não sabe qual carro comprar? IA gratuita ajuda na escolha Escolher um carro novo ficou mais complicado com tantas marcas, tecnologias e opções de motorização. Para ajudar nessa decisão, uma plataforma brasileira aposta na inteligência artificial gratuita para recomendar modelos de acordo com o perfil de cada consumidor. Lançado em 17 de dezembro de 2026, o car.com.br permite que o usuário descreva",
-   "score": 4.56,
+   "score": 3.62,
    "why": [
     "Tema de alto interesse"
    ],
@@ -577,6 +497,60 @@
    "videos": [],
    "keywords": [
     "IA"
+   ],
+   "searches": []
+  },
+  {
+   "id": "queaplataformadeagentesdeiaconseguefazer",
+   "title": "O que é o Google Antigravity? Saiba o que a plataforma de agentes de IA consegue fazer",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/inteligencia-artificial/o-que-e-o-google-antigravity-saiba-o-que-a-plataforma-de-agentes-de-ia-consegue-fazer/",
+   "published": "2026-12-23T17:00:00+00:00",
+   "summary": "O que é o Google Antigravity? Saiba o que a plataforma de agentes de IA consegue fazer O Google Antigravity é uma plataforma de desenvolvimento com agentes de inteligência artificial que oferece acesso gratuito a desenvolvedores individuais e planos específicos para empresas e organizações. Agora, o serviço também conta com aplicativos para Android e iOS, que ajudam a acompanhar tarefas, orientar ",
+   "score": 3.56,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/L6YKHtUpw8RIZ3XF1YKiwubMUOk=/1200x675/smart/filters:format(webp):quality(85)/1c6d04a6-9fd3-482b-89cd-cce9367c75aa.png",
+   "text": "O que é o Google Antigravity? Saiba o que a plataforma de agentes de IA consegue fazer O Google Antigravity é uma plataforma de desenvolvimento com agentes de inteligência artificial que oferece acesso gratuito a desenvolvedores individuais e planos específicos para empresas e organizações. Agora, o serviço também conta com aplicativos para Android e iOS, que ajudam a acompanhar tarefas, orientar agentes e aprovar alterações pelo celular, mesmo longe do computador. A ferramenta também tem versões para web e desktop, compatíveis com macOS, Windows, Linux e dispositivos Googlebook. O aplicativo funciona como uma central de controle para agentes que trabalham na máquina do usuário ou em ambientes na nuvem. A tela inicial mostra o andamento de cada atividade e envia notificações quando uma tarefa termina ou precisa de alguma decisão. A proposta atende tanto a desenvolvedores profissionais , que trabalham com grandes bases de código, quanto a pessoas interessadas em vibe coding . A plataforma também oferece recursos para atividades de áreas como design, finanças, operações, gerenciamento de produtos e pesquisa científica. O que é o Google Antigravity? O Google Antigravity é uma plataforma de desenvolvimento baseada em agentes autônomos de IA. Com ela, o usuário pode delegar tarefas de programação, criar aplicações e automatizar processos que envolvem várias etapas. O ecossistema tem cinco componentes principais: Antigravity App : centraliza o gerenciamento de vários agentes locais em paralelo, com opções para organizar conversas em projetos, trabalhar com diferentes espaços e programar mensagens para tarefas recorrentes; Antigravity CLI : oferece acesso aos agentes pelo terminal, com suporte à execução de comandos e ao gerenciamento de subagentes em segundo plano; Antigravity IDE : funciona como um ambiente de desenvolvimento integrado com ferramentas de IA para gerenciar agentes, gerar arquivos e analisar bases de código; Antigravity SDK : oferece ferramentas para prototipar agentes personalizados com scripts em Python, automatizar tarefas de engenharia de software e executar avaliações sobre a estrutura dos agentes do Antigravity; Antigravity Mobile , aplicativo para Android e iOS que possibilita acompanhar tarefas, revisar alterações e tomar decisões pelo celular ou tablet. O que o Google Antigravity consegue fazer? O Google Antigravity trabalha com programação, automação e gerenciamento de tarefas. A plataforma utiliza modelos avançados de inteligência artificial, incluindo opções da família Gemini, para executar atividades e lidar com diferentes etapas de um projeto. Veja abaixo as principais atividades que o recurso consegue fazer: 1. Controle de agentes à distância Um dos recursos mais interessantes do Antigravity é a possibilidade de acompanhar o trabalho da IA mesmo longe do computador. A plataforma oferece duas formas de execução: os agentes remotos , que trabalham em ambientes isolados gerenciados pelo Google, e o controle remoto , que mantém o processamento na máquina do usuário. No primeiro caso, os agentes continuam trabalhando mesmo quando o computador está desligado. Na segunda modalidade, tarefas mais pesadas ficam a cargo de uma estação de trabalho com macOS, Windows ou Linux, enquanto o usuário acompanha tudo pelo smartphone. O Antigravity também conta com integração ao Google Cloud por meio do plugin Google Cloud: Antigravity Apps. Com ele, desenvolvedores podem implantar, gerenciar e ampliar aplicações. O mercado de plugins também conecta os agentes a serviços do Google, como Gmail, Google Docs, Google Sheets e Google Slides. A interface do recurso também muda de acordo com o dispositivo usado. No celular, por exemplo, a navegação prioriza o uso com uma mão. Em tablets e aparelhos dobráveis, a tela ganha espaço para mostrar painéis lado a lado, como a conversa com o agente e as alterações feitas no código. 2. Supervisão e revisão de tarefas Não é porque um agente trabalha sozinho que o usuário precisa perder o controle do que acontece. O aplicativo mostra quais tarefas estão em andamento , quais foram concluídas e quais dependem de alguma intervenção. Um filtro chamado “Needs you” concentra as atividades que precisam de atenção. As notificações também ajudam a acompanhar o trabalho, pois o celular recebe alertas quando um agente termina uma tarefa ou precisa esclarecer alguma dúvida. Na hora de conferir o resultado, o recurso Review Changes mostra as alterações no código linha por linha , com destaque de sintaxe. O usuário também consegue consultar arquivos modificados e resultados de testes. Além disso, o usuário pode aprovar ou rejeitar comandos de terminal e verificações pré-push antes que os agentes executem essas ações, tanto em sessões locais quanto remotas. Caso uma tarefa fique pausada, também é possível desbloquear a execução rapidamente ou enviar novas instruções enquanto o agente ainda está trabalhando. A plataforma também aceita a conexão de repositórios do GitHub aos agentes remotos, que podem iniciar tarefas em projetos já existentes. No recurso, planos e documentos também podem ser abertos em tela cheia para receber comentários em trechos específicos . Já as listas de verificação mostram o avanço de cada atividade de forma mais simples do que os registros técnicos tradicionais. 3. Aplicações em desenvolvimento e outras áreas Apesar do foco em programação, o Google Antigravity também atende a atividades de outras áreas. No desenvolvimento frontend, por exemplo, os agentes trabalham integrados ao navegador para automatizar tarefas repetitivas e agilizar o desenvolvimento da experiência do usuário (UX). Em projetos full-stack, a ferramenta auxilia na construção de aplicações completas e na verificação do código. A ferramenta também pode entrar na rotina de manutenção de sistemas antigos , com tarefas de migração, otimização e correção de pendências técnicas. Na área de garantia de qualidade (QA), os agentes executam testes automatizados, identificam problemas e investigam as causas de incidentes. A atuação não fica restrita à engenharia de software. Os profissionais de dados podem usar a plataforma na criação de pipelines e consultas SQL , e as equipes de operações e arquitetura podem trabalhar com planejamento de sistemas corporativos e revisão de código. Há ainda aplicações em gerenciamento de produtos e projetos, vendas, finanças, marketing e design. Na pesquisa científica, os agentes podem apoiar simulações e previsões relacionadas a estruturas de proteínas. Se você gostou do conteúdo, talvez também se interesse por conferir “ Como criar apps com IA só conversando: 5 ideias para começar no Vibe Coding ”.",
+   "text_source": "rss",
+   "images": [
+    "https://tl.ctcdn.com.br/L6YKHtUpw8RIZ3XF1YKiwubMUOk=/1200x675/smart/filters:format(webp):quality(85)/1c6d04a6-9fd3-482b-89cd-cce9367c75aa.png",
+    "https://tl.ctcdn.com.br/RtmOcimRQQBhdQFHtJlNjW58VZw=/0x0/filters:format(webp):quality(85)/fc67ecdd-61e8-4948-bf27-5232a377e64a.jpg",
+    "https://tl.ctcdn.com.br/nd3XcX7-UsNBAuLo7urDvoOKiac=/0x0/filters:format(webp):quality(85)/1cd31de3-4678-4ea4-a123-05217ccdb68a.jpg",
+    "https://tl.ctcdn.com.br/tpB_pZZYyTlXemk7MyYuDhmPKeE=/0x0/filters:format(webp):quality(85)/3b9d73f6-03e6-4721-a23d-beb0f810d431.jpg",
+    "https://tl.ctcdn.com.br/vyrrHBJ4m8hjnrHsrGjxpVNQZ44=/0x0/filters:format(webp):quality(85)/5c91f6dd-60cd-4092-ad08-2032e3676701.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "Google",
+    "Antigravity",
+    "Saiba"
+   ],
+   "searches": []
+  },
+  {
+   "id": "3metaentrepreneurlawsuitunredactedquotes",
+   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "published": "2026-12-24T13:08:03+00:00",
+   "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+   "score": 3.52,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "text": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing , which was analyzed by Jason Kint. One acknowledged that \"we are disintermediating websites,\" while another flagged the risk that \"[w]e drive traffic away from publishers' links.\" One employee put it bluntly: \"Value to users is in opposition to value to publishers.\" Entrepreneur alleges that Meta … Read the full story at The Verge.",
+   "text_source": "rss",
+   "images": [
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+   ],
+   "videos": [],
+   "keywords": [
+    "AI"
    ],
    "searches": []
   }
