@@ -1,51 +1,51 @@
 {
- "generated_at": "2026-12-23T16:08:26.697597+00:00",
+ "generated_at": "2026-12-24T01:00:56.569474+00:00",
  "trends": [
   {
-   "term": "aeronave",
-   "traffic": 500
-  },
-  {
-   "term": "luisa arraes",
+   "term": "orlando magic",
    "traffic": 200
   },
   {
-   "term": "taxista",
-   "traffic": 200
-  },
-  {
-   "term": "ipca-15",
+   "term": "marco aurélio de carvalho",
    "traffic": 500
   },
   {
-   "term": "paulo guedes",
+   "term": "ministério da saúde",
    "traffic": 1000
   },
   {
-   "term": "galaxy fit 4",
-   "traffic": 200
-  },
-  {
-   "term": "zamalek",
+   "term": "serie harry potter",
    "traffic": 100
   },
   {
-   "term": "al-ahli saudi - al-nassr",
+   "term": "anne hathaway",
    "traffic": 200
   },
   {
-   "term": "premio da mega sena da virada 2026",
+   "term": "avalanche",
+   "traffic": 100
+  },
+  {
+   "term": "grizzlies x raptors",
+   "traffic": 500
+  },
+  {
+   "term": "bucks x timberwolves",
    "traffic": 200
   },
   {
-   "term": "tribunal",
-   "traffic": 200
+   "term": "quina 7194",
+   "traffic": 1000
+  },
+  {
+   "term": "letícia spiller",
+   "traffic": 1000
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 241,
-  "used_today": 7,
+  "used": 247,
+  "used_today": 13,
   "daily_allowance": 62
  },
  "sources": [
@@ -82,13 +82,13 @@
   {
    "name": "ScienceDaily",
    "feed": "https://www.sciencedaily.com/rss/top/technology.xml",
-   "count": 3,
+   "count": 6,
    "ok": true
   },
   {
    "name": "Popsci",
    "feed": "https://www.popsci.com/feed/",
-   "count": 15,
+   "count": 16,
    "ok": true
   },
   {
@@ -106,13 +106,13 @@
   {
    "name": "Techcrunch",
    "feed": "https://techcrunch.com/feed/",
-   "count": 20,
+   "count": 15,
    "ok": true
   },
   {
    "name": "Technologyreview",
    "feed": "https://www.technologyreview.com/feed",
-   "count": 6,
+   "count": 8,
    "ok": true
   },
   {
@@ -149,39 +149,259 @@
  "manual": [],
  "stories": [
   {
-   "id": "axyfit4erevelaprecoevisualdanovapulseira",
-   "title": "Loja dá spoiler do Galaxy Fit 4 e revela preço e visual da nova pulseira",
+   "id": "artavoltarcomoharrypotternaotenhovontade",
+   "title": "Daniel Radcliffe descarta voltar como Harry Potter: \"Não tenho vontade\"",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/smartwatch/loja-da-spoiler-do-galaxy-fit-4-e-revela-preco-e-visual-da-nova-pulseira/",
-   "published": "2026-12-23T12:59:56+00:00",
-   "summary": "Loja dá spoiler do Galaxy Fit 4 e revela preço e visual da nova pulseira A Galaxy Fit 4 apareceu antes de um anúncio oficial da Samsung em uma loja do Azerbaijão. A Baku Electronics já exibe imagens da pulseira, informações técnicas e até uma opção para adicionar o produto ao carrinho, antecipando detalhes da próxima geração do acessório. As fotos mostram uma versão preta, com corpo retangular de ",
-   "score": 10.36,
+   "url": "https://canaltech.com.br/entretenimento/daniel-radcliffe-descarta-voltar-como-harry-potter-nao-tenho-vontade/",
+   "published": "2026-12-23T15:24:00+00:00",
+   "summary": "Daniel Radcliffe descarta voltar como Harry Potter: \"Não tenho vontade\" O ator Daniel Radcliffe (Truque de Mestre: 2º Ato e Weird: The Al Yankovic Story) afirmou que não deseja voltar ao papel de Harry Potter na peça teatral Harry Potter e a Criança Amaldiçoada — que funciona como sequência oficial dos livros e filmes. Após o retorno de Rupert Grint (Batem à Porta e Ebenezer e os Fantasmas de Nata",
+   "score": 8.4,
    "why": [
-    "Em alta no Google: galaxy fit 4",
-    "Tema de alto interesse"
+    "Em alta no Google: serie harry potter"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/beHtDImolmat2I3KufhL-kh3W_w=/1200x675/smart/filters:format(webp):quality(85)/683cca27-2ea8-4635-9321-b77083070be6.jpeg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Smartwatch\n\n# Loja dá spoiler do Galaxy Fit 4 e revela preço e visual da nova pulseira\n\nPor João Melo \\| 23/12/2026 às 09:59\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/683cca27-2ea8-4635-9321-b77083070be6.jpeg)Divulgação/Seven Space\n\nA **Galaxy Fit 4** apareceu antes de um anúncio oficial da Samsung em uma loja do Azerbaijão. A _Baku Electronics_ já exibe imagens da pulseira, informações técnicas e até uma opção para adicionar o produto ao carrinho, antecipando detalhes da próxima geração do acessório.\n\nContinua após a publicidade\n\nAs fotos mostram uma versão preta, com **corpo retangular de cantos arredondados e pulseira de silicone**. O visual mantém a proposta mais discreta da linha Fit, com uma tela vertical que ocupa boa parte da parte frontal e construção compacta para o uso diário.\n\n- ⌚ Veja as melhores promoções de relógios inteligentes no WhatsApp do CT Ofertas\n\nA listagem também ajuda a dimensionar o que a Samsung prepara para a nova geração. Entre os dados divulgados estão uma tela AMOLED maior, **bateria de 237 mAh** e resistência à água de até 5 ATM, além de um peso de 17,4 gramas.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nMas o anúncio da _Baku Electronics_ não é o único sinal de que o lançamento pode estar próximo. O acessório também foi colocar à venda na varejista _Seven Space_, também no Azerbaijão, com imagens e especificações semelhantes.\n\n## Galaxy Fit 4 terá tela AMOLED de 1,7 polegada\n\nDe acordo com a ficha técnica publicada pela _Baku Electronics_, a Galaxy Fit 4 terá **painel AMOLED de 1,7 polegada**, com resolução de 428 x 258 pixels. A pulseira também aparece com 32 MB de memória RAM, enquanto o **corpo mede 43,5 x 28,4 x 9,9 mm**.\n\nA construção inclui pulseira de silicone substituível, enquanto a tela oferece suporte à exibição de notificações do celular. A ficha ainda indica conectividade Bluetooth, mas **não menciona suporte a Wi-Fi**.\n\nA loja também informa que o pacote inclui um carregador e oferece garantia de um ano. Apesar da quantidade de detalhes, a página **não revela qual será o processador utilizado pela pulseira.**\n\nA presença do produto em lojas e a possibilidade de compra sugerem que a estreia comercial pode estar próxima. Ainda assim, a Samsung **não confirmou oficialmente a Galaxy Fit 4**, nem divulgou uma data para o lançamento em outros mercados.\n\nContinua após a publicidade\n\nA Baku Electronics lista a Galaxy Fit 4 por **159,99 manats azerbaijanos (cerca de R$ 532 na cotação atual)**, com opção de adicionar o produto ao carrinho. A oferta promocional aparece válida até 31 de dezembro de 2026.\n\nE você, na dúvida se vale trocar um smartwatch por uma smartband? O **Canaltech** testou os dois modelos em rotinas reais para te ajudar.\n\n### Fonte\n\nSamMobile\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "image": "https://tl.ctcdn.com.br/vkRIriPm05quDAaWJ7cTtJ0ogGE=/1200x675/smart/filters:format(webp):quality(85)/452e3313-48cd-4f48-812f-1370cd6ffa57.jpg",
+   "text": "Home\n\nNotícias\n\nTudo sobre Entretenimento\n\n# Daniel Radcliffe descarta voltar como Harry Potter: \"Não tenho vontade\"\n\nPor Diego Corumba \\| 23/12/2026 às 12:24\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/452e3313-48cd-4f48-812f-1370cd6ffa57.jpg)Reprodução/Warner Bros. Pictures\n\nO ator **Daniel Radcliffe** (Truque de Mestre: 2º Ato e Weird: The Al Yankovic Story) afirmou que não deseja voltar ao papel de Harry Potter na peça teatral **Harry Potter e a Criança Amaldiçoada** — que funciona como sequência oficial dos livros e filmes.\n\nContinua após a publicidade\n\nApós o retorno de **Rupert Grint** (Batem à Porta e Ebenezer e os Fantasmas de Natal) e **Tom Felton**(The Flash e Planeta dos Macacos: A Origem) aos personagens Ron Weasley e Draco Malfoy, respectivamente, o britânico foi questionado durante o **Sam Roberts Show** e disse com clareza que não fará o mesmo:\n\n> “Não, estou bem. Estou muito, muito feliz por Tom e Rupert. Tom se divertiu muito fazendo isso. Mas eu não quero ser Harry de novo. Eu não tenho essa vontade”, crava Radcliffe.\n\nAlém disso, ele reforçou que não tem a curiosidade de ver o espetáculo, ainda que tenha “ouvido falar que é ótimo”. Na prática, o artista que viveu o bruxo Harry Potter por uma década — da infância à vida adulta — quer se afastar ao máximo do personagem.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nDaniel Radcliffe já afirmou anteriormente que não sabe se assistirá ao novo seriado da **HBO** e que evitará contar ao filho sobre o seu passado como o Menino que Sobreviveu “o máximo que puder”. Porém, ele enviou uma carta a **Dominic McLaughlin** — astro mirim que viverá o bruxo na próxima série — com conselhos e encorajamento.\n\n## Por que Daniel Radcliffe quer distância da franquia?\n\nAlém de ter sido marcado pelo papel na franquia cinematográfica, há outro agravante em sua relação com a saga: as polêmicas ao redor de **J.K. Rowling**. A autora se posiciona ativamente contra os direitos de pessoas trans e a comunidade LGBTQIAPN+, o que fez muitos fãs se afastarem do Mundo Mágico.\n\nO ator admite que até a ideia de assistir ao espetáculo não parece boa do seu ponto de vista:\n\n> “Sinto que me sentar na plateia repleta de fãs de Harry Potter empolgados, me observando assistir à obra, não é meu conceito de uma noite relaxante”, detalha Radcliffe.\n\nEm coletiva de Harry Potter, showrunner e atores explicam como série da HBO vai expandir os livros. A produção foi um dos grandes destaques da CCXP 2026 ao lado de Vingadores: Doutor Destino.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/beHtDImolmat2I3KufhL-kh3W_w=/1200x675/smart/filters:format(webp):quality(85)/683cca27-2ea8-4635-9321-b77083070be6.jpeg",
-    "https://tl.ctcdn.com.br/t8r7mg2Pj8F1CKbCbpQtYrwv9ww=/216x0/89a7f658-cd5f-4037-8cf8-ceb3ae06150d.png",
-    "https://tl.ctcdn.com.br/nf2vCtTkfJeDu0_2_3trtI_5Ft0=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/vkRIriPm05quDAaWJ7cTtJ0ogGE=/1200x675/smart/filters:format(webp):quality(85)/452e3313-48cd-4f48-812f-1370cd6ffa57.jpg",
+    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
+    "https://tl.ctcdn.com.br/bFkRVvQogvCCgqRoYOslRnZnrPY=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "Galaxy",
-    "Fit",
-    "4"
+    "Radcliffe",
+    "Harry",
+    "Potter"
    ],
    "searches": [
-    "galaxy fit 4",
-    "galaxy fit 4 samsung",
-    "galaxy fit 4 review",
-    "galaxy fit 4 unboxing",
-    "galaxy fit 4 pro",
-    "galaxy fit 4 vs huawei band 11"
+    "radcliffe harry potter",
+    "daniel radcliffe harry potter scene",
+    "daniel radcliffe harry potter and the goblet of fire",
+    "grito daniel radcliffe harry potter",
+    "daniel radcliffe harry potter",
+    "daniel radcliffe harry potter interview"
+   ]
+  },
+  {
+   "id": "ntregaprimeirocybercabaclienteparticular",
+   "title": "Tesla entrega primeiro Cybercab a cliente particular",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/23/carros-e-tecnologia/tesla-entrega-primeiro-cybercab-a-cliente-particular/",
+   "published": "2026-12-23T23:41:46+00:00",
+   "summary": "Tesla entrega primeiro Cybercab a cliente particular nos EUA, enquanto autoridades investigam a segurança do robô-táxi sem volante e pedais O post Tesla entrega primeiro Cybercab a cliente particular apareceu primeiro em Olhar Digital .",
+   "score": 7.32,
+   "why": [
+    "2 sites cobrindo",
+    "Tema de alto interesse"
+   ],
+   "also_in": [
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/forbes-tech/2026/12/tesla-entrega-primeiro-cybercab-vendido-a-cliente-particular-nos-eua/"
+    }
+   ],
+   "image": "",
+   "text": "# Tesla entrega primeiro Cybercab a cliente particular\n\nA Tesla realizou a primeira entrega de um **Cybercab a um cliente particular**. O anúncio foi feito pelo CEO da companhia, Elon Musk, na quarta-feira (23), na rede social X. O veículo foi recebido por Matt Holm, fundador do Tesla Owners Club de Austin, no Texas, nos Estados Unidos.\n\nContinua após a publicidade\n\nA entrega representa a primeira venda do **robô-táxi de dois lugares**, que não possui volante nem pedais, para um comprador externo à empresa. A comercialização ocorre enquanto autoridades federais dos Estados Unidos investigam se o modelo atende aos requisitos de segurança veicular exigidos no país.\n\n## **Primeiro Cybercab chega às mãos de um comprador**\n\nHolm publicou no X um vídeo que mostra o Cybercab chegando à sua residência para a entrega. O veículo havia sido apresentado pela Tesla em 2024 e começou a operar comercialmente em Austin neste ano.\n\nLeia também\n\n- \\\n**Washington trava projeto de robotáxis e preocupa empresas dos EUA** \\\n\\\nVeículos e Tecnologia4 min\n- \\\n**Família processa Tesla após acidente fatal nos Estados Unidos** \\\n\\\nVeículos e Tecnologia3 min\n- \\\n**Dell 14 em vídeo: notebook leve da Dell para trabalhar e estudar** \\\n\\\nLounge Dell5 min\n\nTwitter Embed\n\nVisite este post no X\n\nMatt Holm\n\n@MattHolm3\n\nSeguir\n\nVisualizar no X\n\nArrived!\n\nNão foi possível reproduzir a mídia.\n\nAtualizar\n\n4:57 PM · 23 de dez de 2026\n\nInformações e privacidade no X Ads\n\n17,3 mil Responder\n\nCopiar link\n\nLer 978 respostas\n\nO modelo utiliza o sistema de direção autônoma **Full Self-Driving (FSD)**, desenvolvido pela Tesla, e uma tecnologia baseada exclusivamente em câmeras para interpretar o ambiente ao redor. A proposta é permitir o transporte de passageiros sem a necessidade de um motorista humano.\n\nA empresa está comercializando o Cybercab para um grupo selecionado de compradores particulares por **US$ 29.990**, além de uma assinatura mensal de US$ 299. No entanto, os proprietários não podem utilizar o veículo livremente em qualquer região.\n\nA circulação está limitada às áreas autorizadas para o serviço de robotáxis da Tesla. Entre os locais aprovados estão Austin, Dallas e Miami.\n\n## **Órgão federal investiga segurança do veículo**\n\nA entrega acontece em meio a uma investigação da Administração Nacional de Segurança no Trânsito Rodoviário dos Estados Unidos (NHTSA, na sigla em inglês). O órgão anunciou a abertura do procedimento poucas horas depois do início das operações do Cybercab em Austin.\n\nO principal ponto de atenção envolve as exigências das **Normas Federais de Segurança de Veículos Automotores (FMVSS)**. As regras determinam a presença de controles manuais, como pedais de freio, além de equipamentos como retrovisores internos e laterais.\n\nComo o Cybercab foi projetado sem volante e pedais, sua conformidade com essas exigências está sob análise. A NHTSA informou que pretende examinar o processo e os dados técnicos utilizados pela Tesla para certificar o veículo, além de outras questões relacionadas ao modelo.\n\n## **Tesla começa vendas após promessa de Elon Musk**\n\nA comercialização do Cybercab para clientes particulares acontece dois meses depois de a Tesla afirmar, durante uma teleconferência de resultados financeiros, que começaria a vender o veículo até o fim de 2026.\n\nNa ocasião, a empresa explicou que iniciaria as entregas em pequena escala e ampliaria a operação gradualmente, conforme adquirisse experiência com processos de entrega, propriedade e gerenciamento de frotas de veículos autônomos.\n\nMusk também afirmou que o Cybercab foi desenvolvido para funcionar como um veículo de transporte por aplicativo, e não como um automóvel destinado à propriedade individual.\n\nContinua após a publicidade\n\nA iniciativa acompanha mudanças na estrutura de atendimento da Tesla. Segundo uma reportagem recente do _The Wall Street Journal_, a companhia está adaptando seus centros de serviço e entrega para priorizar o veículo autônomo.\n\nAs alterações incluem a instalação de **Superchargers exclusivos para o Cybercab**, que não poderão ser utilizados pelos atuais proprietários de outros veículos da marca.\n\nAna Luiza Figueiredo\n\nAna Figueiredo é editora de tecnologia do Olhar Digital. É formada em Jornalismo pela Universidade Federal de Uberlândia (UFU).\n\nVer todos os artigos →",
+   "text_source": "firecrawl",
+   "images": [
+    "https://olhardigital.com.br/wp-content/uploads/2024/10/cybercab.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/robotaxi-waymo.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/tesla-model-3.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/11/Dell_14-3-2-scaled.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2022/10/analuiza-150x150.png"
+   ],
+   "videos": [],
+   "keywords": [
+    "Cybercab"
+   ],
+   "searches": [
+    "cybercab",
+    "cybercab tesla",
+    "cybercab robotaxi",
+    "cybercab austin",
+    "cybercab cleaning",
+    "cybercab ride"
+   ]
+  },
+  {
+   "id": "news1062395spacexstarlinkukraineslowdown",
+   "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+   "published": "2026-12-23T21:40:44+00:00",
+   "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial […]",
+   "score": 6.49,
+   "why": [
+    "2 sites cobrindo",
+    "Tema de alto interesse"
+   ],
+   "also_in": [
+    {
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+    }
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STKB355_SPACEX_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "text": "# SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’\n\nNow SpaceX says its contract with the US Air Force was to provide Ukraine Starlink lines for land and sea use only.\n\nNow SpaceX says its contract with the US Air Force was to provide Ukraine Starlink lines for land and sea use only.\n\nbyRichard Lawler\n\nDec 23, 2026, 4:40 PM EST\n\n5Comments (All New)\n\nImage: Cath Virginia / The Verge, Getty Images\n\nPart Of\\\n\\\nRussia invades Ukraine: the latest news on connectivity, cryptocurrency, and more\\\n\\\nsee all updates\n\n[](https://www.theverge.com/authors/richard-lawler)\n\nRichard Lawleris a senior editor following news across tech, culture, policy, and entertainment. He joined The Verge in 2021 after several years covering news at Engadget.\n\nWithout providing answers about whether it was Elon Musk, who tweeted that “Truth is the first casualty in war,” or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how.\n\nIts post explains the commercial Starlink service as separate from the Space Data Network the US government operates for uses including military applications using government-owned Starshield satellites, but says that while that network is being built, it has allowed government use of Starlink under specific contracts for “Starshield Roaming,” including a deal allocating 3,500 lines of US Air Force-managed service for Ukraine for land and sea uses, but not aircraft.\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\n### Related\n\n- Elon Musk’s dangerous grip on outer space\n- President Trump reportedly called Elon to lift Ukraine Starlink restrictions.\n- Elon Musk says Ukraine’s military violated Starlink’s terms of service\n\nIt says that in October, it found that those “Ukraine Group Service Plan” lines could be being used for drone warfare, and afterward found that “unauthorized drone use on the lines had been extensive,” in addition to operations using commercial Starlink minis bought at retail. Now it acknowledges that it changed the speed of all Starlink-based communication to 80mph, in addition to “minor adjustments” for civilian lines subject to lower speed limits, “but quickly and voluntarily lifted the 80-mph limit on UGSP lines there, beyond the contract, to protect Ukrainian civilians.”\n\nSubscribe to The Vergeto continue reading.\n\n## More in: Russia invades Ukraine: the latest news on connectivity, cryptocurrency, and more\n\nElon Musk tries to explain what’s going on with Ukraine and Starlink\n\nJay PetersNov 1831\n\nElon Musk says Ukraine’s military violated Starlink’s terms of service\n\nEmma RothOct 2740\n\nPresident Trump reportedly called Elon to lift Ukraine Starlink restrictions.\n\nJay PetersOct 227\n\n## Most Popular\n\nMost Popular\n\n1. Claude is refusing to do a ton of math now\n\n2. Google admits AI search is making ‘far fewer people’ visit websites\n\n3. Mathematicians challenge OpenAI to show its receipts\n\n4. Cheap stuff that doesn’t suck, take 4\n\n5. No human in the loop\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\\\n\\",
+   "text_source": "firecrawl",
+   "images": [
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STKB355_SPACEX_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STKB355_SPACEX_C.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STKB355_SPACEX_C.jpg?quality=90&strip=all&crop=0.95588235294118%2C0%2C98.088235294118%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/RICHARD_BLURPLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
+    "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
+   ],
+   "videos": [],
+   "keywords": [
+    "Starlink",
+    "Ukraine"
+   ],
+   "searches": [
+    "starlink ukraine",
+    "starlink ukraine elon musk",
+    "starlink ukraine trump",
+    "starlink ukraine hindi",
+    "starlink ukraine fox news",
+    "starlink ukraine fox"
+   ]
+  },
+  {
+   "id": "ouscybercabprivatedeliveryaustinmkbhdbet",
+   "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+   "published": "2026-12-23T21:15:48+00:00",
+   "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomously […]",
+   "score": 6.47,
+   "why": [
+    "2 sites cobrindo",
+    "Tema de alto interesse"
+   ],
+   "also_in": [
+    {
+     "source": "Techcrunch",
+     "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+    }
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/HaP6QUwbsAAtafc.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "text": "# Tesla delivers first steering-wheel-less Cybercab to private buyer\n\nTo win a hair-shaving bet with MKBHD before 2027, Tesla drove a $29,995 Cybercab straight to an Austin real estate agent’s home.\n\nTo win a hair-shaving bet with MKBHD before 2027, Tesla drove a $29,995 Cybercab straight to an Austin real estate agent’s home.\n\nbyAndrew J. Hawkins\n\nDec 23, 2026, 4:09 PM EST\n\n35Comments (All New)\n\nImage: Tesla\n\nPart Of\\\n\\\nTesla’s Cybercab robotaxi rollout: the biggest news and announcements\\\n\\\nsee all updates\n\n[](https://www.theverge.com/authors/andrew-j-hawkins)\n\nAndrew J. Hawkinsis transportation editor with 10+ years of experience who covers EVs, public transportation, and aviation. His work has appeared in The New York Daily News and City & State.\n\nTrinity Player\n\nListen now\n\nListen to this article now\n\n3 min listen\n\n**Powered by** Trinity Audio\n\nEnglishDeutschFrançaisEspañol中文Italiano\n\n1.0x\n\n0.50.60.70.80.91.01.11.21.31.41.51.61.71.81.92.0\n\nA Tesla Cybercab drove itself to real estate agent Matt Holm’s home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner’s home, the Cybercab is only the second vehicle to deliver itself autonomously — even though Tesla had once promised this would be a common practice by now. The company had been racing against the clock in order to win a bet against YouTuber Marques “MKBHD” Brownlee, who had said he would shave his head if Tesla delivered a Cybercab to a private owner for less than $30,000 before 2027.\n\nBut the usefulness of a two-seat Tesla that lacks traditional controls, can’t operate outside the company’s robotaxi service area, requires a $299-a-month autonomy subscription to work, can’t be used for commercial purposes, and can’t be resold isn’t immediately clear. Holm, who is the founder of the Tesla Owners Club of Austin, has said on X that he plans on using the Cybercab to shuttle clients around Austin — despite whether that conflicts with Tesla’s prohibition against commercial uses. Holm didn’t respond to questions sent on X, including whether Tesla granted him a waiver to use the Cybercab for work.\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\n> Arrived! pic.twitter.com/8vTTqO9Duy\n>\n> — Matt Holm (@MattHolm3) December 23, 2026\n\nImmediately after taking delivery of the Cybercab, Holm had to pull out an onscreen touchscreen joystick to “drive” the car into his driveway at a walking speed of up to 2 mph — before celebrating with a Boring Company Flamethrower.\n\n> It’s not a party, if you don’t break out the flame thrower! pic.twitter.com/XF03qgOhTm\n>\n> — Matt Holm (@MattHolm3) December 23, 2026\n\nThe Cybercab’s delivery would seem to satisfy Elon Musk’s promise to begin selling the driverless vehicle to private owners for $29,995 “before 2027” — technically. It’s unclear how many people have received invitations from Tesla to buy a Cybercab. In recent months, Musk also clearly was motivated to reach the milestone to win the bet against Brownlee, with Musk going so far as to mention during the company’s annual shareholder meeting.\n\nAccording to the _Wall Street Journal_, Brownlee is also expected to take delivery of a Cybercab in Austin before the new year. Hours before Holm received his Cybercab, Brownlee posted a photo of a gold hair trimmer on X, saying, “Got my Cybercab VIN for ‘delivery’ next week.” The only two identified buyers of Cybercabs have been Holm and Brownlee.\n\nThis isn’t the first time Tesla has delivered a car autonomously to a customer. The company first performed the stunt in June 2025 — but never again. Musk has long promised that Teslas would eventually deliver themselves autonomously from factories to customers.\\`\n\nOf course, the entire economic pitch of the Cybercab was that owners could send their cars out to earn money on Tesla’s ride-hailing network while they slept or worked. But the initial contract terms strictly limit the vehicle to personal, non-commercial use — meaning no Uber, no DoorDash, and no putting it on Tesla’s own Robotaxi network to offset that $299 monthly fee.\n\nThere are many unanswered questions around putting a car with zero traditional human fallback controls into private hands, especially while Tesla’s broader Robotaxi fleet continues to face scrutiny on public roads.\n\n35 Comments\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Andrew J. Hawkins\n\n## More in: Tesla’s Cybercab robotaxi rollout: the biggest news and announcements\n\nTesla Cybercabs suspended in Round Rock, Texas, following highway crash.\n\nJess WeatherbedDec 178\n\nLong wait times reported after launch of Tesla Cybercab in Miami.\n\nAndrew J. HawkinsDec 1121\n\nEven Tesla’s former head of investor relations thinks the Cybercab deal ‘doesn’t make much sense.’\n\nAndrew J. HawkinsNov 1717\n\n## Most Popular\n\nMost Popular\n\n1. Claude is refusing to do a ton of math now\n\n2. Google admits AI search is making ‘far fewer people’ visit websites\n\n3. No human in the loop\n\n4. Mathematicians challenge OpenAI to show its receipts\n\n5. Cheap stuff that doesn’t suck, take 4\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\\\n\\\n\n## More in Transportation\n\nThe US is supercharging car dependency\n\nRivian thinks it can shrink Tesla’s self-driving lead — here’s how\n\nTesla spent 2026 quietly quitting the car business\n\nAvride’s delivery robots are taking over Jersey City — your town could be next\n\nDetroit can’t hide from Chinese cars forever\n\nTesla gets the green light for FSD rollout in Europe\n\nThe US is supercharging car dependency\n\nAndrew HawkinsDec 20152\n\nRivian thinks it can shrink Tesla’s self-driving lead — here’s how\n\nAndrew J. HawkinsDec 1849\n\nTesla spent 2026 quietly quitting the car business\n\nAndrew J. HawkinsDec 17126\n\nAvride’s delivery robots are taking over Jersey City — your town could be next\n\nAndrew J. HawkinsDec 164\n\nDetroit can’t hide from Chinese cars forever\n\nAndrew J. HawkinsDec 16175\n\nTesla gets the green light for FSD rollout in Europe\n\nJess WeatherbedDec 1511\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\n\n## Top Stories\n\n7:00 AM EST\n\nNo human in the loop: the bleak reality inside an ‘AI-driven’ school\n\n10:13 AM EST\n\nClaude is refusing to do a ton of math now\n\n10:00 AM EST\n\nWerwulf is Robert Eggers’ nastiest nightmare yet\n\n7:30 AM EST\n\nMeta is glasslighting me on smart glasses privacy\n\nPartner Content From\n\nThis advertising content was produced in collaboration between Vox Creative and our sponsor, without involvement from Vox Media editorial staff.\n\n[](https://www.theverge.com/)\n\n# Tether’s plan to close the 100x AI intelligence gap\n\nFree, localized AI tools can act as a bulwark against global inequality, especially in emerging markets.\n\nbyBlake Rong\n\nDec 1, 2026, 11:39 AM EST\n\nPhoto courtesy of Tether\n\nPhoto courtesy of Tether\n\nFirst, Tether brought basic financial stability to emerging markets by creating and running the most successful stablecoin on the market. Now, Tether AI Research is expanding into AI infrastructure, leading new developments in AI efficiency that allow users to access models from a smart device anywhere.\n\n“I always think \\[about\\] how technology should be designed to support humans in their worst moments, not in their best moments,” says Tether CEO Paolo Ardoino. “It’s easy to design technology that works perfectly when everything is fine, but technology should be the thing that helps us humans. I keep thinking about how, again, technology is truly designed to help humanity and society.”\n\nForemost among Tether’s AI research is QVAC SDK: a highly efficient modular Software Development Kit designed to run anywhere without being tied to cloud-based platforms. QVAC focuses on “Edge AI,” allowing models to run locally on devices like smartphones to ensure privacy and reduce latency.\n\nThe goal of QVAC is to be open-source and accessible to developers, who can code within existing or new applications, while incorporating AI functionalities that range from optical character recognition (OCR) and a standard large language model (LLM) to text-to-speech and vice versa. This SDK uses one coding style within a single interface, resilient across every hardware package.\n\nTo demonstrate the potential of its AI models, Tether first developed QVAC MedPsy to answer everyday medical questions and deliver advanced reasoning capabilities. With the ability to run entirely offline, it keeps patient data secure on one’s own device to mitigate the concerns of a data breach that comes with uploading to a digital cloud. MedPsy was designed to specialize in one field: By focusing entirely on healthcare and medical-related queries, it’s faster and more streamlined than a much larger model that tries to know everything. And it reaches the level of models two to seven times bigger not by taking up valuable storage space, but through careful training on high-quality medical data.\n\nQVAC builds off the principles that have informed Tether’s success: Its fully open-source Wallet Development Kit (WDK) streamlines the process of creating and deploying stablecoin wallets that can be integrated anywhere. Similarly, QVAC runs, learns, and evolves locally on any device you own: smartphones, laptops, smart-glasses, brain-computer interfaces, desktop PCs, mainframes. That portability and versatility could make a world of difference for emerging markets.\n\n## **How AI translation apps can break down key economic barriers**\n\nFor too long, certain populations across the globe have been excluded from the promise of global economic growth. One of the key barriers that Tether identified is in Africa, where, according to a 2025 report from UNESCO, AI could generate $1.2 trillion for Africa’s economy by 2030 — equivalent to six percent of the continent’s overall GDP. This economic inclusion begins with language translation: Many of the most popular and effective translation models are primarily trained for Asian and European languages.\n\nQVAC TranslatePsy-AfriSLM is Tether’s AI model that addresses this lack of direct translation between localized languages and those used in international commerce. Not only does it encompass 19 languages spoken by over 50 percent of the African population — including Hausa, Yoruba, Swahili, Amharic, and Zulu — but it also runs on ordinary smartphones with no online connection necessary.\n\nSimilarly, QVAC TranscribePsy was built to support speech recognition on laptops across 25 European languages (and eight languages on smartphones), supporting dictation, voice notes, captions, and transcription — all supported without an online connection. Where most traditional AI cloud services depend on reliable connections and digital payment systems, Tether QVAC is meant to be accessible offline, and for free, running off the smartphones that many people already own and rely on.\n\n“Language should not determine who can benefit from artificial intelligence,” says Ardoino. “Open translation models like these are a step toward a future where education and AI tools reach hundreds of millions of people who have neither reliable connectivity nor access to expensive systems.”\n\n## **How AI can prevent further economic instability**\n\nArdoino sees this investment in AI research as key to unlocking its potential for a global audience — lifting them out of the “100x Intelligence Gap” that threatens to widen global inequality tenfold.\n\nToday’s centralized, subscription-based AI could cost $20/month or more, a high cost for populations with average earnings of $80–$100/month.\n\nConversely, Tether leverages its existing global distribution channels to provide AI tools for free: “Half of the population of the world has access to financial services and AI because they can pay for a subscription,” says Ardoino. “On the other side, you have the half of the population that does not have access to basic financial services… The gap will become 100 times bigger because as people need stable currency, they need access to intelligence tools that will help them throughout their life, that support them, and that will make them part of this digital revolution.”\n\nDecentralizing AI means freeing it from the prohibitive costs, data centers, and consumptive hardware infrastructure that power conventional AI tools. From medical AI models that outperform those from major tech companies to free AI translation models that can work offline while remaining small enough to run on a phone, Tether’s belief is that AI technology goes hand-in-hand with the future of finance.\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Blake Rong",
+   "text_source": "firecrawl",
+   "images": [
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/HaP6QUwbsAAtafc.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/HaP6QUwbsAAtafc.jpeg?quality=90&strip=all&crop=0%2C10.737777045019%2C100%2C78.524445909961&w=1200",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/HaP6QUwbsAAtafc.jpeg?quality=90&strip=all&crop=0%2C0.0061027706578827%2C100%2C99.987794458684&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/author_profile_images/195793/ANDREW_HAWKINS.0.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
+    "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&strip=all&crop=0%2C0.02498750624688%2C100%2C99.950024987506&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309066915.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TESLA.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/robot-jersey-03-medium.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/gettyimages-2284310215.jpg?quality=90&strip=all&crop=2.3504273504274%2C0%2C95.299145299145%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/gettyimages-2233586805.jpg?quality=90&strip=all&crop=0.002886836027713%2C0%2C99.994226327945%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&strip=all&crop=16.65%2C0%2C66.7%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309066915.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400"
+   ],
+   "videos": [],
+   "keywords": [
+    "Cybercab"
+   ],
+   "searches": [
+    "cybercab",
+    "cybercab tesla",
+    "cybercab robotaxi",
+    "cybercab austin",
+    "cybercab cleaning",
+    "cybercab ride"
+   ]
+  },
+  {
+   "id": "aiscarrosarenaultvailancarnobrasilem2027",
+   "title": "Quais carros a Renault vai lançar no Brasil em 2027?",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/carros/quais-carros-a-renault-vai-lancar-no-brasil-em-2027/",
+   "published": "2026-12-23T20:02:00+00:00",
+   "summary": "Quais carros a Renault vai lançar no Brasil em 2027? A Renault quer transformar 2027 em um ano importante para sua operação brasileira. Além de ampliar a oferta de modelos eletrificados , a fabricante terá novidades em segmentos nos quais ainda busca ganhar espaço, como o de picapes intermediárias. Uma parte dessa estratégia passa pela parceria com a Geely , que elevou os investimentos das empresa",
+   "score": 6.39,
+   "why": [
+    "2 sites cobrindo",
+    "Tema de alto interesse"
+   ],
+   "also_in": [
+    {
+     "source": "Canaltech",
+     "url": "https://canaltech.com.br/carros/brasil-atinge-marca-historica-em-vendas-de-carros-apos-12-anos/"
+    },
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/forbes-money/2026/12/carga-de-energia-no-brasil-deve-crescer-81-em-janeiro-sob-efeito-do-el-nino-preve-ons/"
+    },
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/forbes-money/2026/12/o-que-esperar-da-inflacao-em-2027/"
+    }
+   ],
+   "image": "https://tl.ctcdn.com.br/9jnI9G1qv_SlwYVVLrgyB0rA9FI=/1200x675/smart/filters:format(webp):quality(85)/3c3b3809-bbd7-4827-aec8-6d49b6ca685c.jpg",
+   "text": "Home\n\nNotícias\n\nTudo sobre Carros\n\n# Quais carros a Renault vai lançar no Brasil em 2027?\n\nPor Paulo Amaral \\| 23/12/2026 às 17:02\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctauto/ \"CT Auto\")\n\n:quality(85)/3c3b3809-bbd7-4827-aec8-6d49b6ca685c.jpg)Divulgação/Renault\n\nA Renault quer transformar 2027 em um ano importante para sua operação brasileira. Além de **ampliar a oferta de modelos eletrificados**, a fabricante terá novidades em segmentos nos quais ainda busca ganhar espaço, como o de picapes intermediárias.\n\nContinua após a publicidade\n\nUma parte dessa estratégia passa pela **parceria com a Geely**, que elevou os investimentos das empresas no Brasil para R$ 5,8 bilhões até 2027. O acordo prevê novos modelos produzidos em São José dos Pinhais (PR), incluindo SUVs com tecnologias híbridas.\n\nNem todas as novidades, porém, têm o mesmo grau de confirmação. A Renault já **anunciou novos projetos e tecnologias**, enquanto nomes e datas de alguns lançamentos foram antecipados por veículos especializados. Confira **o que pode chegar** ao mercado brasileiro.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Quais são as novidades previstas pela Renault?\n\nEntre os projetos mais importantes estão **dois SUVs híbridos nacionais**, anunciados pela fabricante para 2027. Um deles deve ser a nova geração do Arkana, com plataforma GEA da Geely. O segundo ainda não teve nome revelado, mas o Boreal aparece entre os candidatos a receber a nova tecnologia híbrida com tração integral.\n\nA picape **Niagara** também terá novidades ao longo do ano. Além da versão convencional com tração 4x4, prevista para março, a Renault confirmou uma configuração híbrida para 2027. A imprensa especializada também aponta a nova geração da Master entre as possíveis estreias do período.\n\n### O que vem por aí da Renault em 2027?\n\n1. **Renault Arkana**\n2. **Renault Boreal híbrido 4x4**\n3. **Renault Niagara 4x4**\n4. **Renault Niagara híbrida**\n5. **Renault Master**\n\nJá que estamos falando sobre a Renault, que tal entender definitivamente **por que os carros franceses são malvistos no Brasil**?\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/9jnI9G1qv_SlwYVVLrgyB0rA9FI=/1200x675/smart/filters:format(webp):quality(85)/3c3b3809-bbd7-4827-aec8-6d49b6ca685c.jpg",
+    "https://tl.ctcdn.com.br/lzHgFI3sFzkk0-_s4ePlgioWZe8=/216x0/2049b9ce-d7e8-45ff-b814-2fa5bb4fb375.png",
+    "https://tl.ctcdn.com.br/lRT8RCTBzGoz0skPvP4tSWxWp6k=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Renault",
+    "Brasil",
+    "2027"
+   ],
+   "searches": [
+    "renault duster 2027 brasil",
+    "renault niagara 2027 brasil",
+    "renault master 2027 brasil",
+    "renault boreal 2027 brasil",
+    "renault kwid 2027 brasil"
+   ]
+  },
+  {
+   "id": "enin2027astrumpwarnsoflargescaletradewar",
+   "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+   "published": "2026-12-23T17:22:03+00:00",
+   "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+   "score": 6.22,
+   "why": [
+    "2 sites cobrindo",
+    "Tema de alto interesse"
+   ],
+   "also_in": [
+    {
+     "source": "Techcrunch",
+     "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
+    }
+   ],
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
+   "text": "Outlook not so good\n\n# Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”\n\nFeared China crackdown on rare earths could slow chip production globally.\n\nAshley Belanger\n–\nDec 23, 2026 12:22 PM\\| 65\n\n...\n\n...\n\n...\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237.jpg)\n\nCredit:\n\nPla2na \\| iStock / Getty Images Plus\n\nCredit:\n\nPla2na \\| iStock / Getty Images Plus\n\nAfter the US passed sweeping export controls to crack down on Chinese chip smuggling, China may retaliate with an outright export ban that cuts the US off from its rare earths or any chip-making equipment containing them, Reuters reported.\n\nIf that happened, it could slow down chip production globally, deepening a chip crunch that at least one analysis found could have been relieved by new US export controls.\n\nTwo people familiar with the matter told Reuters that Beijing has raised the prospect of tightening rare earth export restrictions if the strict US export controls are implemented without any changes. Some analysts in a separate report told Reuters that the extent of the retaliation could depend on how strictly the US enforces the laws or if any meaningful exemptions are granted.\n\nSo far, Donald Trump has not indicated plans to sign the bill into law. Instead, he has warned that enacting the curbs risks starting a “large-scale trade war” and “worse,” the Wall Street Journal reported.\n\nBut even if Trump vetoes the bill, support in Congress is unanimous, so lawmakers would likely override him. Left as is, the export curbs could deepen a chip crunch in 2027, impacting consumers and companies globally, analysts forecasted, and further delaying shipments of popular consumer products.\n\n## Chip equipment makers may be screwed\n\nChina dominates the rare earths market, accounting for 91 percent of global refined output of rare earths used in magnets in 2024, Reuters reported. These materials make it possible to fabricate more reliable chips that are in particularly high demand due to the AI boom.\n\nCurrently, China requires licenses for seven of 17 rare earth elements and certain related products that are critical to chip production.\n\nAs 2026 winds down, some US firms dependent on rare earths are anxiously waiting to renew their annual licenses, which lapsed in November, a US official and two other people familiar with the matter told Reuters.\n\nChina may have held off on renewals until the 2026 Congress session ended. An analyst told CNBC that China could even tie license extension deadlines to US export-curb timelines, increasing pressure on lawmakers and the Trump administration. The move could further complicate matters for US businesses and China, as well as US allies who have expressed regret over a controversial part of the export curbs known as the Match Act.\n\nThat law requires US allies to align with US export controls to close as many pathways for Chinese chip diversion as possible. The European Union Chamber of Commerce in China complained that US curbs left its members “facing US penalties for failing to comply and Chinese retaliation for complying,” Reuters reported.\n\nNew curbs also require US licenses to export chips and adoption of chip-tracking technology to prevent diversion. Further, Congress restricted shipments of older chips, requiring 15 days’ notice and placing caps at half of US sales volumes. Analysts fear that, taken together, the laws could gum up semiconductor supply chains that depend on global collaboration and sourcing.\n\nAnalysts told Reuters that the export curbs could expand trade war harms “beyond AI chip designers to equipment suppliers and US allies that still rely on Chinese demand.” And although Congress swore the bill was about ending Nvidia’s smuggling, the immediate impact on Nvidia will likely be limited, since it already “assumes zero Chinese data center revenue in its forecasts,” Reuters reported. Harder hit will be chip equipment makers who are expected to “face a particularly acute squeeze,” analysts said.\n\nUntil now, a tenuous US-China trade truce reached in 2025 kept China from restricting rare earths access further. That truce expires on January 10, and countries were in the middle of renegotiating it when the new export curbs came.\n\nFor tech firms around the world bracing for the chip crunch to potentially deepen in 2027, the forecasts aren’t looking good. In December, Deloitte Insights predicted that “the memory chip shortage will worsen in 2027,” with only some relief expected in the back half of 2028. A TechInsights report suggested that the worst supply chain bottleneck would be advanced packaging and lithography. In the EU, the developer of the world’s leading lithography machinery for chipmaking, ASML, has estimated that it gets a quarter of its sales from China, and half of that could be lost due to new US export curbs.\n\nConsumers will continue feeling the crunch. The curbs will potentially further tighten the supply of chips for personal computers and mobile and consumer devices, Deloitte expects, as AI demand likely consumes the vast majority of advanced chips—potentially as much as 90 percent in 2027.\n\nAn IDC analysis agreed, estimating that smartphone shipments could fall another 12 percent after a 14 percent dip this year. Similarly, PC shipments that fell by nearly 14 percent in 2026 could drop by another 11 percent as the memory crisis persists.\n\n[](https://arstechnica.com/author/ashleybelanger/)\n\nAshley Belanger Senior Policy Reporter\n\nAshley Belanger Senior Policy Reporter\n\nAshley is a senior policy reporter for Ars Technica, dedicated to tracking social impacts of emerging policies and new technologies. She is a Chicago-based journalist with 20 years of experience.\n\n65 Comments\n\nComments\n\nForum view\n\nLoading comments...\n\nPrev story\n\nNext story\n\nMost Read\n\n1. [](https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/)\n\n1. SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas\n\n2. 2. An 8-year-old Linux kernel flaw gives attackers root access\n\n3. 3. NASA schedules emergency spacewalks for space station due to thermal issue\n\n4. 4. Ars Technica's top video games of 2026\n\n5. 5. Live-action Legend of Zelda gets first trailer",
+   "text_source": "firecrawl",
+   "images": [
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-640x427.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2022/06/Ashley-Belanger-400x400.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311258450-500x500.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "2027",
+    "Trump"
+   ],
+   "searches": [
+    "2027 trump",
+    "2027 trumpet hsl",
+    "triumph 2027",
+    "2027 gac trumpchi yue 7",
+    "donald trump 2027",
+    "trump 2027 predictions"
    ]
   },
   {
@@ -191,7 +411,7 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
    "published": "2026-12-23T15:45:35+00:00",
    "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according […]",
-   "score": 6.68,
+   "score": 6.12,
    "why": [
     "2 sites cobrindo",
     "Tema de alto interesse"
@@ -220,136 +440,22 @@
    "searches": []
   },
   {
-   "id": "unnelhundredsofmillionstotrumpandhissons",
-   "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-   "published": "2026-12-23T15:30:14+00:00",
-   "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
-   "score": 6.66,
-   "why": [
-    "2 sites cobrindo",
-    "Tema de alto interesse"
-   ],
-   "also_in": [
-    {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
-    }
-   ],
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-1152x648.jpg",
-   "text": "shocked\n\n# We found the crypto wallets used to funnel hundreds of millions to Trump and his sons\n\nArtificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.\n\nRobert Faturechi, Brandon Roberts, Ben Foldy, Lucas Waldron\n–\nDec 23, 2026 10:30 AM\\| 11\n\n...\n\n...\n\n...\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556.jpg)\n\nCredit:\n\nbaona\n\nCredit:\n\nbaona\n\nDigital records uncovered by ProPublica show how the cryptocurrency firm Donald Trump started with his sons has served as a conduit to rapidly move hundreds of millions of dollars to the president and his family, sometimes from people with checkered pasts or who needed a favorable ruling from his administration.\n\nTrump’s financial disclosure told the world how much he made from the company, World Liberty Financial. But neither the firm nor the president has explained exactly who the funds came from or when they ended up in his pocket.\n\nThe records, a trail of public crypto transactions, detail when investments in World Liberty reached digital accounts ProPublica linked to the Trumps and reveal how the company worked almost like a Venmo account for the president and his sons. Until now, it has been impossible to track how the timing of the payouts aligned with the president’s public statements and actions.\n\nOne example: The records show that three days after an account associated with an obscure fund based in the United Arab Emirates completed an $80 million investment in World Liberty last year, all of it appeared to be paid out to the founders, including $42 million to accounts linked to the president. While the fund’s investment was announced at the time, the digital records appear to now reveal that a cut was quickly delivered to Trump.\n\nIn another instance, a crypto billionaire being sued for fraud by the Securities and Exchange Commission invested $45 million into World Liberty in late 2024 and early 2025. Two weeks after completing the deal, accounts linked to Trump received large transfers from World Liberty. Three weeks after that, the SEC asked a judge to pause the litigation.\n\nIn at least two cases, the Trumps talked up a particular cryptocurrency soon after the records show they were paid in it.\n\nIn February 2025, less than two hours after the Trumps appear to have been paid nearly $200 million worth of one type of digital coin, Eric Trump praised the same coin on social media, telling his followers it was “a great time” to buy. A month later, the president professed his love for the coin as he announced plans to add it to his proposed national crypto reserve, a kind of digital Fort Knox. Its value spiked briefly after the announcement.\n\nThe transactions also show that some of World Liberty’s public statements around the same time may have been misleading, according to experts. On two occasions, the company posted on social media that it was moving funds to maintain a “strong, secure, and efficient treasury.” Very soon after, the transactions show, World Liberty made massive payments to the accounts associated with the Trumps, draining the firm’s main account.\n\nSuch cryptocurrency transactions can be visible on public ledgers. But the funds go into and move through so-called “wallets,” the crypto equivalent of bank accounts, whose owners are typically not disclosed. Our analysis makes it possible to trace the path and timing of some World Liberty transactions that appear to involve Trump, his family members and other founders of the company.\n\nThe wallets analyzed by ProPublica are identified online only by long, alphanumeric codes. They are not labeled with Trump’s name or those of his sons, and, without internal corporate records, it is impossible to know for certain who owns the wallets. But a ProPublica analysis of what is listed online—the dates and amounts of transactions—found that many aspects of the payments precisely matched information released in public disclosures by the president and World Liberty. The digital records show that the wallets ProPublica identified don’t hold the funds for long and are the last visible step in a chain of transactions that ends at Coinbase, the digital exchange where Trump holds his cryptocurrency.\n\nProPublica was tipped off to the payments by a person in the Pacific Northwest who works in the software industry and asked to remain anonymous to protect his privacy. He found them using artificial intelligence to detect patterns across tens of thousands of transactions between dozens of accounts. We validated his findings with the help of cryptocurrency experts.\n\nThe analysis shows $366 million moving to wallets associated with the Trumps, including more than $256 million to the president—about a fifth of the $1.4 billion Trump brought in from crypto in 2025. His overall crypto income also includes money he made from meme coins, novelty digital tokens with no business behind them that he and his wife launched on the eve of his inauguration. It includes other World Liberty-tied income, such as the secret sale of a stake in the business to a company backed by an Abu Dhabi royal last year.\n\nTrump’s crypto earnings have eclipsed his other revenue streams at the same time he has used the presidency to boost the industry, championing legislation to integrate digital coins into the mainstream banking system.\n\nThe government also pulled back from a campaign of enforcement actions started under President Joe Biden against the industry. The SEC has dropped enforcement cases against several crypto-related companies since Trump retook office, including key players involved in the transactions ProPublica identified. Within weeks of Trump’s inauguration, for instance, an inquiry into World Liberty was shut down and a case was dropped against Coinbase, which had been accused of making billions of dollars while running an unlicensed securities exchange. At the time, the SEC said it was dropping the Coinbase case as it tried to come up with a new regulatory framework for the industry.\n\nDemocrats in Congress have said they intend to make Trump’s crypto profits one of their top oversight targets in 2027 and issue subpoenas.\n\nTrump has denied his crypto business poses a conflict, contending in a recent CNBC interview that he isn’t involved. “I could know about it. I didn’t. There’s nothing illegal. There’s nothing wrong with it,” he said.\n\nTrump, his sons and the White House did not respond to requests for comment.\n\nA spokesperson for World Liberty declined to address the specific wallets ProPublica identified, saying, “Publicly linking addresses to named people exposes them to targeted fraud and attacks.” He said all of the company’s token buyers received anti-money laundering and know-your-customer compliance checks. In a letter to ProPublica, lawyers for the company said a purchase of its tokens “does not buy access to, or influence with, anyone in the federal government” and that World Liberty “has never offered, promised, or delivered anything of the kind to any purchaser.”\n\nA spokesperson for Coinbase said the exchange can’t comment on individual accounts or transactions but “follows the law, and impartially serves customers who use our products and services in a lawful manner.” The SEC declined to comment.\n\nVirginia Canter, a former government ethics lawyer who served in Republican and Democratic administrations, said other presidents have taken far more robust measures to insulate themselves from personal business interests that could pose a conflict. “There’s never been a way to funnel money to presidents like this,” Canter said.\n\n“We now know what he’s getting out of it,” she said. The question, she added, is “what does the purchaser want?”\n\n### Tracing the Payouts\n\nWhen World Liberty launched in 2024, it published a paper explaining how the company operates. The paper said the company planned to sell tokens that would give buyers a limited say in the future of the business.\n\nThe disclosures do not say which relatives, but the president’s three sons are the only co-founders who are part of his family, and trusts and LLCs bearing their names and initials are listed as World Liberty owners in legal filings submitted by the company. If proceeds from World Liberty tokens are divided evenly among the sons, Don Jr., Eric and Barron, they’d each get 7.5 percent, or 22.5 percent combined.\n\nFinally, according to World Liberty’s paper, the remaining 25 percent of proceeds went to two other entities. One was linked to Steve Witkoff, who has served as a special envoy for Trump and whose sons were among World Liberty’s founders. (A White House spokesperson said he divested this year; Witkoff and his sons did not respond to requests for comment.) The second entity is owned by the company’s other founders.\n\nOn multiple occasions, World Liberty’s primary wallet simultaneously paid out sums to six wallets in almost precisely these proportions: 52.5 percent, three identical payments of 7.5 percent and two remaining payments that add up to 25 percent.\n\nThe president’s financial disclosure form offers further evidence that the payments to the wallets identified by ProPublica represent payments to Trump. The disclosure values the various types of crypto the president received. The prices of those assets can be volatile, but his disclosure’s valuations closely match their prices on the day the wallets got the payments. (All monetary amounts used in this article were calculated based on the price of each cryptocurrency on the day of the transaction.)\n\n### Inside the Wallets\n\nThe public ledger shows three significant series of payments from World Liberty’s wallet to wallets associated with Trump.\n\nThe first was in January 2025, days before Trump was inaugurated and months after World Liberty had begun selling its WLFI tokens, a type of cryptocurrency.\n\nWorld Liberty sent the wallets associated with the Trump family $38 million worth of Ether, with the account we’ve linked to Trump getting $26 million. At that time, the largest publicly known investment in the company’s tokens was $45 million from Justin Sun, a Chinese-born billionaire who was then facing fraud allegations brought by the SEC under the Biden administration. Sun said then the case “lacks merit.” This year, the SEC dropped its claims against Sun and settled with one of his companies, which paid $10 million. Sun said he was pleased with the outcome.\n\nLater, Sun sued World Liberty, alleging it defrauded him by not allowing him to sell the tokens he bought. World Liberty countersued for defamation, and the litigation is ongoing.\n\nLawyers for World Liberty said the company had no influence on decisions made by the government, and the litigation between Sun and World Liberty is proof of that. “Parties to a corrupt bargain do not sue each other and invite discovery into their dealings,” they said. Sun did not respond to requests for comment.\n\nThe second wave of transactions happened in February 2025. As crypto and financial markets were swinging wildly amid Trump tariff announcements, the wallets associated with Trump and his family received their largest payout—$268 million worth of crypto.\n\nAfter both the January and February payouts, it would have been obvious to anyone looking at World Liberty’s public account that large sums were flowing out of it; the second payout dramatically depleted its crypto holdings.\n\nShortly before each move, the company released a statement on X. “We’re making routine movements of our crypto holdings as part of regular treasury management, and payment of fees and expenses and to address working capital requirements. To be clear, we are not selling tokens—we are simply reallocating assets for ordinary business purposes,” read the statement. “These actions are intended to be part of maintaining a strong, secure, and efficient treasury. No need to speculate.”\n\nAustin Campbell, who heads a firm that advises banks and crypto companies on digital assets, said World Liberty’s tweet may have been technically accurate because it mentioned “payment of fees”—possibly an allusion to the distribution of proceeds Trump and the other founders had the right to. But saying the company was moving funds to maintain a strong treasury would be misleading if it was actually sending funds to Trump and the other founders, he said.\n\n“This was a tweet intended to say the minimum amount to give them covering fire,” Campbell said. “It’s also deeply misleading and unethical conduct.”\n\nWorld Liberty’s spokesperson denied the company had misled anyone. He said World Liberty had always disclosed where its money could go, and it was no secret that its owners have been paid out from the sale of tokens. Lawyers for the company argued in a letter to ProPublica that the statements were not misleading because World Liberty’s disclosures alert prospective buyers they “should have no expectation to profit.”\n\nBecause buyers had no claim on the company’s treasury, the lawyers said, paying the founders out of it took nothing that belonged to them. They said the company’s product development “is fully funded.”\n\nThe February 2025 transfers from World Liberty included $186 million worth of the cryptocurrency Ether to the accounts linked to Trump and his sons. Within hours of the final payment, Eric Trump promoted the coin’s ticker on X. “In my opinion, its a great time to add $ETH. You can thank me later,” he tweeted, later deleting the last sentence.\n\nThe next month, long before the president disclosed how much Ether he owned, Trump made an announcement that sent the cryptocurrency’s value soaring. After unveiling a federal “Crypto Strategic Reserve” that would hold various types of coins, he sent a follow-up post clarifying that Bitcoin and Ether “will be the heart of the Reserve.” “I also love Bitcoin and Ethereum!” he added, referring to Ether. The transactions analyzed by ProPublica show that the accounts associated with Trump had received over $150 million of Ether. Trump’s public disclosure forms, released this year, show he held at least $50 million of Ether at the end of 2025.\n\nA spokesperson for World Liberty said questions about the Trump family’s social media posts should be directed to their representatives but that “there is nothing improper about believing in the long-term value of Ethereum.” Lawyers for the company said Ether has lost roughly half its value since February 2025 and that World Liberty itself lost tens of millions of dollars holding it.\n\nThe last series of payments to the wallets ProPublica identified came a few months later. By that point, World Liberty had stopped selling its tokens to the public. But in June 2025, Aqua1, the little-known fund based in the United Arab Emirates, announced it had bought tens of millions of dollars of World Liberty’s tokens. It’s unclear who the fund’s investors are.\n\nThe man who started Aqua1, Guren “Bobby” Zhou, had operated a crypto company in London that failed",
-   "text_source": "firecrawl",
-   "images": [
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-1152x648.jpg",
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-639x426.jpg",
-    "https://cdn.arstechnica.net/wp-content/uploads/2022/07/ProPublica-monogram-color-2.png",
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-500x500.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "Trump"
-   ],
-   "searches": [
-    "trump",
-    "trump ao vivo",
-    "trump eisenkot",
-    "trump live",
-    "trump lula",
-    "trump eleições brasil"
-   ]
-  },
-  {
-   "id": "tessub25kelectrictruckgoesintoproduction",
-   "title": "Slate starts truck production, says deliveries will start in 2026",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
-   "published": "2026-12-23T14:41:35+00:00",
-   "summary": "Now it’s time to see how many of those preorders turn into real orders.",
-   "score": 5.91,
-   "why": [
-    "2 sites cobrindo"
-   ],
-   "also_in": [
-    {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/"
-    }
-   ],
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/slate-visit-chicago-intro-1152x648.jpg",
-   "text": "more than a week left on the clock\n\n# Slate starts truck production, says deliveries will start in 2026\n\nNow it’s time to see how many of those preorders turn into real orders.\n\nJonathan M. Gitlin\n–\nDec 23, 2026 9:41 AM\\| 12\n\n...\n\n...\n\n...\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/10/slate-visit-chicago-intro.jpg)\n\nA prototype Slate Truck in the Chicago Slate showroom\n\nCredit:\n\nEric Bangeman/Ars Technica\n\nA prototype Slate Truck in the Chicago Slate showroom\n\nCredit:\n\nEric Bangeman/Ars Technica\n\nDeadlines are dangerous things. They sound completely reasonable when you set one—the end of 2026, say—and then get on with all the other thing you have to do. Next thing you know, it’s December, 2026 is almost done, but that thing you promised to do? Still not finished yet. But enough about me and the things I was supposed to write. Car companies are unlikely to feel the urge to procrastinate the way writers do, but they set deadlines, too.\n\nLike Slate Auto: It said its affordable electric pickup would begin deliveries before the end of the year. And it looks like it will meet that goal, announcing the start of production at its factory in Warsaw, Indiana, on its social media accounts.\n\nAs a startup, Slate could afford to rethink traditional truck design in pursuit of its $24,950 starting price, something that was no doubt a little more complicated after the Trump administration ended the $7,500 clean vehicle tax credit. But that price—plus a mandatory $1,450 destination charge—will buy a two-door, two-seat pickup truck in black, with a lithium-iron phosphate battery pack with a range of 205 miles (329 km).\n\nYou won’t find an infotainment screen—the backup camera shows up on the small main instrument display that shows your speed—or an embedded modem, unless you pay for and fit the telematics module, mostly meant for fleet operators. But there’s a wide range of customization and add-ons, with most options having been designed to be fitted by the owner. My short drive in a prototype was certainly encouraging.\n\nNow the company has the job of ramping up production. The factory in Warsaw should have an annual capacity of 150,000 units a year, but it takes some time to get a line up to that speed. Meanwhile, Slate is sitting on tens of thousands of $50 preorders; now we’ll see how many of those convert to deliveries.\n\nSlate isn’t the only startup automaker to have set itself a 2026 deadline that had some people asking questions but which it has now met. Last week Rivian announced that the rear-wheel drive $51,990 R2 Premium is now available, with all-wheel drive Premiums available next year.\n\n[](https://arstechnica.com/author/jonathan-m-gitlin/)\n\nJonathan M. Gitlin Automotive Editor\n\nJonathan M. Gitlin Automotive Editor\n\nJonathan is the Automotive Editor at Ars Technica. He has a BSc and PhD in Pharmacology. In 2014 he decided to indulge his lifelong passion for the car by leaving the National Human Genome Research Institute and launching Ars Technica's automotive coverage. He lives in Washington, DC.\n\n12 Comments\n\nComments\n\nForum view\n\nLoading comments...\n\nPrev story\n\nMost Read\n\n1. [](https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/)\n\n1. An 8-year-old Linux kernel flaw gives attackers root access\n\n2. 2. SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas\n\n3. 3. Uh-oh—Congress is no longer reaffirming support for its favorite rocket\n\n4. 4. Live-action Legend of Zelda gets first trailer\n\n5. 5. Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
-   "text_source": "firecrawl",
-   "images": [
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/10/slate-visit-chicago-intro-1152x648.jpg",
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/10/slate-visit-chicago-intro-640x360.jpg",
-    "https://cdn.arstechnica.net/wp-content/uploads/2020/09/jonathan-300x450.jpg",
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-500x500.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "2026"
-   ],
-   "searches": [
-    "2026",
-    "2026 music",
-    "2026 xmas songs",
-    "2026 seanson",
-    "2026 songs",
-    "2026 world cup song"
-   ]
-  },
-  {
-   "id": "osrelembreprincipaisobrasdoiconedocinema",
-   "title": "Clint Eastwood morre aos 96 anos; relembre principais obras do ícone do cinema",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/entretenimento/clint-eastwood-morre-aos-96-anos-relembre-principais-obras-do-icone-do-cinema/",
-   "published": "2026-12-23T12:01:29+00:00",
-   "summary": "Clint Eastwood morre aos 96 anos; relembre principais obras do ícone do cinema Ícone absoluto do cinema, Clint Eastwood faleceu na tarde de terça-feira (22) aos 96 anos de idade. A morte do ator foi confirmada por um porta-voz da família ao The New York Times, que afirmou que Eastwood morreu em seu rancho na Califórnia, nos Estados Unidos, por causas naturais. Em comunicado oficial a respeito do f",
-   "score": 5.74,
-   "why": [
-    "2 sites cobrindo"
-   ],
-   "also_in": [
-    {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/forbes-life/2026/12/morre-clint-eastwood-lenda-de-hollywood-e-vencedor-do-oscar-aos-96-anos/"
-    }
-   ],
-   "image": "https://tl.ctcdn.com.br/8phqXEGDARukM--IbZiwkD45zU0=/1200x675/smart/filters:format(webp):quality(85)/2e804993-4eb9-4713-811d-38e147157eee.jpg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Entretenimento\n\n# Clint Eastwood morre aos 96 anos; relembre principais obras do ícone do cinema\n\nPor Jaqueline Sousa • Editado por Jones Oliveira \\| 23/12/2026 às 09:01\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/2e804993-4eb9-4713-811d-38e147157eee.jpg)Divulgação/Warner Bros. Pictures\n\nÍcone absoluto do cinema, Clint Eastwood faleceu na tarde de terça-feira (22) aos 96 anos de idade. A morte do ator foi confirmada por um porta-voz da família ao The New York Times, que afirmou que Eastwood morreu em seu rancho na Califórnia, nos Estados Unidos, por causas naturais.\n\nContinua após a publicidade\n\nEm comunicado oficial a respeito do falecimento do astro, a família reforçou que ele “foi uma figura imponente e singular na indústria do entretenimento” e que “deixou um impacto cultural duradouro ao interpretar papéis icônicos de heróis durões, engenhosos e independentes, guiados por seus próprios princípios morais”.\n\nAfastado da indústria cinematográfica desde junho de 2026, Eastwood **marcou a história do cinema** com inúmeros trabalhos reconhecidos que o consagraram como um dos nomes mais importantes da sétima arte. Sua trajetória em Hollywood durou cerca de 70 anos, que o consagraram com quatro estatuetas do Oscar.\n\n## Relembre principais filmes de Clint Eastwood\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nMais conhecido por suas atuações em faroestes clássicos de Hollywood, Clint Eastwood começou sua carreira como ator na década de 1950, mas foi somente nos anos 1960 que ele começou a ganhar notoriedade por interpretar personagens taciturnos e moralmente ambíguos.\n\nEntre os principais trabalhos do astro na época está a famosa **Trilogia dos Dólares**, de Sergio Leone, composta pelos filmes **Por um Punhado de Dólares**(1964), **Por uns Dólares a Mais**(1965) e **Três Homens em Conflito**(1966), este último sendo o mais popular dos três.\n\nNas décadas seguintes, Eastwood continuou incrementando seu currículo com títulos que se tornaram grandes clássicos do cinema, como **Perseguidor Implacável** (1971), **O Estranho sem Nome**(1973) e **O Cavaleiro Solitário** (1985).\n\nCom a carreira de ator consolidada, Eastwood também começou a se aventurar pela direção a partir da década de 1970, atingindo o reconhecimento máximo da indústria após estrelar e dirigir **Os Imperdoáveis**(1992).\n\nOutros destaques de sua jornada como diretor são os filmes **As Pontes de Madison** (1995), **Sobre Meninos e Lobos** (2003), **Menina de Ouro** (2004) e **Cry Macho: O Caminho para Redenção** (2021). Seu último trabalho na direção foi no longa **Jurado Nº 2**, lançado em 2024 e estrelado por Nicholas Hoult.\n\nAproveite também para relembrar os 10 melhores filmes com Clint Eastwood.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/8phqXEGDARukM--IbZiwkD45zU0=/1200x675/smart/filters:format(webp):quality(85)/2e804993-4eb9-4713-811d-38e147157eee.jpg",
-    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
-    "https://tl.ctcdn.com.br/DkwCxvKnvvPFrfyLePl-2Y70laM=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Eastwood",
-    "96"
-   ],
-   "searches": [
-    "eastwood 96",
-    "clint eastwood 96 years",
-    "clint eastwood 96 anos",
-    "clint eastwood 96",
-    "clint eastwood 96th birthday",
-    "clint eastwood 96 birthday"
-   ]
-  },
-  {
    "id": "71aiscience5existentialquestionsanswered",
    "title": "AI in science: 5 existential questions, answered",
    "source": "Technologyreview",
    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
    "published": "2026-12-22T10:00:00+00:00",
    "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
-   "score": 5.52,
+   "score": 4.96,
    "why": [
     "2 sites cobrindo",
     "Tema de alto interesse"
    ],
    "also_in": [
+    {
+     "source": "Techcrunch",
+     "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+    },
     {
      "source": "Techcrunch",
      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
@@ -370,179 +476,107 @@
    "keywords": [
     "5"
    ],
-   "searches": [
-    "50 cent",
-    "505",
-    "500 graus",
-    "500 miles",
-    "5 da manha",
-    "5 patinhos foram passear"
-   ]
-  },
-  {
-   "id": "equeiareduzacessosasitesedepoisapagapost",
-   "title": "Google admite que IA reduz acessos a sites e depois apaga post",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/internet-e-redes-sociais/google-admite-que-ia-reduz-acessos-a-sites-e-depois-apaga-post/",
-   "published": "2026-12-23T15:40:00+00:00",
-   "summary": "Google admite que IA reduz acessos a sites e depois apaga post O Google reconheceu que a I A integrada à busca reduz cliques e acessos aos sites que produziram o conteúdo original . O reconhecimento veio em post no blog do Google Cloud, mas o material foi tirado do ar dias depois. De acordo com o site Search Engine Land, que teve acesso à publicação original, o post ficou disponível entre os dias ",
-   "score": 4.97,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/-92guFDI10UN3lcXV0ZA7VwpVsk=/1200x675/smart/filters:format(webp):quality(85)/fe7ef97f-ed2e-4bb4-ad62-c5c865c3a24f.jpeg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Internet e Redes Sociais\n\n# Google admite que IA reduz acessos a sites e depois apaga post\n\nPor André Lourenti Magalhães • Editado por Jones Oliveira \\| 23/12/2026 às 12:40\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/fe7ef97f-ed2e-4bb4-ad62-c5c865c3a24f.jpeg)Viviane França/Canaltech\n\nO Google reconheceu que a I **A integrada à busca reduz cliques e acessos aos sites que produziram o conteúdo original**. O reconhecimento veio em post no blog do Google Cloud, mas o material foi tirado do ar dias depois.\n\nContinua após a publicidade\n\nDe acordo com o site Search Engine Land, que teve acesso à publicação original, o post ficou disponível entre os dias 15 a 21 de dezembro. Nele, a empresa mencionava a necessidade de adaptar sites aos rastreadores de IA e mencionou uma **“quebra de contrato”** no padrão antigo da internet.\n\n“Por 25 anos, o contrato entre sites e rastreadores era simples: um bot indexava o HTML, classificava contra a concorrência e oferecia dez links azuis para um humano clicar. Isso era o SEO”. Porém, a ascensão dos motores de busca com IA generativa mudou o cenário e **“muito menos pessoas clicam para acessar a fonte original”**.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Google menciona “falha editorial”\n\nEm nota enviada ao site TechCrunch, a Gigante das Buscas argumentou que o post teve uma “falha editorial” e “não reflete as diretrizes da busca do Google”. Por isso, o conteúdo foi removido para evitar confusões.\n\n## Qual o problema entre IAs e acesso a sites?\n\nAinda que o texto tenha sido removido, foi a primeira ocasião em que o Google reconheceu que há um **desequilíbrio no ecossistema da internet causado pela IA**. O Modo IA e as Visões Gerais da Busca extraem informações de sites para gerar um resumo feito inteiramente por inteligência artificial.\n\nQuando isso acontece, a resposta para a pergunta original aparece no próprio buscador, sem a necessidade de clicar num link para ver o resultado. Isso reduz o acesso a sites, que normalmente dependem do tráfego para aumentar a receita, e impacta todo o cenário digital.\n\nNo passado, a Big Tech chegou a argumentar que a IA não afetava o tráfego para se defender de críticas no setor.\n\n### Fonte\n\nTechCrunch\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/-92guFDI10UN3lcXV0ZA7VwpVsk=/1200x675/smart/filters:format(webp):quality(85)/fe7ef97f-ed2e-4bb4-ad62-c5c865c3a24f.jpeg",
-    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
-    "https://tl.ctcdn.com.br/Uggeph57EUY-B12W3VjpiB1qjZs=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "IA"
-   ],
    "searches": []
   },
   {
-   "id": "alhoparaabrirosdotscomumsobotaonoandroid",
-   "title": "ChatGPT prepara atalho para abrir os Dots com um só botão no Android",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/inteligencia-artificial/chatgpt-prepara-atalho-para-abrir-os-dots-com-um-so-botao-no-android/",
-   "published": "2026-12-23T14:04:00+00:00",
-   "summary": "ChatGPT prepara atalho para abrir os Dots com um só botão no Android A OpenAI prepara um novo atalho para abrir o assistente pessoal Dot ao manter pressionado o botão de energia do celular Android. A novidade foi identificada pelo site Android Authority em trechos de código da versão mais recente do aplicativo do ChatGPT. O recurso ainda está em desenvolvimento e não foi liberado ao público. Para ",
+   "id": "fiscalizarriscosdainteligenciaartificial",
+   "title": "Sam Altman quer agência dos EUA para regular inteligência artificial",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/23/inteligencia-artificial/sam-altman-propoe-agencia-federal-para-fiscalizar-riscos-da-inteligencia-artificial/",
+   "published": "2026-12-23T22:59:07+00:00",
+   "summary": "CEO da OpenAI defende a criação de um órgão nos EUA para supervisionar os laboratórios de IA mais avançados e estabelecer limites de segurança O post Sam Altman quer agência dos EUA para regular inteligência artificial apareceu primeiro em Olhar Digital .",
    "score": 4.87,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/XUMW5uNFBVEqn5De2fWCoGxxmJg=/1200x675/smart/filters:format(webp):quality(85)/274c29e0-72e0-4720-ae93-e00069bfa94c.png",
-   "text": "Home\n\nNotícias\n\nTudo sobre Inteligência Artificial\n\n# ChatGPT prepara atalho para abrir os Dots com um só botão no Android\n\nPor Viviane França \\| 23/12/2026 às 11:04\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/274c29e0-72e0-4720-ae93-e00069bfa94c.png)Viviane França/Canaltech\n\nA OpenAI prepara um novo atalho para abrir o assistente pessoal Dot ao **manter pressionado o botão de energia do celular** Android. A novidade foi identificada pelo site Android Authority em trechos de código da versão mais recente do aplicativo do ChatGPT.\n\nContinua após a publicidade\n\nO recurso ainda está em desenvolvimento e não foi liberado ao público. Para usar o atalho, será necessário definir o ChatGPT como **assistente digital padrão do Android**. Segundo as mensagens encontradas no código, a função facilitará o acesso ao Dot de qualquer tela do celular, dispensando a abertura do aplicativo e a busca pelo assistente a cada conversa.\n\nEnquanto distribui os Dots globalmente para assinantes do ChatGPT Plus, a OpenAI também testa novas formas de acessar o assistente, como o envio de mensagens de texto pelo Google Messages. No mês passado, outra análise de código identificou referências ao uso de um Dot como assistente padrão e indícios de que o ChatGPT ganharia funções para fazer chamadas, enviar mensagens de texto e interpretar o conteúdo exibido na tela do celular. Mais recentemente, a empresa também confirmou que **testa chamadas telefônicas com os Dots**, em um experimento restrito a um pequeno grupo de usuários.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Quando o atalho para os Dots chega ao Android?\n\nA OpenAI ainda **não anunciou uma data de lançamento** para a função. Também não há confirmação de que o atalho chegará à versão final do aplicativo.\n\nA descoberta foi feita por meio de um processo conhecido como **APK teardown**, que analisa trechos de código ainda em desenvolvimento para antecipar possíveis recursos de um aplicativo. Essas funções, porém, podem sofrer alterações ou até ser descartadas antes de chegar ao público. Nesse caso, a análise envolveu a versão 1.2026.356 do ChatGPT para Android.\n\nSe você gostou do conteúdo, talvez também se interesse por conferir “ 8 maneiras de usar os dots do ChatGPT”.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/XUMW5uNFBVEqn5De2fWCoGxxmJg=/1200x675/smart/filters:format(webp):quality(85)/274c29e0-72e0-4720-ae93-e00069bfa94c.png",
-    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
-    "https://tl.ctcdn.com.br/WuFFmvOOCZqEVVahLcFlMhYkOu8=/640x360/smart/filters:format(webp"
-   ],
+   "image": "",
+   "text": "O CEO da OpenAI, Sam Altman , defendeu a criação de uma nova agência federal nos Estados Unidos para supervisionar os riscos da inteligência artificial (IA). A proposta foi apresentada em 23 de dezembro de 2026, em uma publicação na rede social X, na qual o executivo afirmou que o avanço dos modelos exige maior participação do governo na definição de regras de segurança. Segundo Altman, a iniciativa deveria proteger a população de possíveis danos causados pela tecnologia e, ao mesmo tempo, garantir que a sociedade consiga aproveitar seus benefícios. O executivo também defendeu que a fiscalização seja direcionada aos laboratórios que desenvolvem os sistemas de IA mais avançados, especialmente aqueles com capacidade de provocar danos catastróficos. Sam Altman defende limites para os modelos de IA Na publicação, Altman afirmou que a inteligência artificial atravessa um momento que exige atenção urgente das autoridades. Para justificar a proposta, ele argumentou que os modelos já superam as capacidades humanas em determinadas áreas, o que representa uma mudança qualitativa no desenvolvimento da tecnologia. O CEO da OpenAI também indicou que a agência não deveria supervisionar indiscriminadamente todas as empresas do setor. A atuação ficaria concentrada nos laboratórios mais avançados e nos sistemas considerados capazes de provocar consequências catastróficas. A proposta prevê a adoção de limites comuns de capacidade e de exigências relacionadas à segurança. Os laboratórios precisariam cumprir determinados requisitos antes de permitir que seus sistemas ultrapassassem os limites estabelecidos. Altman não detalhou como esses critérios seriam definidos ou qual seria a estrutura administrativa da agência. Entretanto, indicou que a supervisão poderia estabelecer restrições ao nível de inteligência que os sistemas artificiais poderiam alcançar em relação às pessoas. This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government. To be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate AI. On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security, and our perspective is that proceeding with increasingly intelligent models—at OpenAI and across the industry—depends primarily on confidence in their safety cases. The American people and our industry as a whole would benefit from clear direction from the federal government as superintelligence comes into the world. In particular, shared safety standards would help guide decision-making and risk management at the frontier and provide greater predictability about how the ecosystem will operate. That is why we are proposing a federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere have abundant access to the technology and its benefits. Here are our principles: 1. Such an agency should focus exclusively on the handful of companies developing the most advanced AI systems, and only on systems reasonably capable of causing catastrophic harm. 2. It should set common capability limits for the most powerful AI systems, with safety case requirements for advancing beyond them (this could include a general measure of model intelligence, a measurement of specific capabilities, confidence in the model’s alignment, and security of data centers). It should be able to inspect development at the companies it regulates, with appropriate safeguards to ensure objectivity, neutrality, and accountability of evaluators. 3. Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases). We believe an agency is best because both the technology and the underlying science are evolving so rapidly that it will be hard to write durable guidelines in fixed legislation, but other legislative approaches could work. 4. We firmly believe that a national framework is better than a state-by-state approach. In the absence of a federal framework to engage with and given the importance of this moment, we will continue to engage with California and other states to develop workable approaches that respect federal authority over key sectors of the U.S. economy and matters of national security. 5. Eventually, this federal agency should lead the development of international standards to promote safety, security, and the broad benefits of superintelligence. — Sam Altman (@sama) December 23, 2026 Proposta envolve controle sobre o avanço da IA O executivo afirmou que, no futuro, a agência precisaria estabelecer limites para garantir que os seres humanos continuem no controle do próprio futuro. Esses parâmetros, segundo ele, poderiam ser ampliados gradualmente conforme as capacidades humanas também evoluíssem. A discussão sobre a necessidade de desacelerar o desenvolvimento da inteligência artificial também envolve outros nomes importantes do setor, como Dario Amodei , CEO da Anthropic, e Elon Musk , CEO da SpaceXAI. Os três executivos já concordaram com a necessidade de reduzir o ritmo de avanço da tecnologia. No entanto, a implementação de medidas desse tipo depende de coordenação entre os principais laboratórios de desenvolvimento de IA e governos de diferentes países. Amodei abordou essa questão em seu ensaio sobre pacing the frontier , que trata da necessidade de coordenar o avanço dos modelos mais avançados de inteligência artificial. A iniciativa também pode gerar divergências sobre o nível de participação que os governos devem ter na regulamentação da inteligência artificial e sobre os possíveis efeitos dessas regras para laboratórios que atuam em diferentes países. O post Sam Altman quer agência dos EUA para regular inteligência artificial apareceu primeiro em Olhar Digital .",
+   "text_source": "rss",
+   "images": [],
    "videos": [],
    "keywords": [
-    "Dots",
-    "Android"
+    "Altman",
+    "EUA"
    ],
    "searches": []
   },
   {
-   "id": "menergiaquedatacentersprocuramfaltaregra",
-   "title": "O Brasil tem a energia que os data centers procuram: falta a regra",
+   "id": "aconectividadeainteligenciawifiabracaaia",
+   "title": "Da conectividade à inteligência: Wi-Fi abraça a IA",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/mercado/brasil-tem-energia-que-data-centers-procuram-falta-regra/",
-   "published": "2026-12-23T12:48:57+00:00",
-   "summary": "O Brasil tem a energia que os data centers procuram: falta a regra A Harvard publicou na Nature Sustainability um estudo sobre os 403 maiores data centers dos Estados Unidos. A conclusão que virou manchete é que eles emitiram, em um ano, 25,7 milhões de toneladas de CO2, mais do que a Dinamarca inteira. Lido com calma, o estudo conta outra história. Os pesquisadores não mediram fumaça saindo dos p",
-   "score": 4.79,
+   "url": "https://canaltech.com.br/inteligencia-artificial/da-conectividade-a-inteligencia-wi-fi-abraca-a-ia/",
+   "published": "2026-12-23T22:00:00+00:00",
+   "summary": "Da conectividade à inteligência: Wi-Fi abraça a IA A base instalada de dispositivos Wi-Fi em todo o mundo é de quase 13 bilhões de unidades, número que deve chegar a 14,2 bilhões em 2030, segundo dados da Wi-Fi Alliance , associação global que impulsiona a adoção e a evolução global desse padrão de rede sem fio. Mas as redes sem fio passam por um momento de inflexão, motivado pelas aplicações de i",
+   "score": 4.81,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/0-99sW0twyP5n4_0jVAygs0ShWg=/1200x675/smart/filters:format(webp):quality(85)/a92b9d2a-21e2-418b-a2bb-f22d0155f62b.jpeg",
-   "text": "O Brasil tem a energia que os data centers procuram: falta a regra A Harvard publicou na Nature Sustainability um estudo sobre os 403 maiores data centers dos Estados Unidos. A conclusão que virou manchete é que eles emitiram, em um ano, 25,7 milhões de toneladas de CO2, mais do que a Dinamarca inteira. Lido com calma, o estudo conta outra história. Os pesquisadores não mediram fumaça saindo dos prédios. O carbono da conta vem das usinas que abastecem a rede elétrica de cada região, e 54% desta eletricidade vem de gás natural e carvão. O que um data center emite por conta própria é pouco. No caso do Google, as emissões diretas ficam abaixo de 1% da pegada de carbono da empresa. Ou seja, o data center é tão limpo quanto a tomada em que está ligado. E é aí que o Brasil entra na conversa. A nossa vantagem Em 2025, as fontes renováveis responderam por 86,8% da eletricidade brasileira, segundo o Balanço Energético Nacional da EPE. Nosso setor elétrico emitiu cerca de 65 kg de CO2 por MWh. A eletricidade que alimenta os data centers do estudo de Harvard emite cerca de 545 kg por MWh. Pela minha conta, o mesmo data center, ligado aqui, emitiria umas oito vezes menos. Poucos países conseguem oferecer isso em escala. Para uma big tech que prometeu zerar emissões e viu o consumo de energia explodir com a inteligência artificial, o Brasil é quase uma resposta pronta. E temos energia limpa sobrando, principalmente no Nordeste, onde parte da geração eólica e solar acaba cortada por falta de demanda e de transmissão. A lei saiu. A regra, não. O governo percebeu a oportunidade. A Lei 15.504, que criou o Redata, foi sancionada em 15 de setembro. Ela suspende tributos federais sobre equipamentos e exige, em troca, energia 100% renovável ou de baixa emissão, eficiência no uso de água, investimento em pesquisa e pelo menos 10% da capacidade oferecida ao mercado interno. O problema é que a lei sozinha não funciona. Segundo especialistas ouvidos pela agência eixos, o Redata tem cerca de vinte pontos que dependem de regulamentação. O decreto era esperado para setembro, escorregou para depois da COP31 e agora, segundo Alckmin, deve ser assinado nas próximas duas semanas. A principal trava é uma disputa entre a Fazenda e o Ministério de Minas e Energia sobre se o gás natural conta como fonte de baixa emissão. Enquanto isso, o mundo não espera. Cada mês sem regra clara é um projeto que pode ir para outro país. Eu defendo que o decreto saia logo, e sem o gás natural. Nossa vantagem competitiva é justamente a energia limpa, e abrir mão dela para resolver um problema de curto prazo seria desperdiçar o melhor argumento que temos. E não depende só do Palácio do Planalto. A Aneel precisa dar previsibilidade ao acesso à rede de transmissão, os estados precisam avançar no Confaz com a redução do ICMS sobre equipamentos, e a ANPD precisa deixar claro como ficam os dados que entram e saem desses centros. E a soberania dos dados? Aqui eu quero propor uma ideia. Muitos dos projetos que o Brasil pode atrair vão processar dados de clientes estrangeiros. Um data center de inteligência artificial treinando modelos para uma empresa americana ou europeia, por exemplo, nem precisa estar ligado à internet brasileira. Basta um link ponto a ponto, por cabo submarino, direto para o país do cliente. Minha proposta é que, nesses casos, os dados sejam tratados como se pertencessem ao país ao qual o data center está diretamente conectado. O prédio, a energia, os empregos e os impostos ficam aqui. Os dados, juridicamente, ficam lá. Conferi o texto da lei, e o Redata não trata disso. Ele exige que o data center seja instalado no território nacional e que ofereça parte da capacidade ao mercado interno, mas não diz nada sobre a jurisdição dos dados processados, a conexão com a internet brasileira ou links internacionais dedicados. A ideia não é tão estranha quanto parece. A Estônia mantém desde 2017 uma \"embaixada de dados\" em Luxemburgo. É um data center comum, mas um acordo entre os dois países garante que as autoridades de Luxemburgo não podem acessar aquelas informações sem autorização da Estônia. O Brasil poderia oferecer algo parecido, em escala comercial. Para quem investe, isso resolve o maior medo, que é ter dados sensíveis sujeitos a uma justiça que não conhece. Para nós, significa exportar energia limpa em forma de processamento, sem mexer na proteção dos dados dos brasileiros, que continuam sob a LGPD. O contra argumento é sério. Alguém vai dizer que isso é abrir mão da soberania dentro do próprio território. A regra dos 10% para o mercado interno também precisaria de ajuste nesses casos, e seria preciso fiscalizar de verdade que o data center não está ligado à rede brasileira. Mas eu vejo de outro jeito. Soberania é decidir as regras do jogo, e oferecer segurança jurídica é uma forma de exercê-la. O que eu proponho Publicar o decreto do Redata já, mantendo a exigência de energia renovável. Dar previsibilidade à conexão na rede de transmissão, priorizando as regiões com sobra de energia limpa. Avançar com o ICMS sobre equipamentos, para que o incentivo federal não seja anulado nos estados. Criar um regime de jurisdição para data centers isolados da internet brasileira e conectados só ao exterior, inspirado nas embaixadas de dados. Tratar os data centers como parceiros da transição energética, e não como vilões.",
+   "image": "https://tl.ctcdn.com.br/DJQKRpvBQI7dZq3rEoU8jeVDxhA=/1200x675/smart/filters:format(webp):quality(85)/920fe773-7d42-475e-a3a8-bf52e71f69ca.png",
+   "text": "Da conectividade à inteligência: Wi-Fi abraça a IA A base instalada de dispositivos Wi-Fi em todo o mundo é de quase 13 bilhões de unidades, número que deve chegar a 14,2 bilhões em 2030, segundo dados da Wi-Fi Alliance , associação global que impulsiona a adoção e a evolução global desse padrão de rede sem fio. Mas as redes sem fio passam por um momento de inflexão, motivado pelas aplicações de inteligência artificial e a automação na indústria, que adota robôs em ritmo crescente (segundo a IFR , a Federação Internacional de Robótica, em 2025 havia cinco milhões de robôs operando em fábricas ao redor do mundo, com 600 mil novas unidades entregues no ano passado). Nesse cenário, é necessário contar com conexões que ofereçam baixa latência, estabilidade e, principalmente, confiabilidade. Surge, então, uma relação de mão dupla: o Wi-Fi do futuro é pré-requisito para a inteligência artificial funcionar bem, e a IA começa a tornar as redes capazes de se gerenciarem sozinhas. Do algoritmo ao operador autônomo A IA em redes avançou em três etapas. Primeiro vieram modelos clássicos de aprendizado de máquina, treinados para tarefas isoladas, como escolher canais, quase sempre na nuvem. Depois, os modelos de linguagem permitiram conversar com a rede: em vez de gráficos, o gestor pergunta, por exemplo, por que as videochamadas do terceiro andar estão lentas e recebe uma explicação. A fase atual é a da IA agêntica, em que o sistema observa, decide, altera configurações e confere o resultado, deixando de ser conselheiro para virar operador. Especialistas defendem uma arquitetura em três blocos. No próprio roteador ficam as decisões que não podem esperar, como priorizar uma partida online ou uma reunião por vídeo. A nuvem treina modelos e cruza dados de milhares de aparelhos. Entre as duas pontas, um fluxo de telemetria leva informações do rádio, resumidas e anonimizadas, a quem precisa delas. O avanço mais ambicioso é o ciclo fechado. O administrador define um objetivo, como \"priorizar videoconferências em horário comercial\". O sistema o traduz em ajustes concretos, mede o efeito e, se o desempenho piorar, desfaz a mudança por conta própria. Não basta olhar os TOPS Para avaliar um equipamento, o desempenho bruto do chip de IA, medido em TOPS (trilhões de operações por segundo), diz pouco. Um modelo de linguagem pequeno, somado ao software do roteador, pode exigir de 1,5 a 2 GB de memória, e a velocidade das respostas depende da largura de banda dessa memória. Capacidade, banda e processamento precisam andar juntos. Consumo de energia, calor, atualização segura dos modelos, privacidade dos dados de telemetria e falta de padrões comuns são alguns dos obstáculos para a maior adoção da IA. Mas uma coisa é certa: o ponto de acesso do futuro deixará de ser apenas um elo de conexão. Ele entenderá as condições da rede, antecipará demandas e agirá sozinho para entregar uma conectividade confiável. Para isso, a inteligência artificial precisa ser pensada em conjunto com o silício que a sustenta.",
    "text_source": "rss",
    "images": [
-    "https://tl.ctcdn.com.br/0-99sW0twyP5n4_0jVAygs0ShWg=/1200x675/smart/filters:format(webp):quality(85)/a92b9d2a-21e2-418b-a2bb-f22d0155f62b.jpeg"
+    "https://tl.ctcdn.com.br/DJQKRpvBQI7dZq3rEoU8jeVDxhA=/1200x675/smart/filters:format(webp):quality(85)/920fe773-7d42-475e-a3a8-bf52e71f69ca.png"
    ],
    "videos": [],
    "keywords": [
-    "Brasil"
+    "Wi-Fi",
+    "IA"
    ],
    "searches": []
   },
   {
-   "id": "arniveldebateriaeatequilometragemdocarro",
-   "title": "Samsung Wallet vai informar nível de bateria e até quilometragem do carro",
+   "id": "aramergulhosquepodedispensarcameradeacao",
+   "title": "Samsung prepara celular para mergulhos que pode dispensar câmera de ação",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/apps/samsung-wallet-vai-informar-nivel-de-bateria-e-ate-quilometragem-do-carro/",
-   "published": "2026-12-23T12:39:11+00:00",
-   "summary": "Samsung Wallet vai informar nível de bateria e até quilometragem do carro O Samsung Wallet pode ganhar uma função para consultar informações do carro pelo celular . Segundo uma descoberta do site SammyGuru, o aplicativo prepara uma seção chamada “Status do veículo”, integrada às chaves digitais armazenadas na carteira. A novidade ainda está em desenvolvimento e não foi liberada para o público. O r",
-   "score": 4.78,
+   "url": "https://canaltech.com.br/smartphone/samsung-prepara-celular-para-mergulhos-que-pode-dispensar-camera-de-acao/",
+   "published": "2026-12-23T20:09:31+00:00",
+   "summary": "Samsung prepara celular para mergulhos que pode dispensar câmera de ação A Samsung pode transformar seus próximos celulares top de linha em uma alternativa mais prática para registrar mergulhos. Um código encontrado no aplicativo Expert RAW indica que a linha Galaxy S27 poderá ganhar gravação de vídeos debaixo d’água em até 4K a 60 quadros por segundo , ampliando as possibilidades do Modo Oceano (",
+   "score": 4.7,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/uWwbYgTbPHHLFrGh4a8u6u_0TzY=/1200x675/smart/filters:format(webp):quality(85)/b64063a8-0323-4374-ac88-dea3c9ed8269.png",
-   "text": "Samsung Wallet vai informar nível de bateria e até quilometragem do carro O Samsung Wallet pode ganhar uma função para consultar informações do carro pelo celular . Segundo uma descoberta do site SammyGuru, o aplicativo prepara uma seção chamada “Status do veículo”, integrada às chaves digitais armazenadas na carteira. A novidade ainda está em desenvolvimento e não foi liberada para o público. O recurso dependerá da integração entre o Samsung Wallet e a plataforma de casa inteligente SmartThings. Ao adicionar uma chave digital, o usuário poderá associá-la ao automóvel cadastrado no SmartThings pela opção “Vincular ao carro no SmartThings” . O comando também ficará disponível no menu da própria chave, em que será possível desfazer a conexão a qualquer momento. Depois da vinculação, o aplicativo vai mostrar a autonomia estimada do veículo, a quilometragem registrada no odômetro e, no caso de carros elétricos, o nível atual da bateria em porcentagem. Ao desconectar o automóvel, essas informações deixarão de aparecer no Wallet. Com a novidade, os motoristas poderão acompanhar dados do veículo pela carteira digital, sem precisar recorrer ao aplicativo da montadora para consultar informações. Atualmente, essa consulta depende dos aplicativos oficiais das fabricantes ou de seus widgets, especialmente no caso de carros elétricos. O Samsung Wallet também poderá avisar sobre problemas identificados pelo SmartThings . Quando a plataforma registrar algum alerta relacionado ao automóvel, a carteira digital vai exibir uma mensagem com a opção de abrir o SmartThings para consultar o status do veículo. Antes de oferecer a vinculação, o aplicativo verificará se os dados da chave digital, como identificação do veículo, marca e modelo, correspondem ao automóvel cadastrado na plataforma. A novidade foi encontrada na versão 1.5.50.5 do Samsung Wallet Digital Key , que também apresenta mudanças no gerenciamento e no compartilhamento de chaves, como avisos mais enfáticos sobre a exclusão de chaves digitais caso o usuário não entre na conta Samsung em até cinco minutos. O aplicativo também informa que uma chave precisa ser utilizada ao menos uma vez para dar partida no motor antes de ser compartilhada com outra pessoa. Quando o recurso chega ao Samsung Wallet? A Samsung ainda não anunciou uma data de lançamento para a consulta de informações do veículo. A novidade foi identificada em uma APK teardown da versão 1.5.50.5 do aplicativo. Esse tipo de análise utiliza engenharia reversa para examinar o código de uma atualização e encontrar funções, arquivos e elementos que ainda não foram liberados aos usuários. A presença dos recursos indica que a Samsung já trabalha na estrutura técnica da novidade, mas não confirma que ela chegará ao público. Também não há garantia de que a função será lançada ou de que manterá todas as características encontradas durante a análise. O Samsung Wallet oferece suporte a chaves digitais de modelos selecionados da GM nos Estados Unidos e no Canadá, veículos elétricos da Volkswagen e carros da Rivian. Hyundai e Kia também têm integração com o SmartThings. No entanto, o código analisado não especifica quais montadoras serão compatíveis com a consulta de bateria, autonomia e quilometragem quando a novidade for lançada. Se você gostou do conteúdo, talvez também se interesse por conferir “ Como fazer Pix com o Samsung Wallet, sem abrir o app do banco ”.",
+   "image": "https://tl.ctcdn.com.br/3hShOrfeLCWGiatLHyRK_9fThpU=/1200x675/smart/filters:format(webp):quality(85)/1f9fa76d-6cab-43ef-a9cb-9242363bc6fc.png",
+   "text": "Samsung prepara celular para mergulhos que pode dispensar câmera de ação A Samsung pode transformar seus próximos celulares top de linha em uma alternativa mais prática para registrar mergulhos. Um código encontrado no aplicativo Expert RAW indica que a linha Galaxy S27 poderá ganhar gravação de vídeos debaixo d’água em até 4K a 60 quadros por segundo , ampliando as possibilidades do Modo Oceano (Ocean Mode). A descoberta foi feita na versão 6.0.04.6 do aplicativo, após uma análise do seu código. Segundo as informações divulgadas, o recurso teria um mecanismo próprio para gravação subaquática. A câmera principal poderia filmar em UHD (4K) a até 60 fps, enquanto a lente ultrawide teria limite de 30 fps. 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas O código também aponta para configurações específicas de quatro aparelhos identificados pelos codinomes Orion, associados ao Galaxy S27, S27+, S27 Pro e S27 Ultra. A versão analisada não teria compatibilidade com celulares da geração atual, o que sugere que a novidade pode estrear na próxima família. O Ocean Mode já existe no ecossistema da Samsung, mas atualmente é voltado à fotografia . A ferramenta ajusta as cores das imagens para reduzir o aspecto azulado provocado pela água e ajuda a diminuir borrões causados pelo movimento. O recurso foi desenvolvido para facilitar registros e o mapeamento de recifes de coral, em parceria com a organização Seatrees e pesquisadores do Instituto Scripps de Oceanografia. Com a possível chegada dos vídeos, o modo também poderia atender mergulhadores e praticantes de snorkel que desejam registrar a experiência sem depender de uma câmera de ação dedicada. Ainda assim, o celular não necessariamente dispensaria acessórios . A Samsung orienta o uso de uma caixa estanque apropriada para fotografias subaquáticas, e o Modo Oceano não torna o aparelho resistente à água salgada. Portanto, uma proteção específica continuaria sendo necessária para mergulhos. Galaxy S27 ainda não foi anunciado É importante destacar que a novidade foi identificada em uma versão do aplicativo, e não em um anúncio oficial. A Samsung ainda não confirmou a gravação de vídeos pelo Ocean Mode nem divulgou especificações da linha Galaxy S27. Também não há informações definitivas sobre quais modelos receberão o recurso ou se ele poderá chegar a aparelhos anteriores por meio de uma atualização do Expert RAW. Se a função for lançada como indicado pelo código, a Samsung poderá oferecer uma alternativa interessante para quem já utiliza o celular em atividades aquáticas. Por enquanto, a possibilidade de substituir uma câmera de ação depende de testes reais e das condições de uso do aparelho .",
    "text_source": "rss",
    "images": [
-    "https://tl.ctcdn.com.br/uWwbYgTbPHHLFrGh4a8u6u_0TzY=/1200x675/smart/filters:format(webp):quality(85)/b64063a8-0323-4374-ac88-dea3c9ed8269.png",
-    "https://tl.ctcdn.com.br/W38XWqaN-5hTwwRQajIuBS9ljto=/0x0/filters:format(webp):quality(85)/033e1772-dec3-451e-a04b-5bdc35b0e2bd.jpg"
+    "https://tl.ctcdn.com.br/3hShOrfeLCWGiatLHyRK_9fThpU=/1200x675/smart/filters:format(webp):quality(85)/1f9fa76d-6cab-43ef-a9cb-9242363bc6fc.png",
+    "https://tl.ctcdn.com.br/17kjakgmvsnXqtq8nha0hGh5qTY=/0x0/filters:format(webp):quality(85)/73d52b62-8b36-4304-99e9-1df4ba5956ae.jpeg"
    ],
    "videos": [],
    "keywords": [
-    "Wallet"
+    "Samsung",
+    "prepara",
+    "celular"
    ],
    "searches": []
   },
   {
-   "id": "omiadaasuspercebesuapresencaefalacomvoce",
-   "title": "\"Labubu robótica\" com IA da Asus percebe sua presença e fala com você",
+   "id": "qualcarrocomprariagratuitaajudanaescolha",
+   "title": "Não sabe qual carro comprar? IA gratuita ajuda na escolha",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/produtos/labubu-robotica-com-ia-da-asus-percebe-sua-presenca-e-fala-com-voce/",
-   "published": "2026-12-23T12:14:40+00:00",
-   "summary": "\"Labubu robótica\" com IA da Asus percebe sua presença e fala com você Uma pelúcia que não precisa esperar alguém apertar um botão para começar a interagir é a nova aposta da ASUS no mercado de dispositivos com inteligência artificial (IA) . O Adol Smart AI Doll chega com design \"estilo Labubu\", e consegue perceber quando uma pessoa se aproxima e iniciar uma conversa por conta própria. Com visual a",
-   "score": 4.76,
+   "url": "https://canaltech.com.br/carros/nao-sabe-qual-carro-comprar-ia-gratuita-ajuda-na-escolha/",
+   "published": "2026-12-23T17:57:00+00:00",
+   "summary": "Não sabe qual carro comprar? IA gratuita ajuda na escolha Escolher um carro novo ficou mais complicado com tantas marcas, tecnologias e opções de motorização. Para ajudar nessa decisão, uma plataforma brasileira aposta na inteligência artificial gratuita para recomendar modelos de acordo com o perfil de cada consumidor. Lançado em 17 de dezembro de 2026, o car.com.br permite que o usuário descreva",
+   "score": 4.56,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/eoWu6tPu4Dr7_4Geo6KxhX0XicI=/1200x675/smart/filters:format(webp):quality(85)/1c964be9-69e8-458d-8f69-a0989e01faf3.jpeg",
-   "text": "\"Labubu robótica\" com IA da Asus percebe sua presença e fala com você Uma pelúcia que não precisa esperar alguém apertar um botão para começar a interagir é a nova aposta da ASUS no mercado de dispositivos com inteligência artificial (IA) . O Adol Smart AI Doll chega com design \"estilo Labubu\", e consegue perceber quando uma pessoa se aproxima e iniciar uma conversa por conta própria. Com visual arredondado, olhos grandes e revestimento felpudo, o brinquedo reúne sensores de presença , pontos de toque e componentes capazes de identificar movimentos para transformar contatos físicos em respostas. ✨ Acompanhe o Canaltech Ofertas no WhatsApp para saber das promoções A proposta é colocar a IA em um objeto que faz parte do ambiente, em vez de limitar a tecnologia a celulares, computadores e assistentes de voz. Com isso, o boneco pode reagir a diferentes situações mesmo sem receber um comando verbal . A ASUS direciona o produto a pessoas com 16 anos ou mais. A experiência combina respostas faladas com luzes e vibrações , criando diferentes maneiras de interagir com a pelúcia. Brinquedo pesa apenas 230 gramas Com 143 x 136 x 140 mm e peso de 230 gramas , o Adol Smart AI Doll tem um radar que identifica quando alguém se aproxima. A detecção permite que ele cumprimente a pessoa automaticamente, sem depender de uma palavra de ativação ou de um comando manual. A interação também acontece por meio de cinco sensores de toque , distribuídos entre a testa, as mãos e os pés. Já o sensor de movimento de seis eixos reconhece quando o brinquedo é levantado, colocado de volta sobre uma superfície ou balançado. Cada contato pode provocar uma resposta diferente por meio de três recursos: motor de vibração, emissão de sons e iluminação RGB nos olhos e na antena. Assim, a pelúcia não fica restrita a responder perguntas , pois também reage a estímulos físicos. IA na nuvem conduz conversas e exige conexão constante A parte conversacional depende de dois modelos de inteligência artificial hospedados na nuvem. A ASUS utiliza um modelo de linguagem da Alibaba Cloud para formular as respostas e uma tecnologia de voz da MiniMax para transformá-las em áudio. Essa dependência de processamento externo exige conexão permanente com a internet. Para isso, o boneco oferece Wi-Fi de 2,4 GHz, suporte a redes móveis 4G Cat.1 e Bluetooth 5.2. O conjunto funciona com uma bateria de 3.200 mAh , que promete até oito horas de uso ativo ou 48 horas em espera. Quando a carga termina, o dispositivo pode ser recarregado por uma base magnética sem fio de 25 W, projetada com formato de flor. O Adol Smart AI Doll já está disponível na plataforma JD.com, na China, por 499 yuans (cerca de R$ 419 na cotação atual) . O valor inclui um ano de assinatura do serviço de IA, que permite conversas ilimitadas e normalmente custa 199 yuans (cerca de R$ 167) , mas a ASUS ainda não anunciou planos de lançamento no Brasil.",
+   "image": "https://tl.ctcdn.com.br/SrRBehi7BsmL-8bsI7zdWrSHHPc=/1200x675/smart/filters:format(webp):quality(85)/0902ef40-360f-449f-9fdd-fc2cfeeb9f4c.jpg",
+   "text": "Não sabe qual carro comprar? IA gratuita ajuda na escolha Escolher um carro novo ficou mais complicado com tantas marcas, tecnologias e opções de motorização. Para ajudar nessa decisão, uma plataforma brasileira aposta na inteligência artificial gratuita para recomendar modelos de acordo com o perfil de cada consumidor. Lançado em 17 de dezembro de 2026, o car.com.br permite que o usuário descreva suas necessidades em linguagem natural. A pesquisa considera orçamento, tamanho da família, trajeto diário e equipamentos indispensáveis. Criada pela Stoic Ventures, a ferramenta analisa dados técnicos, preços públicos e estimativas de custos. O resultado vai além de indicar modelos: também mostra o que o comprador ganha e do que precisa abrir mão em cada escolha. Como funciona a IA que ajuda a escolher um carro? O catálogo reúne mais de 600 versões de 40 marcas , desde fabricantes populares até marcas de luxo. Cada recomendação apresenta um índice de compatibilidade com o perfil informado, além dos principais pontos positivos e aspectos que merecem atenção. A IA também responde dúvidas práticas, como a necessidade de tomada para carregar um híbrido e o espaço para bagagem com a terceira fileira ocupada. A plataforma oferece ainda simulação educativa de parcelas , guias enviados por e-mail e indicação de sucessores para modelos fora de linha. Por que ficou mais difícil escolher um carro? Em agosto de 2026, a tabela de eficiência energética do Inmetro reunia 959 modelos e versões de 43 marcas . A eletrificação também ampliou as possibilidades : segundo a ABVE, o Brasil emplacou 492.889 veículos leves eletrificados entre janeiro e novembro daquele ano, alta de aproximadamente 160% sobre o mesmo período de 2025. Para Leandro Vieira, fundador e CEO da Stoic Ventures, a proposta é inverter a lógica tradicional de pesquisa . Em vez de partir de um modelo conhecido, a IA começa pelas necessidades de quem dirige e apresenta as concessões envolvidas em cada escolha. As páginas de marcas e modelos são abertas, sem cadastro. Para conversar com a ferramenta, basta criar uma conta gratuita usando o Google ou um link enviado por e-mail. O usuário começa com cinco créditos por dia e pode chegar a 25 ao completar o perfil, assinar a newsletter ou solicitar condições de compra. Achou legal? Então aproveite e confira também nossa matéria que mostra o possível fim do \"papo de vendedor\", já que a IA começou a substituir humanos em concessionárias .",
    "text_source": "rss",
    "images": [
-    "https://tl.ctcdn.com.br/eoWu6tPu4Dr7_4Geo6KxhX0XicI=/1200x675/smart/filters:format(webp):quality(85)/1c964be9-69e8-458d-8f69-a0989e01faf3.jpeg",
-    "https://tl.ctcdn.com.br/tF9IJ-aAri1VzA3rgfudWfpsOc0=/0x0/filters:format(webp):quality(85)/f1d4f63b-64f4-4a32-8898-9f170bd6d85d.jpeg",
-    "https://tl.ctcdn.com.br/wD97yAsfrPD6CJzF5ZfaeSjYdes=/0x0/filters:format(webp):quality(85)/708e06b7-55f1-40cc-8bcd-ab36d8aa1a23.jpeg"
+    "https://tl.ctcdn.com.br/SrRBehi7BsmL-8bsI7zdWrSHHPc=/1200x675/smart/filters:format(webp):quality(85)/0902ef40-360f-449f-9fdd-fc2cfeeb9f4c.jpg",
+    "https://tl.ctcdn.com.br/EPWPlQ7hJlci4U1Au-e9KcHvylQ=/0x0/filters:format(webp):quality(85)/13745824-a455-4829-bed2-a210356a8609.jpg",
+    "https://tl.ctcdn.com.br/1_Eguvv3PEX2FiJfehMxzy8GJbU=/0x0/filters:format(webp):quality(85)/5e9e819e-db31-4aee-be6c-2010a3302e36.jpg",
+    "https://tl.ctcdn.com.br/ETFJnLBnfL18oAeiRoVjWkS-YEg=/0x0/filters:format(webp):quality(85)/38b0124a-0368-4000-8a47-d05bd4066e0c.jpg"
    ],
    "videos": [],
    "keywords": [
-    "IA",
-    "Asus"
-   ],
-   "searches": []
-  },
-  {
-   "id": "etflixemjaneirode2027saibaquandoassistir",
-   "title": "Feito Pipa estreia na Netflix em janeiro de 2027; saiba quando assistir",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/entretenimento/feito-pipa-estreia-na-netflix-em-janeiro-de-2027-saiba-quando-assistir/",
-   "published": "2026-12-22T20:02:00+00:00",
-   "summary": "Feito Pipa estreia na Netflix em janeiro de 2027; saiba quando assistir Feito Pipa , filme brasileiro estrelado por Lázaro Ramos, já tem data para chegar ao streaming. Após emocionar o público nacional nas telonas, o longa-metragem do diretor Allan Deberton será disponibilizado na Netflix em janeiro de 2027 . Vencedor de dois prêmios no Festival de Cinema de Berlim, o longa se destacou no circuito",
-   "score": 4.74,
-   "why": [
-    "2 sites cobrindo"
-   ],
-   "also_in": [
-    {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/forbes-money/2026/12/o-que-esperar-da-inflacao-em-2027/"
-    },
-    {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/forbes-money/2026/12/previa-da-inflacao-acelera-para-067-em-dezembro-e-fecha-2026-em-508/"
-    }
-   ],
-   "image": "https://tl.ctcdn.com.br/h4n4CNQ_lhNWc4dcQjLzdp3C9GA=/1200x675/smart/filters:format(webp):quality(85)/fea16ed7-208e-4626-aa6e-83b48efb7e69.jpg",
-   "text": "Feito Pipa estreia na Netflix em janeiro de 2027; saiba quando assistir Feito Pipa , filme brasileiro estrelado por Lázaro Ramos, já tem data para chegar ao streaming. Após emocionar o público nacional nas telonas, o longa-metragem do diretor Allan Deberton será disponibilizado na Netflix em janeiro de 2027 . Vencedor de dois prêmios no Festival de Cinema de Berlim, o longa se destacou no circuito internacional e chamou a atenção dos brasileiros por ter sido escolhido pela Academia Brasileira de Cinema para representar o país na disputa por uma vaga no Oscar 2027. Apesar da expectativa para que o Brasil voltasse a marcar presença na cerimônia depois do feito histórico de Ainda Estou Aqui (2024) e do sucesso de O Agente Secreto (2025), Feito Pipa acabou ficando de fora da shortlist da premiação, uma pré-lista que funciona como uma “peneira” antes do anúncio final de indicados. Jornada de autodescoberta e memória Feito Pipa pode ter saído da disputa pelo Oscar 2027, mas isso não diminui o prestígio do longa, que conquistou o coração do público brasileiro com uma trama emocionante ambientada no interior do Ceará. Na trama, acompanhamos a jornada de Gugu (Yuri Gomes), um garoto de 12 anos que é apaixonado por cultura pop, maquiagem e futebol. Seus dias são vividos ao lado da avó Dilma (Teca Pereira), uma professora aposentada que cria o menino sozinha de maneira afetuosa. Mas tudo muda na vida dos dois quando a saúde de Dilma começa a se fragilizar, fazendo com que Gugu precise encarar a possibilidade de deixar a casa onde cresceu para viver com o pai, Batista (Ramos), com quem mantém uma relação complicada diante da ausência e de conflitos voltados ao passado de sua mãe. Quando Feito Pipa estreia na Netflix? Caso você ainda não tenha assistido ao filme e queira aproveitar o começo do ano para acompanhar uma história emocionante, Feito Pipa chegará ao catálogo da Netflix ainda na primeira semana completa do ano. O filme estreia com exclusividade no streaming no dia 4 de janeiro , a primeira segunda-feira de 2027. Aproveite também para mergulhar no cinema nacional conhecendo os 10 filmes brasileiros mais premiados da história . Assistir ao vídeo",
-   "text_source": "rss",
-   "images": [
-    "https://tl.ctcdn.com.br/h4n4CNQ_lhNWc4dcQjLzdp3C9GA=/1200x675/smart/filters:format(webp):quality(85)/fea16ed7-208e-4626-aa6e-83b48efb7e69.jpg",
-    "https://i.ytimg.com/vi/F8tFWtLvL64/hqdefault.jpg"
-   ],
-   "videos": [
-    "https://www.youtube.com/watch?v=F8tFWtLvL64"
-   ],
-   "keywords": [
-    "Pipa",
-    "Netflix",
-    "2027"
+    "IA"
    ],
    "searches": []
   }
