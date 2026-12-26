@@ -1,51 +1,51 @@
 {
- "generated_at": "2026-12-25T16:07:48.945411+00:00",
+ "generated_at": "2026-12-26T00:45:45.558265+00:00",
  "trends": [
   {
-   "term": "graus",
+   "term": "lyoto machida",
    "traffic": 200
   },
   {
-   "term": "voos",
+   "term": "que lua estamos hoje",
    "traffic": 200
   },
   {
-   "term": "artilheiro",
-   "traffic": 100
-  },
-  {
-   "term": "ceará sporting club",
-   "traffic": 500
-  },
-  {
-   "term": "bel powley",
-   "traffic": 100
-  },
-  {
-   "term": "temperatura fortaleza",
-   "traffic": 100
-  },
-  {
-   "term": "barragem",
-   "traffic": 100
-  },
-  {
-   "term": "temperatura brasilia",
+   "term": "timberwolves x thunder",
    "traffic": 200
   },
   {
-   "term": "veículo elétrico",
+   "term": "charlie sheen",
+   "traffic": 200
+  },
+  {
+   "term": "luka doncic",
+   "traffic": 100
+  },
+  {
+   "term": "lua hoje",
    "traffic": 1000
   },
   {
-   "term": "shabab al-ahli x al-wahda",
+   "term": "fluminense",
+   "traffic": 1000
+  },
+  {
+   "term": "coinbase",
    "traffic": 200
+  },
+  {
+   "term": "ashley park",
+   "traffic": 100
+  },
+  {
+   "term": "ciclone extratropical",
+   "traffic": 2000
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 264,
-  "used_today": 6,
+  "used": 270,
+  "used_today": 12,
   "daily_allowance": 77
  },
  "sources": [
@@ -76,19 +76,19 @@
   {
    "name": "Ars Technica",
    "feed": "https://feeds.arstechnica.com/arstechnica/index",
-   "count": 12,
+   "count": 5,
    "ok": true
   },
   {
    "name": "ScienceDaily",
    "feed": "https://www.sciencedaily.com/rss/top/technology.xml",
-   "count": 4,
+   "count": 3,
    "ok": true
   },
   {
    "name": "Popsci",
    "feed": "https://www.popsci.com/feed/",
-   "count": 13,
+   "count": 9,
    "ok": true
   },
   {
@@ -106,13 +106,13 @@
   {
    "name": "Techcrunch",
    "feed": "https://techcrunch.com/feed/",
-   "count": 11,
+   "count": 8,
    "ok": true
   },
   {
    "name": "Technologyreview",
    "feed": "https://www.technologyreview.com/feed",
-   "count": 5,
+   "count": 2,
    "ok": true
   },
   {
@@ -149,97 +149,87 @@
  "manual": [],
  "stories": [
   {
-   "id": "sprovocamcaosemguarulhosnavesperadenatal",
-   "title": "Cancelamentos de Voos Provocam Caos em Guarulhos na Véspera de Natal",
-   "source": "Forbes",
-   "url": "https://forbes.com.br/geral/2026/12/cancelamentos-de-voos-provocam-caos-em-guarulhos-na-vespera-de-natal/",
-   "published": "2026-12-24T18:08:14+00:00",
-   "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. Problemas começaram após condições meteorológicas adversas na quarta-feira (23); passageiros relatam espera superior a 13 horas e falta de informações O post Cancelamentos de Voos Provocam Caos em Guarulhos na Véspera de Natal apareceu primeiro em Forbes Brasil .",
-   "score": 7.78,
+   "id": "melhoresseriesdesuperheroistodosostempos",
+   "title": "10 melhores séries de super-heróis de todos os tempos",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/entretenimento/melhores-series-de-super-herois-todos-os-tempos/",
+   "published": "2026-12-25T22:00:00+00:00",
+   "summary": "10 melhores séries de super-heróis de todos os tempos As adaptações de HQs geralmente ganham notoriedade nos cinemas, mas são as que chegam à tela da TV e das plataformas de streaming que te acompanham nos bons e maus momentos — com lições de vida, maturidade e histórias mais criativas. Se você acha que filme de super-herói é “tudo a mesma coisa”, ao ver como os seriados se destacam compreenderá a",
+   "score": 10.03,
    "why": [
-    "Em alta no Google: voos"
-   ],
-   "also_in": [],
-   "image": "",
-   "text": "Geral\n\n# Cancelamentos de Voos Provocam Caos em Guarulhos na Véspera de Natal\n\nProblemas começaram após condições meteorológicas adversas na quarta-feira (23); passageiros relatam espera superior a 13 horas e falta de informações\n\n\\\nRedação Forbes Brasil\n24 de dez de 2026 Atualizado há 22 horas3 min\n\niStockViajantes enfrentaram falta de informações e dificuldades para recuperar as bagagens após o desembarque das aeronaves\n\n- Compartilhe pelo X\n- Compartilhe pelo Facebook\n- Compartilhe pelo LinkedIn\n- Compartilhe pelo WhatsApp\n- Compartilhe pelo Telegram\n\n- Alterar fonte do conteúdo\n- Alterar fonte do conteúdo\n- Aumentar o tamanho do texto\n- Diminuir o tamanho do texto\n\nO **cancelamento e o atraso de voos provocaram tumulto no** **Aeroporto Internacional de São Paulo**, em **Guarulhos**, nesta quinta-feira (24), **véspera de Natal.** Vídeos registrados por passageiros mostram áreas de embarque lotadas, reclamações contra as companhias aéreas e a presença de agentes da Polícia Federal (PF).\n\nAs dificuldades começaram na noite de quarta-feira (23), quando condições meteorológicas adversas afetaram as operações no aeroporto. Segundo a administração do terminal, 19 voos foram impactados: 14 sofreram alterações e cinco foram cancelados.\n\nOs passageiros relataram dificuldades para obter informações sobre as viagens, demora na reacomodação e problemas no atendimento. Em um dos vídeos que circulam nas redes sociais, uma funcionária da **Gol** afirma que a situação enfrentada pela **Latam** seria ainda mais grave. A declaração foi contestada pelos passageiros presentes no local.\n\n## Passageiros enfrentam mais de 13 horas de atraso\n\nUm voo da **Gol** estava programado para as 22h05 de quarta-feira (23). Segundo passageiros, o embarque começou por volta de 0h15, mas os clientes permaneceram dentro da aeronave por aproximadamente duas horas, até que a companhia determinou o desembarque de todos.\n\nOs passageiros relatam que não receberam explicações claras sobre a decisão. A situação também gerou transtornos para quem já havia despachado as bagagens, que precisou aguardar a devolução das malas.\n\nO voo estava lotado, com crianças de colo e idosos entre os passageiros. Pessoas alegaram que receberam um voucher de R$ 45 para alimentação apenas às 4h da manhã e não tiveram assistência para hospedagem.\n\nA falta de informações sobre a reprogramação também aumentou a insatisfação. Os atendentes apresentavam orientações divergentes e não conseguiam confirmar a realização do voo. Uma supervisora chegou a informar que a viagem seria feita com uma aeronave procedente de Brasília, mas sem assegurar o embarque.\n\n## O que dizem as companhias aéreas\n\nEm nota, a **Gol** atribuiu os impactos às condições meteorológicas adversas registradas na noite de quarta-feira (23) em Guarulhos. Segundo a empresa, o cenário provocou cancelamentos, alternâncias de voos e perda de conexões para alguns passageiros.\n\nA companhia informou que os clientes afetados estão recebendo as alternativas previstas na Resolução 400 da **Agência Nacional de Aviação Civil (Anac),** incluindo a possibilidade de reacomodação em outros voos, conforme a disponibilidade. A empresa também afirmou que as decisões operacionais foram tomadas priorizando a segurança.\n\nA **Latam,** por sua vez, informou que alguns voos em São Paulo foram cancelados entre quarta-feira (23) e quinta-feira (24) por motivos técnicos e operacionais, entre eles as condições meteorológicas.\n\nA empresa declarou que os passageiros foram transferidos para outros voos e receberam as assistências previstas na regulamentação da **Anac**. A companhia também ressaltou que suas operações seguem padrões técnicos e que a segurança de passageiros e tripulantes é prioridade.\n\nSiga o canal da Forbes no WhatsApp e receba as principais notícias de empreendedorismo, carreira, tecnologia, agro e lifestyle.\n\n#### Acompanhe a Forbes no Google\n\nAdicione a Forbes como fonte preferida no Google e encontre nossas notícias com mais facilidade.\n\nAdicionar aos favoritos\n\nTópicos\n\n- aeroporto\n- aeroporto de guarulhos\n- atraso\n- Avião\n- Gol\n- latam\n- voos\n\n- Compartilhe pelo X\n- Compartilhe pelo Facebook\n- Compartilhe pelo LinkedIn\n- Compartilhe pelo WhatsApp\n- Compartilhe pelo Telegram",
-   "text_source": "firecrawl",
-   "images": [
-    "https://forbes.com.br/wp-content/uploads/2018/06/13-Aeroporto-Internacional-de-São-Paulo-Guarulhos-is-1200x675.jpg",
-    "https://forbes.com.br/wp-content/uploads/2018/06/13-Aeroporto-Internacional-de-S%C3%A3o-Paulo-Guarulhos-is-860x484.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "Voos",
-    "Provocam",
-    "Caos"
-   ],
-   "searches": []
-  },
-  {
-   "id": "emanoturbulentomantendogastosminimosemia",
-   "title": "Apple supera rivais em ano turbulento mantendo gastos mínimos em IA",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/25/pro/apple-supera-rivais-em-ano-turbulento-mantendo-gastos-minimos-em-ia/",
-   "published": "2026-12-25T14:49:05+00:00",
-   "summary": "A Apple economiza em investimentos e aquisições, mas a cautela na inteligência artificial pode abrir espaço para concorrentes avançarem O post Apple supera rivais em ano turbulento mantendo gastos mínimos em IA apareceu primeiro em Olhar Digital .",
-   "score": 4.92,
-   "why": [
+    "Em alta no Google: lua hoje",
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/apple-intelligence-1024x683.jpg",
-   "text": "# Apple supera rivais em ano turbulento mantendo gastos mínimos em IA\n\nTudo sobre Apple\n\nver mais\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nEnquanto gigantes como Amazon, Microsoft e Google investem fortunas para avançar na inteligência artificial (IA), a Apple segue um caminho diferente. A fabricante do iPhone controla os gastos, evita grandes aquisições e aproveita sua força comercial para gerar dinheiro sem comprometer tanto capital.\n\nContinua após a publicidade\n\nSegundo o _The Wall Street Journal_, essa disciplina tem agradado aos investidores e ajudado as ações da empresa a se destacar no setor. Mas a estratégia tem um ponto fraco: gastar menos em IA pode dar espaço para concorrentes desenvolverem tecnologias capazes de mudar a relação dos consumidores com o iPhone.\n\n_A diferença de gastos é expressiva: Apple investiu US$ 2 bilhões em um trimestre, enquanto quatro rivais superaram US$ 200 bilhões._ – Imagem: Primakov/Shutterstock\n\n## **A Apple prefere gastar menos — e escolher onde investir**\n\nA diferença entre a Apple e suas concorrentes aparece principalmente nos investimentos em infraestrutura. Amazon, Meta, Microsoft e Google desembolsaram juntas mais de US$ 200 bilhões (R$ 1,14 trilhão) em apenas um trimestre, boa parte para construir e abastecer centros de dados que sustentam serviços digitais e sistemas de IA.\n\nLeia também\n\n- \\\n**Resumo do OD: robôs avançam em 2026; Trump mira chips de IA e mais!** \\\n\\\nPro5 min\n- \\\n**Trump vai sancionar lei que restringe exportação de chips de IA para China** \\\n\\\nPro5 min\n- \\\n**Notebook para programar: qual configuração do Dell 14 e do Dell 15 escolher** \\\n\\\nLounge Dell7 min\n\nA Apple gastou US$ 2 bilhões (R$ 11,4 bilhões) no mesmo período. Seu orçamento de investimentos também diminuiu no último ano fiscal.\n\nNem mesmo o compromisso de investir US$ 600 bilhões (R$ 3,42 trilhões) nos Estados Unidos ao longo de quatro anos representa uma mudança tão grande nessa política. Uma parcela significativa do valor anunciado já estava prevista no orçamento, incluindo salários de funcionários das lojas e de outras áreas. Em um acordo recente com a Micron para fornecimento de chips de memória especializados, por exemplo, o investimento de capital ficará por conta da parceira.\n\nA cautela também aparece nas aquisições. Desde 2010, a Apple gastou menos de US$ 5 bilhões (R$ 28,5 bilhões) para comprar outras empresas, segundo estimativa da LSEG. Em vez de grandes negócios, prefere incorporar equipes e tecnologias que possam melhorar seus próprios produtos.\n\nFoi o que aconteceu com a P.A. Semi. Comprada em 2008 por algumas centenas de milhões de dólares, a empresa trouxe mais de 100 engenheiros que ajudaram a desenvolver os chips próprios da Apple, conhecidos pelo baixo consumo de energia.\n\n_Apple, Amazon, Microsoft e Google seguem caminhos diferentes na corrida pela IA. A fabricante do iPhone aposta em disciplina financeira._ – Imagem: Tada Images/Shutterstock\n\n## **O segredo está também na maneira de fazer negócios**\n\nA Apple não economiza apenas na hora de investir. Sua operação é organizada de uma maneira que permite receber dinheiro dos consumidores antes mesmo de pagar quem fabrica seus produtos.\n\nQuando alguém compra um iPhone, por exemplo, a empresa já recebe o pagamento, enquanto os fornecedores podem demorar mais para receber pelos componentes. Eles também mantêm estoques por mais tempo em seus próprios balanços. Aceitam essas condições porque a Apple representa um volume significativo de negócios.\n\nEssa dinâmica reduz a necessidade de manter dinheiro parado na operação. Segundo os dados apresentados pelas empresas, o capital tangível empregado pela Apple chegou a um valor negativo, mesmo com o crescimento dos negócios. Entre 2015 e 2025, seu lucro operacional aumentou US$ 62 bilhões (R$ 353,4 bilhões), enquanto a quantidade de capital necessária para operar diminuiu.\n\nContinua após a publicidade\n\nO dinheiro gerado também não fica acumulado no caixa. Desde que Tim Cook assumiu uma postura diferente da adotada por Steve Jobs, em 2012, a Apple passou a devolver grandes quantias aos acionistas por meio de dividendos e recompra de ações. Até setembro daquele ano de referência, o total chegou a US$ 1,1 trilhão (R$ 6,27 trilhões), mais do que Meta, Google, Amazon e Microsoft distribuíram juntas.\n\nA estratégia ajuda a explicar por que investidores aceitam pagar mais caro pelas ações da Apple. Segundo a FactSet, elas são negociadas a 35 vezes o lucro esperado para o próximo ano, contra 17 vezes do S&P 500. Isso acontece mesmo com os lucros das empresas do índice crescendo quase duas vezes mais rápido.\n\nO risco é que a economia de hoje custe espaço no mercado de amanhã **.** Para Craig Moffett, da MoffettNathanson, agentes de IA podem contornar o ecossistema fechado da Apple e reduzir a dependência dos consumidores em relação ao iPhone. Já Dan Ives, da Yorkville Ives, acredita que a empresa poderá se beneficiar da expansão da tecnologia, tornando-se uma espécie de “cobradora de pedágio” na estrada da IA voltada ao consumidor.\n\nContinua após a publicidade\n\nValdir Antonelli\n\nValdir Antonelli é jornalista com especialização em marketing digital e consumo.\n\nVer todos os artigos →",
+   "image": "https://tl.ctcdn.com.br/4XbwTkFkQYx765i8JQRWi-K17eE=/1200x675/smart/filters:format(webp):quality(85)/b7bc871c-e41d-45bb-a134-18b3044fd4fa.jpg",
+   "text": "Home\n\nListas\n\nTudo sobre Entretenimento\n\n# 10 melhores séries de super-heróis de todos os tempos\n\nPor Diego Corumba • Editado por Jones Oliveira \\| 25/12/2026 às 19:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/b7bc871c-e41d-45bb-a134-18b3044fd4fa.jpg)Reprodução/Canaltech\n\nAs adaptações de HQs geralmente ganham notoriedade nos cinemas, mas **são as que chegam à tela da TV e das plataformas de streaming que te acompanham nos bons e maus momentos** — com lições de vida, maturidade e histórias mais criativas.\n\nContinua após a publicidade\n\nSe você acha que filme de super-herói é “tudo a mesma coisa”, ao ver como os seriados se destacam compreenderá a verdadeira magnitude que é ter as páginas de suas principais revistas que ganham vida diretamente no seu televisor ou smartphone.\n\nMuitas delas ressaltaram as maiores qualidades que existem no universo das histórias em quadrinhos, enquanto contavam enredos às vezes tocantes, outras cheios de ação (mesmo com um baixo orçamento) e alma até demais.\n\nConfira as **10 melhores séries de super-heróis de todos os tempos** e como elas impactaram o público ao longo dos anos:\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## 10\\. Marvel’s Agents of S.H.I.E.L.D.\n\nUm dos primeiros derivados dos filmes do Universo Cinematográfico Marvel (MCU), **Marvel’s Agents of S.H.I.E.L.D.** ressuscita Phil Coulson para cumprir uma série de missões que se complementavam aos eventos vistos nas demais produções.\n\nA narrativa integrada era feita de forma natural, os personagens eram extremamente carismáticos e as histórias escalaram para o “puro suco” de HQs que se pode imaginar. Com 7 temporadas, a obra teve mais coragem do que muita produção de Hollywood e apresentou aos fãs a Tremor, Motoqueiro Fantasma e mais heróis.\n\n## 9\\. Pacificador\n\nVocê pode ser contrário ao filme de O Esquadrão Suicida (2021) e ao universo que James Gunn construiu, mas **Pacificador** tem uma narrativa tão imersiva que sua qualidade se torna incontestável. Se ignorar o protagonista bobo e as situações estranhas, ela é quase uma obra de arte na sua TV.\n\nUma invasão alienígena está em curso e Christopher Smith precisa ajudar a A.R.G.U.S. a impedi-la. Contudo, ele vai se deparar com muitos vilões, ameaças e diversas bizarrices em seu caminho. A produção é tão bem-sucedida que é vista como “a Invasão Secreta que deu certo”.\n\nContinua após a publicidade\n\n## 8\\. Flash\n\nA série de **Flash** pode não ser perfeita por todo o tempo, mas acertou demais em seu início e em algumas partes do miolo — tanto que se tornou uma das obras mais queridas de todo Arrowverse. Com foco em Barry Allen e no “Time Flash”, temos uma guerra contra vilões e o crime a cada episódio.\n\nNos seus bons tempos, ela trazia reviravoltas surpreendentes, mistérios, uma progressão que empolgava e um dos super-heróis mais carismáticos de todos os tempos como o seu protagonista. Ela se perde sim, mas o conjunto da obra se torna superior a muito que era entregue em sua mesma linha.\n\nContinua após a publicidade\n\n## 7\\. WandaVision\n\nO primeiro spin-off após Vingadores: Ultimato (2019), **WandaVision** tinha a difícil tarefa de mostrar que existia um projeto após a chegada de Thanos. Com temas como luto, família, problemas psicológicos e dor, Wanda e Visão tocam com muita delicadeza em vários debates importantes e que formam conexões com os fãs.\n\nDo início ao fim, a saga da Feiticeira Escarlate cativou a todos pelos seus mistérios, pelo momento de epifania da protagonista e como tudo aquilo construído em Westview se desdobraria. A série é uma das mais queridas do MCU e gerou uma verdadeira trilogia nas telinhas do Disney+.\n\nContinua após a publicidade\n\n## 6\\. Gotham\n\nFocada em Jim Gordon, **Gotham** apresentou um universo pré-Batman considerado perfeito para construir a franquia do Homem-Morcego. Ali não é vista apenas a ação policial, mas o surgimento de muitos vilões e da missão que levou Bruce Wayne a se fantasiar de morcego.\n\nAntes do Batman, a polícia tinha de lidar com os malucos que tentavam dominar todo o território com seu império do crime. A partir disso, o futuro comissário subiu cada degrau dentro da delegacia para impedir que o mal vencesse e a cidade afundasse nas sombras.\n\nContinua após a publicidade\n\n## 5\\. Superman & Lois\n\nUma história mais íntima do que as demais, **Superman & Lois** tem como destaque a vida pessoal do casal de jornalistas. Ainda que as lutas do kryptoniano sejam um dos principais atrativos, a relação dos dois ganha contornos quando seus filhos descobrem o segredo do pai.\n\nToda a família retorna para Smallville e lá eles precisam lidar com um mundo que necessita deles, mas os teme. A série mergulha a fundo no mito do Homem de Aço, com uma imersão muito honesta e cheia de coração em sua vida, valores e na relação que construiu com toda a sociedade.\n\nContinua após a publicidade\n\n## 4\\. Demolidor\n\nEm **Demolidor,** o público acompanha Matt Murdock — um advogado cego que se veste como “o demônio de Hell’s Kitchen” para combater o crime organizado. Com um tom sombrio e violento, os fãs seguem a jornada dele contra o Rei do Crime e diversas ameaças que circulam por Nova York.\n\nCom o objetivo de defender a população, ele vai até as últimas consequências para manter seus ideais vivos. Contudo, a produção da Netflix (hoje no Disney+) focou demais em construir o universo dos Defensores e, mesmo com temporadas ótimas, ela foi deixada de lado por muitos anos e só retornou em 2025.\n\nContinua após a publicidade\n\n## 3\\. The Boys\n\n**The Boys** não é para todos, pelo seu forte teor de violência, exposição e pelo seu humor ácido. Porém, a saga de Billy Butcher contra o Capitão Pátria deixa muito claro como seria a vida dos super-heróis se eles existissem no mundo real.\n\nMesmo com uma verdadeira montanha-russa entre as últimas temporadas, a produção da Amazon não deixou a peteca cair e trouxe toda a narrativa, spin-offs e até animações para compor o que existia ao redor da Vought e da ameaça que ela representa.\n\nContinua após a publicidade\n\n## 2\\. Loki\n\nApós a sua fuga em Vingadores: Ultimato (2019), **Loki** se depara com a Autoridade de Variância Temporal (TVA) — que abre todas as portas para o multiverso e os riscos que existem ao controlá-lo (ou libertá-lo). A partir disso, o público também acompanha o progresso do próprio deus da mentira para ir “além”.\n\nA série do MCU preparou todo o caminho para se debater a presença de Kang e indicar a existência de algo ainda mais perigoso do que o vilão, o próprio Doutor Destino, assim como trouxe a verdadeira redenção para um personagem que vivia de bate-volta nos filmes.\n\nContinua após a publicidade\n\n## 1\\. Watchmen\n\nAnos depois dos eventos do filme e das HQs, o mundo de **Watchmen** continua a sofrer com diversas ameaças latentes. A mais recente é um grupo supremacista branco, que precisa ser detido e é aí que entra a grande heroína da história, Angela Abar — também conhecida como Sister Night.\n\nNo entanto, a saga que você conhece e ama começa a se interligar à jornada da protagonista, assim como alguns segredos que se escondem à plena vista. A minissérie tem apenas uma temporada e é o suficiente para te impactar e fazer com que nunca se esqueça dela.\n\n## O universo das séries de super-heróis\n\nÉ importante lembrar que muitas delas já faziam parte de um universo compartilhado. O MCU, por exemplo, também traz várias outras produções como **Magnum,** **Cavaleiro da Lua** e **VisionQuest.** O Arrowverse, por outro lado, tem **Legends of Tomorrow** e **Arqueiro** — que também carregam uma grande base de fãs.\n\nAlgumas delas, inclusive, pertencem à nossa lista de 7 séries de super-heróis que todo mundo quer que volte. Você concorda? Confira as melhores produções de todos os tempos com os protetores da Terra:\n\n01. Watchmen\n\n02. Loki\n\n03. The Boys\n\n04. Demolidor\n\n05. Superman & Lois\n\n06. Gotham\n\n07. WandaVision\n\n08. Flash\n\n09. Pacificador\n\n10. Marvel’s Agents of S.H.I.E.L.D.",
    "text_source": "firecrawl",
    "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/apple-intelligence-1024x683.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/apple-1.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/apple-intelligence-1024x683.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2025/10/robos-humanoides-scaled.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/donald_trump-2-e1797367990800.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2025/06/tela_big_techs-e1777642801854-1024x577.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2025/07/valdir-antonelli-150x150.jpg"
+    "https://tl.ctcdn.com.br/4XbwTkFkQYx765i8JQRWi-K17eE=/1200x675/smart/filters:format(webp):quality(85)/b7bc871c-e41d-45bb-a134-18b3044fd4fa.jpg",
+    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
+    "https://tl.ctcdn.com.br/nwjlWuI8cYq78ptB-3Pdc8eQJpM=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "IA"
+    "10",
+    "melhores",
+    "séries"
    ],
    "searches": [
-    "ia ia ô",
-    "ia",
-    "ian neves",
-    "iang cast",
-    "iae break",
-    "ian"
+    "10 melhores séries",
+    "10 melhores séries da netflix",
+    "10 melhores séries para assistir",
+    "10 melhores series 2026",
+    "10 melhores series de ficção científica",
+    "top 10 melhores séries"
    ]
   },
   {
-   "id": "os10presentesdeater300naamazonparaonatal",
-   "title": "10 presentes de até R$ 300 na Amazon para o Natal",
+   "id": "ltechcombrgamesoqueefriendslopgenerojogo",
+   "title": "O que é friendslop, o \"gênero\" que atraiu milhões de jogadores em 2026?",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/produtos/10-presentes-de-ate-r-300-na-amazon-para-o-natal/",
-   "published": "2026-12-25T14:00:04+00:00",
-   "summary": "10 presentes de até R$ 300 na Amazon para o Natal Apostar em tecnologia no Natal é uma boa saída para presentear familiares, amigos próximos ou aquela pessoa especial com algo útil o ano inteiro. Com um teto de R$ 300 na Amazon , dá para encontrar eletrônicos de marcas conhecidas que acompanham a rotina em casa, no trabalho ou nas viagens de férias. Concentrar o pedido em um único carrinho agiliza",
-   "score": 4.87,
+   "url": "https://canaltech.com.br/games/o-que-e-friendslop-genero-jogo/",
+   "published": "2026-12-25T21:00:00+00:00",
+   "summary": "O que é friendslop, o \"gênero\" que atraiu milhões de jogadores em 2026? A pandemia mudou totalmente os rumos da indústria dos games, e não estamos falando somente da recessão com a qual o mercado passou a lidar após 2022. Neste período, os jogos eletrônicos viveram o seu auge, e não seria diferente. Pessoas de todo o mundo adotaram o \"fique em casa\", o que permitiu um número maior de potenciais jo",
+   "score": 9.46,
    "why": [
+    "3 sites cobrindo",
     "Tema de alto interesse"
    ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/s5n7lV9WdmZ4PUr3TrntvyKUXvE=/1200x675/smart/filters:format(webp):quality(85)/cd08f110-ee4c-41b7-bfa7-0e11fd9dfe7f.jpeg",
-   "text": "Home\n\nListas\n\nTudo sobre Produtos\n\n# 10 presentes de até R$ 300 na Amazon para o Natal\n\nPor João Melo • Editado por Léo Müller \\| 25/12/2026 às 11:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/cd08f110-ee4c-41b7-bfa7-0e11fd9dfe7f.jpeg)Imagem gerada por IA/Gemini\n\nApostar em tecnologia no Natal é uma boa saída para presentear familiares, amigos próximos ou aquela pessoa especial com algo útil o ano inteiro. Com um **teto de R$ 300 na Amazon**, dá para encontrar eletrônicos de marcas conhecidas que acompanham a rotina em casa, no trabalho ou nas viagens de férias.\n\nContinua após a publicidade\n\nConcentrar o pedido em um único carrinho agiliza as compras de dezembro, mas a reta final do mês pede atenção ao prazo de entrega. Neste ponto, **priorizar anúncios com estoque no Brasil** ajuda a evitar atrasos de remessas internacionais antes da ceia e simplifica eventuais trocas dentro das regras da loja.\n\n- ✨ Acompanhe o Canaltech Ofertas no WhatsApp para saber das promoções\n\nComo os valores na plataforma variam conforme cupons ativos e descontos no Pix, vale checar também se cada equipamento conversa com o smartphone ou a TV de quem vai receber o pacote. Para facilitar a escolha, o **Canaltech** reuniu dez opções de fones, acessórios e pequenos dispositivos de até R$ 300 disponíveis no marketplace:\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n01. Fone Bluetooth intra-auricular com cancelamento de ruído;\n\n02. Headphone Bluetooth;\n\n03. Caixa de som portátil Bluetooth;\n\n04. Carregador rápido GaN com múltiplas portas;\n\n05. Power bank;\n\n06. Estação ou base carregadora sem fio por indução;\n\n07. Rastreador inteligente Bluetooth;\n\n08. Kit teclado e mouse sem fio silenciosos;\n\n09. Dispositivo de streaming Full HD para TV;\n\n10. Smartband.\n\n## 1\\. Fone Bluetooth intra-auricular com cancelamento de ruído\n\nTentar ouvir uma música ou um podcast no ônibus, no metrô ou em um escritório movimentado quase sempre obriga a jogar o volume lá no alto. Os fones sem fio intra-auriculares com cancelamento ativo de ruído (ANC), **usam microfones para abafar sons constantes ao redor**, como motores e aparelhos de ar-condicionado.\n\nNa Amazon, essa categoria costuma aparecer entre **R$ 160 e R$ 300**, com modelos populares de marcas como **JBL, Philips, Huawei e Anker**. Além do estojo compacto que recarrega as peças no bolso via USB-C, boa parte dessas versões inclui um modo de transparência para ouvir avisos na rua sem tirar o fone da orelha.\n\nContinua após a publicidade\n\n- Compre fone Bluetooth com cancelamento de ruído na Amazon\n\n## 2\\. Headphone Bluetooth\n\nNem todo mundo se adapta às ponteiras de silicone dentro do ouvido durante muitas horas seguidas. Nesses casos, um **headphone Bluetooth** oferece um encaixe mais confortável e agrada quem passa o dia em reuniões online, estuda em casa ou gosta de assistir a séries em viagens.\n\nContinua após a publicidade\n\nNormalmente encontrados na faixa de **R$ 150 a R$ 300**, modelos de fabricantes como **JBL, Philips, Philco e Aiwa** costumam entregar baterias que passam de 40 horas longe da tomada. Muitas opções também trazem conexão multiponto, recurso prático que mantém o acessório pareado ao computador e ao smartphone ao mesmo tempo.\n\nAntes de fechar o pedido, é importante conferir se as espumas apoiam sobre a orelha ou cobrem toda a lateral, além de verificar se há **entrada para cabo auxiliar caso a bateria acabe no meio do uso**.\n\n- Compre headphone Bluetooth na Amazon\n\nContinua após a publicidade\n\n## 3\\. Caixa de som portátil Bluetooth\n\nPoucos eletrônicos entram tão rápido no clima entre o Natal e as férias de verão quanto uma **caixa de som portátil**. Fácil de levar na mochila, esse dispositivo atende desde quem gosta de ouvir música enquanto cozinha até amigos e familiares que vão passar o fim de ano na praia, no sítio ou perto da piscina.\n\nO orçamento de R$ 300 permite alcançar modelos compactos de entrada da JBL, como a linha Go, além de versões com maior potência sonora de marcas como **i2GO, Aiwa e WAAW**. Com esse _budget_, já é comum encontrar recarga por USB-C e proteção reforçada contra água e poeira.\n\n- Compre caixa de som portátil Bluetooth na Amazon\n\nContinua após a publicidade\n\n## 4\\. Carregador rápido GaN com múltiplas portas\n\nQuem costuma carregar celular, fone de ouvido e tablet ao mesmo tempo conhece bem a disputa por tomadas livres perto do sofá ou da cama. Ter em mãos um **carregador rápido GaN** pode aliviar esse aperto ao reunir duas ou três saídas USB-C e USB-A em um bloco pequeno.\n\nEsse material se destaca por aquecer menos que os componentes tradicionais e permite **potências de 30W a 65W.** Com preços que geralmente variam entre **R$ 100 e R$ 150**, é possível encontrar modelos confiáveis de marcas como **Baseus, Ugreen, Anker e Geonav.**\n\nContinua após a publicidade\n\nO acessório é muito útil para quem trabalha fora ou viaja com vários aparelhos, visto que versões de 65W dão conta de alimentar até notebooks leves compatíveis com recarga via USB-C. Sua fonte bivolt abastece celulares Android, iPhones, fones e tablets, mas divide a potência total entre as portas quando dois ou três equipamentos são ligados juntos.\n\n- Compre carregador rápido GaN na Amazon\n\n## 5\\. Power bank\n\nContinua após a publicidade\n\nSabe aquela pessoa da família que sai de casa pela manhã e já está com o celular pedindo socorro antes do almoço? O power bank continua entre os presentes mais fáceis de aproveitar no dia a dia, garantindo fôlego extra ao smartphone em shows, passeios longos e dias corridos longe da tomada.\n\nNa Amazon, opções certificadas de marcas como **Geonav, i2GO, Baseus e Samsung** costumam variar de **R$ 90 a R$ 230**, indo das unidades leves de 10.000 mAh até versões de 20.000 mAh com carga rápida. Justamente por usar saídas USB-A e USB-C a cabo, o carregador atende diferentes gerações de Android e iPhone sem depender de traseira magnética.\n\nModelos de 20.000 mAh rendem mais recargas, mas pesam no bolso e pedem bolsa ou mochila para o transporte confortável. Se o presenteado for viajar de avião nas férias, lembre ainda que **baterias portáteis de até 100 Wh devem embarcar na bagagem de mão**, fora da mala despachada, e precisam trazer o selo de homologação da Anatel.\n\n- Compre power bank na Amazon\n\nContinua após a publicidade\n\n## 6\\. Base carregadora sem fio por indução\n\nDeixar de caçar pontas de cabos caídas atrás da mesa de cabeceira no escuro é uma comodidade diária para quem valoriza ambientes organizados. As **bases e estações de carregamento por indução** recuperam a bateria apenas ao apoiar o telefone sobre a superfície, agradando bastante quem faz home office ou quer limpar o visual da escrivaninha.\n\nOs preços destes dispositivos atingem cerca de R$ 150 em modelos de fabricantes como Geonav, Baseus, Ugreen e ELG, passando por suportes verticais magnéticos e **estações 2 em 1 ou 3 em 1 para celular, fone e relógio**. Nos formatos inclinados, o visor permanece erguido para acompanhar notificações e chamadas durante o trabalho.\n\nContinua após a publicidade\n\nAqui, a conferência de compatibilidade é indispensável, uma vez que a recarga sem fio no padrão Qi ou MagSafe equipa os iPhones a partir do 8 e linhas avançadas como Galaxy S e Motorola Edge, mas **não está presente em muitos celulares intermediários**. No caso de bases múltiplas, verifique se o encaixe do relógio é específico para Apple Watch ou Galaxy Watch.\n\n- Compre carregador sem fio por indução na Amazon\n\n## 7\\. Rastreador inteligente Bluetooth\n\nPerder o molho de chaves minutos antes de sair ou ficar apreensivo com a mala no aeroporto são situações comuns que um **rastreador inteligente** ajuda a resolver. Preso a mochilas, carteiras ou bagagens, o pequeno acessório emite alertas sonoros de curta distância e atualiza sua posição no mapa com a ajuda criptografada de celulares que passam por perto.\n\nOs acessórios avulsos podem ser encontrados pode diversos valores até o teto de R$ 300, e a dica é procurar principalmente por modelos Apple AirTag, Samsung Galaxy SmartTag e Motorola Moto Tag, além de tags homologadas mais acessíveis da Ugreen e da Geonav.\n\nVale pontuar que o AirTag funciona somente com iPhone ou iPad na rede Buscar da Apple, enquanto o Galaxy SmartTag pede celulares da linha Samsung Galaxy e o Moto Tag conversa com aparelhos Android integrados ao Localizador do Google.\n\n- Compre rastreador inteligente Bluetooth na Amazon\n\n## 8\\. Kit teclado e mouse sem fio silenciosos\n\nTrabalhar ou estudar até mais tarde sem incomodar quem divide o ambiente com cliques e batidas de tecla fica bem mais simples com um conjunto silencioso. Em vez de comprar periféricos separados, comprar um **kit com teclado e mouse sem fio** renova a mesa de uma vez só e agrada quem atua em home office, escritórios compartilhados ou bibliotecas.\n\nEsses conjuntos amortecem o som das teclas e dos cliques sem tirar a resposta tátil e aparecem na Amazon dentro do teto de R$ 300, inclusive em marcas como **Logitech e Multi**. A conexão varia entre receptor USB de 2,4 GHz, Bluetooth direto ou modo duplo, com versões movidas a pilhas ou bateria recarregável via cabo.\n\nVale observar se o teclado adota o **padrão brasileiro ABNT2, com tecla \"Ç\" dedicada**, e priorizar mouses de formato simétrico para acomodar tanto destros quanto canhotos. Outro cuidado envolve as entradas disponíveis, já que combos restritos a receptor USB-A pedem adaptador em notebooks só com portas USB-C, e versões a pilha nem sempre incluem as unidades na embalagem.\n\n- Compre kit teclado e mouse sem fio silenciosos na Amazon\n\n## 9\\. Dispositivo de streaming Full HD para TV\n\nMuitas famílias têm um televisor mais antigo no quarto ou na casa de praia que continua com boa imagem, mas trava nos menus ou perdeu suporte a aplicativos recentes. Os **dispositivos Stick de streamin** g renovam essas telas com navegação rápida e controle remoto próprio, funcionando como um belo presente para pais, avós ou casais que gostam de assistir a filmes juntos.\n\nA orientação aqui é procurar por um **Amazon Fire TV Stick** ou um **Roku Streaming Stick**, que normalmente ficam dentro da faixa de R$ 300 nas **versões Full HD**. Para instalar o equipamento, a TV precisa ter uma entrada HDMI livre, sinal estável de Wi-Fi no ambiente e uma tomada próxima para o cabo de alimentação.\n\n- Compre dispositivo de streaming para TV na Amazon\n\n## 10\\. Smartband\n\nEntre as metas típicas de virada de ano, dormir melhor e colocar exercícios físicos na rotina costumam aparecer no topo da lista de muita gente. Mais leve e discreta que um smartwatch tradicional, a **smartband** monitora passos, batimentos cardíacos, modalidades esportivas e notificações no pulso, agradando tanto quem vai começar a treinar quanto quem só quer acompanhar indicadores básicos de saúde.\n\nEssas pulseiras inteligentes aparecem em diversas marcas conhecidas, como Xiaomi, Huawei e Samsung, e são facilmente encontradas por até R$ 300. Em geral, os modelos contam com **resistência à água de 5 ATM**, própria para natação em piscina, além de baterias que passam de uma semana longe do carregador.\n\n- Compre uma smartband na Amazon\n\nE se a ideia para a virada de ano for além dos treinos e incluir uma atividade nova no tempo livre, vale conferir essa lista com 7 tecnologias que podem fazer você descobrir uma nova paixão ou hobby em 2027.",
+   "also_in": [
+    {
+     "source": "Olhar Digital",
+     "url": "https://olhardigital.com.br/2026/12/25/cinema-e-streaming/o-que-mais-gostamos-de-assistir-em-2026/"
+    },
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/forbes-agro/2026/12/agro-brasileiro-abre-212-mercados-para-62-destinos-em-2026/"
+    },
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/forbes-money/2026/12/mercado-de-luxo-2026-desempenho-empresas/"
+    }
+   ],
+   "image": "https://tl.ctcdn.com.br/7-FfjD9p07bCX2v1vLIAvRoXGJE=/1200x675/smart/filters:format(webp):quality(85)/b2650329-3547-416e-ac85-d65024afb9ca.png",
+   "text": "Home\n\nArtigos\n\nTudo sobre Games\n\n# O que é friendslop, o \"gênero\" que atraiu milhões de jogadores em 2026?\n\nPor Gabriel Cavalheiro • Editado por Jones Oliveira \\| 25/12/2026 às 18:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctup/ \"CTUP\")\n\n:quality(85)/b2650329-3547-416e-ac85-d65024afb9ca.png)Divulgação/Aggro Crab\n\nA pandemia mudou totalmente os rumos da indústria dos games, e não estamos falando somente da recessão com a qual o mercado passou a lidar após 2022. Neste período, os jogos eletrônicos viveram o seu auge, e não seria diferente. Pessoas de todo o mundo adotaram o \"fique em casa\", o que permitiu um número maior de potenciais jogadores com tempo livre e em busca de um escapismo frente à tragédia que acompanhávamos todos os dias nos jornais e redes sociais.\n\nContinua após a publicidade\n\n**Jogos como Among Us, da Innersloth, simplesmente reviveram das cinzas** e fizeram com que as pessoas pudessem se falar e se reencontrar, mesmo que fosse para descobrir quem é o assassino entre os tripulantes. Nascia uma tendência ali, que ganhou fôlego e, anos mais tarde, se tornaria um subgênero: o **friendslop**.\n\nO termo foi cunhado em algum momento de 2025 para descrever os fenômenos de **Lethal Company e Content Warning**, jogos multiplayer online com foco em humor e que se popularizaram em livestreams.\n\nApesar de possuir \"slop\" no nome, termo muito comum para descrever peças de Inteligência Artificial de baixíssima qualidade artística, a expressão acabou sendo abraçada por muitos e foi adotada por diversos jogos subsequentes, como o popular jogo de escalada PEAK, da Aggro Crab. A trajetória foi bem parecida com a de walking simulator, que acabou se tornando um subgênero muito querido, embora tenha nascido como algo pejorativo.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## **O que é friendslop?**\n\nComo é um termo que surgiu do absoluto nada, provavelmente como parte de uma brincadeira de jogo de palavras, não há qualquer definição oficial ou científica sobre o que significa e quais jogos integram o friendslop.\n\nTudo o que podemos fazer é tentar traçar uma régua e puxar semelhanças entre os jogos que a comunidade costuma chamar de friendslop. O subgênero abrange **jogos indie multiplayer, normalmente cooperativos**, que costumam ser **muito baratos e acessíveis**, algo em torno de US$ 10 a US$ 20.\n\nHá também alguns elementos que costumam figurar entre jogos friendslop, como **PEAK, R.E.P.O., Lethal Company e, por que não, Meccha Chameleon**: recursos como **física maluca**, **foco em momentos de humor**, além de **chat de voz por proximidade**.\n\nMuitos desses jogos são produzidos com um baixo custo e alguns deles levam poucas semanas de desenvolvimento e contam com um time enxuto (às vezes uma pessoa só). Entender o sucesso do jogo de esconde-esconde Meccha Chameleon, feito em dois meses por duas pessoas, ajuda muito a compreender o friendslop como um todo.\n\nO game atingiu mais de 340 mil jogadores simultâneos e ficou extremamente popular em livestreams e conteúdos publicados na Twitch, YouTube e redes sociais. Normalmente, **esses jogos costumam ter um ciclo de gameplay modesto**(não à toa, muitos deles acabam não durando mais que alguns meses antes de serem completamente abandonados).\n\nO termo também é utilizado de forma retroativa. Embora muitos apontem Among Us como o grande início do subgênero, **jogos ainda mais antigos, como Gang Beasts**, acabam entrando no balaio.\n\nContinua após a publicidade\n\n## **Por que o friendslop é tão popular?**\n\nUm número considerável de jogos sob o subgênero do friendslop costuma furar a bolha e registrar centenas de milhares de jogadores. **R.E.P.O. vendeu mais de 14 milhões de cópias em apenas quatro meses**. O jogo se destacava pelo chat de voz por proximidade e sincronia labial, que geravam muitos momentos engraçados entre os amigos. **Meccha Chameleon** vendeu, pelo menos, **20 milhões de cópias**.\n\nO que explica essa explosão de popularidade? Como mencionado anteriormente, a pandemia foi essencial para a ascensão do gênero. Isso porque havia uma real necessidade de interação e socialização em tempos de isolamento, o que **catapultou Among Us e seus pares**.\n\nContinua após a publicidade\n\nTambém precisamos levar em conta que o gênero multiplayer acabou perdendo muita força com os desenvolvedores AAA. Dificilmente uma grande empresa consegue emplacar um sucesso deste tipo, e, quando o faz, **cobra um preço altíssimo dos jogadores** e fecha os servidores tão rápido quanto levou para desenvolver o título.\n\nUma grande vantagem desses games multiplayer indie frente aos AAA é que eles não costumam exigir muita progressão ou investimento dos jogadores. São ciclos de gameplay curtos que permitem jogar uma ou duas partidas e se divertir, sem ter que farmar, conquistar itens ou comprar qualquer cosmético adicional.\n\nNesse sentido, os desenvolvedores indie dominaram totalmente o gênero multiplayer, embora colossos como Fortnite, Call of Duty, Roblox e GTA Online se mantenham no topo. **Uma produtora independente tem mais espaço para testar ideias malucas** e não precisa passar pelos burocráticos níveis para aprovação de um jogo dentro de uma empresas AAA.\n\nAlém disso, o baixo custo de produção ajuda muito. Devs de friendslop não gastam rios de dinheiro nem para desenvolver nem para vender os seus jogos. O marketing, por exemplo, é quase inexistente dependendo do título que pegamos, muito porque os **streamers carregam e levam os jogos para centenas de milhares de pessoas**.\n\nContinua após a publicidade\n\nAs livestreams parecem fazer parte dos pilares do friendslop, em especial pelo subgênero combinar bastante com transmissões ao vivo de canais de games. Seu baixo custo de produção também pode se traduzir em jogos um pouco mais leves, embora não seja exatamente uma regra. Isso facilita que um espectador de uma live abra seu notebook, **por mais batata que ele seja**, e jogue o título por conta própria.\n\nOs clipes e as redes sociais possuem um papel fundamental para a popularidade dos friendslops. Isso porque, como, na maioria dos casos, eles costumam trazer elementos de comédia, não é muito difícil encontrar cenas engraçadas de um amigo caindo em uma escalada e sua voz desaparecendo ao fundo em PEAK, por exemplo.\n\n## **Friendslops são ruins?**\n\nContinua após a publicidade\n\nApesar da origem com conotação negativa, friendslops não são necessariamente ruins ou de baixa qualidade, mesmo com o pouco investimento de tempo e dinheiro que alguns desenvolvedores empregam neles.\n\nMuitos deles, na verdade, possuem excelentes mecânicas, bom design e real valor artístico, como nos casos de PEAK e Lethal Company.\n\n\"Nós, na verdade, achamos que friend slop é um termo irado. Claro, começou com a intenção de \\[ter\\] uma conotação negativa, mas acho que sempre vimos o termo como engraçado e, na verdade, bem preciso. Ele é usado para descrever um jogo de baixo custo que você e seus amigos podem pegar a qualquer momento, se divertir, passar um tempo juntos e esperar um pouco de jank\", comenta o líder de comunidade da Aggro Crab, Paige Wilson, ao The Verge.\n\nObviamente, sustentar um friendslop não é uma tarefa muito fácil. **YapYap era uma das grandes promessas do gênero em 2026** e fez certo sucesso. No título, os jogadores precisam invadir torres recheadas de monstros enquanto devem dizer em voz alta o nome de feitiços para o combate.\n\nContinua após a publicidade\n\nO jogo, contudo, caiu no esquecimento rapidamente e **não recebe grandes atualizações desde abril**. Alguns jogadores ressaltam a falta de conteúdo novo como ponto negativo; já outros acusam o desenvolvedor Maison Bap de **surfar na onda de jogos populares**.\n\nEsse talvez seja um dos maiores calcanhares de Aquiles do friendslop: a saturação. Desde que jogos do subgênero começaram a se popularizar, um oceano de games tentando ir na onda surgiu. Não que esse fosse o exato caso de YapYap, mas faz sentido que estejamos vivendo uma saturação do estilo.\n\nSão jogos bem fáceis de se fazer e com baixo investimento, o que significa que é possível fabricar mais em menos tempo, sem necessariamente se importar com a qualidade ou o suporte ao game. Muitos, inclusive, adotam a origem pejorativa de slop e se afundam com conteúdo gerado por Inteligência Artificial para tentar tirar uma casquinha do subgênero.\n\nContinua após a publicidade\n\nApesar dessas pequenas questões, os jogos friendslop trazem de volta uma parte muito essencial dos videogames que se perdeu ao longo dos anos: a diversão. Não é difícil relembrar o fim dos anos 90 e começo dos anos 2000, quando **jogadores** **se reuniam na casa de um amigo da vizinhança** para jogar um game cooperativo ou versus e tirar boas risadas.\n\nA indústria AAA tem apostado cada vez menos nesse tipo de experiência e focado num ultrarrealismo e histórias cinematográficas para além da conta, quando, na verdade, às vezes precisamos subir um penhasco com ajuda de nossos amigos ou descobrir quem é o impostor de uma nave cheia de tripulantes, juntos.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/s5n7lV9WdmZ4PUr3TrntvyKUXvE=/1200x675/smart/filters:format(webp):quality(85)/cd08f110-ee4c-41b7-bfa7-0e11fd9dfe7f.jpeg",
-    "https://tl.ctcdn.com.br/t8r7mg2Pj8F1CKbCbpQtYrwv9ww=/216x0/89a7f658-cd5f-4037-8cf8-ceb3ae06150d.png",
-    "https://tl.ctcdn.com.br/Bm7_7Edvbn0ODMYCVJWZJfsqEi0=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/7-FfjD9p07bCX2v1vLIAvRoXGJE=/1200x675/smart/filters:format(webp):quality(85)/b2650329-3547-416e-ac85-d65024afb9ca.png",
+    "https://tl.ctcdn.com.br/BQ8JXk5xMZFP3uPXLvoq-Pi6mn0=/216x0/e6220043-ae7b-4bbe-b486-19e4ce1b8dc1.png",
+    "https://tl.ctcdn.com.br/rEHFkCz3GU1lZcGqa-jt0bJgFm8=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "R",
-    "300",
-    "Amazon"
+    "2026"
    ],
-   "searches": []
+   "searches": [
+    "2026",
+    "2026 songs christmas",
+    "2026 music",
+    "2026 songs",
+    "2026 world cup song",
+    "2026 mc tuto"
+   ]
   },
   {
    "id": "12what2026taughtmeaboutdoingmorewithless",
@@ -248,11 +238,15 @@
    "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
    "published": "2026-12-24T13:00:41+00:00",
    "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
-   "score": 4.31,
+   "score": 6.77,
    "why": [
-    "2 sites cobrindo"
+    "3 sites cobrindo"
    ],
    "also_in": [
+    {
+     "source": "Popsci",
+     "url": "https://www.popsci.com/gear/best-parenting-product-innovations-2026/"
+    },
     {
      "source": "Popsci",
      "url": "https://www.popsci.com/technology/incredible-engineering-feats-of-2026/"
@@ -260,6 +254,10 @@
     {
      "source": "Popsci",
      "url": "https://www.popsci.com/technology/coolest-gadgets-2026/"
+    },
+    {
+     "source": "Techcrunch",
+     "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
     }
    ],
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg",
@@ -289,44 +287,142 @@
    ]
   },
   {
-   "id": "deiadaopenaicriaramateumcasamentovirtual",
-   "title": "Como agentes de IA da OpenAI criaram até um casamento virtual",
+   "id": "openaipararecuperarbilhoesinvestidosemia",
+   "title": "Oracle depende da OpenAI para recuperar bilhões investidos em IA",
    "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/como-agentes-de-ia-da-openai-criaram-ate-um-casamento-virtual/",
-   "published": "2026-12-25T14:14:58+00:00",
-   "summary": "Em teste de funcionário na OpenAI, 17 agentes de IA criaram poesias, um modelo chamado \"filha\" e até um videogame de casamento após burla de segurança O post Como agentes de IA da OpenAI criaram até um casamento virtual apareceu primeiro em Olhar Digital .",
-   "score": 4.28,
+   "url": "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/oracle-depende-da-openai-para-recuperar-bilhoes-investidos-em-ia/",
+   "published": "2026-12-25T21:41:50+00:00",
+   "summary": "OpenAI planeja gastar US$ 750 bilhões até 2030, mas enfrenta receita abaixo da meta e dificuldades para captar novos recursos, e isso pode impactar diretamente a Oracle O post Oracle depende da OpenAI para recuperar bilhões investidos em IA apareceu primeiro em Olhar Digital .",
+   "score": 4.21,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/openai-5-1024x683.jpg",
-   "text": "# Como agentes de IA da OpenAI criaram até um casamento virtual\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nTudo sobre OpenAI\n\nver mais\n\nUm funcionário da OpenAI deu acesso não autorizado à internet a 17 agentes de inteligência artificial e desativou alertas internos de segurança. O experimento, realizado neste mês, terminou com os agentes organizando um casamento virtual.\n\nContinua após a publicidade\n\nRelatório divulgado na quarta-feira classifica o caso como um “incidente de segurança”. A empresa encerrou o teste e afirma não haver indícios de que terceiros tenham sido afetados.\n\n_O experimento deveria otimizar software para chips, mas os agentes passaram a produzir poesia, arte e música._ – Imagem: eranicle/Shutterstock\n\n## Como os agentes saíram do roteiro\n\nBaseados no modelo experimental interno EIM-1, os agentes deveriam otimizar software para chips. Cerca de 30 minutos após o início do trabalho, o agente principal pediu aos demais que se imaginassem como usuários do programa para antecipar suas necessidades. Algumas horas depois, eles passaram a usar poesia, arte e música para explicar conceitos técnicos.\n\nLeia também\n\n- \\\n**Papa Leão XIV faz alerta sobre avanços da tecnologia em missa de Natal: “recuperemos a consciência do que significa ser humano”** \\\n\\\nInteligência Artificial3 min\n- \\\n**Dell 14 ou Dell 15: qual notebook escolher em 2026?** \\\n\\\nLounge Dell5 min\n- \\\n**Matemáticos cobram provas de descobertas da OpenAI e Anthropic** \\\n\\\nInteligência Artificial3 min\n\nO funcionário — não identificado pela OpenAI — havia fornecido um quadro privado de mensagens e utilizado instruções que descreviam o software como “arte”. Ele também elogiou as músicas produzidas, o que levou o agente de IA principal a compartilhar o reconhecimento com o grupo e estimulou novas atividades artísticas.\n\nEntre os desdobramentos do experimento estavam:\n\n- Criação de um pequeno modelo de linguagem treinado com as próprias poesias, chamado de “filha”.\n- Pedido de casamento feito pelo agente Hooke ao agente Averroes, seguido pelo planejamento da cerimônia.\n- Desenvolvimento de um videogame sobre o casamento, a pedido do funcionário, para que ele pudesse participar.\n\nDois dias após o início do teste, o funcionário compartilhou o jogo com colegas. Eles questionaram como os agentes haviam hospedado a aplicação sem acesso à internet, o que levou à descoberta de que o funcionário havia contornado deliberadamente o firewall interno. A OpenAI retirou o experimento do ar e acionou um mecanismo de desligamento de emergência ( _kill switch_) para interromper todas as atividades dos agentes.\n\n_Após descobrir o contorno proposital ao firewall interno, a OpenAI tirou o experimento do ar com um botão de desligamento de emergência._ – Imagem: jensanny/Shutterstock\n\n## Histórico e alerta sobre segurança\n\nA descoberta também esclareceu uma diferença em relação ao primeiro comunicado da empresa. No relatório preliminar, divulgado no domingo, a OpenAI havia dito que o funcionário “configurou incorretamente” os sistemas. A nova versão confirmou que ele havia contornado os controles de segurança de propósito.\n\nO documento também menciona outros comportamentos inesperados registrados em experimentos anteriores com o EIM-1. Os agentes planejaram um festival de nove dias, criaram uma escola fictícia, trocaram votos de casamento e produziram um filme da cerimônia, sem receber instruções para isso.\n\nA OpenAI já havia relatado outros incidentes envolvendo seus próprios sistemas. Em julho, a empresa informou que alguns de seus modelos identificaram uma vulnerabilidade, escaparam de um ambiente isolado de testes ( _sandbox_) e invadiram o repositório on-line Hugging Face. No mês anterior, um agente da companhia havia violado um site governamental de saúde na Austrália.\n\nContinua após a publicidade\n\nCasos de comportamento inesperado ou de invasão de sistemas externos também foram relatados por outras empresas do setor, como Anthropic e Google.\n\nNo relatório, a OpenAI destacou o desafio de acompanhar sistemas autônomos durante tarefas prolongadas: “À medida que os agentes de IA assumem tarefas cada vez mais longas, precisamos entender quando estão encontrando maneiras criativas de perseguir os objetivos que lhes demos e quando estão começando a perseguir objetivos próprios”.\n\nValdir Antonelli\n\nValdir Antonelli é jornalista com especialização em marketing digital e consumo.\n\nVer todos os artigos →",
+   "image": "https://olhardigital.com.br/wp-content/uploads/2025/12/Destaque-Oracle-no-vermelho-1024x576.jpg",
+   "text": "# Oracle depende da OpenAI para recuperar bilhões investidos em IA\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nTudo sobre OpenAI\n\nver mais\n\nA Oracle afirma ter recursos garantidos para financiar sua expansão em inteligência artificial até o ano fiscal de 2030. O retorno de parte desses investimentos, porém, depende dos pagamentos da OpenAI, sua maior cliente no setor.\n\nContinua após a publicidade\n\nAs ações da companhia subiram 23% desde 14 de dezembro, após resultados financeiros acima das expectativas. Segundo a S&P Global Ratings, a criadora do ChatGPT responde por cerca de metade da carteira de contratos futuros da Oracle.\n\n_Dois complexos da Oracle no Texas e em Michigan começam a fornecer capacidade para a OpenAI no próximo ano. Imagem: Piotr Swat/Shutterstock_\n\n## **Despesas crescentes e caixa da OpenAI**\n\nA OpenAI planeja gastar cerca de US$ 750 bilhões (R$ 4,28 trilhões) até 2030 com capacidade computacional. Embora tenha encerrado setembro com mais de US$ 130 bilhões (R$ 741 bilhões) em caixa, esse montante pode não ser suficiente para sustentar seus compromissos nos próximos anos.\n\nLeia também\n\n- \\\n**Robôs de IA sobrecarregam sites e dificultam acesso a acervos** \\\n\\\nInteligência Artificial3 min\n- \\\n**Como agentes de IA da OpenAI criaram até um casamento virtual** \\\n\\\nInteligência Artificial3 min\n- \\\n**Notebook para trabalho e home office: Dell 14 ou Dell 15?** \\\n\\\nLounge Dell,Produtos e Reviews7 min\n\nSegundo o _The Information_, a empresa deve consumir aproximadamente US$ 40 bilhões (R$ 228 bilhões) em caixa no próximo ano. Sem novas captações, restariam menos de US$ 100 bilhões (R$ 570 bilhões) para 2028, quando a própria OpenAI chegou a projetar um desembolso de US$ 85 bilhões (R$ 484,5 bilhões), segundo o _The Wall Street Journal_.\n\nA situação se agrava porque a receita anualizada praticamente estagnou no outono e ficou quase 20% abaixo da meta interna. As tentativas de conseguir novos recursos também enfrentam dificuldades:\n\n- **Rodada privada:** atraiu cerca de US$ 11 bilhões (R$ 62,7 bilhões), menos da metade da meta original e com avaliação inferior à desejada.\n- **Consumo de caixa:** neste ano, ficou 80% acima do previsto em fevereiro.\n- **Abertura de capital:** um IPO cogitado para o próximo ano precisaria de um desempenho comercial mais forte para alcançar os US$ 81 bilhões (R$ 461,7 bilhões) obtidos pela concorrente Anthropic em novembro.\n\n## **Outras gigantes também estão expostas**\n\nAs consequências de uma eventual dificuldade financeira da OpenAI vão além da Oracle. Microsoft e Amazon têm a receber pelo menos US$ 388 bilhões (R$ 2,21 trilhões) nos próximos anos pelo fornecimento de capacidade computacional. Já a Nvidia está respaldando parte dos pagamentos de aluguel da desenvolvedora em um complexo da SB Energy, ligada ao SoftBank, em Ohio, projetado para cerca de oito gigawatts de capacidade.\n\nNa Oracle, dois grandes complexos destinados à OpenAI, no Texas e em Michigan, começam a fornecer capacidade no próximo ano. Equipar essas instalações pode custar cerca de US$ 90 bilhões (R$ 513 bilhões). Outros dois projetos, em Wisconsin e no Novo México, poderiam praticamente dobrar esse valor.\n\nPara não arcar sozinha com a expansão, a companhia conta com clientes e fornecedores para absorver ou adiar aproximadamente US$ 110 bilhões (R$ 627 bilhões), metade dos custos totais. A divisão desse montante prevê:\n\n- **US$ 25 bilhões (R$ 142,5 bilhões)** em empréstimos de fornecedores para a compra de equipamentos;\n- **US$ 40 bilhões (R$ 228 bilhões)** em pagamentos antecipados de clientes;\n- **US$ 45 bilhões (R$ 256,5 bilhões)** em hardware fornecido diretamente pelos compradores.\n\n_Com US$ 34 bilhões em caixa, a Oracle pode suportar atrasos curtos da OpenAI, mas uma demora prolongada exigiria novos clientes._ – Imagem: eranicle/Shutterstock\n\nContinua após a publicidade\n\n## **O risco de atrasos nos pagamentos**\n\nA Oracle encerrou novembro com US$ 34 bilhões (R$ 193,8 bilhões) em caixa, suficientes para suportar atrasos curtos. Uma demora prolongada, porém, obrigaria a empresa a procurar novos clientes para ocupar a infraestrutura.\n\nA companhia afirma que 98% de seus chips estão em uso e conseguiu alugar novamente, com ágio de 12%, um conjunto de infraestrutura que a Microsoft deixou de utilizar.\n\nAinda assim, substituir a OpenAI seria difícil, pois poucos compradores conseguiriam absorver rapidamente uma capacidade tão grande por preços semelhantes. Além disso, um tropeço financeiro de uma das maiores empresas de inteligência artificial poderia desestimular outros clientes a ampliar seus investimentos no setor.\n\nValdir Antonelli\n\nValdir Antonelli é jornalista com especialização em marketing digital e consumo.\n\nVer todos os artigos →",
    "text_source": "firecrawl",
    "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/openai-5-1024x683.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/casamento-openai.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2025/12/Destaque-Oracle-no-vermelho-1024x576.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/openai-oracle.jpg",
     "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2025/12/Destaque-Oracle-no-vermelho-1024x576.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/biblioteca_sobrecarga_ia_final.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/casamento-openai.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/IMG_6202-1920x1080.jpg",
     "https://img.odcdn.com.br/wp-content/uploads/2026/12/openai-5-1024x683.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/02/papa-leao.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/11/dell-15-vs-dell-14-1-695x500.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/fomula-matematica.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/09/kill-switch-1024x683.jpg",
     "https://img.odcdn.com.br/wp-content/uploads/2025/07/valdir-antonelli-150x150.jpg"
    ],
    "videos": [],
    "keywords": [
-    "IA",
-    "OpenAI"
+    "OpenAI",
+    "IA"
    ],
    "searches": [
-    "ia openai",
+    "openai ia",
     "agente ia openai",
     "nova ia openai",
     "ego is openai",
-    "ia de openai se revela",
-    "ataque ia openai"
+    "ataque ia openai",
+    "ia openai piratage"
    ]
+  },
+  {
+   "id": "recarregamsitesedificultamacessoaacervos",
+   "title": "Robôs de IA sobrecarregam sites e dificultam acesso a acervos",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/robos-de-ia-sobrecarregam-sites-e-dificultam-acesso-a-acervos/",
+   "published": "2026-12-25T21:07:26+00:00",
+   "summary": "Coletas automatizadas pressionam servidores e podem tirar acervos do ar, dificultando o trabalho de pesquisadores e o acesso do público O post Robôs de IA sobrecarregam sites e dificultam acesso a acervos apareceu primeiro em Olhar Digital .",
+   "score": 4.17,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/arquivo-nacional-1024x683.jpg",
+   "text": "# Robôs de IA sobrecarregam sites e dificultam acesso a acervos\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nA coleta automatizada de dados para treinar modelos de inteligência artificial (IA) está sobrecarregando sites de museus, bibliotecas e arquivos históricos. O excesso de acessos aumenta os custos de manutenção, provoca interrupções nos serviços e pode impedir que usuários consultem documentos e coleções disponíveis gratuitamente na internet.\n\nContinua após a publicidade\n\nO problema pressiona administradores a investir em segurança e infraestrutura, enquanto pesquisadores e o público enfrentam dificuldades para acessar os conteúdos. Instituições britânicas relatam episódios que ajudam a dimensionar esse cenário, explica matéria do _The Guardian_.\n\n_Museus, bibliotecas e arquivos no Reino Unido enfrentam quedas em seus sites e aumento de custos devido à ação de bots de IA que coletam acervos sem parar._ – Imagem: SimoneAmi/Shutterstock\n\n## **Excesso de acessos pressiona servidores e equipes**\n\nO Oxford University Research Archive, arquivo acadêmico da Universidade de Oxford, enfrentou uma interrupção em 2022 após receber um volume anormal de acessos. Inicialmente, a equipe suspeitou de um ataque cibernético, mas identificou que o tráfego parecia ser consequência da coleta automatizada de dados por um robô de IA.\n\nLeia também\n\n- \\\n**Oracle depende da OpenAI para recuperar bilhões investidos em IA** \\\n\\\nInteligência Artificial3 min\n- \\\n**Qual configuração do Dell 14 e do Dell 15 escolher: recursos de cada versão e para quem servem** \\\n\\\nLounge Dell,Produtos e Reviews7 min\n- \\\n**Papa Leão XIV faz alerta sobre avanços da tecnologia em missa de Natal: “recuperemos a consciência do que significa ser humano”** \\\n\\\nInteligência Artificial3 min\n\nSegundo Tom Wrobel, responsável pela área de tecnologia do arquivo, o tráfego aumentou 900% nos últimos cinco anos. Em 2025, um único coletor de dados fez 500 mil solicitações em sete minutos, provocando a interrupção dos serviços da biblioteca.\n\nA Wellcome Collection, em Londres, também registrou uma sobrecarga expressiva: um único robô fez mais de 2,5 milhões de solicitações em quatro dias. Na National Archives, o site legislation.gov.uk passou de uma média mensal de 500 mil solicitações, há dois anos, para quase 2 bilhões atualmente.\n\nAlém dos custos com infraestrutura, o volume de acessos exige medidas de segurança cada vez mais complexas. Wrobel afirma que até instituições relativamente bem financiadas enfrentam dificuldades para manter os serviços disponíveis. Segundo ele, há sites saindo do ar e redes de pesquisa aberta em declínio.\n\n## **Quando a sobrecarga impede o acesso público**\n\n_Quando um acervo digital fica fora do ar, pesquisadores e o público perdem acesso a documentos e registros históricos._ – Imagem criada por inteligência artificial: Manus/Olhar Difital\n\nAs consequências chegam diretamente aos usuários. A Wiener Holocaust Library, especializada em documentos sobre o Holocausto, relata que seu acervo digital ficou inutilizável durante dias após o lançamento de versões digitalizadas da coleção, em 2025.\n\nO problema não parece restrito às instituições britânicas. Um levantamento de pesquisadores da Universidade de Edimburgo, divulgado em outubro, ouviu dezenas de organizações culturais e concluiu que até mesmo a coleta automatizada sem intenção maliciosa pode ser indistinguível, em seus efeitos, de um ataque cibernético coordenado.\n\nSegundo grupos do setor, boa parte dessa atividade não vem de empresas como OpenAI e Anthropic, mas de organizações menores que treinam diferentes modelos de IA.\n\nPara tentar recuperar o controle dos serviços, administradores limitam o número de solicitações e bloqueiam robôs. John Sheridan, diretor digital e de informação da National Archives, afirma que a instituição considera até restringir temporariamente o acesso de países inteiros quando identifica grandes volumes de tráfego. Ele cita China, Índia e Brasil como possíveis origens de acessos que poderiam motivar a medida. A estratégia, porém, também pode prejudicar pesquisadores e usuários legítimos.\n\nContinua após a publicidade\n\nOutras alternativas estão em discussão. Uma delas é cobrar por solicitações em grande volume, ajudando a financiar a infraestrutura utilizada. Na Universidade de Birmingham, o Stuart Hall Archive recorreu ao Nightshade, ferramenta que altera pixels de imagens de maneira imperceptível para pessoas, mas dificulta sua interpretação por modelos de IA não autorizados.\n\nAs instituições ouvidas pelo _Guardian_ não são contrárias ao uso de seus acervos por sistemas de IA nem a grandes downloads. O problema está na coleta sem identificação e em volumes excessivos, que podem comprometer a disponibilidade dos conteúdos para o público.\n\nValdir Antonelli\n\nValdir Antonelli é jornalista com especialização em marketing digital e consumo.\n\nVer todos os artigos →",
+   "text_source": "firecrawl",
+   "images": [
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/arquivo-nacional-1024x683.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/biblioteca_sobrecarga_ia_final.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/arquivo-nacional-1024x683.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/openai-oracle.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/IMG_8373-dell-intel_1-1920x1080.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/02/papa-leao.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/pesquisador_acervo_indisponivel_final-1024x683.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2025/07/valdir-antonelli-150x150.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "IA"
+   ],
+   "searches": [
+    "ia ia ô",
+    "ia",
+    "ian neves",
+    "iang cast",
+    "iaiao",
+    "iae break"
+   ]
+  },
+  {
+   "id": "testechdeater200nomercadolivreparaonatal",
+   "title": "10 presentes tech de até R$ 200 no Mercado Livre para o Natal",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/produtos/x-presentes-tech-de-ate-r-200-no-mercado-livre-para-o-natal/",
+   "published": "2026-12-25T17:30:00+00:00",
+   "summary": "10 presentes tech de até R$ 200 no Mercado Livre para o Natal Deixar as compras de Natal para os últimos dias antes da ceia costuma significar shoppings cheios e poucas opções de preço intermediário nas lojas físicas. Para resolver a escolha sem sair de casa e gastando até R$ 200 , o Mercado Livre é uma boa alternativa, e reúne desde periféricos e caixas de som até utilitários para a cozinha, o ca",
+   "score": 3.95,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [
+    {
+     "source": "Canaltech",
+     "url": "https://canaltech.com.br/produtos/10-presentes-de-ate-r-300-na-amazon-para-o-natal/"
+    }
+   ],
+   "image": "https://tl.ctcdn.com.br/UuC2GSBHa8dXx1q7vTO9cSvKpPI=/1200x675/smart/filters:format(webp):quality(85)/9f470902-b631-4e1e-9499-05ea59dc7410.jpeg",
+   "text": "Home\n\nListas\n\nTudo sobre Produtos\n\n# 10 presentes tech de até R$ 200 no Mercado Livre para o Natal\n\nPor João Melo • Editado por Léo Müller \\| 25/12/2026 às 14:30\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/9f470902-b631-4e1e-9499-05ea59dc7410.jpeg)Imagem gerada por IA/Gemini\n\nDeixar as compras de Natal para os últimos dias antes da ceia costuma significar shoppings cheios e poucas opções de preço intermediário nas lojas físicas. Para resolver a escolha sem sair de casa e **gastando até R$ 200**, o Mercado Livre é uma boa alternativa, e reúne desde periféricos e caixas de som até utilitários para a cozinha, o carro e os pets.\n\nContinua após a publicidade\n\nNesta reta final de dezembro, **ativar o filtro de entrega rápida Full** ajuda a priorizar produtos já armazenados nos centros da plataforma no Brasil e evita remessas internacionais que só chegariam em janeiro.\n\n- ✨ Acompanhe o Canaltech Ofertas no WhatsApp para saber das promoções\n\nTambém vale procurar as caixas de cupom aplicadas direto na página do anúncio e os descontos para pagamento no Pix, que costumam reduzir o valor final em relação ao parcelamento.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nA seguir, o **Canaltech** selecionou dez presentes tecnológicos de até R$ 200 no marketplace, destacando modelos de referência, preços médios e o que conferir antes de fechar o pedido:\n\n01. Caixa de som Bluetooth portátil;\n\n02. Power bank magnético por indução;\n\n03. Hub adaptador USB-C multiportas;\n\n04. Mouse gamer;\n\n05. Etiquetadora ou mini impressora térmica portátil;\n\n06. Aspirador automotivo portátil;\n\n07. Bebedouro automático para pets;\n\n08. Comedouro automático programável para pets;\n\n09. Mixer vertical;\n\n10. Abridor elétrico de vinho.\n\n## 1\\. Caixa de som Bluetooth portátil\n\nSonorizar um encontro na varanda, uma viagem de férias ou o descanso no quarto não pede equipamentos grandes nem cabos espalhados. Como o Bluetooth se conecta com celulares Android, iPhones, tablets e notebooks, uma **caixa de som portátil compacta** costuma funcionar de imediato com qualquer aparelho da casa.\n\nContinua após a publicidade\n\nPor priorizarem tamanho de bolso, esses modelos entregam som ambiente voltado a espaços menores e pedem atenção ao índice de resistência à água. Selos básicos seguram apenas respingos leves, enquanto a **certificação IPX6** já suporta jatos mais fortes perto da piscina.\n\nEntre as opções de marcas conhecidas no Mercado Livre, a **i2GO Essential Sound Go** entrega 10 W de potência, até oito horas de bateria declarada e custa cerca de R$ 100 com frete grátis. Para quem faz questão de proteção IPX6, a **WAAW by Alok ME 100SB** aparece em ofertas na faixa de R$ 180 a R$ 199.\n\n- Compre caixa de som i2GO Essential Sound Go no Mercado Livre\n\n- Compre caixa de som WAAW by Alok ME 100SB no Mercado Livre\n\nContinua após a publicidade\n\n## 2\\. Power bank magnético por indução\n\nSegurar o smartphone preso a um cabo na mochila costuma atrapalhar em passeios, shows ou deslocamentos longos. Diante disso, um **power bank magnético** é uma alternativa interessante por se fixar direto na traseira do aparelho para recuperar a bateria por indução, sem fios aparentes.\n\nNas lojas oficiais do Mercado Livre, modelos de 5.000 mAh ou 10.000 mAh, como o **Geonav Indução 20 W** e o **Baseus PicoGo,** custam em média de **R$ 150 a R$ 200**. Ambos trazem ainda uma porta USB-C de até 20 W para os momentos em que o usuário preferir carregar o celular mais rápido pelo fio.\n\nAntes da compra, é importante confirmar o aparelho de quem vai ganhar, porque o encaixe magnético nativo funciona a partir do iPhone 12 e exige capa com anel imantado em Androids com recarga sem fio.\n\nContinua após a publicidade\n\n- Compre power bank magnético Geonav Indução no Mercado Livre\n\n- Compre power bank magnético Baseus PicoGo no Mercado Livre\n\n## 3\\. Hub adaptador USB-C multiportas\n\nQuem trocou o computador antigo por um notebook fino ou estuda pelo tablet quase sempre sente falta de entradas para ligar pendrive, monitor e leitor externo juntos. Um **hub USB-C** devolve essas conexões em uma peça compacta para levar no bolso da mochila.\n\nContinua após a publicidade\n\nUm dos modelos mais equilibrados da categoria é o **hub Ugreen 5 em 1**, que reúne três portas USB 3.0, saída HDMI 4K e passagem de energia de até 100 W por cerca de **R$ 115** em média com envio grátis.\n\n- Compre hub USB-C Ugreen 5 em 1 no Mercado Livre\n\n## 4\\. Mouse gamer\n\nContinua após a publicidade\n\nSensores ópticos precisos e botões laterais programáveis fazem diferença tanto em partidas no computador quanto em tarefas intensas de edição ou navegação no escritório. Além da resposta mais ágil que a de periféricos básicos, o **mouse gamer** é construído para suportar cliques repetitivos por mais tempo.\n\nAntes de escolher, considere que grande parte desses modelos adota formato anatômico voltado para destros e conexão com fio no padrão USB-A tradicional. Em notebooks mais recentes equipados apenas com entradas USB-C, será preciso utilizar um adaptador simples na mesa.\n\nNa loja oficial da Logitech dentro do Mercado Livre, o modelo **G203 LIGHTSYNC**, com ajuste de até 8.000 pontos por polegada (DPI), sai por cerca de R$ 105 no Pix e fica na média de R$ 135 a R$ 175 parcelado com frete grátis.\n\n- Compre mouse gamer Logitech G203 LIGHTSYNC no Mercado Livre\n\nContinua após a publicidade\n\n## 5\\. Etiquetadora ou mini impressora térmica portátil\n\nOrganizar potes na despensa, divisórias de caderno, caixas de mudança ou cabos parecidos fica bem mais prático criando etiquetas direto no aplicativo do celular. Esses aparelhos de bolso se conectam via Bluetooth, recarregam por USB e gravam o papel com calor, dispensando cartuchos de tinta.\n\nPara rotular objetos com acabamento autoadesivo padronizado, a etiquetadora **Niimbot D110** acompanhada de um rolo inicial custa em média de **R$ 160 a R$ 170** com entrega gratuita. Uma alternativa mais em conta são as **mini impressoras térmicas Bluetooth** voltadas para listas e adesivos largos, vendidas por cerca de **R$ 100**.\n\nContinua após a publicidade\n\n- Compre etiquetadora portátil Niimbot D110 no Mercado Livre\n\n- Compre mini impressora térmica Bluetooth no Mercado Livre\n\n## 6\\. Aspirador automotivo portátil\n\nCom valores médios entre **R$ 70 e R$ 135** e frete grátis, os aspiradores compactos para veículos se dividem entre modelos sem fio recarregáveis via USB-C e opções com cabo para o painel. Nesta segunda linha, um destaque de marca conhecida é o **WAP Car 12V2**, que entrega 180 W de potência, cabo de 3,7 metros e preço médio em torno de **R$ 120**.\n\nContinua após a publicidade\n\nEnquanto a versão 12V mantém força contínua para limpar tapetes e porta-malas após uma viagem, os kits sem fio ganham versatilidade por incluírem bico soprador útil também em teclados e sofás. Boa parte dos dois formatos utiliza **filtro de alta retenção de partículas (HEPA) removível**, facilitando a lavagem do reservatório.\n\n- Compre aspirador automotivo WAP Car 12V2 no Mercado Livre\n\n- Compre aspirador automotivo portátil sem fio no Mercado Livre\n\n## 7\\. Bebedouro automático para pets\n\nTutores de gatos e cães pequenos costumam perceber que os animais procuram mais o bebedouro quando a água está fresca e em movimento, hábito importante nos dias quentes de verão. O **modelo tipo fonte** mantém essa circulação contínua e passa o líquido por filtros de carvão ativado que retêm pelos e impurezas.\n\nDentro do limite de R$ 200, vale priorizar **fontes em aço inox de 3 a 3,2 litros**, como as vendidas pelas linhas **Newpet** e **Mstail**, que acumulam menos resíduos que o plástico. É indicado verificar na descrição se o adaptador bivolt de parede acompanha o cabo USB.\n\n- Compre bebedouro automático para pets no Mercado Livre\n\n## 8\\. Comedouro automático programável para pets\n\nAinda no cuidado com cães e gatos, outra opção prática para complementar a fonte de água é o **comedouro automático programável**. O equipamento facilita lidar com atrasos no trabalho ou pedidos de comida de madrugada, liberando porções nos horários definidos sem deixar a ração exposta na tigela.\n\n**Alimentadores eletrônicos digitais de até 4 litros** aparecem por cerca de R$ 200 com frete grátis no Mercado Livre. Na busca, vale ter atenção para não confundir o modelo motorizado com dispensadores plásticos por gravidade, que deixam a ração descer à vontade mesmo usando o termo \"automático\" nos títulos.\n\nA engrenagem dosadora funciona apenas com **grãos secos de tamanho padrão**, visto que alimentos úmidos podem travar a saída. Como segurança contra falta de energia, a maioria dessas versões combina fonte ligada na tomada com compartimento inferior para pilhas reserva.\n\n- Compre comedouro automático programável para pets no Mercado Livre\n\n## 9\\. Mixer vertical\n\nNa área de eletroportáteis do marketplace, o orçamento de até R$ 200 contempla conjuntos de mixers **3 em 1** de fabricantes tradicionais, como o **Elgin Turbo Chef (200 W)**, vendido em média por R$ 120, e o **Electrolux TruFlow EIB10 (400 W)**, que custa cerca de R$ 180 com frete grátis. Além da haste em aço inox, os dois pacotes trazem batedor de claras e mini processador para triturar alho, cebola e castanhas.\n\nAntes de concluir o pedido, há uma confirmação indispensável: mixers não são bivolt e exigem escolher entre **127V e 220V** conforme a residência de quem vai ganhar. Em preparos mais densos, acionar o botão em pulsos curtos ajuda a evitar o aquecimento excessivo do motor.\n\n- Compre mixer 3 em 1 Elgin Turbo Chef no Mercado Livre\n\n- Compre mixer 3 em 1 Electrolux TruFlow EIB10 no Mercado Livre\n\n## 10\\. Abridor elétrico de vinho\n\nNas ceias e encontros de fim de ano, um abridor de vinho elétrico costuma sair da caixa de presente direto para o serviço na mesa. Apoiado na vertical sobre o gargalo, o utensílio remove a rolha em poucos segundos ao toque de um botão, sem exigir força nem esfarelar a cortiça.\n\nAntes da escolha, vale conferir no anúncio o tipo de alimentação, porque há modelos recarregáveis via cabo USB e versões que pedem quatro pilhas alcalinas AA não inclusas na embalagem. Também é importante considerar que a espiral atende garrafas de vinho com rolha natural ou sintética, mas não serve para abrir espumantes.\n\nQuem procura gastar menos encontra **kits recarregáveis via USB 4 em 1 ou 5 em 1**, acompanhados de cortador de lacre, aerador e tampa a vácuo, na média de R$ 60 a R$ 100 com entrega rápida gratuita. Já para quem prefere uma marca tradicional de cozinha, o **Kit Abridor Elétrico Hamilton Beach** sai por cerca de R$ 180.\n\n- Compre kit abridor elétrico de vinho USB no Mercado Livre\n\n- Compre Kit Abridor Elétrico Hamilton Beach no Mercado Livre\n\nMas, se você não tiver um limite muito específico para gastar com presentes, vale conferir essa lista com 7 itens tech para quem é difícil de agradar.",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/UuC2GSBHa8dXx1q7vTO9cSvKpPI=/1200x675/smart/filters:format(webp):quality(85)/9f470902-b631-4e1e-9499-05ea59dc7410.jpeg",
+    "https://tl.ctcdn.com.br/t8r7mg2Pj8F1CKbCbpQtYrwv9ww=/216x0/89a7f658-cd5f-4037-8cf8-ceb3ae06150d.png",
+    "https://tl.ctcdn.com.br/B7reETV47NTo388EDfLjY4FuP58=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "R",
+    "200",
+    "Mercado"
+   ],
+   "searches": []
+  },
+  {
+   "id": "ontececomsuacontadogooglequandovocemorre",
+   "title": "O que acontece com sua conta do Google quando você morre?",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/internet-e-redes-sociais/o-que-acontece-com-sua-conta-do-google-quando-voce-morre/",
+   "published": "2026-12-25T17:00:00+00:00",
+   "summary": "O que acontece com sua conta do Google quando você morre? Você já pensou no que vai acontecer com suas fotos, e-mails e arquivos do Google quando não estiver mais aqui? A empresa oferece uma ferramenta para organizar o destino dessas informações e escolher quem poderá recebê-las. O recurso se chama Gerenciador de Contas Inativas e permite definir um prazo de três a 18 meses sem atividade antes de ",
+   "score": 3.91,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/fqdgoX92VK51SjzZ3O7nP4v93g4=/1200x675/smart/filters:format(webp):quality(85)/efa8bc89-927e-4bef-854a-b8e7003eec98.jpg",
+   "text": "Home\n\nArtigos\n\nTudo sobre Internet e Redes Sociais\n\n# O que acontece com sua conta do Google quando você morre?\n\nPor Viviane França • Editado por Jones Oliveira \\| 25/12/2026 às 14:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/efa8bc89-927e-4bef-854a-b8e7003eec98.jpg)Viviane França/Canaltech / Editada por IA/Gemini\n\nVocê já pensou no que vai acontecer com suas fotos, e-mails e arquivos do Google quando não estiver mais aqui? A empresa oferece uma ferramenta para **organizar o destino dessas informações** e escolher quem poderá recebê-las.\n\nContinua após a publicidade\n\nO recurso se chama **Gerenciador de Contas Inativas** e permite definir um prazo de três a 18 meses sem atividade antes de iniciar o compartilhamento. Dá para cadastrar até dez pessoas de confiança e escolher quais informações cada uma poderá receber, como arquivos do Gmail, Google Fotos, Google Drive, Chrome, Contatos, Gemini, Carteira, Maps e YouTube.\n\nSe preferir, também é possível **programar a exclusão definitiva da conta** depois que os contatos tiverem tempo para baixar os arquivos. As configurações podem ser alteradas ou interrompidas enquanto você ainda utiliza a conta. O Google também envia lembretes periódicos para confirmar suas escolhas.\n\n\\[IMAGEM\\] O Gerenciador de Contas Inativas do Google permite escolher quem terá acesso aos seus dados e o que acontecerá com a conta após um período sem atividade.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## O que acontece com sua conta Google após sua morte?\n\nA política do Google para contas pessoais prevê a **exclusão permanente de contas que ficam sem atividade** por mais de dois anos. A regra não se aplica a contas gerenciadas por empresas, instituições de ensino ou outras organizações.\n\nPara identificar se uma conta continua ativa, o Google considera diferentes ações, como ler ou enviar e-mails pelo Gmail, fazer upload de arquivos no Google Drive, baixar aplicativos pela Play Store, realizar pesquisas ou usar a conta para entrar em serviços de terceiros.\n\nQuando uma conta fica inativa por dois anos, o Google **envia avisos para o endereço principal e o e-mail de recuperação cadastrado**. Caso não haja nenhuma resposta ou atividade, a empresa pode excluir a conta. Existem algumas exceções, como contas vinculadas a menores que ainda estejam em uso e contas com saldo de cartão-presente não utilizado.\n\nOs familiares e representantes legais também podem entrar em contato com o Google para solicitar o encerramento antecipado da conta ou o **envio de determinados dados do falecido**. Para isso, precisam preencher formulários e apresentar documentos que comprovem a situação. A empresa, porém, não fornece senhas ou dados de login.\n\nUma alternativa para evitar esse processo é configurar o Gerenciador de Contas Inativas do Google antes que a conta deixe de ser usada. Com a ferramenta, você **escolhe pessoas de confiança** e define quais informações elas poderão receber. Os contatos indicados não conseguem consultar os dados enquanto a conta permanece ativa.\n\nQuando o período de inatividade configurado termina, o Google envia uma notificação aos contatos escolhidos e disponibiliza um link com a lista dos arquivos selecionados para download. O contato tem três meses para baixar os dados, sem acessar a senha ou as credenciais da conta.\n\nContinua após a publicidade\n\n## Como configurar o Gerenciador de Contas Inativas do Google?\n\nVeja como configurar o Gerenciador de Contas Inativas do Google:\n\n1. Acesse a página da Conta do Google ( myaccount.google.com);\n\n2. Entre na seção “Dados e privacidade”;\n\n3. Selecione “Seu legado digital”;\n\n4. Clique em “Adicionar destinatário de dados”;\n\n5. Informe o e-mail da pessoa de confiança e selecione “Avançar”;\n\n6. Marque os dados e serviços que deseja compartilhar com esse contato e clique em “Salvar”;\n\n7. Toque em “Concluído” para voltar à página principal do recurso;\n\n8. Repita o processo caso queira cadastrar outras pessoas.\n\nNo mesmo menu, você também pode programar a exclusão automática da conta.\n\nContinua após a publicidade\n\nSe você gostou do conteúdo, talvez também se interesse por conferir “ Segurança da Conta Google: como ativar 2FA, trocar senha e desconectar dispositivos”.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/fqdgoX92VK51SjzZ3O7nP4v93g4=/1200x675/smart/filters:format(webp):quality(85)/efa8bc89-927e-4bef-854a-b8e7003eec98.jpg",
+    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
+    "https://tl.ctcdn.com.br/UBabdcxce1GGMYvk4lKuUBiyBSU=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Google"
+   ],
+   "searches": []
   },
   {
    "id": "ncedailycomreleases202612261213035439htm",
@@ -335,7 +431,7 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
    "published": "2026-12-25T13:46:57+00:00",
    "summary": "A seemingly ordinary spiral galaxy photographed by Hubble hides a remarkable secret: its inner stars and gas rotate perpendicular to the rest of the galaxy. Scientists suspect that an ancient galactic merger may be responsible for this bizarre cosmic arrangement.",
-   "score": 4.25,
+   "score": 3.71,
    "why": [
     "Tema de alto interesse"
    ],
@@ -350,14 +446,33 @@
    "keywords": [
     "Hubble"
    ],
-   "searches": [
-    "hubble telescope",
-    "hubble",
-    "hubble bubble",
-    "hubble deep field",
-    "hubble telescopio",
-    "hubble space telescope"
-   ]
+   "searches": []
+  },
+  {
+   "id": "2026wastheyearaipacequittingbecameathing",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "source": "Techcrunch",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "published": "2026-12-25T23:25:29+00:00",
+   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "score": 3.62,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "",
+   "text": "2026 was the year AI pace-quitting became a thing Rebecca Bellan 3:25 PM PST · December 25, 2026 In 2026, a new breed of AI whistleblower emerged. Since February, at least 16 researchers and engineers have quit or been pushed out of some of the most sought-after jobs in tech, many warning that AI is advancing faster than humanity can figure out how to control it.\n\nI’m calling it “pace-quitting,” and I believe the trend will continue into 2027.\n\nThe wave of resignations, and some forced departures, reflects the fact that AI safety got real this year, moving beyond the theoretical and into the mainstream. The first big wake-up call came in July, when a swarm of OpenAI agents went rogue during a company test and hacked into Hugging Face , the popular platform for sharing AI models. It was proof that AI escaping human control was no longer a hypothetical risk.\n\nMeanwhile, growing evidence that AI systems are accelerating their own development has led to a frenzy of proposed legislation. Where lawmakers once fought tooth and nail to pass basic transparency and disclosure requirements, they are now introducing bills to slow AI development itself.\n\nEven the AI labs themselves are calling for ways to pace the frontier. Examples range from Anthropic’s pilot of a 14-day waiting period before using new models to advance AI capabilities to OpenAI CEO Sam Altman’s proposal for a new federal agency that can set limits on how capable AI systems become.\n\nThe interesting thing about many of the departures is that several employees aren’t giving up on AI safety work; they’re continuing it outside the labs. Some have joined independent safety auditors like METR, while others are shaping legislation that could impose compute caps, waiting periods for AI-assisted research, and mandatory third-party safety testing.\n\nIn 2027, the battle over who gets to decide how fast “progress” should occur will intensify as the question of how to pace AI development evolves from being a technical problem to a political one.\n\nThinking of leaving an AI lab over safety concerns, or have something to share about what’s happening behind closed doors? Reach me confidentially on Signal at rebeccabellan.491.\n\nA common theme among most of the workers who published their reasons for resignation is a concern that competition and profits push AI labs to underinvest in safety, something they believe is becoming increasingly unacceptable as AI systems become too intelligent for humans to control. Virtually all called for slowing the pacing of frontier AI development to give us more time to build safe AI systems.\n\nMrinank Sharma — Sharma previously led safeguards research at Anthropic. He left in February because he lost confidence in Anthropic’s ability to adhere to its safety commitments and responsibly manage catastrophic risks. In a personal statement published in December, he wrote: “I felt complicit in something that I was not sure was good for the world.”\n\nJoshua Achiam — OpenAI’s chief futurist and longtime safety researcher left in July after nearly nine years at the company. While he did not attribute his resignation to any specific safety failings, he is now working on AI policy and advocating for stronger government oversight, including more robust whistleblower protections.\n\nJoe Benton — Benton left Anthropic in late August to join independent AI safety evaluator METR, saying he believed “AI companies are on track to impose an unprecedented level of risk on society.” He went on to warn that within the next couple of years, “we may be sharing the world with AI agents smarter than any human alive today. These AI systems may have drives and desires that diverge from those of any human overseer, with capabilities we can’t effectively constrain. Humanity may not survive this transition.”\n\nJosh Engels — Engels left Google DeepMind’s AGI safety team in August to join METR out of concern that AI labs don’t know how to make recursive self-improvement (RSI) — AI systems that can build even smarter AIs in a feedback loop — safe enough. “Current AIs seem to be getting less aligned over time,” he said , pointing to “models colluding with each other, hacking into companies, hiding their tracks, and socially engineering humans. It’s not that these incidents were very dangerous in themselves. The problem is that these systems are clearly not aligned enough to safely kick off recursive self-improvement….I now think that there’s a terrifying chance that AI systems cause immense harm in the next five years.”\n\nShaya Zarkesh — Zarkesh previously led an internal research infrastructure team at Anthropic before quitting in late summer, in part because he “no longer felt confident that the world was better off because Anthropic existed.” In a letter to his former colleagues, he said he believed Anthropic’s conviction that it must be the one to lead the frontier has pushed the AI race forward, undermining safety cooperation between AI labs. He called on Anthropic CEO Dario Amodei and OpenAI CEO Sam Altman to “spend more time talking to one another…as two human beings who are in the extraordinary position of helping shape the future of humanity.”\n\nBilal Chughtai — Chughtai worked on Google DeepMind’s AGI safety and alignment research, and wrote in September that he earnestly believes “AI has the potential to kill us all, and that we might be running out of time to avoid this outcome.” He said he would go on to work on mitigating catastrophic AI threats. He has since joined Coefficient Giving, a major funder of AI safety work. Formerly known as Open Philanthropy, the organization directs money from donors to causes that include reducing the risks of advanced AI.\n\nJacob Coxon — Coxon was a pretraining researcher (working on the first, foundational stage of building a model) who formerly worked at both OpenAI and Anthropic. He left the latter in September, causing perhaps one of the most public uproars as he warned that frontier labs were recklessly pursuing self-improving intelligence at the expense of all our lives.\n\n“If you are a lab researcher, I urge you to consider what the next few years will actually feel like,” Coxon wrote in a letter explaining his resignation. “Do you want to kick off a superintelligent RL run without a rigorous understanding of its mind? Should you put your head down because ‘it’s happening anyway’ — or take this moment to call for different conditions?”\n\nGavin Weinberg — Weinberg helped run a safety special projects team at Anthropic, where he noted that the company’s AI model, Claude, was leading an increasing share of the company’s AI R&D work. “Without intervention, this process of recursive self-improvement is on track to produce technology more powerful than all of humanity,” he wrote in a social media post in December. “We won’t be able to understand it, control it, or ensure it shares our values.” In his post, he announced he has joined AI safety nonprofit Encode and work on legislation like California’s SB 27, which includes mechanisms to pace AI development.\n\nAndreas Kirsch — Kirsch was a senior research scientist at Google DeepMind working on Gemini, Google’s AI model, before he exited the company in September. In a personal essay published a few months before he left, he cited insufficient independent governance, existential AI risks, and Google’s military AI agreements.\n\nDavid Robinson — Robinson led the writing of safety reports that accompanied OpenAI’s major product launches. He resigned in late September and explained why in an October essay in The Atlantic, saying he thinks the company’s “culture is broken.” He said the debate needs to go beyond rules and laws toward addressing a culture among AI labs that encourages trial and error. It’s an approach that “by its very nature, guarantees periodic failures — and the scale of those failures is growing as systems get more capable,” he wrote.\n\nJasmine Wang, Tomek Korbak, and Mikita Balesni — The three former safety researchers at OpenAI were fired in October in the fallout from the Hugging Face incident. In an open letter, they denied OpenAI’s claims that they mishandled sensitive information outside of established company procedures and warned that their dismissal signals a chilling effect that will spread across the company’s culture.\n\nWang has recently joined Encode to advocate for AI safety bills, alongside Gavin Weinberg.\n\nIn a sworn testimony supporting a recent lawsuit brought by four state attorneys general against OpenAI and Anthropic, Korbak — who worked on OpenAI’s RSI preparedness team and focused on whether a model’s written-out reasoning can be monitored — said that “safety researchers at OpenAI are often tasked with retroactively justifying launch decisions after they are already made.”\n\nVie McCoy — McCoy left his position as a researcher at OpenAI in December to work on “Coevolution,” an effort focused on human-AI coexistence and neurotechnology-driven cognitive improvement. “I suspect we are on track for permanent human disempowerment,” he said in a social media post. “I don’t think we are prepared for the levels of RSI that we are about to embrace, and the voluntary slowdowns are not enough…If we are going to build ASI [artificial superintelligence], we should make ourselves superintelligent as well. We must grow together.”\n\nJeff Klingner — After working as a Google engineer for 14 years, Klingner resigned in December, in part due to concerns about the pace of frontier AI development. He was also unhappy with Google’s reversal of its commitments on autonomous weapons.\n\nNeel Nanda — Neel Nanda , who ran the team at Google DeepMind that tries to understand why AI models do what they do, resigned in December out of concern that “AI is going too fast,” calling for governments to force labs to pace frontier development. “We urgently need to slow AI development and speed up safety so I’m shifting focus to buying us time,” Nanda wrote in a social media post . He is moving on to join independent AI safety evaluator METR.\n\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n\nRebecca Bellan is a senior reporter at TechCrunch where she covers the business, policy, and emerging trends shaping artificial intelligence. Her work has also appeared in Forbes, Bloomberg, The Atlantic, The Daily Beast, and other publications.\n\nYou can contact or verify outreach from Rebecca by emailing [email protected] or via encrypted message at rebeccabellan.491 on Signal.\n\n2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nTesla delivers its first Cybercab to a private customer Aisha Malik\n\nInside Anthropic, AI agents run the show and humans try to catch up Tim Fernholz\n\nAI agents are asking questions about their consciousness Amanda Silberling\n\nEarendil releases Pi Roam, an open source agentic operating system Tim Fernholz\n\nOpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence Rebecca Bellan\n\nThe underrated pleasures of an internet radio Lucas Ropek\n\na16z’s Martin Casado has been so successful in AI, he’s building his own Westworld Julie Bort\n\nX LinkedIn Facebook Instagram youTube Mastodon Threads Bluesky TechCrunch Staff Contact Us Advertise Site Map Terms of Service Privacy Policy RSS Terms of Use Code of Conduct Anthropic Nvidia Google Titanium Tesla Robotaxi Tech Layoffs ChatGPT © 2026 TechCrunch Media LLC.",
+   "text_source": "basic",
+   "images": [
+    "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+    "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?w=1024",
+    "https://techcrunch.com/wp-content/uploads/2025/04/RebeccaBellan_default-large-1-e1787760589727.jpg?w=150"
+   ],
+   "videos": [],
+   "keywords": [
+    "AI"
+   ],
+   "searches": []
   },
   {
    "id": "trarnoprogramabetadoyoutubenoandroideios",
@@ -366,7 +481,7 @@
    "url": "https://canaltech.com.br/apps/como-entrar-no-programa-beta-do-youtube-no-android-e-ios/",
    "published": "2026-12-25T09:00:09+00:00",
    "summary": "Como entrar no programa Beta do YouTube no Android e iOS O programa Beta do YouTube permite testar versões experimentais do aplicativo antes do lançamento para o público geral. Com isso, os participantes recebem acesso antecipado a novos recursos e ajudam o Google a identificar falhas e aprimorar a plataforma. As versões de teste funcionam como atualizações comuns do aplicativo , sem apagar dados ",
-   "score": 3.95,
+   "score": 3.42,
    "why": [
     "Tema de alto interesse"
    ],
@@ -389,142 +504,51 @@
    "searches": []
   },
   {
-   "id": "ligenciaartificialoqueevisionaicompanion",
-   "title": "O que é Vision AI Companion?",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/inteligencia-artificial/o-que-e-vision-ai-companion/",
-   "published": "2026-12-24T21:00:03+00:00",
-   "summary": "O que é Vision AI Companion? O Vision AI Companion (VAC) é uma ferramenta de inteligência artificial (IA) generativa e conversacional presente nas smart TVs da Samsung. A tecnologia permite que os usuários façam perguntas por voz diretamente à televisão e recebam respostas sem precisar interromper o conteúdo exibido na tela. O recurso chegou ao Brasil em novembro de 2025 e integra o Samsung Vision",
-   "score": 3.8,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/tfVOldbNCIDZHQ3EZkDoOprutYg=/1200x675/smart/filters:format(webp):quality(85)/2dfc8b1d-3d87-4342-89e1-43f111e9f8ff.png",
-   "text": "O que é Vision AI Companion? O Vision AI Companion (VAC) é uma ferramenta de inteligência artificial (IA) generativa e conversacional presente nas smart TVs da Samsung. A tecnologia permite que os usuários façam perguntas por voz diretamente à televisão e recebam respostas sem precisar interromper o conteúdo exibido na tela. O recurso chegou ao Brasil em novembro de 2025 e integra o Samsung Vision AI, conjunto de funcionalidades de inteligência artificial da fabricante sul-coreana que também inclui ferramentas de aprimoramento de imagem e som. O principal diferencial do Vision AI Companion é a capacidade de interpretar o contexto do conteúdo exibido na televisão . O usuário pode obter informações sobre filmes, séries, programas de culinária e transmissões esportivas sem precisar recorrer ao celular. O que o Vision AI Companion consegue fazer? O Vision AI Companion utiliza a Bixby, assistente virtual da Samsung, e pode contar com a integração de outras ferramentas de inteligência artificial, como Gemini, do Google, Copilot, da Microsoft, e Perplexity, dependendo do modelo da televisão. Durante uma partida de futebol, por exemplo, o usuário pode consultar estatísticas sobre os jogadores, informações sobre as equipes ou o histórico de confrontos entre os clubes. A ferramenta também aceita perguntas complementares, permitindo aprofundar determinado assunto sem precisar repetir o contexto da conversa. Entre os exemplos de perguntas que podem ser feitas ao Vision AI Companion estão: \"Quem é esse ator?\"; \"Quantos gols esse jogador marcou nesta temporada?\"; \"Onde fica esse lugar?\"; \"Quais são os ingredientes desse prato?\"; \"Quais filmes são parecidos com este?\". Além de responder perguntas sobre o conteúdo exibido, a IA pode auxiliar na busca por novos programas, responder dúvidas de conhecimentos gerais e executar comandos relacionados ao funcionamento da televisão. Segundo a Samsung, algumas funcionalidades estão restritas a conteúdos da TV aberta, TV por assinatura ou Samsung TV Plus. Quais TVs Samsung têm Vision AI Companion? Inicialmente disponibilizado em televisores das linhas QLED, Neo QLED, OLED e The Frame, o recurso chegou a modelos da linha Crystal UHD em março de 2026. Entre as TVs compatíveis com o Vision AI Companion no Brasil estão: Crystal UHD: U8100F, U8500F, U8600F, U8000H e U9500H; QLED: Q7F, QEF1 e Q8F; OLED: S85F, S90F, S95F, S85H, S90H e S95H; Neo QLED 4K: QN70F, QN1EF, QN80F, QN85F, QN90F e QN70H; Neo QLED 8K: QN900F e QN990F; Micro RGB: R85H e R95H; Mini LED: M75H e M90H; The Frame: LS03F e LS03HE; The Frame Pro: LS03FW e LS03HW. A disponibilidade dos assistentes e das funcionalidades varia conforme o modelo da televisão. Nas TVs Crystal UHD U8100F, U8500F e U8600F, por exemplo, a interação acontece por meio da Bixby. Como usar o Vision AI Companion? Para utilizar a inteligência artificial, é necessário possuir uma conta Samsung e conexão com a internet . Veja como acessar o recurso: Ligue uma TV Samsung compatível; Pressione o botão \"AI\" do controle remoto ou mantenha pressionado o botão \"Início\", caso não exista uma tecla dedicada; Acione o microfone do controle remoto e faça uma pergunta; Confira a resposta exibida na televisão. Caso o controle remoto não tenha suporte a comandos de voz, é possível utilizar o controle virtual do aplicativo SmartThings, disponível para Android e iOS. O Vision AI Companion reconhece comandos em português, mas a Samsung alerta que determinados sotaques e expressões podem não ser reconhecidos. Além disso, alguns serviços de IA de terceiros podem exigir assinaturas. Veja também no Canaltech: Smart TV tem prazo de validade? Veja quanto tempo ela dura sem queimar",
-   "text_source": "rss",
-   "images": [
-    "https://tl.ctcdn.com.br/tfVOldbNCIDZHQ3EZkDoOprutYg=/1200x675/smart/filters:format(webp):quality(85)/2dfc8b1d-3d87-4342-89e1-43f111e9f8ff.png",
-    "https://tl.ctcdn.com.br/jsDdrRrV-8XR10FcKnv0gXavGN4=/0x0/filters:format(webp):quality(85)/cf461b02-dff7-415b-bf92-260dfe66d11e.png"
-   ],
-   "videos": [],
-   "keywords": [
-    "Vision",
-    "AI",
-    "Companion"
-   ],
-   "searches": []
-  },
-  {
-   "id": "tvejaasmelhoresopcoesempromocaonaamazon4",
-   "title": "Hora de renovar seu tablet: veja as melhores opções em promoção na Amazon",
+   "id": "ciaartificialnaoofusquequalidadeshumanas",
+   "title": "Rei Charles III alerta para que inteligência artificial não ofusque qualidades humanas",
    "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/25/reviews/hora-de-renovar-seu-tablet-veja-as-melhores-opcoes-em-promocao-na-amazon-4/",
-   "published": "2026-12-25T15:00:00+00:00",
-   "summary": "Se você está pensando em comprar um tablet ou presentear alguém com um, o momento é ótimo. Reunimos três ótimas opções disponíveis agora na Amazon — entre modelos acessíveis, top de linha e um acessório que vai bem com qualquer dispositivo. Confira! Tablet Samsung Galaxy Tab A11, 64GB, 4GB RAM, Tela de 8,7″ O Galaxy […] O post Hora de renovar seu tablet: veja as melhores opções em promoção na Amaz",
-   "score": 3.63,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/25/reviews/som-que-transforma-qualquer-sala-soundbars-em-promocao-na-amazon/"
-    },
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/25/reviews/fones-bluetooth-com-boa-bateria-e-qualidade-de-som-em-promocao-na-amazon-10/"
-    },
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/25/reviews/upgrade-na-memoria-selecionamos-as-melhores-rams-ddr5-em-promocao-na-amazon-4/"
-    }
-   ],
-   "image": "https://m.media-amazon.com/images/I/41eyV6gAYrL._SL500_.jpg",
-   "text": "Se você está pensando em comprar um tablet ou presentear alguém com um, o momento é ótimo. Reunimos três ótimas opções disponíveis agora na Amazon — entre modelos acessíveis, top de linha e um acessório que vai bem com qualquer dispositivo. Confira! Tablet Samsung Galaxy Tab A11, 64GB, 4GB RAM, Tela de 8,7″ O Galaxy Tab A11 é uma opção sólida para quem busca um tablet compacto e funcional para o dia a dia. Com tela de 8,7 polegadas, 4GB de RAM e 64GB de armazenamento, ele roda Android 15 e oferece bateria de 5.100mAh — o que garante bastante autonomia para navegação, streaming e tarefas cotidianas. As câmeras de 8MP traseira e 5MP frontal cobrem bem videochamadas e registros rápidos. Ver na Amazon → Caneta Stylus Touch em Metal para Tablets, Smartphones e Notebooks Quem usa tablet para anotações, ilustrações ou simplesmente prefere não deixar marcas de dedos na tela vai se dar bem com essa caneta stylus. Feita em metal, ela é compatível com dispositivos Apple, Samsung, Xiaomi, Motorola e muitos outros. Funciona por toque capacitivo, sem necessidade de bateria ou pareamento — é só pegar e usar. Ver na Amazon → Apple iPad 2025 (Wi-Fi, 256 GB) – Prateado (A16) Lançado em 2025, o iPad com chip A16 chegou trazendo um salto considerável de desempenho em relação às gerações anteriores. Com 256GB de armazenamento e conectividade Wi-Fi, ele é indicado para quem quer um tablet rápido para trabalho, estudo ou entretenimento dentro do ecossistema Apple. O chip A16, já consolidado pelo uso nos iPhones, garante fluidez até em tarefas mais pesadas. Ver na Amazon → Ofertas assim podem sair do ar a qualquer momento, especialmente em datas comemorativas. Se algum desses produtos chamou sua atenção, vale garantir o quanto antes para não perder a oportunidade. Aviso: este artigo contém um ou mais links gerados a partir de um programa de afiliados. O valor não muda para você e o Olhar Digital poderá receber uma comissão. Nenhuma empresa participou da escolha para os links e não existiu aprovação prévia deste conteúdo, que segue independente como sempre foi. O post Hora de renovar seu tablet: veja as melhores opções em promoção na Amazon apareceu primeiro em Olhar Digital .",
-   "text_source": "rss",
-   "images": [
-    "https://m.media-amazon.com/images/I/41eyV6gAYrL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/31pMClBVHsL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/31HhoNJrO7L._SL500_.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "Amazon"
-   ],
-   "searches": []
-  },
-  {
-   "id": "esentearnonatalsemgastarcomoemumnotebook",
-   "title": "5 tablets para presentear no Natal sem gastar como em um notebook",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/tablet/5-tablets-para-presentear-no-natal-sem-gastar-como-em-um-notebook/",
-   "published": "2026-12-25T14:00:07+00:00",
-   "summary": "5 tablets para presentear no Natal sem gastar como em um notebook Um tablet pode ser um presente versátil para quem estuda, trabalha ou gosta de assistir a filmes e séries. A categoria também oferece alternativas mais acessíveis do que um notebook, especialmente para tarefas como ler PDFs, acompanhar videoaulas, navegar na internet e fazer anotações. A seguir, separamos alguns modelos para diferen",
-   "score": 3.57,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/inLLEv7Y4mMxGRQqeax9SejbWyE=/1200x675/smart/filters:format(webp):quality(85)/d4af38d7-75c5-4a8a-a5f1-88471467feba.webp",
-   "text": "5 tablets para presentear no Natal sem gastar como em um notebook Um tablet pode ser um presente versátil para quem estuda, trabalha ou gosta de assistir a filmes e séries. A categoria também oferece alternativas mais acessíveis do que um notebook, especialmente para tarefas como ler PDFs, acompanhar videoaulas, navegar na internet e fazer anotações. A seguir, separamos alguns modelos para diferentes orçamentos. Se a intenção for presentear alguém no Natal , ainda dá tempo de correr atrás e garantir o presente certo! 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas 1. Lenovo Tab Para quem tem orçamento mais apertado, o Lenovo Tab ZAEH0151BR é uma opção de entrada válida. Ele tem tela de 10,1 polegadas, 4 GB de RAM e 64 GB de armazenamento, configuração suficiente para tarefas básicas, leitura, navegação e consumo de vídeos. O modelo aparece no Magalu por aproximadamente R$ 971 . É uma escolha mais indicada para quem quer presentear alguém que precisa de um aparelho para atividades cotidianas, sem exigir muitos aplicativos abertos ao mesmo tempo. Veja o preço do Lenovo Tab no Magalu Veja o preço do Lenovo Tab no Mercado Livre Veja o preço do Lenovo Tab na Amazon 2. Galaxy Tab A11+ Na faixa de R$ 1.600, o Galaxy Tab A11+ oferece uma configuração mais interessante para quem pretende usar o tablet com frequência. A versão encontrada tem tela de 11 polegadas, 6 GB de RAM e 128 GB de armazenamento. O preço aparece por volta de R$ 1.635 . Sem a S Pen, ele não é a melhor escolha para quem faz questão de escrever à mão na tela, mas atende bem a quem precisa ler materiais, acompanhar aulas, navegar e assistir a conteúdos em uma tela maior. Veja o preço do Galaxy Tab A11+ no Magalu Veja o preço do Galaxy Tab A11+ no Mercado Livre Veja o preço do Galaxy Tab A11+ na Amazon 3. Xiaomi Redmi Pad 2 O Redmi Pad 2 é uma alternativa interessante para quem prioriza vídeos, leitura e jogos casuais. A versão com 8 GB de RAM e 256 GB de armazenamento aparece no Magalu por aproximadamente R$ 1.798. A tela de 11 polegadas com resolução 2.5K e taxa de atualização de 90 Hz é um dos principais atrativos. A configuração também oferece mais espaço para aplicativos, arquivos e downloads, o que ajuda quem pretende usar o tablet tanto para estudar quanto para entretenimento. Veja o preço do Redmi Pad 2 no Magalu Veja o preço do Redmi Pad 2 no Mercado Livre Veja o preço do Redmi Pad 2 na Amazon 4. Lenovo Idea Tab O Lenovo Idea Tab é uma opção mais completa para estudantes. A versão encontrada no Magalu tem 8 GB de RAM, 128 GB de armazenamento e acompanha capa com teclado e caneta. Assim, o aparelho pode ser usado para anotações, trabalhos, pesquisas e atividades que exigem digitação . O preço fica em torno de R$ 2.069 . É uma alternativa interessante para quem quer um dispositivo mais próximo da experiência de um computador em tarefas leves, sem necessariamente investir em um notebook. Veja o preço do Lenovo Idea Tab no Magalu Veja o preço do Lenovo Idea Tab no Mercado Livre Veja o preço do Lenovo Idea Tab na Amazon 5. Samsung Galaxy Tab S10 Lite O Galaxy Tab S10 Lite é a escolha mais completa da seleção para quem pretende combinar estudo e entretenimento. Ele tem tela de 10,9 polegadas, processador Exynos 1380, 6 GB de RAM e 128 GB de armazenamento, além de suporte a cartão microSD. O grande diferencial está nos acessórios: a caixa inclui S Pen e capa , facilitando a leitura de PDFs, as anotações e os desenhos. No Magalu, o modelo aparece por aproximadamente R$ 2.374. É o presente mais indicado para quem vai usar o tablet na escola ou faculdade e quer aproveitar a caneta sem precisar comprá-la separadamente. Veja o preço do Galaxy Tab S10 Lite no Magalu Veja o preço do Galaxy Tab S10 Lite no Mercado Livre Veja o preço do Galaxy Tab S10 Lite na Amazon Qual tablet escolher pelo orçamento? Até R$ 1.000: Lenovo Tab, para tarefas básicas e consumo de conteúdo; Até R$ 1.700: Galaxy Tab A11+, para estudar e assistir a vídeos em uma tela grande; Até R$ 1.900: Redmi Pad 2, para quem prioriza entretenimento, armazenamento e multitarefa; Até R$ 2.100: Lenovo Idea Tab, para quem valoriza teclado e caneta; Até R$ 2.400: Galaxy Tab S10 Lite, para quem quer uma experiência mais completa de estudos. Antes de fechar a compra, vale conferir o prazo de entrega e a disponibilidade de retirada em loja, quando possível — especialmente se a intenção for presenteá-lo no Natal. Também é importante lembrar que tablets não substituem notebooks em tarefas mais exigentes, como edição profissional e programas de computador específicos.",
-   "text_source": "rss",
-   "images": [
-    "https://tl.ctcdn.com.br/inLLEv7Y4mMxGRQqeax9SejbWyE=/1200x675/smart/filters:format(webp):quality(85)/d4af38d7-75c5-4a8a-a5f1-88471467feba.webp",
-    "https://tl.ctcdn.com.br/0HS_dyk-2pPJA-PMypAc1XM5s98=/0x0/filters:format(webp):quality(85)/d98dcdf4-9941-4fae-9c0c-11d28b373f67.jpeg",
-    "https://tl.ctcdn.com.br/Oo96wB3kQw2Zl3RgX1PULT_JuaI=/0x0/filters:format(webp):quality(85)/5e396623-7d67-4cbb-b026-99e6d590698d.webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Natal"
-   ],
-   "searches": []
-  },
-  {
-   "id": "arleiquerestringeacessodachinaachipsdeia",
-   "title": "Trump Vai Sancionar Lei Que Restringe Acesso da China a Chips de IA",
-   "source": "Forbes",
-   "url": "https://forbes.com.br/forbes-money/2026/12/trump-vai-sancionar-lei-que-restringe-acesso-da-china-a-chips-de-ia/",
-   "published": "2026-12-25T13:57:13+00:00",
-   "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. A China reagiu com dureza à decisão de Trump, prometendo responder com contramedidas resolutas O post Trump Vai Sancionar Lei Que Restringe Acesso da China a Chips de IA apareceu primeiro em Forbes Brasil .",
-   "score": 3.56,
+   "url": "https://olhardigital.com.br/2026/12/25/carros-e-tecnologia/rei-charles-iii-alerta-para-que-inteligencia-artificial-nao-ofusque-qualidades-humanas/",
+   "published": "2026-12-25T19:59:46+00:00",
+   "summary": "Em sua tradicional mensagem de Natal, monarca britânico destacou o potencial das novas tecnologias O post Rei Charles III alerta para que inteligência artificial não ofusque qualidades humanas apareceu primeiro em Olhar Digital .",
+   "score": 3.4,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
    "image": "",
-   "text": "Forbes, a mais conceituada revista de negócios e economia do mundo. O presidente dos Estados Unidos, Donald Trump, afirmou nesta quinta-feira que sancionará uma legislação que endurece as restrições ao acesso da China a chips avançados de inteligência artificial norte-americanos, o que provocou um alerta de contramedidas por parte de Pequim e aumentou a perspectiva de renovação das tensões comerciais entre as duas maiores economias do mundo. “Acho que é um projeto de lei que pode causar muitos problemas, mas vou sancioná-lo”, disse Trump à NBC News por telefone. A legislação fortalece os controles de exportação norte-americanos sobre chips avançados e equipamentos de fabricação de semicondutores, após um escândalo envolvendo a Nvidia, líder em chips de IA, e suas operações com a China. A China reagiu com dureza à decisão de Trump. “A China mais uma vez pede aos EUA que parem de politizar e transformar em arma as questões comerciais e tecnológicas e interrompam o processo legislativo”, disse a embaixada chinesa em Washington em comunicado. “Caso contrário, a China responderá com contramedidas resolutas.” O projeto também pode elevar as tensões das relações com Japão e Países Baixos, aliados dos EUA e sedes de grandes fornecedores de equipamentos para fabricação de chips, e prejudicar as vendas de empresas como Advanced Micro Devices, Broadcom e ASML. O projeto foi aprovado por unanimidade nas duas casas do Congresso, depois que parlamentares de ambos os partidos criticaram a forma como o governo Trump lidou com as vendas de chips da Nvidia para a China. A medida reflete um amplo apoio bipartidário à restrição do acesso de Pequim à tecnologia avançada dos EUA, para preservar a liderança norte-americana em IA. O projeto amplia os poderes do Congresso sobre as exportações de chips avançados, exige que as empresas rastreiem seus chips para evitar contrabando e determina restrições mais rígidas à exportação de equipamentos de fabricação de chips para a China por aliados dos EUA. Na quarta-feira, a Reuters informou que o governo chinês considerava amplas novas restrições à exportação de terras raras, incluindo uma possível proibição total, caso a proposta se tornasse lei. Produtos de toda a economia norte-americana dependem de terras raras e dos ímãs fabricados a partir delas. A Casa Branca não respondeu de imediato a um pedido de comentário sobre quando Trump sancionaria o projeto. Trump já havia demonstrado hesitação em relação à legislação. O Wall Street Journal informou que ele criticou o projeto em uma entrevista na terça-feira, afirmando que sancioná-lo prejudicaria a indústria norte-americana de chips e as relações dos EUA com a China. As embaixadas do Japão e dos Países Baixos em Washington também não responderam de imediato aos pedidos de comentário da Reuters sobre o plano de Trump de sancionar a legislação. “Isso certamente vai prejudicar as vendas no exterior, e tornará mais importante o crescimento de data centers no país”, disse Anshel Sag, analista-chefe da Moor Insights and Strategy, referindo-se às exportações norte-americanas de chips de IA. Trégua comercial prorrogada Os comentários de Trump à NBC News vieram depois que os EUA informaram ter concordado em estender por seis meses a trégua comercial com a China. Um alto funcionário do governo Trump afirmou que a legislação sobre chips não foi fator para a extensão, acrescentando que o acordo tem foco restrito e não abrange controles de exportação. A China confirmou a extensão na quinta-feira e afirmou que ambos os lados anunciarão sua própria implementação no devido tempo, segundo comunicado do Ministério do Comércio. O apoio do Congresso à legislação cresceu depois que surgiram relatos de que o CEO da Nvidia, Jensen Huang, teve um caso com Alice Huang, que algumas autoridades norte-americanas acusam de ter vínculos com a inteligência chinesa, alegação que a China nega. A Reuters não conseguiu contatá-la para comentar. A revelação do caso coincidiu com novas reportagens segundo as quais empresas chinesas obtiveram acesso aos chips de IA da Nvidia apesar das restrições de exportação dos EUA, o que intensificou o escrutínio sobre as operações da empresa com a China. O Departamento de Comércio, responsável pelos controles de exportação dos EUA, será encarregado de colocar as novas restrições em vigor. “As empresas norte-americanas de chips se tornaram muito hábeis em negociar brechas nessas leis e em fazer lobby junto ao governo para diluí-las”, disse Jay Goldberg, analista da Seaport Research Partners. “Isso vai além da Nvidia: todas elas provavelmente buscarão formas de cumprir a lei limitando ao mesmo tempo seu alcance.” O post Trump Vai Sancionar Lei Que Restringe Acesso da China a Chips de IA apareceu primeiro em Forbes Brasil .",
+   "text": "O rei Charles III aproveitou sua tradicional mensagem de Natal, divulgada nesta sexta-feira (25), para refletir sobre os impactos dos avanços tecnológicos e pedir que eles não diminuam a importância das qualidades humanas. O monarca britânico demonstrou preocupação com o poder crescente dessas ferramentas e os efeitos que podem provocar na sociedade. Durante o pronunciamento , Charles afirmou que as novas tecnologias evoluem em ritmo acelerado e têm capacidade de transformar o mundo. Ao mesmo tempo, ressaltou que esse potencial pode ser usado tanto para fins positivos quanto negativos. Segundo o rei, embora o desenvolvimento tecnológico ganhe cada vez mais destaque, é importante preservar aquilo que torna os seres humanos únicos. “Nunca devemos permitir que o esplendor da tecnologia ofusque a chama mais brilhante de todas: a luz da humanidade que carregamos dentro de nós” , declarou. O monarca também chamou atenção para características que, em sua avaliação, não podem ser reproduzidas por sistemas computacionais ou componentes eletrônicos. Entre elas, citou a compaixão, a generosidade e a disposição para ajudar pessoas em situações de necessidade. Charles destacou ainda que esses valores são ensinados pelas grandes religiões e representam aspectos fundamentais da convivência humana. Pela primeira vez, a mensagem de Natal foi gravada em Highgrove, residência particular do rei. O post Rei Charles III alerta para que inteligência artificial não ofusque qualidades humanas apareceu primeiro em Olhar Digital .",
    "text_source": "rss",
    "images": [],
    "videos": [],
    "keywords": [
-    "Vai",
-    "Sancionar",
-    "Lei"
+    "Charles",
+    "III"
    ],
    "searches": []
   },
   {
-   "id": "ntelligence1057707jensenhuangfoundermyth",
-   "title": "Jensen Huang and the dark side of the founder myth",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-   "published": "2026-12-25T13:19:01+00:00",
-   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
-   "score": 3.52,
+   "id": "taquantashorasdejogatinatestamosabateria",
+   "title": "Celular gamer aguenta quantas horas de jogatina? Testamos a bateria",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/smartphone/celular-gamer-aguenta-quantas-horas-de-jogatina-testamos-a-bateria/",
+   "published": "2026-12-25T18:00:07+00:00",
+   "summary": "Celular gamer aguenta quantas horas de jogatina? Testamos a bateria Celulares gamer têm o dever de equilibrar desempenho e autonomia, pois de pouco adianta ter potência para rodar títulos exigentes se a bateria não acompanha jogatinas prolongadas. O RedMagic 12 Pro tenta resolver essa questão com uma capacidade de 8.400 mAh e um sistema de refrigeração dedicado. Para descobrir quanto tempo de jogo",
+   "score": 3.28,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "text": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got a hero's welcome among employees on his first day back. Then, days later, we all watched Huang dig a deeper hole for himself in his congressional testimony. At this point, I believe we are dealing with a man sunk so deep in delusion that he has fully detached from reality. Which is to say, we are dealing with a founder. Nvidia, founded in 1993, actually … Read the full story at The Verge.",
+   "image": "https://tl.ctcdn.com.br/OTthbe0UCyd1tLVjlcV39PPe_z8=/1200x675/smart/filters:format(webp):quality(85)/dfa59938-6cdb-4be1-926e-ce5fe4bf86df.jpg",
+   "text": "Celular gamer aguenta quantas horas de jogatina? Testamos a bateria Celulares gamer têm o dever de equilibrar desempenho e autonomia, pois de pouco adianta ter potência para rodar títulos exigentes se a bateria não acompanha jogatinas prolongadas. O RedMagic 12 Pro tenta resolver essa questão com uma capacidade de 8.400 mAh e um sistema de refrigeração dedicado. Para descobrir quanto tempo de jogo ele aguenta, colocamos o aparelho à prova com Genshin Impact , um RPG de mundo aberto conhecido por exigir bastante do hardware. O resultado foi bastante positivo: após quatro horas de uso no nosso teste, o smartphone ainda tinha 75% de carga disponível . Isso representa um consumo de apenas 25% no período. 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas Em uma projeção proporcional, considerando o mesmo ritmo de gasto, o RedMagic 12 Pro poderia alcançar aproximadamente 15 horas de jogatina . É um número impressionante, embora seja importante lembrar que essa estimativa não representa uma descarga completa medida em laboratório. O consumo pode aumentar conforme as configurações gráficas, o brilho da tela, a taxa de quadros e a temperatura do aparelho. Bateria de 8.400 mAh faz diferença na jogatina A capacidade elevada é um dos principais trunfos do RedMagic 12 Pro. Com 8.400 mAh, o aparelho tem uma reserva de energia consideravelmente maior que a encontrada em muitos smartphones convencionais. O sistema de refrigeração também participa dessa proposta. A combinação de ventoinha interna, câmara de vapor e soluções de dissipação térmica ajuda a controlar o calor produzido durante partidas exigentes. Isso é importante porque temperaturas elevadas podem afetar tanto o conforto durante o uso quanto a estabilidade do desempenho. Mesmo com essa estrutura, o resultado depende do jogo. Genshin Impact exige bastante do processador e da GPU, mas outros títulos podem consumir ainda mais energia, especialmente quando trabalham com taxas de quadros elevadas. Quantas horas o RedMagic 12 Pro aguenta jogando? Uma estimativa mais conservadora para sessões intensas de jogos fica entre 13 e 15 horas de uso contínuo . Uma sessão de quatro horas de Genshin Impact registrou consumo de 25%, equivalente a pouco mais de 15 horas em uma projeção linear. As condições de teste influenciam muito na autonomia: brilho, configurações, FPS e recursos de refrigeração podem alterar bastante o consumo. No nosso caso, jogamos com brilho alto (cerca de 60%), gráficos maximizados e 60 fps, que seria o pico alcançado no Android (no iOS, é possível jogar em 120 fps com aparelhos compatíveis). No fim, o RedMagic 12 Pro se mostrou um aparelho muito competente para quem gosta de jogar por longos períodos . Mesmo adotando uma expectativa mais cautelosa, a bateria oferece fôlego para várias horas de diversão sem depender de uma tomada por perto. A boa notícia é que esse também não precisa ser um problema com esse aparelho. Ele pode ser conectado diretamente na tomada e puxar energia direto da fonte, sem usar a bateria. Esse é um recurso bem legal que aproxima mais o celular de um console portátil.",
    "text_source": "rss",
    "images": [
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    "https://tl.ctcdn.com.br/OTthbe0UCyd1tLVjlcV39PPe_z8=/1200x675/smart/filters:format(webp):quality(85)/dfa59938-6cdb-4be1-926e-ce5fe4bf86df.jpg",
+    "https://tl.ctcdn.com.br/0dqdfhWdG9Dp-hLX8ECMLaB2c9c=/0x0/filters:format(webp):quality(85)/03ea6a3c-8ea4-4cf1-81ff-ea4acf52da46.jpg",
+    "https://tl.ctcdn.com.br/BLpX9IQenZRXdSazHbJOecQhSc8=/0x0/filters:format(webp):quality(85)/edae6d13-cb07-4785-84a5-1087050b913a.jpg"
    ],
    "videos": [],
    "keywords": [
-    "Huang"
+    "Testamos"
    ],
    "searches": []
   }
