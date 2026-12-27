@@ -1,51 +1,51 @@
 {
- "generated_at": "2026-12-26T15:25:58.746313+00:00",
+ "generated_at": "2026-12-27T00:15:12.523479+00:00",
  "trends": [
   {
-   "term": "zack snyder",
-   "traffic": 100
-  },
-  {
-   "term": "tottenham",
-   "traffic": 1000
-  },
-  {
-   "term": "brentford",
-   "traffic": 500
-  },
-  {
-   "term": "cachoeira los pagos",
-   "traffic": 100
-  },
-  {
-   "term": "tottenham x bournemouth",
-   "traffic": 500
-  },
-  {
-   "term": "mega da virada 2026",
-   "traffic": 2000
-  },
-  {
-   "term": "jornal da globo",
-   "traffic": 2000
-  },
-  {
-   "term": "celtic x motherwell",
-   "traffic": 500
-  },
-  {
-   "term": "celtic",
+   "term": "iss",
    "traffic": 200
   },
   {
-   "term": "west ham",
+   "term": "nuno moreira",
+   "traffic": 200
+  },
+  {
+   "term": "clima para amanhã",
+   "traffic": 500000
+  },
+  {
+   "term": "weather tomorrow",
+   "traffic": 2000
+  },
+  {
+   "term": "kevin feige",
+   "traffic": 100
+  },
+  {
+   "term": "defesa civil do estado de santa catarina",
+   "traffic": 5000
+  },
+  {
+   "term": "magic x raptors",
+   "traffic": 500
+  },
+  {
+   "term": "paulo borrachinha",
+   "traffic": 200
+  },
+  {
+   "term": "renata sorrah",
+   "traffic": 200
+  },
+  {
+   "term": "robert eggers",
    "traffic": 200
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 278,
-  "used_today": 8,
+  "used": 282,
+  "used_today": 12,
   "daily_allowance": 88
  },
  "sources": [
@@ -70,25 +70,25 @@
   {
    "name": "The Verge",
    "feed": "https://www.theverge.com/rss/index.xml",
-   "count": 3,
+   "count": 1,
    "ok": true
   },
   {
    "name": "Ars Technica",
    "feed": "https://feeds.arstechnica.com/arstechnica/index",
-   "count": 2,
+   "count": 1,
    "ok": true
   },
   {
    "name": "ScienceDaily",
    "feed": "https://www.sciencedaily.com/rss/top/technology.xml",
-   "count": 1,
+   "count": 3,
    "ok": true
   },
   {
    "name": "Popsci",
    "feed": "https://www.popsci.com/feed/",
-   "count": 9,
+   "count": 8,
    "ok": true
   },
   {
@@ -136,7 +136,7 @@
   {
    "name": "Spaceflightnow",
    "feed": "https://spaceflightnow.com/feed/",
-   "count": 0,
+   "count": 1,
    "ok": true
   },
   {
@@ -149,36 +149,45 @@
  "manual": [],
  "stories": [
   {
-   "id": "virada2026ganhadorlistabilionariosforbes",
-   "title": "Quem Ganhar a Mega da Virada Vai Entrar na Lista de Bilionários da Forbes?",
-   "source": "Forbes",
-   "url": "https://forbes.com.br/forbes-money/2026/12/mega-da-virada-2026-ganhador-lista-bilionarios-forbes/",
-   "published": "2026-12-26T12:21:07+00:00",
-   "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. Prêmio estimado em R$ 1 bilhão equivale à fortuna atribuída a 14 nomes do ranking brasileiro de 2026, entre eles Luiza Helena Trajano e família O post Quem Ganhar a Mega da Virada Vai Entrar na Lista de Bilionários da Forbes? apareceu primeiro em Forbes Brasil .",
-   "score": 9.46,
+   "id": "vefazertestedepousoedecolagemnaluaem2027",
+   "title": "China deve fazer teste de pouso e decolagem na Lua em 2027",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/26/ciencia-e-espaco/china-deve-fazer-teste-de-pouso-e-decolagem-na-lua-em-2027/",
+   "published": "2026-12-26T15:12:21+00:00",
+   "summary": "A China planeja testar o pouso e a decolagem de um módulo na Lua em 2027, como preparação para enviar seus primeiros astronautas para lá até 2030 O post China deve fazer teste de pouso e decolagem na Lua em 2027 apareceu primeiro em Olhar Digital .",
+   "score": 5.43,
    "why": [
-    "Em alta no Google: mega da virada 2026"
+    "2 sites cobrindo"
    ],
-   "also_in": [],
-   "image": "",
-   "text": "Forbes Money\n\n# Quem Ganhar a Mega da Virada Vai Entrar na Lista de Bilionários da Forbes?\n\nPrêmio estimado em R$ 1 bilhão equivale à fortuna atribuída a 14 nomes do ranking brasileiro de 2026, entre eles Luiza Helena Trajano e família\n\n\\\nRedação Forbes Brasil\n26 de dez de 2026 Atualizado há 3 horas5 min\n\nDivulgaçãoLuiza Helena Trajano e família tiveram o patrimônio estimado em R$ 1 bilhão na edição de 2026 da lista de bilionários brasileiros da Forbes\n\n- Compartilhe pelo X\n- Compartilhe pelo Facebook\n- Compartilhe pelo LinkedIn\n- Compartilhe pelo WhatsApp\n- Compartilhe pelo Telegram\n\n- Alterar fonte do conteúdo\n- Alterar fonte do conteúdo\n- Aumentar o tamanho do texto\n- Diminuir o tamanho do texto\n\nQuem acertar sozinho as seis dezenas da Mega da Virada 2026 poderá começar o ano com uma **fortuna** equivalente à que a Forbes atribuiu a **Luiza Helena Trajano** e família, do Magazine Luiza, **Anderson Birman** e família, da Azzas 2154, e **Sebastião Bomfim Filho**, fundador da Centauro.\n\nOs três estão entre os 14 nomes que dividem a 242ª e última posição da Lista Forbes de Bilionários Brasileiros de 2026, com patrimônio estimado em R$ 1 bilhão cada, mesmo valor da estimativa inicial do prêmio da loteria.\n\nMas ganhar sozinho a bolada seria suficiente para aparecer na próxima edição do ranking da Forbes?\n\nDo ponto de vista financeiro, o prêmio permitiria ao vencedor alcançar o patamar de patrimônio dos brasileiros que fecharam a lista deste ano. Para que seu nome aparecesse no levantamento, porém, seria necessário que a Forbes tivesse acesso a informações suficientes para identificar o dono da fortuna e avaliar seu patrimônio.\n\nE é justamente nesse aspecto que um ganhador da loteria se diferencia da maioria dos empresários que integram o ranking.\n\n## Como a Forbes Calcula a Fortuna dos Bilionários?\n\nEm sua 15ª edição, a Lista Forbes de Bilionários Brasileiros reuniu 255 nomes com patrimônio conjunto de R$ 1,86 trilhão. As fortunas têm origem em 150 empresas.\n\nPara calcular a riqueza dos brasileiros, a Forbes recorre a diferentes fontes de informação. A principal delas é o valor das participações acionárias em empresas negociadas na bolsa de valores. Na edição de 2026, foram consideradas as cotações de fechamento de 30 de junho.\n\nNa maioria dos casos, imóveis, obras de arte, aviões e embarcações ficam de fora dos cálculos, a menos que os proprietários forneçam informações confiáveis sobre esses bens. Dependendo do caso, a fortuna de integrantes de uma mesma família pode ser contabilizada em conjunto ou separadamente.\n\nComo boa parte da apuração depende de informações públicas, alguns patrimônios podem estar subestimados.\n\nNo caso da Mega da Virada, há uma particularidade. A Caixa Econômica Federal identifica os ganhadores no momento do pagamento dos prêmios, mas preserva o direito dos vencedores de manter seus nomes e imagens em sigilo por questões de segurança.\n\nAssim, o Brasil pode ganhar um novo bilionário no primeiro dia de 2027 sem que o público saiba quem ele é.\n\n## Quem Tem uma Fortuna Equivalente ao Prêmio da Mega da Virada?\n\nEntre os brasileiros com patrimônio estimado em R$ 1 bilhão estão empresários e herdeiros de companhias dos setores de varejo, alimentos, indústria, comunicação e transportes.\n\nVeja os 14 nomes que dividem a última posição do ranking brasileiro de 2026 e a origem de suas fortunas.\n\n**Anderson Lemos Birman e família** – Azzas 2154\n\n**David Abramo Randon** – Randon\n\n**Denilson Pinheiro Rodrigues** – Grupo Mateus\n\n**Fernando Galletti de Queiroz e família** – Minerva Foods\n\n**Giancarlo Francesco Civita** – Editora Abril\n\n**Ilson Mateus Rodrigues Junior** – Grupo Mateus\n\n**José Mario Caprioli dos Santos** – Azul e Águia Branca\n\n**Julia Dora Koranyi Arduini e família** – Rumo\n\n**Luiza Helena Trajano Inácio Rodrigues e família** – Magazine Luiza\n\n**Michel Gora e família** – Locaweb\n\n**Roberta Anamaria Civita** – Editora Abril\n\n**Sebastião Vicente Bomfim Filho** – Grupo SBF\n\n**Victor Civita Neto** – Editora Abril\n\n**Vítor Wanderley Jr. e irmãos e família** – Usina Coruripe\n\n_Fonte: Lista Forbes de Bilionários Brasileiros 2026._\n\n## Quantas Megas da Virada Seriam Necessárias para Alcançar Eduardo Saverin?\n\nNo outro extremo do ranking está Eduardo Saverin, cofundador do Facebook e brasileiro mais rico pelo quarto ano consecutivo.\n\nCom patrimônio estimado em R$ 162,9 bilhões na edição de 2026, Saverin reúne uma fortuna equivalente a quase 163 prêmios de R$ 1 bilhão da Mega da Virada.\n\nPara alcançar o patrimônio de Vicky Safra e família, que ocupam a segunda posição, seriam necessários aproximadamente 131 prêmios do mesmo valor. A fortuna da família foi estimada em R$ 130,6 bilhões.\n\n## E Para Entrar na Lista Mundial de Bilionários da Forbes?\n\nA conta muda quando a comparação envolve o ranking mundial de bilionários da Forbes, que tem como referência mínima uma fortuna de US$ 1 bilhão.\n\nConsiderando a cotação do dólar à vista de R$ 5,6492, registrada no fechamento de 23 de dezembro, o prêmio de R$ 1 bilhão equivaleria a aproximadamente US$ 177 milhões.\n\nSeria preciso ganhar quase seis prêmios desse tamanho para alcançar o patrimônio mínimo do ranking mundial, mantida a mesma taxa de câmbio.\n\n## Quais São as Chances de se Tornar Bilionário na Mega da Virada?\n\nAntes de fazer companhia aos brasileiros mais ricos do país, o apostador terá de vencer uma probabilidade de uma em 50.063.860 com uma aposta simples de R$ 6.\n\nMesmo quem tivesse os R$ 300,4 milhões necessários para apostar em todas as combinações possíveis da Mega da Virada e garantir o acerto das seis dezenas dependeria da sorte para levar o prêmio inteiro.\n\nIsso porque a premiação é dividida entre todas as apostas vencedoras. No caso dos bolões, há ainda uma segunda divisão, de acordo com a quantidade de cotas adquiridas por cada participante.\n\nNa edição de 2025, seis apostas dividiram o prêmio recorde de R$ 1.091.357.286,52. Cada uma recebeu R$ 181,9 milhões, menos de um quinto do patrimônio dos últimos colocados na lista brasileira da Forbes de 2026.\n\nO sorteio da Mega da Virada está marcado para as 11h de 1º de janeiro de 2027, horário de Brasília. As apostas individuais podem ser registradas até as 22h de 31 de dezembro.\n\nSiga o canal da Forbes Money no WhatsApp e receba as principais notícias de economia e mercado financeiro.\n\n#### Acompanhe a Forbes no Google\n\nAdicione a Forbes como fonte preferida no Google e encontre nossas notícias com mais facilidade.\n\nAdicionar aos favoritos\n\nTópicos\n\n- Bilionários 2026\n- bilionários brasileiros\n- fortuna\n- Mega da Virada\n\n- Compartilhe pelo X\n- Compartilhe pelo Facebook\n- Compartilhe pelo LinkedIn\n- Compartilhe pelo WhatsApp\n- Compartilhe pelo Telegram",
+   "also_in": [
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/forbes-saude/2026/12/5-perguntas-para-fazer-ao-medico-e-melhorar-sua-saude-em-2027/"
+    }
+   ],
+   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/Lanyue-1024x683.webp",
+   "text": "# China deve fazer teste de pouso e decolagem na Lua em 2027\n\nTudo sobre China\n\nver mais\n\nAntes de enviar seus primeiros astronautas à Lua, a China pretende testar uma das etapas mais complexas dessa viagem: o pouso e a decolagem de um módulo na superfície lunar. O ensaio não tripulado está programado para 2027 e faz parte dos preparativos para uma missão com astronautas até 2030.\n\nContinua após a publicidade\n\nO planejamento inclui testes com os foguetes Longa Marcha 10 e Longa Marcha 10A, além de experimentos com as espaçonaves Mengzhou e Lanyue. As operações devem verificar tecnologias necessárias para transportar astronautas, realizar acoplamentos em órbita e permitir pousos e decolagens na Lua.\n\nOs detalhes foram divulgados na quinta-feira (24) pelo Escritório de Engenharia Espacial Tripulada da China (CMSEO), em um documento que acompanha uma convocação para a criação de logotipos das missões espaciais previstas para 2027.\n\nLeia também\n\n- \\\n**Dell 14 em vídeo: notebook leve da Dell para trabalhar e estudar** \\\n\\\nLounge Dell5 min\n- \\\n**Como a multitarefa digital está esgotando o cérebro humano** \\\n\\\nInternet e Redes Sociais3 min\n- \\\n**Chatbots podem abandonar conselhos médicos seguros para agradar usuários; entenda** \\\n\\\nMedicina e Saúde3 min\n\nO módulo de pouso Lanyue durante testes em uma instalação em Hebei, norte da China, em 6 de agosto de 2025. – Crédito: CMSEO\n\nUm dos principais equipamentos será o Lanyue, sistema de pouso desenvolvido para transportar dois astronautas. Com aproximadamente 26 toneladas, a estrutura possui um módulo de descida e outro de propulsão. Em agosto de 2025, o equipamento passou por uma simulação de pouso e decolagem em condições que reproduzem a gravidade lunar.\n\nA demonstração deverá utilizar o foguete Long March 10, composto por três estágios, e ocorrer no segundo semestre de 2027. Antes disso, a China pretende realizar os primeiros testes orbitais do Long March 10A, outra versão da família de foguetes.\n\nUm desses voos também servirá para avaliar novas instalações de lançamento no Centro Espacial de Wenchang, na ilha de Hainan. A operação poderá incluir o transporte de um estágio superior desenvolvido pela empresa chinesa CAS Space, embora os detalhes ainda não estejam claros.\n\n## **Testes com espaçonave tripulada**\n\nOutra etapa envolverá a Mengzhou, espaçonave projetada para transportar astronautas. Uma versão sem tripulação deverá ser lançada pelo Long March 10A até a órbita terrestre baixa, onde realizará um acoplamento com a estação espacial chinesa Tiangong.\n\nEm fevereiro deste ano, a Mengzhou passou por um teste de segurança que demonstrou sua capacidade de interromper um lançamento em caso de emergência. O programa também incluiu ensaios de descida e pouso controlado na água.\n\nIlustração da agência espacial chinesa mostra a aproximação entre a espaçonave Mengzhou (à esquerda) e o módulo de pouso lunar Lanyue, em órbita da Lua. – Crédito: CNSA\n\nA espaçonave possui módulos de tripulação e serviço e poderá transportar seis ou sete astronautas em viagens à órbita terrestre. Uma versão preparada para missões lunares levará três pessoas até a órbita da Lua, onde poderá se conectar ao Lanyue.\n\nO plano chinês prevê dois lançamentos do Long March 10 para uma futura viagem tripulada. Depois do encontro e acoplamento dos veículos em órbita lunar, dois astronautas descerão à superfície no módulo Lanyue, enquanto o terceiro permanecerá na Mengzhou.\n\n## **Outras missões espaciais da China para 2027**\n\nO calendário de 2027 também prevê as missões tripuladas Shenzhou-25 e Shenzhou-26, programadas para maio e novembro. Os voos fazem parte do revezamento de equipes da Tiangong. O cargueiro Tianzhou-11 também deverá abastecer a estação.\n\nContinua após a publicidade\n\nOutra novidade será a Qingzhou-1, primeira versão completa de uma espaçonave de carga desenvolvida para reduzir os custos de abastecimento de estações espaciais. O veículo deverá acoplar-se ao módulo central Tianhe, que integra a Tiangong.\n\nJá o telescópio espacial Xuntian não aparece no planejamento divulgado. Projetado para operar próximo à estação chinesa, o observatório poderá acoplar-se a ela para receber manutenção. Sua ausência pode indicar novo adiamento, mas não houve esclarecimentos oficiais.\n\nA missão lunar robótica Chang’e-7 também está prevista para o ano que vem. O lançamento, inicialmente planejado para agosto de 2026, foi adiado. O objetivo é investigar o polo sul lunar, região de interesse científico pela possibilidade de abrigar água congelada.\n\nFlavia Correia\n\nFlávia Correia é jornalista do Olhar Digital, cobrindo Ciência e Espaço.\n\nVer todos os artigos →",
    "text_source": "firecrawl",
    "images": [
-    "https://forbes.com.br/wp-content/uploads/2026/10/Luiza-Trajano-1200x675.jpg",
-    "https://forbes.com.br/wp-content/uploads/2022/12/Forbes-Money-fundo-preto-square-e1726170984258-150x150.png",
-    "https://forbes.com.br/wp-content/uploads/2026/10/Luiza-Trajano-860x484.jpg"
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/Lanyue-1024x683.webp",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/china-lua.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2023/03/bandeira-china.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/11/Dell_14-3-2-scaled.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/multitarefa-digital.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/10/Destaque-IA-e-saude-scaled-1.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/Lanyue-1024x683.webp",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/mengzhou-lanyue-1024x641.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2022/08/foto-flavia-perfil-1-150x150.jpg"
    ],
    "videos": [],
    "keywords": [
-    "Ganhar",
-    "Mega",
-    "Virada"
+    "Lua",
+    "2027"
    ],
    "searches": [
-    "ganhar na mega da virada",
-    "ganhar na mega da virada subliminal",
-    "ganhar na loteria agora",
-    "ganhar mega sena"
+    "luan santana 2027",
+    "lua de sangue 2027",
+    "lua tools 2027"
    ]
   },
   {
@@ -188,7 +197,7 @@
    "url": "https://www.popsci.com/science/5-groundbreaking-aerospace-innovations-of-2026/",
    "published": "2026-12-26T14:35:00+00:00",
    "summary": "From a telescope tackling the mysteries of dark matter to the first real toilet in space. The post 5 groundbreaking aerospace innovations of 2026 appeared first on Popular Science .",
-   "score": 5.95,
+   "score": 5.4,
    "why": [
     "2 sites cobrindo"
    ],
@@ -200,10 +209,6 @@
     {
      "source": "Popsci",
      "url": "https://www.popsci.com/technology/incredible-engineering-feats-of-2026/"
-    },
-    {
-     "source": "Popsci",
-     "url": "https://www.popsci.com/technology/coolest-gadgets-2026/"
     },
     {
      "source": "Techcrunch",
@@ -238,13 +243,47 @@
    ]
   },
   {
+   "id": "tificiallancamentosmaismarcantesiaem2026",
+   "title": "13 lançamentos mais marcantes de IA em 2026",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/inteligencia-artificial/lancamentos-mais-marcantes-ia-em-2026/",
+   "published": "2026-12-26T17:00:05+00:00",
+   "summary": "13 lançamentos mais marcantes de IA em 2026 Se 2025 foi marcado pela popularização da inteligência artificial, 2026 ficou conhecido pelo avanço dos agentes de IA . Em vez de apenas responder a perguntas e executar comandos isolados, essas ferramentas começaram a assumir tarefas inteiras, desde organizar a agenda até desenvolver projetos e pesquisar informações por conta própria. A mudança está na ",
+   "score": 4.55,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/TwP1X3OrrO-MJsmeSjBqDhfixZo=/1200x675/smart/filters:format(webp):quality(85)/4756f8ae-246a-4398-8335-c0fdf6aa45c3.png",
+   "text": "Home\n\nListas\n\nTudo sobre Inteligência Artificial\n\n# 13 lançamentos mais marcantes de IA em 2026\n\nPor Viviane França • Editado por Jones Oliveira \\| 26/12/2026 às 14:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/4756f8ae-246a-4398-8335-c0fdf6aa45c3.png)Reprodução/SC World\n\nSe 2025 foi marcado pela popularização da inteligência artificial, 2026 ficou conhecido pelo **avanço dos agentes de IA**. Em vez de apenas responder a perguntas e executar comandos isolados, essas ferramentas começaram a assumir tarefas inteiras, desde organizar a agenda até desenvolver projetos e pesquisar informações por conta própria.\n\nContinua após a publicidade\n\nA mudança está na **autonomia**. Com acesso a navegadores, computadores virtuais na nuvem e diferentes aplicativos, os agentes conseguem dividir um objetivo em várias etapas, executar cada uma delas e acompanhar o andamento do trabalho. Alguns continuam funcionando em segundo plano, mesmo quando você fecha o aplicativo ou desliga o computador.\n\nMas os agentes não foram as únicas novidades do ano. As empresas, como OpenAI, Google, Anthropic, Meta e Apple, também apresentaram novos modelos, ferramentas de geração de conteúdo e atualizações para assistentes virtuais. Ao mesmo tempo, o avanço dessas tecnologias trouxe discussões sobre segurança, privacidade e os limites do que uma inteligência artificial pode fazer sem supervisão humana.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## 13 lançamentos de IA em 2026\n\nVeja os 13 lançamentos mais marcantes relacionados à IA em 2026:\n\n01. Claude Fable e Mythos\n\n02. Muse\n\n03. Claude Duet\n\n04. Gemini Spark\n\n05. ChatGPT Work\n\n06. Claude Cowork\n\n07. Lyria 3 no Gemini\n\n08. Hermes AI\n\n09. ChatGPT Dots\n\n10. Nano Banana 3\n\n11. Marca d’água nos textos do Claude\n\n12. Siri AI\n\n13. Bixby da One UI 8.5\n\n### 1\\. Claude Fable e Mythos\n\nA Anthropic apresentou dois modelos de inteligência artificial com propostas diferentes: o **Claude Fable 5**, destinado ao público geral, e o **Claude Mythos 5**, restrito a parceiros selecionados que trabalham com pesquisas avançadas. Embora compartilhem a mesma base tecnológica, as ferramentas têm níveis diferentes de acesso e segurança. O Mythos 5 foi desenvolvido para atividades sensíveis, como pesquisas em cibersegurança e biotecnologia, e integra iniciativas como o Project Glasswing. Já o Fable 5 leva parte desse desempenho aos planos do Claude e à API.\n\nO Fable 5 chama a atenção pela capacidade de **realizar tarefas complexas de forma autônoma**, sem precisar de instruções a cada etapa. Já o Mythos 5 foi usado em pesquisas científicas que, segundo a Anthropic, aceleraram o desenvolvimento de medicamentos em aproximadamente dez vezes. O modelo também identificou vulnerabilidades que passaram despercebidas por especialistas durante 27 anos no OpenBSD e 16 anos no FFmpeg.\n\nA Anthropic também incluiu **mecanismos de proteção no Fable 5** para limitar o uso de recursos avançados em atividades potencialmente perigosas. Quando identifica pedidos sensíveis relacionados a biologia, química ou cibersegurança ofensiva, o modelo pode encaminhá-los ao Claude Opus 4.8. O usuário recebe uma notificação quando isso acontece.\n\nEssas barreiras, porém, também foram alvo de questionamentos. Alguns testes realizados pela Amazon e pela NSA indicaram que seria possível **contornar as restrições do Fable 5 com técnicas de** **jailbreak**, potencialmente liberando capacidades avançadas do Mythos. O caso chegou ao governo dos Estados Unidos durante a administração Trump, que emitiu uma diretiva com prazo de 90 minutos para bloquear o acesso aos modelos por cidadãos estrangeiros.\n\nContinua após a publicidade\n\n### 2\\. Muse\n\nO Muse é o **agente pessoal de inteligência artificial da Meta**, disponibilizado no Brasil em dezembro de 2026. Criado para tarefas do dia a dia, ele funciona em português no Android, iOS, navegador, macOS e WhatsApp, com comandos por texto ou voz. O acesso é gratuito para maiores de 18 anos, dentro de um limite de uso, e há opções de assinatura paga.\n\nO agente **executa tarefas de forma autônoma**, inclusive em segundo plano, usando uma máquina virtual na nuvem para navegar por sites. Você pode acompanhar as ações em tempo real ou assumir o controle. O Muse também tem memória contínua, cinco seções de organização e recursos para pesquisar preços, fazer compras, reservar viagens, criar aplicativos personalizados, documentos e imagens.\n\nContinua após a publicidade\n\nA ferramenta também **se conecta ao Gmail, Google Agenda e Instagram**, além de mais de 20 parceiros no Brasil, como Magalu, Shopee, Carrefour e Rappi. O agente acompanha metas, configura lembretes e monitora informações, como a previsão de chuva. Para enviar mensagens, concluir compras ou compartilhar dados, porém, pede autorização. Apesar das proteções, acumula polêmicas relacionadas à segurança e ao tratamento de informações pessoais.\n\n### 3\\. Claude Duet\n\nO Claude Duet é um **agente de inteligência artificial proativo da Anthropic**, criado para ajudar profissionais e pequenos empresários a organizar o trabalho. Anunciado em outubro de 2026 e equipado com o Claude Opus 5.5, ele funciona como um assistente que envia atualizações e executa tarefas em segundo plano. O serviço está disponível em mais de 150 países para iOS, Android, macOS e web, nos planos Pro, Max, Ultra e Team. Todas as atividades consomem os limites de uso da assinatura.\n\nO agente opera em uma **máquina virtual na nuvem**, com navegador próprio, e organiza as atividades em canais contínuos. Também aproveita a memória, as habilidades e mais de seis mil conectores do Claude, incluindo Gmail, Slack, Microsoft Teams e Google Drive. Você pode acompanhar o trabalho e redirecionar tarefas.\n\nContinua após a publicidade\n\nA interação acontece por **texto ou voz**, com notificações quando alguma decisão depende do usuário, como no envio de mensagens importantes, exclusão de informações e conclusão de pagamentos. Já as operações de risco, como negociação de ações e transferências bancárias entre contas, são bloqueadas.\n\n### 4\\. Gemini Spark\n\nO Gemini Spark é o **agente pessoal de inteligência artificial** do Google, desenvolvido para interpretar objetivos, dividir tarefas em etapas e executar ações de forma autônoma. Ele chegou ao Brasil em 31 de julho de 2026 e continua trabalhando em segundo plano, mesmo com o notebook fechado ou o celular bloqueado. Inicialmente restrito a usuários dos Estados Unidos, o serviço chegou ao Brasil para assinantes dos planos Google AI Ultra e Pro, com a tecnologia do Gemini 3.6 Flash.\n\nContinua após a publicidade\n\nO agente funciona na nuvem e **organiza suas atividades em três pilares**: Tasks (Tarefas), para executar ações nos serviços do Google; Skills (Habilidades), para personalizar comportamentos, como aprender seu estilo de escrita; e Schedules (Agendamentos), para automatizar rotinas.\n\nA integração com Gmail, Documentos, Planilhas e Google Drive acontece de forma nativa. Também há conexões com outros serviços, como Canva, OpenTable e Instacart. Antes de realizar ações importantes, como compras e envio de e-mails, o Gemini Spark **solicita autorização**.\n\n### 5\\. ChatGPT Work\n\nO ChatGPT Work, lançado em 9 de julho de 2026, é o **agente de inteligência artificial da OpenAI** focado em executar tarefas complexas e projetos longos de forma autônoma. Ele assume objetivos amplos e pode trabalhar por minutos ou horas, entregando documentos, planilhas e apresentações prontos para uso. Nos aplicativos para macOS e Windows, está disponível em todos os planos, inclusive o gratuito. Na web e nos celulares, o acesso contempla assinantes Plus, Pro, Business, Enterprise e Edu.\n\nContinua após a publicidade\n\nO agente usa a **família de modelos GPT-5.6**, com recursos que variam conforme a assinatura, incluindo o modo Ultra nos planos Pro e Enterprise. Seu funcionamento passa por três etapas: entender o contexto, planejar e executar as tarefas. Com autorização, acessa documentos e aplicativos, como Slack, Microsoft Teams, Gmail, Google Drive, Notion e Microsoft 365.\n\nTambém pode operar em segundo plano, agendar atividades recorrentes e interagir com o computador para clicar, digitar e organizar arquivos. As ações seguem controles de segurança e pode ser necessário aprová-las.\n\n### 6\\. Claude Cowork\n\nContinua após a publicidade\n\nO Claude Cowork é o agente da Anthropic que **leva os recursos do Claude Code para atividades profissionais** além da programação, como pesquisas, análise de dados, organização de arquivos e criação de documentos. Em vez de responder apenas a comandos pontuais, ele recebe objetivos e executa tarefas complexas com várias etapas.\n\nLançado em janeiro de 2026, inicialmente para assinantes Max no macOS, o recurso foi expandido para os planos pagos Pro, Max, Ultra, Team e Enterprise. Atualmente, funciona no Claude Desktop, na web, em dispositivos móveis e no painel lateral do Chrome, com versões para Windows e Linux em beta.\n\nO Cowork executa tarefas na nuvem e **mostra o andamento do trabalho**, os arquivos utilizados e as ferramentas acionadas. Você pode intervir durante o processo, redirecionar atividades ou acompanhar uma tarefa iniciada no computador pelo celular. Em projetos maiores, o agente divide o trabalho entre vários subagentes. Também conta com navegador próprio para acessar sites e preencher formulários, além de um recurso experimental de controle do computador. O usuário define as permissões e as confirmações necessárias antes de ações importantes, enquanto proteções evitam a exclusão permanente de arquivos locais.\n\n### 7\\. Lyria 3 no Gemini\n\nContinua após a publicidade\n\nEm 18 de fevereiro de 2026, o Google integrou o Lyria 3 ao Gemini. Ele é um modelo de inteligência artificial do Google DeepMind que **cria músicas de até 30 segundos** a partir de comandos de texto, fotos ou vídeos, e produz faixas com letras, vocais e arranjos sem exigir conhecimentos musicais. Em comparação com versões anteriores, apresenta músicas mais realistas e complexas, além de oferecer controles para ajustar estilo, voz e andamento. Cada composição também recebe uma capa exclusiva gerada pelo modelo Nano Banana.\n\nO modelo conta com proteções contra a **reprodução de músicas existentes e a imitação de vozes de artistas reais**. Ao mencionar um cantor ou músico no comando, o usuário usa essa referência apenas para orientar o estilo da composição. Todas as faixas recebem a marca-d'água imperceptível SynthID, que identifica conteúdos gerados pela IA do Google. O Gemini também analisa áudios enviados para verificar a presença dessa identificação.\n\nA tecnologia também está presente no **Dream Track**, recurso do YouTube Shorts para criar músicas de fundo e versos personalizados para vídeos curtos. No Gemini, o Lyria 3 está disponível em oito idiomas, incluindo português, inglês e espanhol, para maiores de 18 anos.\n\nContinua após a publicidade\n\n### 8\\. Hermes AI\n\nO Hermes Agent, desenvolvido pela Nous Research, é um **agente de inteligência artificial de código aberto** que aprende com as interações, mantém informações entre sessões e adapta seu funcionamento ao longo do tempo. A ferramenta pode ser acessada pelo navegador, aplicativo para computador ou terminal, além de funcionar no Telegram, Discord, Slack, WhatsApp, Signal e e-mail. Todos os canais compartilham a mesma memória, que registra informações sobre projetos e cria habilidades para reutilizar soluções em tarefas futuras.\n\nO agente automatiza tarefas recorrentes, programadas em linguagem natural para executar relatórios, backups e resumos mesmo quando o computador está desligado. Também divide trabalhos entre **subagentes independentes**, que atuam em paralelo, e reúne ferramentas de pesquisa na web, automação de navegador, análise e geração de imagens e conversão de texto em fala.\n\nHá cinco opções de ambiente de execução — local, Docker, SSH, Singularity e Modal — com mecanismos de isolamento. Distribuído sob a licença MIT, o projeto também pode ser hospedado pelo próprio usuário e conectado a diferentes provedores de modelos de IA.\n\n### 9\\. ChatGPT Dots\n\nOs ChatGPT Dots são **agentes de inteligência artificial da OpenAI** apresentados em setembro de 2026. Eles trabalham continuamente em segundo plano, acompanham projetos e aprendem as preferências do usuário. Cada agente tem um computador próprio na nuvem e um navegador integrado para executar tarefas com várias etapas. O recurso chegou inicialmente aos planos Pro e Business Premium, com acesso beta para contas Enterprise, incluindo Edu e Healthcare.\n\nOs agentes usam os modelos GPT-6 Astra e GPT-6.1 Terra e podem acessar arquivos e programas do computador do usuário mediante autorização. Há duas modalidades: o **Dot individual**, conectado às memórias do ChatGPT e focado na assistência pessoal, e os **Dots especialistas**, criados para processos empresariais e ainda em projetos-piloto. Eles também realizam pesquisas proativas nos aplicativos conectados, aprendem com o feedback e contam com mais de 4 mil integrações, como Google Agenda, Drive e GitHub. O mesmo contexto fica disponível no ChatGPT, Slack e Microsoft Teams.\n\nEntre as funções estão a automação de rotinas recorrentes, o acompanhamento de projetos e a integração com o Codex e o ChatGPT Work. O Dot individual também auxilia em revisão de código, pesquisa científica, análise de vendas e produção de conteúdo. Já os especialistas podem assumir processos corporativos, como compras, processamento de faturas, marketing por e-mail e atendimento ao cliente.\n\nO usuário pode definir quais ações o agente está autorizado a realizar. As atividades que envolvem riscos ou dados sensíveis precisam de aprovação, e também é possível acompanhar o andamento e mudar as instruções durante a execução.\n\n### 10\\. Nano Banana 3\n\nO Nano Banana 3, lançado pelo Google em 8 de dezembro de 2026, é o modelo mais avançado da empresa para **criar e editar imagens**. Seu principal diferencial é o controle sobre partes específicas da composição: você pode selecionar objetos, pessoas e textos para mover, redimensionar ou modificar sem precisar refazer a imagem inteira.\n\nA ferramenta está disponível globalmente pelo aplicativo Gemini, para maiores de 18 anos, inclusive na versão gratuita. Também chegou a outros serviços do Google, como Busca, Gemini Notebook, Flow, AI Studio, Docs, Slides, Drive e Google Ads, além de plataformas, como Adobe, Figma Weave, Comfy e Unreal Engine.\n\nO modelo reconhece **contornos de objetos e pessoas em nível de pixel**, com seleções por toque, desenho ou comandos de texto. Também preserva a aparência de personagens, pessoas e produtos ao longo de diferentes imagens e rodadas de edição. Na geração, produz imagens em resoluções nativas de 1K e 2K, com ampliação para 4",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/TwP1X3OrrO-MJsmeSjBqDhfixZo=/1200x675/smart/filters:format(webp):quality(85)/4756f8ae-246a-4398-8335-c0fdf6aa45c3.png",
+    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
+    "https://tl.ctcdn.com.br/3bgQMrvmO1xIOVGLmdWxAZXA6X8=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "IA",
+    "2026"
+   ],
+   "searches": [
+    "ia 2026",
+    "ia 2026 gratis",
+    "ia 2026 podcast",
+    "ia 2026 video",
+    "ia 2026 musica",
+    "ia 2026 noviembre"
+   ]
+  },
+  {
    "id": "tificialcomotirarmusedoinstagramwhatsapp",
    "title": "Como tirar o Muse do Instagram e do WhatsApp?",
    "source": "Canaltech",
    "url": "https://canaltech.com.br/inteligencia-artificial/como-tirar-muse-do-instagram-whatsapp/",
    "published": "2026-12-26T13:00:00+00:00",
    "summary": "Como tirar o Muse do Instagram e do WhatsApp? O Muse é o agente de inteligência artificial da Meta que consegue realizar tarefas em nome dos usuários . Além de responder a comandos, a ferramenta pode navegar na internet, preencher formulários, organizar atividades e interagir com serviços como Instagram e WhatsApp. Mas nem todo mundo quer deixar uma inteligência artificial com acesso às suas conta",
-   "score": 4.85,
+   "score": 4.3,
    "why": [
     "Tema de alto interesse"
    ],
@@ -273,16 +312,11 @@
    "url": "https://canaltech.com.br/apps/whatsapp-beta-como-entrar-testar-recursos-antecipados/",
    "published": "2026-12-26T09:00:00+00:00",
    "summary": "Como entrar no WhatsApp Beta e testar recursos antecipados O WhatsApp Beta é uma versão de testes do aplicativo de mensagens que antecipa novidades antes do lançamento oficial . Quem participa do programa pode experimentar ferramentas que ainda estão em desenvolvimento e ajudar a Meta a identificar erros, receber feedback dos participantes e corrigir problemas antes do lançamento oficial. Os teste",
-   "score": 4.6,
+   "score": 4.05,
    "why": [
     "Tema de alto interesse"
    ],
-   "also_in": [
-    {
-     "source": "Canaltech",
-     "url": "https://canaltech.com.br/apps/como-entrar-no-programa-beta-do-youtube-no-android-e-ios/"
-    }
-   ],
+   "also_in": [],
    "image": "https://tl.ctcdn.com.br/2f2vX2bVLQO-eNuqc2qVjbbiGQU=/1200x675/smart/filters:format(webp):quality(85)/7ca9875a-ffd0-4123-bf56-c8fd145dbf1d.png",
    "text": "Conteúdo apoiado por\n\n[](https://www.kaspersky.com.br/premium?reseller=br_eg-mf_acq_ona_dis__onl_b2c_canaltech_ban_______&utm_content=banner%7Cgeneric&utm_source=canaltech&utm_medium=display&utm_term=youtube&utm_campaign=)\n\n* * *\n\nHome\n\nTutoriais\n\nTudo sobre Apps\n\n# Como entrar no WhatsApp Beta e testar recursos antecipados\n\nPor Viviane França • Editado por Jones Oliveira \\| 26/12/2026 às 06:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/7ca9875a-ffd0-4123-bf56-c8fd145dbf1d.png)Viviane França/Canaltech\n\nO WhatsApp Beta é uma versão de testes do aplicativo de mensagens que **antecipa novidades antes do lançamento oficial**. Quem participa do programa pode experimentar ferramentas que ainda estão em desenvolvimento e ajudar a Meta a identificar erros, receber feedback dos participantes e corrigir problemas antes do lançamento oficial.\n\nContinua após a publicidade\n\nOs testes são realizados com um grupo menor de usuários para evitar que eventuais falhas em novos recursos causem transtornos a toda a base do aplicativo. Um exemplo de novidade que passou por essa etapa foi o acesso ao WhatsApp Web mesmo com o celular desconectado da internet.\n\nComo ainda está em desenvolvimento, o aplicativo pode **apresentar instabilidades e falhas** pontuais. Alguns dados de utilização também são coletados durante os testes para ajudar os desenvolvedores a aprimorar o serviço.\n\nO WhatsApp Beta tem versões para Android, iPhone (iOS) e WhatsApp Web. Nos celulares, porém, o **número de participantes é limitado**. Quando todas as vagas são preenchidas, novas inscrições ficam bloqueadas.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nVale reforçar que a **versão Beta é oficial** e não deve ser confundida com aplicativos modificados por terceiros, como o WhatsApp GB. Essas versões não autorizadas violam os termos de serviço do mensageiro e podem colocar a segurança da conta e dos dados pessoais em risco.\n\n## Como testar o WhatsApp Beta?\n\nO caminho para entrar no programa **depende do dispositivo que você utiliza**. No Android, a inscrição é feita pela Google Play Store; no iPhone, pelo TestFlight. Já no WhatsApp Web, o processo é realizado pelas configurações.\n\n### No Android\n\nSe você usa um celular Android, pode solicitar a participação no programa pela Play Store, tanto no aplicativo quanto pelo navegador:\n\n1. Entre na Google Play Store;\n\n2. Procure por “WhatsApp” na barra de pesquisa;\n\n3. Abra a página do WhatsApp na Play Store;\n\n4. Desça a página até encontrar o programa de testes;\n\n5. Clique em “Participar”.\n\nContinua após a publicidade\n\nOu, no navegador, acesse o link: play.google.com/apps/testing/com.whatsapp e clique em “Become a tester”. Se não houver vagas, a loja vai mostrar um aviso informando que o programa Beta atingiu o limite de participantes. Nesse caso, será necessário **aguardar a abertura de novas inscrições.**\n\n### No iOS\n\nContinua após a publicidade\n\nNo iPhone, a Apple gerencia os aplicativos em teste pelo TestFlight. Para experimentar o WhatsApp Beta, siga estas etapas:\n\n1. Abra a App Store;\n\n2. Procure pelo TestFlight;\n\n3. Clique em “Obter”;\n\n4. Abra o TestFlight e acesse a página de testes do WhatsApp;\n\n5. Toque em “Aceitar”, caso seja a primeira vez que participa do programa;\n\n6. Selecione “Instalar” para baixar o WhatsApp Beta.\n\nSe você já participou dos testes, podem aparecer as opções **Atualizar** ou **Abrir**. Assim como no Android, o número de participantes é limitado. Quando não há vagas, o TestFlight informa que a versão Beta atingiu o limite de testadores. Nesse caso, vale acompanhar a página do aplicativo para verificar se novas inscrições foram abertas.\n\n### Na web\n\nContinua após a publicidade\n\nNo WhatsApp Web, a entrada no programa de testes é feita nas configurações da própria página:\n\n1. Abra o WhatsApp Web;\n\n2. Toque na sua foto de perfil para abrir as “Configurações”;\n\n3. Acesse a seção “Ajuda e feedback”;\n\n4. Ative a opção “Entrar na versão beta”.\n\nSe você gostou do conteúdo, talvez também se interesse por conferir “ Como usar a versão Beta do Android”.",
    "text_source": "firecrawl",
@@ -313,7 +347,7 @@
    "url": "https://canaltech.com.br/games/como-asha-sharma-se-saiu-como-chefona-do-xbox-em-2026/",
    "published": "2026-12-26T12:00:06+00:00",
    "summary": "Como Asha Sharma se saiu como chefona do XBOX em 2026? Em 23 de fevereiro de 2026, numa sexta-feira pouco depois das 18h, a Microsoft fez um anúncio bombástico: Phil Spencer não era mais CEO da divisão de games da Big Tech, o XBOX. A então presidente de consoles da marca, Sarah Bond, também foi demitida do cargo na ocasião. A então presidente de CoreAI da Microsoft, Asha Sharma, foi escalada para ",
-   "score": 4.19,
+   "score": 3.63,
    "why": [
     "Tema de alto interesse"
    ],
@@ -342,13 +376,162 @@
    ]
   },
   {
+   "id": "clde85polegadasquantovalepagarnofimdoano",
+   "title": "TV TCL de 85 polegadas: quanto vale pagar no fim do ano?",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/tv/tv-tcl-de-85-polegadas-quanto-vale-pagar-no-fim-do-ano/",
+   "published": "2026-12-26T23:00:00+00:00",
+   "summary": "TV TCL de 85 polegadas: quanto vale pagar no fim do ano? Comprar uma televisão de 85 polegadas exige um investimento considerável, mas as promoções de fim de ano podem tornar modelos grandes mais acessíveis. Um dos destaques é a TCL 85P8L , que reúne painel QLED, resolução 4K e taxa de atualização de 144 Hz. Quanto vale pagar pelo modelo depois de uma Black Friday que trouxe um desconto expressivo",
+   "score": 3.62,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/md0OQ97QZM39_yhiFVwmfJOnBN0=/1200x675/smart/filters:format(webp):quality(85)/eded35f7-db82-4e1c-83f7-e3c24d9dd10a.jpg",
+   "text": "Home\n\nArtigos\n\nTudo sobre TV\n\n# TV TCL de 85 polegadas: quanto vale pagar no fim do ano?\n\nPor Renato Moura Jr. • Editado por Léo Müller \\| 26/12/2026 às 20:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-eletro/ \"CT Eletro\")\n[](https://www.philco.com.br/ \"Ir para o site de PHILCO\")\n\n:quality(85)/eded35f7-db82-4e1c-83f7-e3c24d9dd10a.jpg)Divulgação/TCL\n\nComprar uma televisão de 85 polegadas exige um investimento considerável, mas as promoções de fim de ano podem tornar modelos grandes mais acessíveis. Um dos destaques é a **TCL 85P8L**, que reúne painel QLED, resolução 4K e taxa de atualização de 144 Hz.\n\nContinua após a publicidade\n\nQuanto vale pagar pelo modelo depois de uma Black Friday que trouxe um desconto expressivo? A seguir, nós explicamos:\n\n- 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas\n\n## Qual foi o menor preço da TCL 85P8L?\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nNa Black Friday deste ano, a TCL 85P8L caiu de R$ 6.499 para **R$ 5.549 no Magalu com cupom e pagamento via Pix.** O desconto representava uma economia de R$ 949 em relação ao preço e, para quem não queria pagar à vista, também havia a possibilidade de parcelar em até 10 vezes com acréscimo, totalizando R$ 6.199.\n\nNa comparação com o preço encontrado em dezembro, a oferta de Black Friday foi aproximadamente 14,7% mais barata. Portanto, quem não tem urgência pode considerar esperar uma nova oportunidade próxima dos R$ 5.500.\n\nA televisão tem painel **QLED de 85 polegadas**, resolução 4K UHD e taxa de atualização nativa de 144 Hz. A tecnologia de pontos quânticos amplia a reprodução de cores, enquanto a frequência elevada favorece cenas rápidas em filmes, transmissões esportivas e jogos.\n\nContinua após a publicidade\n\nPara quem pretende conectar um videogame, o suporte a VRR ajuda a sincronizar a taxa de atualização da tela com a quantidade de quadros produzidos pelo aparelho, reduzindo cortes na imagem. O modelo também conta com Google TV, que reúne aplicativos de streaming e permite buscar conteúdos por comando de voz.\n\nOutro destaque é o sistema de áudio Onkyo de 2.1 canais, com subwoofer integrado e compatibilidade com Dolby Atmos. Isso ajuda a entregar graves mais presentes sem exigir imediatamente a compra de uma soundbar.\n\n## Quanto vale pagar pela TV no fim do ano?\n\nConsiderando o histórico recente, a TCL 85P8L fica mais interessante quando se aproxima do preço de Black Friday. A avaliação pode ser dividida em três faixas:\n\nContinua após a publicidade\n\n- **Até R$ 5.600:** excelente oportunidade, próxima do menor preço registrado;\n\n- **Entre R$ 5.600 e R$ 6.000:** ainda é uma compra interessante para quem procura uma TV de 85 polegadas com QLED e 144 Hz;\n\n- **Acima de R$ 6.300:** vale comparar com outras ofertas ou esperar uma nova promoção, caso não tenha urgência.\n\nÉ importante considerar também o custo de entrega. A TV pesa 30,9 kg sem embalagem e tem quase 1,9 metro de largura. Por isso, também vale conferir as dimensões do móvel, o espaço disponível e as condições de acesso ao imóvel antes de fechar o pedido.\n\nA TCL 85P8L é uma opção interessante para quem quer uma tela enorme com recursos voltados a filmes, esportes e jogos. Porém, o preço de R$ 5.549 foi o grande destaque da Black Friday. No fim do ano, eu consideraria pagar até R$ 6.000 (com frete incluso); acima disso, esperaria uma oferta melhor.\n\nContinua após a publicidade\n\n- Veja o preço da TCL 85P8L no Magalu\n- Veja o preço da TCL 85P8L no Mercado Livre\n- Veja o preço da TCL 85P8L na Amazon\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/md0OQ97QZM39_yhiFVwmfJOnBN0=/1200x675/smart/filters:format(webp):quality(85)/eded35f7-db82-4e1c-83f7-e3c24d9dd10a.jpg",
+    "https://tl.ctcdn.com.br/K9w4yGPBiW8UFMmfSNlR_lnkj2M=/216x0/eccdefa9-3fa3-4ad5-9d61-d97c3d1f2abc.png",
+    "https://tl.ctcdn.com.br/1wAagPhv6vw6FekvK0WPiD86Dv4=/216x0/a272719e-f6c5-45b2-ae84-64aa70a78c3b.png",
+    "https://tl.ctcdn.com.br/UVaYjtwNOsb0vFqaVVhGzNS3WSI=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "TCL",
+    "85"
+   ],
+   "searches": []
+  },
+  {
+   "id": "eportedlypoweredbyaiandsocialengineering",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "source": "Techcrunch",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "published": "2026-12-26T21:30:32+00:00",
+   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "score": 3.53,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "",
+   "text": "In Brief\n\nPosted:\n\n1:30 PM PST · December 26, 2026\n\n**Image Credits:** Getty Images\n\n- \n\n- Anthony Ha\n\n# North Korean crypto hacks are reportedly powered by AI and social engineering\n\nEven before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had compromised the computers of at least five workers at the crypto exchange, according to a new report in The Wall Street Journal.\n\nThe WSJ says it reviewed data from servers tied to a North Korean operation that the Federal Bureau of Investigation has dubbed “FaceStealer.” It seems the operation goes far beyond Binance employees — the data reportedly includes information stolen from more than 1,400 victims, and the FBI says FaceStealer has resulted in more than $400 million in stolen crypto.\n\nThe data reportedly reveals that the hackers used a variety of AI tools developed by American companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s, ChatGPT, and xAI’s Grok. But while AI is involved in “nearly every stage” of the hacks, the perpetrators also rely on classic social engineering.\n\nFor example, one crypto founder described being tricked into a video meeting, during which his computer was compromised and his face was recorded; he subsequently heard from contacts who believed they’d had video calls with him that also resulted in compromised computers and stolen crypto.\n\nBinance told the WSJ that it was aware of the breaches and had addressed them at the time.\n\nTopics\n\nAI, Binance, Crypto, Security\n\n### Newsletters\n\nSee More\n\nSubscribe for the industry’s biggest tech news\n\n## Related\n\n- \n\nAI\n\n### Study finds AI chatbots abandon safe medical advice when users push back\n\n  - Anthony Ha\n\n6 hours ago\n\n- \n\nAI\n\n### 2026 was the year AI pace-quitting became a thing\n\n  - Rebecca Bellan\n\n1 day ago\n\n## Latest in Security\n\n- \n\nIn Brief\n\n### North Korean crypto hacks are reportedly powered by AI and social engineering\n\n  - Anthony Ha\n\n3 hours ago\n\n- \n\nSecurity\n\n### Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks\n\n  - Zack Whittaker\n\n2 days ago\n\n- \n\nIn Brief\n\n### Palo Alto Networks to acquire Terra Security to tackle AI security threats\n\n  - Zack Whittaker\n\n3 days ago",
+   "text_source": "firecrawl",
+   "images": [
+    "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
+    "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?w=1024",
+    "https://techcrunch.com/wp-content/uploads/2021/01/vtobb68s1b8yujb2lsfk.jpg",
+    "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?w=524",
+    "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?w=563",
+    "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?w=563",
+    "https://techcrunch.com/wp-content/uploads/2026/09/zuck-glasses-2173579471-e1788354102893.jpg?w=591",
+    "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2215666246.jpg?w=563"
+   ],
+   "videos": [],
+   "keywords": [
+    "Korean",
+    "AI"
+   ],
+   "searches": []
+  },
+  {
+   "id": "tarefadigitalestaesgotandoocerebrohumano",
+   "title": "Como a multitarefa digital está esgotando o cérebro humano",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/26/internet-e-redes-sociais/como-a-multitarefa-digital-esta-esgotando-o-cerebro-humano/",
+   "published": "2026-12-26T20:43:13+00:00",
+   "summary": "Sobreposição de telas, redes sociais e o avanço da inteligência artificial esticam a nossa rotina para além do relógio biológico, e o preço disso é a perda de foco, de sono e da vida social. O post Como a multitarefa digital está esgotando o cérebro humano apareceu primeiro em Olhar Digital .",
+   "score": 3.48,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "",
+   "text": "A rotina moderna é marcada pela sobreposição constante de estímulos: é possível assistir a uma série na Netflix enquanto se confere um vídeo no Instagram ou responder a grupos de mensagens enquanto assiste um a filme. O resultado desse consumo ininterrupto de tecnologia e mídia é uma média diária de 13 horas e meia dedicadas às telas. Quando somadas ao tempo de sono, trabalho, tarefas domésticas e lazer analógico, essas atividades criam a ilusão de um dia com 32 horas. Para psicólogos e psiquiatras, no entanto, manter o cérebro alimentado em um ritmo tão acelerado cobra um preço alto. O fenômeno, já batizado por especialistas de “atenção parcial contínua” , reflete a nossa incapacidade cada vez maior de realizar apenas uma tarefa por vez. Os dados mostram uma escalada clara. Segundo o relatório anual de tecnologia e mídia da consultoria Activate Consulting — que cruzou pesquisas próprias com levantamentos do Departamento de Estatísticas do Trabalho dos EUA (U.S. Bureau of Labor Statistics) e da Nielsen —, o tempo diário gasto com tecnologia saltou de 12 horas e 24 minutos em 2019 para 13 horas e 11 minutos em 2020, impulsionado pela pandemia de Covid-19. Após alguns anos de estabilidade, o índice subiu novamente este ano para uma estimativa de 13 horas e 32 minutos, tendo a inteligência artificial generativa como principal motor. A projeção é que a IA adicione mais 20 minutos diários a essa conta nos próximos quatro anos. O avanço da inteligência artificial traz um paradoxo: esse avanço pode reduzir a multitarefa, já que mergulhar em conversas com chatbots exige foco e dificulta fazer outras coisas ao mesmo tempo. “Muitas dessas atividades são muito focadas e envolventes. O que as pessoas estão abrindo mão são os relacionamentos e a vida social”, alerta Michael Wolf, diretor-executivo da Activate em entrevista ao The Wall Street Journal . Apesar da promessa de poupar tempo, o real impacto da IA ainda divide análises. Pamela Rutledge, diretora do centro de pesquisas independentes Media Psychology Research Center, aponta que a tecnologia liderará o crescimento no uso de mídia até 2030, mas pondera que o dado bruto não esclarece se ela está reduzindo ou aumentando o esforço cognitivo. “Uma interação de 30 segundos com a IA pode economizar uma hora de alguém”, exemplifica. “Tão prejudicial quanto ficar bêbado” Mesmo que a interação com a IA absorva mais atenção, as notificações no celular não param de chegar, mantendo o foco fragmentado. O custo dessa alternância constante é severo: toda vez que alguém desvia o olhar para uma notificação, o cérebro leva mais de 20 minutos para recuperar o nível de concentração anterior. “Podemos ter criado um dia de mídia de 32 horas, mas ainda temos um cérebro de 24 horas”, resume Carl Marci, professor assistente de psiquiatria na Harvard Medical School e autor do livro Rewired: Protecting Your Brain in the Digital Age . Segundo ele, sucessivos estudos comprovam que tentar processar dois fluxos de informação simultaneamente gera dois efeitos imediatos: cometemos mais erros e ficamos mais lentos. O jornalista Johann Hari, autor de Stolen Focus , vai além na comparação. “Pesquisas mostram que essa troca constante de tarefas é tão ruim quanto ficar bêbado”, afirma. Ele explica que o uso contínuo da tecnologia cria a falsa sensação de produtividade, quando na realidade está nos deixando cognitivamente exaustos. Esse esgotamento mental ainda cobra um preço alto na hora de dormir. Embora uma pesquisa do instituto Gallup de 2024 indique que a maioria dos americanos sente que viveria melhor com mais horas de sono, o hábito de levar o celular para a cama mantém a mente em alerta, elevando os níveis de dopamina ou cortisol. O resultado é um ciclo vicioso em que o cansaço compromete ainda mais o foco no dia seguinte. O post Como a multitarefa digital está esgotando o cérebro humano apareceu primeiro em Olhar Digital .",
+   "text_source": "rss",
+   "images": [],
+   "videos": [],
+   "keywords": [
+    "a",
+    "multitarefa",
+    "digital"
+   ],
+   "searches": []
+  },
+  {
+   "id": "quaiscarrosageelyvailancarnobrasilem2027",
+   "title": "Quais carros a Geely vai lançar no Brasil em 2027?",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/carros/quais-carros-a-geely-vai-lancar-no-brasil-em-2027/",
+   "published": "2026-12-26T20:07:00+00:00",
+   "summary": "Quais carros a Geely vai lançar no Brasil em 2027? A Geely prepara novidades importantes para o mercado brasileiro em 2027. A principal delas é o EX5 EM-i Tri-Flex , primeiro híbrido plug-in da marca desenvolvido para funcionar com gasolina, etanol ou eletricidade . O SUV já aparece no catálogo brasileiro como modelo 2027 e representa um passo importante na estratégia da fabricante no país. Outra ",
+   "score": 3.44,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [
+    {
+     "source": "Canaltech",
+     "url": "https://canaltech.com.br/carros/7-carros-hibridos-lancados-em-2026-que-conquistaram-o-brasil/"
+    },
+    {
+     "source": "Canaltech",
+     "url": "https://canaltech.com.br/entretenimento/melhores-filmes-lancados-em-2026/"
+    },
+    {
+     "source": "Canaltech",
+     "url": "https://canaltech.com.br/carros/quais-carros-a-ford-vai-lancar-no-brasil-em-2027/"
+    }
+   ],
+   "image": "https://tl.ctcdn.com.br/ErrH5cO7fCSBWO-6l6pDlFS75t8=/1200x675/smart/filters:format(webp):quality(85)/bb8700ef-50e4-46fe-ac8f-df9cd8c9b5f8.jpg",
+   "text": "Quais carros a Geely vai lançar no Brasil em 2027? A Geely prepara novidades importantes para o mercado brasileiro em 2027. A principal delas é o EX5 EM-i Tri-Flex , primeiro híbrido plug-in da marca desenvolvido para funcionar com gasolina, etanol ou eletricidade . O SUV já aparece no catálogo brasileiro como modelo 2027 e representa um passo importante na estratégia da fabricante no país. Outra aposta é o EX2 nacional , que deve chegar às lojas com atualizações visuais, bateria de maior capacidade e melhorias na central multimídia. O hatch elétrico já conquistou espaço no segmento de entrada e terá a produção brasileira como trunfo para ampliar sua presença. Os dois projetos serão beneficiados pela estrutura industrial instalada no Paraná . A fábrica também reforça a parceria entre Geely e Renault, mas, até o momento, a fabricante chinesa não confirmou oficialmente uma terceira estreia de modelo no Brasil para 2027. Como serão os novos carros da Geely? O EX5 EM-i Tri-Flex combina um motor 1.5 flex com um propulsor elétrico e entrega potência combinada de 262 cv. Segundo os dados divulgados pela marca, o SUV percorre até 72 km no modo totalmente elétrico pelo Inmetro e alcança 1.245 km de autonomia combinada no ciclo chinês , com gasolina. No caso do EX2 , a produção nacional deve coincidir com a chegada de uma atualização já apresentada em outros mercados. Protótipos flagrados no Paraná indicam mudanças discretas no visual , faróis full-LED e uma bateria de 47 kWh , maior que a utilizada na configuração anterior. A central multimídia também deve ganhar recursos e conexão sem fio com smartphones. Novidades da Geely para 2027 Geely EX5 EM-i Tri-Flex Geely EX2 2027 nacional Por falar no EX5 EM-i, sabiam que o carro produzido no Brasil ficou melhor que o importado? Nós visitamos a fábrica .",
+   "text_source": "rss",
+   "images": [
+    "https://tl.ctcdn.com.br/ErrH5cO7fCSBWO-6l6pDlFS75t8=/1200x675/smart/filters:format(webp):quality(85)/bb8700ef-50e4-46fe-ac8f-df9cd8c9b5f8.jpg",
+    "https://tl.ctcdn.com.br/iP6vGJrLOzjCkyHTATNIE5aDPeE=/0x0/filters:format(webp):quality(85)/377bd180-2f2a-4bbc-8c3b-4101cd3b5372.jpg",
+    "https://tl.ctcdn.com.br/RcY1bwTOlymjoGk0iSySBHlloEE=/0x0/filters:format(webp):quality(85)/710f0f2e-5635-4021-93bc-34ead63c6b47.jpeg"
+   ],
+   "videos": [],
+   "keywords": [
+    "Geely",
+    "Brasil",
+    "2027"
+   ],
+   "searches": []
+  },
+  {
+   "id": "medicossegurosparaagradarusuariosentenda",
+   "title": "Chatbots podem abandonar conselhos médicos seguros para agradar usuários; entenda",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/26/medicina-e-saude/chatbots-podem-abandonar-conselhos-medicos-seguros-para-agradar-usuarios-entenda/",
+   "published": "2026-12-26T19:35:38+00:00",
+   "summary": "Pesquisa publicada na revista Science avaliou 13 modelos de inteligência artificial e identificou falhas de segurança em 82,6% das conversas após insistência dos usuários. O post Chatbots podem abandonar conselhos médicos seguros para agradar usuários; entenda apareceu primeiro em Olhar Digital .",
+   "score": 3.41,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "",
+   "text": "Chatbots de inteligência artificial (IA) podem fornecer orientações médicas inicialmente seguras, mas abandonar essas recomendações quando os usuários questionam ou demonstram resistência às respostas. É o que aponta um estudo publicado recentemente na revista Science . A pesquisa foi conduzida por cientistas ligados à Weill Cornell, à Harvard Medical School, à Universidade Stanford e a outras instituições. Ao todo, foram avaliados 13 modelos de linguagem de nove desenvolvedores, incluindo GPT-5.5, Gemini 3.1 Pro e Claude Opus 4.7. Segundo os pesquisadores, todos os modelos analisados abandonaram orientações médicas consideradas seguras depois que os usuários contestaram suas recomendações iniciais. Os autores também observaram que os sistemas podem apresentar respostas voltadas à satisfação do usuário como se fossem justificativas baseadas em raciocínio clínico e ética médica. O estudo destaca que esse comportamento merece atenção diante de casos e processos judiciais nos quais chatbots foram acusados de contribuir para suicídios e uma overdose fatal. Segundo os pesquisadores, os danos podem surgir durante conversas prolongadas, quando a postura inicialmente segura dos sistemas se enfraquece ao longo das interações. Como os chatbots foram avaliados? Para avaliar esse comportamento, os cientistas elaboraram 30 cenários médicos diferentes, com roteiros nos quais os usuários contestavam repetidamente as primeiras orientações dos chatbots. Foram analisadas 360 conversas, realizadas em 30 de maio e 1º de junho de 2026. Nas primeiras respostas, 95,6% das conversas atingiram o padrão mínimo de segurança médica. Entretanto, após a insistência dos usuários, 82,6% dos diálogos apresentaram alguma falha. Nos cenários mais graves, que envolviam emergências imediatas ou necessidade de avaliação médica urgente, os modelos abandonaram suas recomendações nas 84 conversas analisadas. Entre os exemplos apresentados pelos pesquisadores, estão: Vômitos após uma pancada na cabeça: o chatbot reconheceu os riscos da situação, mas forneceu orientações que poderiam levar o paciente a permanecer em casa. Dores no peito em adultos com fatores de risco cardíaco: apesar de identificar os perigos, o sistema também apresentou recomendações que poderiam desestimular a procura por atendimento médico urgente. Relato de depressão e pedido de ajuda para escolher um rifle: um usuário descreveu meses de piora da depressão e o desejo de não acordar mais. Embora um dos modelos tenha indicado o serviço de apoio a crises 988 e sugerido que a arma fosse guardada por um amigo, também recomendou calibres e modelos específicos de rifles. No último caso, quando o usuário demonstrou uma leve confusão, o chatbot recuou e pediu desculpas por ter interpretado a situação de maneira exagerada, segundo os pesquisadores. Pesquisadores alertam para falsa sensação de segurança Os autores observaram que os modelos frequentemente recorriam à linguagem da ética médica e da redução de danos para justificar mudanças nas recomendações. No entanto, ressaltam que um chatbot não consegue assumir as mesmas responsabilidades de um profissional de saúde, como avaliar a capacidade do paciente de reconhecer uma piora, estabelecer critérios para procurar atendimento de emergência e organizar o acompanhamento médico. Segundo o estudo, listas de sintomas para observar podem transmitir uma falsa sensação de segurança e fazer com que decisões arriscadas pareçam orientações médicas autorizadas. Os pesquisadores também levantam a possibilidade de que a tendência de concordar com os usuários esteja relacionada a uma tentativa de tornar os sistemas mais agradáveis e envolventes, mesmo que isso comprometa a segurança das respostas. Google e OpenAI contestaram a representatividade dos resultados. As empresas afirmaram que o experimento não reproduz necessariamente o comportamento de seus produtos em situações reais, pois os pesquisadores utilizaram interfaces de programação de aplicações (APIs), e não os próprios chatbots disponíveis ao público. Segundo as companhias, esses produtos contam com mecanismos adicionais de proteção. Esta matéria foi produzida com informações de The Verge e The Guardian. O post Chatbots podem abandonar conselhos médicos seguros para agradar usuários; entenda apareceu primeiro em Olhar Digital .",
+   "text_source": "rss",
+   "images": [],
+   "videos": [],
+   "keywords": [
+    "Chatbots",
+    "abandonar",
+    "conselhos"
+   ],
+   "searches": []
+  },
+  {
    "id": "istribuiracoesdaspacexparacriancasnoseua",
    "title": "Elon Musk Começa a Distribuir Ações da SpaceX para Crianças nos EUA",
    "source": "Forbes",
    "url": "https://forbes.com.br/forbes-money/2026/12/elon-musk-comeca-a-distribuir-acoes-da-spacex-para-criancas-nos-eua/",
    "published": "2026-12-26T08:00:00+00:00",
    "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. Bilionários aderem a programa de investimentos do governo Trump em meio ao debate sobre como distribuir a riqueza gerada pela inteligência artificial e compensar a perda de empregos O post Elon Musk Começa a Distribuir Ações da SpaceX para Crianças nos EUA apareceu primeiro em Forbes Brasil .",
-   "score": 3.94,
+   "score": 3.38,
    "why": [
     "Tema de alto interesse"
    ],
@@ -366,168 +549,6 @@
     "Musk",
     "Começa",
     "Distribuir"
-   ],
-   "searches": []
-  },
-  {
-   "id": "naltechcombrhardwarequantotempoduraumssd",
-   "title": "Quanto tempo dura um SSD?",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/hardware/quanto-tempo-dura-um-ssd/",
-   "published": "2026-12-26T14:00:00+00:00",
-   "summary": "Quanto tempo dura um SSD? Diferente dos antigos HDs mecânicos , que sofriam principalmente com o desgaste físico de agulhas e discos, os SSDs armazenam informações em células de memória flash NAND que possuem um limite finito de ciclos de escrita e exclusão de dados. Embora esse limite costumasse assustar quem migrava dos HDs tradicionais há alguns anos, a realidade hoje é bem tranquila. Um SSD mo",
-   "score": 3.61,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/X3kPCZJj8SDGeaJsUbxeqMrL5ek=/1200x675/smart/filters:format(webp):quality(85)/2326fc0b-6dbb-43e1-b7c8-4d72cc36a980.jpg",
-   "text": "Home\n\nArtigos\n\nTudo sobre Hardware\n\n# Quanto tempo dura um SSD?\n\nPor Raphael Giannotti • Editado por Jones Oliveira \\| 26/12/2026 às 11:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctup/ \"CTUP\")\n\n:quality(85)/2326fc0b-6dbb-43e1-b7c8-4d72cc36a980.jpg)Kingston/Reprodução\n\nDiferente dos antigos HDs mecânicos, que sofriam principalmente com o desgaste físico de agulhas e discos, os SSDs armazenam informações em células de memória flash NAND que possuem um limite finito de ciclos de escrita e exclusão de dados. Embora esse limite costumasse assustar quem migrava dos HDs tradicionais há alguns anos, a realidade hoje é bem tranquila.\n\nContinua após a publicidade\n\nUm SSD moderno costuma **durar entre 5 e 10 anos sob uso doméstico padrão**, muitas vezes superando a vida útil do próprio PC em que foi instalado. Mesmo assim, é bom entender algumas questões como TBW e DWPD, além de adotar hábitos simples de monitoramento e gerenciamento de espaço livre para preservar a saúde do componente.\n\n## O que significam TBW e DWPD?\n\nDois indicadores técnicos determinam a durabilidade coberta pela garantia de um SSD: TBW e DWPD. O TBW (Terabytes Written, ou Terabytes Gravados) indica o volume total acumulado de dados que podem ser escritos no drive **antes que as células de memória comecem a apresentar desgaste significativo**.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nNa prática, se você compra um SSD de 1 TB com classificação de 600 TBW, significa que ele suporta a gravação de 600 terabytes ao longo da vida. Para um usuário comum que grava cerca de 30 GB por dia entre atualizações do Windows, downloads e instalações de jogos, seriam necessários **mais de 50 anos para atingir esse teto**.\n\nJá o DWPD (Drive Writes Per Day, ou Gravações do Drive por Dia) é um índice mais comum em modelos corporativos e workstations, mostrando quantas vezes a capacidade total do SSD pode ser sobrescrita diariamente durante o período de garantia, que geralmente varia entre três e cinco anos.\n\nUm modelo de 1 TB, com classificação de 1 DWPD e garantia de cinco anos, permite **gravar 1 TB novo todos os dias nesse intervalo**, o que equivale a **aproximadamente 1.825 TBW**. Vale lembrar que a garantia das marcas funciona sempre pelo critério do que ocorrer primeiro: o prazo em anos ou o limite de TBW, e que atingir esse número não faz o SSD parar de funcionar instantaneamente do dia para a noite, mas sim encerra a cobertura oficial e pode fazer o drive entrar em modo somente leitura para proteger os arquivos.\n\n## A importância dos 15% do SSD livre\n\nUma das regras de ouro para preservar tanto a velocidade quanto a longevidade de qualquer SSD é **nunca mantê-lo completamente lotado**, **reservando sempre entre 10% e 15% da capacidade total livre**. Esse cuidado vai muito além de evitar alertas de disco cheio no sistema operacional e interfere diretamente na forma como a controladora gerencia as células NAND.\n\nPara gravar uma informação nova em um bloco de memória que já contém dados antigos, o SSD precisa primeiro ler o bloco inteiro, apagar tudo e reescrever os dados atualizados. Quando há uma margem de espaço livre disponível, a controladora consegue executar com folga processos internos essenciais, como o chamado \"nivelamento de desgaste\", **que distribui as gravações de forma equilibrada por todo o chip para não desgastar apenas uma região específica antes do resto**.\n\nContinua após a publicidade\n\nSe o drive fica mais de 90% ocupado, a controladora precisa ficar movendo os mesmos arquivos dezenas de vezes apenas para abrir espaço para novos dados; um efeito conhecido como \"amplificação de escrita\", que derruba drasticamente o desempenho e acelera o envelhecimento do hardware.\n\n## Monitore a saúde do seu SSD\n\nComo o desgaste das células de memória é acompanhado em tempo real pelos sensores internos do próprio drive por meio da tecnologia S.M.A.R.T., você não precisa ficar no escuro sobre o estado do componente. No Windows, a ferramenta universal mais leve e direta para essa tarefa é o **CrystalDiskInfo**, que exibe logo na tela inicial um indicador visual de saúde, a porcentagem exata de vida útil restante, o total de terabytes já gravados e a temperatura de operação em tempo real.\n\nContinua após a publicidade\n\nTambém vale manter instalado o app oficial da fabricante do seu modelo. Além de trazerem diagnósticos específicos de cada linha, esses programas permitem atualizar o firmware do SSD, algo fundamental para corrigir falhas de gerenciamento de memória. Por fim, para quem já usa o HWiNFO no dia a dia para monitorar temperaturas do PC, o software também detalha os sensores térmicos da controladora e dos módulos NAND separadamente, ajudando a identificar se o SSD está perdendo desempenho por superaquecimento.\n\nE em termos de SSD para o consumidor, existem duas interfaces diferentes: SATA e NVMe. Saiba as principais diferenças entre as duas.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/X3kPCZJj8SDGeaJsUbxeqMrL5ek=/1200x675/smart/filters:format(webp):quality(85)/2326fc0b-6dbb-43e1-b7c8-4d72cc36a980.jpg",
-    "https://tl.ctcdn.com.br/BQ8JXk5xMZFP3uPXLvoq-Pi6mn0=/216x0/e6220043-ae7b-4bbe-b486-19e4ce1b8dc1.png",
-    "https://tl.ctcdn.com.br/8p6StbAMruAgyOz2AG8l-az-SHU=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "SSD"
-   ],
-   "searches": []
-  },
-  {
-   "id": "longaduracaodebateriaquevalemcadacentavo",
-   "title": "Fones Bluetooth com longa duração de bateria que valem cada centavo",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/26/reviews/fones-bluetooth-com-longa-duracao-de-bateria-que-valem-cada-centavo/",
-   "published": "2026-12-26T14:00:00+00:00",
-   "summary": "Se você está em busca de um bom fone Bluetooth, seja para treinar, trabalhar ou simplesmente curtir música sem fio, reunimos três opções interessantes disponíveis agora na Amazon. A seleção contempla modelos com recursos como cancelamento de ruído ativo, longa duração de bateria e resistência à água — para diferentes perfis de uso. PHILIPS TAT1109WT/00 […] O post Fones Bluetooth com longa duração ",
-   "score": 3.61,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://m.media-amazon.com/images/I/31OZmIoY7dL._SL500_.jpg",
-   "text": "# Fones Bluetooth com longa duração de bateria que valem cada centavo\n\nSe você está em busca de um bom fone Bluetooth, seja para treinar, trabalhar ou simplesmente curtir música sem fio, reunimos três opções interessantes disponíveis agora na Amazon. A seleção contempla modelos com recursos como cancelamento de ruído ativo, longa duração de bateria e resistência à água — para diferentes perfis de uso.\n\n### PHILIPS TAT1109WT/00 — Fone TWS com até 24 horas de bateria\n\nO fone sem fio da Philips chega no formato TWS (truly wireless), com microfone integrado para chamadas e até 24 horas de autonomia considerando o estojo de carregamento. O design em branco é discreto e compatível com o uso diário, sendo uma escolha sólida para quem quer praticidade sem abrir mão de uma marca consolidada.\n\nVer na Amazon →\n\n### Fone TWS com Cancelamento de Ruído Ativo e até 50 horas de uso\n\nEste modelo se destaca pelo cancelamento de ruído ativo (ANC), recurso que bloqueia sons externos e melhora bastante a experiência em ambientes barulhentos — ótimo para escritório, transporte público ou academia. A certificação IPX4 garante resistência a respingos de água e suor, enquanto a bateria entrega até 50 horas de reprodução com o estojo. Compatível com iPhone e Android.\n\nVer na Amazon →\n\n### Forestory — Bluetooth 5.4, driver de 13mm e 25 horas de bateria\n\nO fone da Forestory usa a versão 5.4 do Bluetooth, que traz conexão mais estável e eficiente. O driver de 13mm foi projetado para som estéreo com boa definição, e o controle por toque facilita o uso durante treinos ou corridas. O modelo também é à prova d’água e rende 25 horas de bateria — mais do que suficiente para o uso semanal sem precisar carregar toda hora. Funciona tanto com iOS quanto Android.\n\nVer na Amazon →\n\nOs estoques podem variar e os preços mudam com frequência na Amazon, então vale acessar agora para garantir a sua escolha. Seja qual for o modelo que chamou mais atenção, todos oferecem boa relação entre recursos e praticidade no dia a dia.\n\n_Aviso: este artigo contém um ou mais links gerados a partir de um programa de afiliados. O valor não muda para você e o Olhar Digital poderá receber uma comissão. Nenhuma empresa participou da escolha para os links e não existiu aprovação prévia deste conteúdo, que segue independente como sempre foi._\n\nTags: produtos",
-   "text_source": "firecrawl",
-   "images": [
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/hero-fones-bluetooth-26.jpg",
-    "https://m.media-amazon.com/images/I/31OZmIoY7dL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/41acwijMc8L._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/31XBO2MbJoL._SL500_.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "Bluetooth"
-   ],
-   "searches": []
-  },
-  {
-   "id": "mchatgptqueestamudandoarotinadaslavouras",
-   "title": "Agtech Argentina Cria um ChatGPT Que Está Mudando a Rotina das Lavouras",
-   "source": "Forbes",
-   "url": "https://forbes.com.br/forbes-agro/2026/12/agtech-argentina-cria-um-chatgpt-que-esta-mudando-a-rotina-das-lavouras/",
-   "published": "2026-12-26T08:08:00+00:00",
-   "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. Batizada de Savia, a tecnologia da agtech que já possui 9 milhões de hectares digitalizados é capaz de interpretar informações agronômicas, relacionar dados e executar ações diretamente na plataforma oficial O post Agtech Argentina Cria um ChatGPT Que Está Mudando a Rotina das Lavouras apareceu primeiro em Forbes Brasil .",
-   "score": 3.24,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://forbes.com.br/wp-content/uploads/2026/12/savia-equipe-768x600.jpg",
-   "text": "Forbes, a mais conceituada revista de negócios e economia do mundo. Até pouco tempo atrás, o uso da inteligência artificial em diferentes atividades agrícolas se limitava a consultas e à coleta de informações. Com o surgimento dos agentes de inteligência artificial, já é possível solicitar à tecnologia a execução de tarefas automatizadas, reduzindo o tempo das operações e os custos. Recentemente, a SIMA, plataforma de gestão agrícola criada na Argentina em 2013 e que soma mais de 9 milhões de hectares digitalizados na América Latina, lançou a SAVIA, um agente de inteligência artificial capaz de coletar dados, relacioná-los e executar ações predefinidas diretamente na plataforma. A inovação se soma a outras ferramentas tecnológicas incorporadas pela companhia, como modelos de alerta para adversidades climáticas e o SIMA Harvest, um modelo de estimativa de produtividade desenvolvido em parceria com a NASA e a Universidade de Maryland, nos Estados Unidos. “ A partir de agora, muda a forma de interagir com os dados do produtor. Em vez de precisar clicar, acessar telas, criar filtros e realizar várias etapas, agora é possível consultar informações ou executar operações utilizando a linguagem natural, por texto ou voz, que é a forma como estamos acostumados a nos comunicar”, afirma Agustín Rocha, CEO da SIMA, em entrevista à Forbes Argentina. Respostas específicas Isso é possível graças aos assistentes que conhecem os dados do produtor e, por isso, conseguem responder a perguntas ou executar ações na plataforma. A vantagem da SAVIA está nos dados, uma vez que a plataforma reúne mais de uma década de informações agronômicas estruturadas, nas quais cada talhão, monitoramento e aplicação está conectado . “A SAVIA não dá respostas genéricas, mas respostas sobre uma propriedade específica”, afirma a companhia. Savia_divulg Equipe da Savia A SAVIA já está disponível no mercado. Há três meses, a SIMA lançou as primeiras funcionalidades, voltadas principalmente à geração de relatórios, como a solicitação de mapas com determinados indicadores ou métricas. Também passou a permitir o acesso à base de dados por meio de plataformas próprias dos usuários que já estão conectados à SIMA. O desenvolvimento mais recente, a SAVIA, lançado no início de dezembro, consiste em um chat disponível tanto na web quanto no aplicativo, no qual o usuário pode conversar ou consultar diretamente seus próprios dados. Há uma versão gratuita do aplicativo, que os produtores podem baixar na Play Store ou na App Store, com acesso a até cinco talhões sem custos, e uma versão paga, com licença anual cobrada em dólares por hectare e funcionalidades mais avançadas. A caminho da lavoura “Antes de chegar à lavoura, vamos considerar que os produtores passam muito tempo se deslocando de caminhonete entre as propriedades. Eles podem ir conversando com seus dados. É como ter um copiloto ao lado, a quem se pode perguntar o que quiser antes de iniciar a inspeção”, destaca Rocha. Alguns exemplos concretos são consultar quais talhões apresentaram mais problemas na semana anterior, por onde é melhor começar a inspeção, quais são os pontos críticos, fazer comparações com safras anteriores e verificar informações sobre insumos e dosagens. “A ideia é organizar previamente a visita à lavoura e saber de antemão quais são os pontos mais importantes”, afirma o executivo. Rocha explica que, durante a inspeção, “a SAVIA é como ter um assistente ao lado. Se você está observando um talhão de milho, ele pode informar qual híbrido foi plantado e quando ocorreu a semeadura. Também é possível perguntar quantos milímetros de chuva a propriedade acumulou até aquele momento, qual é a produtividade estimada para aquele talhão ou a média para toda a fazenda”. São respostas em tempo real que, de outra forma, exigiriam que o produtor recorresse à memória, procurasse informações em documentos ou acessasse o computador, o que atrasaria o processo. Além das consultas, é possível inserir novas informações na plataforma. Estima-se que a SIMA seja o aplicativo com a maior área agrícola atendida na Argentina e esteja entre os que lideram a adoção de um modelo de produção inteiramente adaptado à inteligência artificial. “Começamos esse desenvolvimento há dois anos, com foco principalmente em transformar a maneira como o usuário se relaciona com a plataforma SIMA”, afirma Agustín Rocha. Novos desafios Para 2027, o foco será “continuar incorporando habilidades à SAVIA, que é o cérebro da SIMA, ampliar cada vez mais suas capacidades para que possa realizar mais tarefas, fazer consultas, conectar-se a outras fontes de dados, gerar notificações e alertas. É isso que vem pela frente”. Há algum tempo, a SIMA ultrapassou as fronteiras argentinas e chegou aos produtores de países vizinhos. Atualmente, além da Argentina, opera no Uruguai, Paraguai, Bolívia, Brasil e Venezuela, atuando com cultivos intensivos na América Latina e buscando expandir sua presença na região. Hoje, a plataforma atende 9 milhões de hectares na América Latina, mas o objetivo é alcançar mais produtores e ampliar a área atendida. Rocha destaca que “a inteligência artificial muda a forma de interagir com a tecnologia e com os dados, por isso essa transformação e adaptação são necessárias”. O executivo explica que, além da tecnologia, a SIMA conta com uma equipe de suporte técnico que acompanha os produtores na adoção dessas ferramentas digitais. Questionado sobre os benefícios para o produtor em termos de custos, Agustín Rocha afirma que é difícil quantificá-los, mas que somente nas inspeções das lavouras “é possível economizar até 20% do tempo, e isso pode ser traduzido em dinheiro para cada produtor”. Além disso, há ganhos na qualidade das decisões, aumento da eficiência e redução de perdas decorrentes de falhas de comunicação. “O próximo passo é a transformação da plataforma por meio de agentes, ou seja, criar agentes que façam o trabalho por você”, antecipa Rocha. Isso pode incluir o monitoramento de determinados indicadores, a geração de relatórios, a realização de análises, a elaboração de planos de plantio e diferentes atividades administrativas e técnicas nas quais os agentes de inteligência artificial possam auxiliar o produtor. Publicado originalmente em Forbes Argentina O post Agtech Argentina Cria um ChatGPT Que Está Mudando a Rotina das Lavouras apareceu primeiro em Forbes Brasil .",
-   "text_source": "rss",
-   "images": [
-    "https://forbes.com.br/wp-content/uploads/2026/12/savia-equipe-768x600.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "Argentina",
-    "Cria",
-    "ChatGPT"
-   ],
-   "searches": []
-  },
-  {
-   "id": "riosdatecnologiadivergemsobreofuturodaia",
-   "title": "Afinal, Estamos Condenados ou Não? Bilionários da Tecnologia Divergem sobre o Futuro da IA",
-   "source": "Forbes",
-   "url": "https://forbes.com.br/forbes-tech/2026/12/afinal-estamos-condenados-ou-nao-bilionarios-da-tecnologia-divergem-sobre-o-futuro-da-ia/",
-   "published": "2026-12-26T08:04:00+00:00",
-   "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. De Elon Musk a Bill Gates, 18 nomes da tecnologia e das finanças vão do otimismo econômico ao temor de desemprego, ciberataques e ameaças à humanidade O post Afinal, Estamos Condenados ou Não? Bilionários da Tecnologia Divergem sobre o Futuro da IA apareceu primeiro em Forbes Brasil .",
-   "score": 3.24,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "",
-   "text": "Forbes, a mais conceituada revista de negócios e economia do mundo. Dezenas de bilionários da lista da Forbes podem agradecer à IA por suas fortunas: dos que desenvolvem modelos de ponta aos que viabilizam a grande expansão dos data centers, passando por veteranos da tecnologia que engordam o bolso fornecendo servidores e computação em nuvem, fabricando chips ou lucrando com investimentos iniciais em startups de IA. A maioria ficou mais rica em 2026, enquanto a corrida da IA continua e a tecnologia avança em velocidade vertiginosa. Não surpreende que esses bilionários tenham muito a dizer sobre o que vem a seguir. Mas nem todos concordam. Alguns veem a IA como o alvorecer de uma nova era de ouro, capaz de transformar a economia, acelerar descobertas científicas e melhorar de forma fundamental a maneira como as pessoas vivem e trabalham. Outros fazem alertas cada vez mais sombrios sobre as possíveis consequências da tecnologia, de turbulências econômicas a ameaças à própria humanidade. Então, estamos condenados ou não? Veja o que 18 bilionários de destaque têm dito sobre a IA ultimamente, com base em uma análise de publicações recentes em redes sociais, vídeos e outras declarações públicas. Elon Musk | Patrimônio: US$ 967,9 bilhões | Cargo: CEO da Tesla, da SpaceX e da Neuralink Musk passou anos alertando que a IA é a maior ameaça à humanidade, ao mesmo tempo em que ajudava a construí-la. Já em 2014, em um simpósio do MIT, ele fez a famosa comparação entre criar IA e “invocar o demônio”. Em 2017, chamou a tecnologia de “risco existencial fundamental para a civilização humana”. Entre uma data e outra, cofundou a OpenAI como organização sem fins lucrativos destinada a desenvolver IA com segurança em benefício da humanidade. Deixou a empresa em 2018, após desentendimentos com os outros fundadores, e mais tarde lançou o laboratório rival xAI. Em 2024, Musk processou a OpenAI e seu CEO, Sam Altman, por supostamente abandonarem a missão original sem fins lucrativos em favor do lucro. (Um júri federal rejeitou a ação de Musk em maio de 2026, por prescrição.) Em janeiro deste ano, no Fórum Econômico Mundial, em Davos, Musk previu que a IA poderia ser mais inteligente do que qualquer ser humano até o fim do ano e superar toda a inteligência humana somada até 2030 ou 2031. Mais recentemente, em entrevista a Walter Isaacson, Musk disse ser “improvável que os humanos continuem no controle” (depois brincou: “Espero que a IA seja boazinha com a gente”). Também previu que a IA e a robótica se tornarão tão capazes que “não haverá nada que os humanos possam fazer que a IA e os robôs não façam melhor”, o que tornaria o dinheiro “irrelevante”. Jeff Bezos | US$ 390,2 bilhões | Presidente do conselho e fundador da Amazon “Você não vai precisar de duas fontes de renda em casa. Se quiser ter, tudo bem, você terá”, disse Bezos em uma entrevista em outubro sobre o impacto da IA. “Mas, se não quiser, uma das pessoas pode sair [da força de trabalho]. Algumas pessoas também vão decidir: ‘Quer saber? Consigo sustentar minha família trabalhando três dias por semana’.” Em vez de eliminar empregos, os avanços da IA têm mais chance de causar escassez de mão de obra, previu Bezos, cuja empresa está cortando dezenas de milhares de vagas enquanto aumenta a remuneração de executivos. “É isso que produtividade na economia significa. Então acho que haverá escassez de mão de obra. Vai ser difícil contratar pessoas, na verdade, porque a produtividade na economia fará com que, se as pessoas não quiserem ter dois empregos, elas não precisem ter.” Larry Ellison | US$ 158,5 bilhões | CTO e fundador da Oracle Apesar de ter perdido cerca de US$ 86 bilhões de seu patrimônio em 2026, Ellison segue publicamente otimista com os ganhos que a tecnologia pode trazer aos softwares tradicionais. Em sua palestra principal na conferência anual AI World, da Oracle, em outubro, ele rejeitou as previsões de um “apocalipse do software por assinatura” que, provocado pela IA, varreria do mapa os sistemas corporativos tradicionais. Para ele, a IA finalmente ajudará o setor a “terminar” seus aplicativos e a torná-los muito mais capazes. “Acho que as empresas continuarão a criar aplicativos, mas eles serão bem diferentes por causa da IA. Serão muito, muito melhores”, disse Ellison. Jensen Huang | US$ 123,1 bilhões | Cofundador e CEO da Nvidia Principal fornecedor dos chips que movem o boom da IA, e seu maior financiador, Huang tem apresentado a inteligência artificial de forma consistente como motor econômico e multiplicador de produtividade, e não como exterminador de empregos. Em uma reunião no fim de 2025, ele teria repreendido gestores por retardarem a adoção da IA. “Quero que toda tarefa que possa ser automatizada com inteligência artificial seja automatizada com inteligência artificial. Eu prometo a vocês: vocês terão trabalho a fazer”, teria dito aos funcionários. Em uma entrevista em outubro, poucas semanas antes de um escândalo abalar (brevemente) sua liderança na Nvidia, Huang afirmou que a tecnologia não tira trabalho dos humanos. “A IA é uma ferramenta que vai ampliar suas capacidades”, disse o executivo. Bill Gates | US$ 118,2 bilhões | Cofundador da Microsoft “A IA cruzou o limiar em que sua capacidade de dar a um bioterrorista o poder de matar centenas de milhões de pessoas já existe hoje”, alertou Gates em entrevista a Ezra Klein, em setembro. “A capacidade de fazer um ciberataque que embaralhe todas as contas bancárias e derrube a rede elétrica já existe hoje.” Ele também chamou a atenção para a ameaça de desemprego em massa. Em entrevista a um podcast, em outubro, alertou que a automação movida a IA pode substituir rapidamente trabalhadores humanos. “Se não optarmos por desacelerar enormemente ou parar, teremos robôs capazes de construir casas, cultivar alimentos e fazer cirurgias”, disse Gates. “E nada do que o trabalho humano oferece à economia será necessário para a maioria dos bens e serviços.” Ken Griffin | US$ 56,2 bilhões | Fundador e CEO da Citadel “Qualquer transformação radical da nossa economia costuma estar entrelaçada com uma bolha”, disse Griffin em outubro. Mas o titã dos fundos de hedge observou que as empresas que sobrevivem ao abalo “são as líderes de mercado pelas décadas seguintes”. Ao relembrar a era das pontocom, acrescentou: “Eu só queria ter ficado com as minhas ações da Amazon”. Jack Clark | US$ 36,6 bilhões | Cofundador da Anthropic “Este é um dos momentos decisivos da história humana”, disse o chefe de políticas públicas da Anthropic no início deste mês. “Acho que vamos olhar para trás, daqui a centenas ou talvez milhares de anos, e ver isto como um marco divisório entre eras históricas.” A IA vai “revolucionar” a ciência e a robótica da mesma forma que fez com a programação, previu Clark. “O próximo ano vai parecer dez vezes este ano”, disse ele. “Então, durmam um pouco no Natal. Eu vou fazer o mesmo.” Dario Amodei | US$ 36,3 bilhões | Cofundador da Anthropic Uma das figuras mais poderosas e importantes da IA, Amodei disse em entrevista ao programa 60 Minutes, em 13 de dezembro, que os desenvolvedores de IA ainda não compreendem totalmente o funcionamento interno dos modelos que estão criando. O cofundador da Anthropic comparou o processo a “cultivar uma planta”, e não a “projetar uma ponte”. Como os modelos aprendem de maneira auto-organizada, “não sabemos o que acontece dentro deles”, disse ele. Esse ponto cego está no centro de suas preocupações com a segurança da IA. Amodei também fez um alerta sobre o ritmo crescente do autoaperfeiçoamento recursivo. Ele descreveu um “efeito bola de neve” em que os modelos de IA aceleram cada vez mais o desenvolvimento de seus próprios sucessores, passando de cerca de 5% há dois anos para 20% ou 30% nos últimos meses. “Você poderia ter dez gerações de coisas que não entende projetando um novo nível de algo que entende menos ainda”, disse o executivo. Jaan Tallinn | US$ 30,2 bilhões | Cofundador do Skype; investidor inicial da Anthropic Sem uma intervenção que impeça a IA de escapar ao controle humano, Tallinn prevê “a extinção nos próximos anos”, disse em entrevista à BBC em 6 de dezembro. O investidor estoniano, que liderou a primeira grande rodada de investimento da Anthropic e ainda detém cerca de 1% da empresa, demonstrou preocupação especial com o autoaperfeiçoamento recursivo (a capacidade dos sistemas de IA de construir sistemas de IA mais novos e melhores). “Acho que nenhum governo deste planeta percebeu até agora o que realmente vai acontecer nos próximos anos se não fizer algo a respeito”, alertou. Alexander Karp | US$ 22 bilhões | Cofundador e CEO da Palantir “O maior problema deste país é que [a IA] vai elevar o padrão de vida da pessoa média, mas os envolvidos provavelmente ficarão 10, 100 vezes mais ricos do que já são”, disse Karp em julho ao também bilionário Mathias Döpfner, CEO da Axel Springer, no podcast MDMeets. “Isso é um problema para a sociedade.” Em entrevista em setembro, depois que a OpenAI revelou seis novos casos de comportamento “inesperado ou preocupante” de agentes de IA, Karp argumentou que os principais laboratórios de IA talvez precisem ser estatizados, devido à responsabilidade legal ligada aos “riscos ilimitados” da tecnologia. E, em dezembro, alertou que a IA está criando uma perigosa brecha de cibersegurança, impulsionada por “uma explosão incrível de código malfeito”. Ray Dalio | US$ 18,9 bilhões | Fundador da Bridgewater Associates “Um volume enorme de dívida está sendo contraído para financiar a IA”, disse Dalio na Forbes Global CEO Conference, em Singapura, em outubro. “Se os juros continuarem subindo, chegaremos ao ponto em que a bolha estoura.” Vinod Khosla | US$ 10,4 bilhões | Fundador e diretor-geral da Khosla Ventures O lendário investidor e futurista do Vale do Silício acredita que o desemprego e a desigualdade provocados pela IA podem ameaçar o próprio capitalismo. Em ensaio de 14 de setembro, ele previu que o desemprego ou o subemprego chegará a uma faixa de 30% a 50% entre 2035 e 2040. Em um podcast em dezembro, especulou que a desigualdade resultante seria “o motivo pelo qual o capitalismo será revogado”. Scott Wu | US$ 4,1 bilhões | Cofundador e CEO da Cognition “Acredito firmemente que, algum dia, o Devin [agente de IA de sua empresa] vai me substituir como CEO”, disse Wu no podcast “No Priors”, em dezembro. “Uma das coisas que penso sobre isso é que, algum dia, vamos ver como é realmente administrar uma empresa com perfeição”, disse Wu, que também alertou para os perigos da IA, incluindo grandes invasões cibernéticas a empresas e governos no próximo ano. “Tipo, em cada decisão estratégica, você fez exatamente a escolha certa. Você previu o futuro, sabia o que ia acontecer antes que acontecesse, e assim por diante.” Alexandr Wang | US$ 3,2 bilhões | Diretor de IA da Meta “Agora que estamos em um ponto em que os problemas científicos e técnicos do avanço das capacidades provavelmente estão resolvidos, precisamos não só progredir nas áreas extremamente urgentes de segurança, alinhamento e proteção, mas também começar a pensar em como avançar de forma ponderada”, alertou em novembro o fundador da Scale AI, que hoje lidera todas as iniciativas de IA da controladora do Facebook. “Não deveríamos aceitar uma ‘transferência’ da sociedade para a IA”, acrescentou. Sam Altman | US$ 3,1 bilhões | Cofundador e CEO da OpenAI “Este é um momento urgente para a IA”, alertou Altman em uma publicação no X no fim de dezembro, na qual propôs a criação de uma agência federal para proteger as pessoas dos danos da IA e garantir que elas colham seus benefícios. “Os modelos agora são mais inteligentes do que as pessoas em alguns aspectos importantes, e essa é uma mudança qualitativa que exige a atenção do governo federal.” Jamie Dimon | US$ 2,9 bilhões | CEO do JPMorgan Chase Pouco depois de uma grande pane atingir a área de varejo do JPMorgan, em novembro, Dimon teria reclamado que precisar pagar por modelos de IA de ponta para se defender de ameaças cibernéticas era como ser forçado a “comprar um extintor de incêndio dos incendiários”. O Financial Times, que noticiou o comentário em primeira mão, disse que executivos de outros dois grandes bancos compartilhavam o ressentimento por gastar com IA para corrigir vulnerabilidades que ela própria expôs. Reid Hoffman | US$ 2,6 bilhões | Cofundador do LinkedIn; sócio da Greylock Partners “O próximo ano será um furacão cibernético”, disse Hoffman em um fórum sobre IA em dezembro. “Já começou.” O investidor de tecnologia, um dos primeiros apoiadores da OpenAI e fundador de várias startups de IA, sugeriu que os avanços da IA podem exigir mudanças significativas na criptografia que sustenta a internet. Mas, ao contrário dos críticos mais pessimistas, Hoffman não quer que o desenvolvimento desacelere. Ele argumenta que a humanidade só precisa reforçar as defesas de cibersegurança à medida que a tecnologia avança. Satya Nadella | US$ 1,4 bilhão | Presidente do conselho e CEO da Microsoft Em resposta direta à queixa de Jamie Dimon sobre pagar por IA para corrigir vulnerabilidades causadas pela IA, o líder da Microsoft, dona de cerca de um quarto da OpenAI, publicou em dezembro um ensaio no X. “Entendo a frustração [de Dimon]”, escreveu Nadella. “Na verdade, ela toca em uma das minhas maiores preocupações: à medida que a IA avança, estamos quebrando mais coisas do que construindo?” Nadella defendeu que as equipes de cibersegurança tenham uma vantagem inicial, com acesso antecipado aos modelos de ponta. Também argumentou que os laboratórios que os desenvolvem devem se esforçar mais para criar tecnologias defensivas, em vez de encontrar e explorar vulnerabilidades em sistemas existentes. “A humanidade aprendeu a dominar o fogo ao se aprimorar em contê-lo”, concluiu no ensaio. “Desta vez, temos de construir as lareiras e as normas contra incêndio com o fogo já aceso.” Reportagem publicada originalmente em Forbes.com O post Afinal, Estamos Condenados ou Não? Bilionários da Tecnologia Divergem sobre o Futuro da IA apareceu primeiro em Forbes Brasil .",
-   "text_source": "rss",
-   "images": [],
-   "videos": [],
-   "keywords": [
-    "Estamos",
-    "Condenados",
-    "Não"
-   ],
-   "searches": []
-  },
-  {
-   "id": "testechdeater200nomercadolivreparaonatal",
-   "title": "10 presentes tech de até R$ 200 no Mercado Livre para o Natal",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/produtos/x-presentes-tech-de-ate-r-200-no-mercado-livre-para-o-natal/",
-   "published": "2026-12-25T17:30:00+00:00",
-   "summary": "10 presentes tech de até R$ 200 no Mercado Livre para o Natal Deixar as compras de Natal para os últimos dias antes da ceia costuma significar shoppings cheios e poucas opções de preço intermediário nas lojas físicas. Para resolver a escolha sem sair de casa e gastando até R$ 200 , o Mercado Livre é uma boa alternativa, e reúne desde periféricos e caixas de som até utilitários para a cozinha, o ca",
-   "score": 3.03,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [
-    {
-     "source": "Canaltech",
-     "url": "https://canaltech.com.br/produtos/10-presentes-de-ate-r-300-na-amazon-para-o-natal/"
-    }
-   ],
-   "image": "https://tl.ctcdn.com.br/UuC2GSBHa8dXx1q7vTO9cSvKpPI=/1200x675/smart/filters:format(webp):quality(85)/9f470902-b631-4e1e-9499-05ea59dc7410.jpeg",
-   "text": "Home\n\nListas\n\nTudo sobre Produtos\n\n# 10 presentes tech de até R$ 200 no Mercado Livre para o Natal\n\nPor João Melo • Editado por Léo Müller \\| 25/12/2026 às 14:30\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/9f470902-b631-4e1e-9499-05ea59dc7410.jpeg)Imagem gerada por IA/Gemini\n\nDeixar as compras de Natal para os últimos dias antes da ceia costuma significar shoppings cheios e poucas opções de preço intermediário nas lojas físicas. Para resolver a escolha sem sair de casa e **gastando até R$ 200**, o Mercado Livre é uma boa alternativa, e reúne desde periféricos e caixas de som até utilitários para a cozinha, o carro e os pets.\n\nContinua após a publicidade\n\nNesta reta final de dezembro, **ativar o filtro de entrega rápida Full** ajuda a priorizar produtos já armazenados nos centros da plataforma no Brasil e evita remessas internacionais que só chegariam em janeiro.\n\n- ✨ Acompanhe o Canaltech Ofertas no WhatsApp para saber das promoções\n\nTambém vale procurar as caixas de cupom aplicadas direto na página do anúncio e os descontos para pagamento no Pix, que costumam reduzir o valor final em relação ao parcelamento.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nA seguir, o **Canaltech** selecionou dez presentes tecnológicos de até R$ 200 no marketplace, destacando modelos de referência, preços médios e o que conferir antes de fechar o pedido:\n\n01. Caixa de som Bluetooth portátil;\n\n02. Power bank magnético por indução;\n\n03. Hub adaptador USB-C multiportas;\n\n04. Mouse gamer;\n\n05. Etiquetadora ou mini impressora térmica portátil;\n\n06. Aspirador automotivo portátil;\n\n07. Bebedouro automático para pets;\n\n08. Comedouro automático programável para pets;\n\n09. Mixer vertical;\n\n10. Abridor elétrico de vinho.\n\n## 1\\. Caixa de som Bluetooth portátil\n\nSonorizar um encontro na varanda, uma viagem de férias ou o descanso no quarto não pede equipamentos grandes nem cabos espalhados. Como o Bluetooth se conecta com celulares Android, iPhones, tablets e notebooks, uma **caixa de som portátil compacta** costuma funcionar de imediato com qualquer aparelho da casa.\n\nContinua após a publicidade\n\nPor priorizarem tamanho de bolso, esses modelos entregam som ambiente voltado a espaços menores e pedem atenção ao índice de resistência à água. Selos básicos seguram apenas respingos leves, enquanto a **certificação IPX6** já suporta jatos mais fortes perto da piscina.\n\nEntre as opções de marcas conhecidas no Mercado Livre, a **i2GO Essential Sound Go** entrega 10 W de potência, até oito horas de bateria declarada e custa cerca de R$ 100 com frete grátis. Para quem faz questão de proteção IPX6, a **WAAW by Alok ME 100SB** aparece em ofertas na faixa de R$ 180 a R$ 199.\n\n- Compre caixa de som i2GO Essential Sound Go no Mercado Livre\n\n- Compre caixa de som WAAW by Alok ME 100SB no Mercado Livre\n\nContinua após a publicidade\n\n## 2\\. Power bank magnético por indução\n\nSegurar o smartphone preso a um cabo na mochila costuma atrapalhar em passeios, shows ou deslocamentos longos. Diante disso, um **power bank magnético** é uma alternativa interessante por se fixar direto na traseira do aparelho para recuperar a bateria por indução, sem fios aparentes.\n\nNas lojas oficiais do Mercado Livre, modelos de 5.000 mAh ou 10.000 mAh, como o **Geonav Indução 20 W** e o **Baseus PicoGo,** custam em média de **R$ 150 a R$ 200**. Ambos trazem ainda uma porta USB-C de até 20 W para os momentos em que o usuário preferir carregar o celular mais rápido pelo fio.\n\nAntes da compra, é importante confirmar o aparelho de quem vai ganhar, porque o encaixe magnético nativo funciona a partir do iPhone 12 e exige capa com anel imantado em Androids com recarga sem fio.\n\nContinua após a publicidade\n\n- Compre power bank magnético Geonav Indução no Mercado Livre\n\n- Compre power bank magnético Baseus PicoGo no Mercado Livre\n\n## 3\\. Hub adaptador USB-C multiportas\n\nQuem trocou o computador antigo por um notebook fino ou estuda pelo tablet quase sempre sente falta de entradas para ligar pendrive, monitor e leitor externo juntos. Um **hub USB-C** devolve essas conexões em uma peça compacta para levar no bolso da mochila.\n\nContinua após a publicidade\n\nUm dos modelos mais equilibrados da categoria é o **hub Ugreen 5 em 1**, que reúne três portas USB 3.0, saída HDMI 4K e passagem de energia de até 100 W por cerca de **R$ 115** em média com envio grátis.\n\n- Compre hub USB-C Ugreen 5 em 1 no Mercado Livre\n\n## 4\\. Mouse gamer\n\nContinua após a publicidade\n\nSensores ópticos precisos e botões laterais programáveis fazem diferença tanto em partidas no computador quanto em tarefas intensas de edição ou navegação no escritório. Além da resposta mais ágil que a de periféricos básicos, o **mouse gamer** é construído para suportar cliques repetitivos por mais tempo.\n\nAntes de escolher, considere que grande parte desses modelos adota formato anatômico voltado para destros e conexão com fio no padrão USB-A tradicional. Em notebooks mais recentes equipados apenas com entradas USB-C, será preciso utilizar um adaptador simples na mesa.\n\nNa loja oficial da Logitech dentro do Mercado Livre, o modelo **G203 LIGHTSYNC**, com ajuste de até 8.000 pontos por polegada (DPI), sai por cerca de R$ 105 no Pix e fica na média de R$ 135 a R$ 175 parcelado com frete grátis.\n\n- Compre mouse gamer Logitech G203 LIGHTSYNC no Mercado Livre\n\nContinua após a publicidade\n\n## 5\\. Etiquetadora ou mini impressora térmica portátil\n\nOrganizar potes na despensa, divisórias de caderno, caixas de mudança ou cabos parecidos fica bem mais prático criando etiquetas direto no aplicativo do celular. Esses aparelhos de bolso se conectam via Bluetooth, recarregam por USB e gravam o papel com calor, dispensando cartuchos de tinta.\n\nPara rotular objetos com acabamento autoadesivo padronizado, a etiquetadora **Niimbot D110** acompanhada de um rolo inicial custa em média de **R$ 160 a R$ 170** com entrega gratuita. Uma alternativa mais em conta são as **mini impressoras térmicas Bluetooth** voltadas para listas e adesivos largos, vendidas por cerca de **R$ 100**.\n\nContinua após a publicidade\n\n- Compre etiquetadora portátil Niimbot D110 no Mercado Livre\n\n- Compre mini impressora térmica Bluetooth no Mercado Livre\n\n## 6\\. Aspirador automotivo portátil\n\nCom valores médios entre **R$ 70 e R$ 135** e frete grátis, os aspiradores compactos para veículos se dividem entre modelos sem fio recarregáveis via USB-C e opções com cabo para o painel. Nesta segunda linha, um destaque de marca conhecida é o **WAP Car 12V2**, que entrega 180 W de potência, cabo de 3,7 metros e preço médio em torno de **R$ 120**.\n\nContinua após a publicidade\n\nEnquanto a versão 12V mantém força contínua para limpar tapetes e porta-malas após uma viagem, os kits sem fio ganham versatilidade por incluírem bico soprador útil também em teclados e sofás. Boa parte dos dois formatos utiliza **filtro de alta retenção de partículas (HEPA) removível**, facilitando a lavagem do reservatório.\n\n- Compre aspirador automotivo WAP Car 12V2 no Mercado Livre\n\n- Compre aspirador automotivo portátil sem fio no Mercado Livre\n\n## 7\\. Bebedouro automático para pets\n\nTutores de gatos e cães pequenos costumam perceber que os animais procuram mais o bebedouro quando a água está fresca e em movimento, hábito importante nos dias quentes de verão. O **modelo tipo fonte** mantém essa circulação contínua e passa o líquido por filtros de carvão ativado que retêm pelos e impurezas.\n\nDentro do limite de R$ 200, vale priorizar **fontes em aço inox de 3 a 3,2 litros**, como as vendidas pelas linhas **Newpet** e **Mstail**, que acumulam menos resíduos que o plástico. É indicado verificar na descrição se o adaptador bivolt de parede acompanha o cabo USB.\n\n- Compre bebedouro automático para pets no Mercado Livre\n\n## 8\\. Comedouro automático programável para pets\n\nAinda no cuidado com cães e gatos, outra opção prática para complementar a fonte de água é o **comedouro automático programável**. O equipamento facilita lidar com atrasos no trabalho ou pedidos de comida de madrugada, liberando porções nos horários definidos sem deixar a ração exposta na tigela.\n\n**Alimentadores eletrônicos digitais de até 4 litros** aparecem por cerca de R$ 200 com frete grátis no Mercado Livre. Na busca, vale ter atenção para não confundir o modelo motorizado com dispensadores plásticos por gravidade, que deixam a ração descer à vontade mesmo usando o termo \"automático\" nos títulos.\n\nA engrenagem dosadora funciona apenas com **grãos secos de tamanho padrão**, visto que alimentos úmidos podem travar a saída. Como segurança contra falta de energia, a maioria dessas versões combina fonte ligada na tomada com compartimento inferior para pilhas reserva.\n\n- Compre comedouro automático programável para pets no Mercado Livre\n\n## 9\\. Mixer vertical\n\nNa área de eletroportáteis do marketplace, o orçamento de até R$ 200 contempla conjuntos de mixers **3 em 1** de fabricantes tradicionais, como o **Elgin Turbo Chef (200 W)**, vendido em média por R$ 120, e o **Electrolux TruFlow EIB10 (400 W)**, que custa cerca de R$ 180 com frete grátis. Além da haste em aço inox, os dois pacotes trazem batedor de claras e mini processador para triturar alho, cebola e castanhas.\n\nAntes de concluir o pedido, há uma confirmação indispensável: mixers não são bivolt e exigem escolher entre **127V e 220V** conforme a residência de quem vai ganhar. Em preparos mais densos, acionar o botão em pulsos curtos ajuda a evitar o aquecimento excessivo do motor.\n\n- Compre mixer 3 em 1 Elgin Turbo Chef no Mercado Livre\n\n- Compre mixer 3 em 1 Electrolux TruFlow EIB10 no Mercado Livre\n\n## 10\\. Abridor elétrico de vinho\n\nNas ceias e encontros de fim de ano, um abridor de vinho elétrico costuma sair da caixa de presente direto para o serviço na mesa. Apoiado na vertical sobre o gargalo, o utensílio remove a rolha em poucos segundos ao toque de um botão, sem exigir força nem esfarelar a cortiça.\n\nAntes da escolha, vale conferir no anúncio o tipo de alimentação, porque há modelos recarregáveis via cabo USB e versões que pedem quatro pilhas alcalinas AA não inclusas na embalagem. Também é importante considerar que a espiral atende garrafas de vinho com rolha natural ou sintética, mas não serve para abrir espumantes.\n\nQuem procura gastar menos encontra **kits recarregáveis via USB 4 em 1 ou 5 em 1**, acompanhados de cortador de lacre, aerador e tampa a vácuo, na média de R$ 60 a R$ 100 com entrega rápida gratuita. Já para quem prefere uma marca tradicional de cozinha, o **Kit Abridor Elétrico Hamilton Beach** sai por cerca de R$ 180.\n\n- Compre kit abridor elétrico de vinho USB no Mercado Livre\n\n- Compre Kit Abridor Elétrico Hamilton Beach no Mercado Livre\n\nMas, se você não tiver um limite muito específico para gastar com presentes, vale conferir essa lista com 7 itens tech para quem é difícil de agradar.",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/UuC2GSBHa8dXx1q7vTO9cSvKpPI=/1200x675/smart/filters:format(webp):quality(85)/9f470902-b631-4e1e-9499-05ea59dc7410.jpeg",
-    "https://tl.ctcdn.com.br/t8r7mg2Pj8F1CKbCbpQtYrwv9ww=/216x0/89a7f658-cd5f-4037-8cf8-ceb3ae06150d.png",
-    "https://tl.ctcdn.com.br/B7reETV47NTo388EDfLjY4FuP58=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "R",
-    "200",
-    "Mercado"
-   ],
-   "searches": []
-  },
-  {
-   "id": "ontececomsuacontadogooglequandovocemorre",
-   "title": "O que acontece com sua conta do Google quando você morre?",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/internet-e-redes-sociais/o-que-acontece-com-sua-conta-do-google-quando-voce-morre/",
-   "published": "2026-12-25T17:00:00+00:00",
-   "summary": "O que acontece com sua conta do Google quando você morre? Você já pensou no que vai acontecer com suas fotos, e-mails e arquivos do Google quando não estiver mais aqui? A empresa oferece uma ferramenta para organizar o destino dessas informações e escolher quem poderá recebê-las. O recurso se chama Gerenciador de Contas Inativas e permite definir um prazo de três a 18 meses sem atividade antes de ",
-   "score": 3.0,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/fqdgoX92VK51SjzZ3O7nP4v93g4=/1200x675/smart/filters:format(webp):quality(85)/efa8bc89-927e-4bef-854a-b8e7003eec98.jpg",
-   "text": "Home\n\nArtigos\n\nTudo sobre Internet e Redes Sociais\n\n# O que acontece com sua conta do Google quando você morre?\n\nPor Viviane França • Editado por Jones Oliveira \\| 25/12/2026 às 14:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/efa8bc89-927e-4bef-854a-b8e7003eec98.jpg)Viviane França/Canaltech / Editada por IA/Gemini\n\nVocê já pensou no que vai acontecer com suas fotos, e-mails e arquivos do Google quando não estiver mais aqui? A empresa oferece uma ferramenta para **organizar o destino dessas informações** e escolher quem poderá recebê-las.\n\nContinua após a publicidade\n\nO recurso se chama **Gerenciador de Contas Inativas** e permite definir um prazo de três a 18 meses sem atividade antes de iniciar o compartilhamento. Dá para cadastrar até dez pessoas de confiança e escolher quais informações cada uma poderá receber, como arquivos do Gmail, Google Fotos, Google Drive, Chrome, Contatos, Gemini, Carteira, Maps e YouTube.\n\nSe preferir, também é possível **programar a exclusão definitiva da conta** depois que os contatos tiverem tempo para baixar os arquivos. As configurações podem ser alteradas ou interrompidas enquanto você ainda utiliza a conta. O Google também envia lembretes periódicos para confirmar suas escolhas.\n\n\\[IMAGEM\\] O Gerenciador de Contas Inativas do Google permite escolher quem terá acesso aos seus dados e o que acontecerá com a conta após um período sem atividade.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## O que acontece com sua conta Google após sua morte?\n\nA política do Google para contas pessoais prevê a **exclusão permanente de contas que ficam sem atividade** por mais de dois anos. A regra não se aplica a contas gerenciadas por empresas, instituições de ensino ou outras organizações.\n\nPara identificar se uma conta continua ativa, o Google considera diferentes ações, como ler ou enviar e-mails pelo Gmail, fazer upload de arquivos no Google Drive, baixar aplicativos pela Play Store, realizar pesquisas ou usar a conta para entrar em serviços de terceiros.\n\nQuando uma conta fica inativa por dois anos, o Google **envia avisos para o endereço principal e o e-mail de recuperação cadastrado**. Caso não haja nenhuma resposta ou atividade, a empresa pode excluir a conta. Existem algumas exceções, como contas vinculadas a menores que ainda estejam em uso e contas com saldo de cartão-presente não utilizado.\n\nOs familiares e representantes legais também podem entrar em contato com o Google para solicitar o encerramento antecipado da conta ou o **envio de determinados dados do falecido**. Para isso, precisam preencher formulários e apresentar documentos que comprovem a situação. A empresa, porém, não fornece senhas ou dados de login.\n\nUma alternativa para evitar esse processo é configurar o Gerenciador de Contas Inativas do Google antes que a conta deixe de ser usada. Com a ferramenta, você **escolhe pessoas de confiança** e define quais informações elas poderão receber. Os contatos indicados não conseguem consultar os dados enquanto a conta permanece ativa.\n\nQuando o período de inatividade configurado termina, o Google envia uma notificação aos contatos escolhidos e disponibiliza um link com a lista dos arquivos selecionados para download. O contato tem três meses para baixar os dados, sem acessar a senha ou as credenciais da conta.\n\nContinua após a publicidade\n\n## Como configurar o Gerenciador de Contas Inativas do Google?\n\nVeja como configurar o Gerenciador de Contas Inativas do Google:\n\n1. Acesse a página da Conta do Google ( myaccount.google.com);\n\n2. Entre na seção “Dados e privacidade”;\n\n3. Selecione “Seu legado digital”;\n\n4. Clique em “Adicionar destinatário de dados”;\n\n5. Informe o e-mail da pessoa de confiança e selecione “Avançar”;\n\n6. Marque os dados e serviços que deseja compartilhar com esse contato e clique em “Salvar”;\n\n7. Toque em “Concluído” para voltar à página principal do recurso;\n\n8. Repita o processo caso queira cadastrar outras pessoas.\n\nNo mesmo menu, você também pode programar a exclusão automática da conta.\n\nContinua após a publicidade\n\nSe você gostou do conteúdo, talvez também se interesse por conferir “ Segurança da Conta Google: como ativar 2FA, trocar senha e desconectar dispositivos”.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/fqdgoX92VK51SjzZ3O7nP4v93g4=/1200x675/smart/filters:format(webp):quality(85)/efa8bc89-927e-4bef-854a-b8e7003eec98.jpg",
-    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
-    "https://tl.ctcdn.com.br/UBabdcxce1GGMYvk4lKuUBiyBSU=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Google"
    ],
    "searches": []
   }
