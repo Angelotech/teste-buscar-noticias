@@ -1,52 +1,52 @@
 {
- "generated_at": "2026-12-28T19:37:26.802488+00:00",
+ "generated_at": "2026-12-29T03:19:46.342718+00:00",
  "trends": [
   {
-   "term": "defesa civil",
-   "traffic": 1000
+   "term": "que lua estamos hoje",
+   "traffic": 100
   },
   {
-   "term": "volkswagen encerra fabricação de carros",
-   "traffic": 2000
-  },
-  {
-   "term": "flaco lópez",
+   "term": "nuggets x timberwolves",
    "traffic": 200
   },
   {
-   "term": "josé mourinho",
+   "term": "brandon williams",
    "traffic": 200
   },
   {
-   "term": "patrick de paula",
-   "traffic": 1000
-  },
-  {
-   "term": "igor julio",
-   "traffic": 200
-  },
-  {
-   "term": "bruna biancardi",
+   "term": "devin booker",
    "traffic": 500
   },
   {
-   "term": "sessão da tarde",
+   "term": "novela quem ama cuida",
    "traffic": 1000
   },
   {
-   "term": "boots southerland",
+   "term": "ana de armas",
+   "traffic": 200
+  },
+  {
+   "term": "afogamento",
    "traffic": 500
   },
   {
-   "term": "lucas moura",
+   "term": "james bond",
+   "traffic": 500
+  },
+  {
+   "term": "chrystian barletta",
    "traffic": 200
+  },
+  {
+   "term": "br-290",
+   "traffic": 1000
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 300,
-  "used_today": 8,
-  "daily_allowance": 127
+  "used": 305,
+  "used_today": 5,
+  "daily_allowance": 166
  },
  "sources": [
   {
@@ -76,7 +76,7 @@
   {
    "name": "Ars Technica",
    "feed": "https://feeds.arstechnica.com/arstechnica/index",
-   "count": 5,
+   "count": 7,
    "ok": true
   },
   {
@@ -88,7 +88,7 @@
   {
    "name": "Popsci",
    "feed": "https://www.popsci.com/feed/",
-   "count": 10,
+   "count": 11,
    "ok": true
   },
   {
@@ -106,7 +106,7 @@
   {
    "name": "Techcrunch",
    "feed": "https://techcrunch.com/feed/",
-   "count": 14,
+   "count": 17,
    "ok": true
   },
   {
@@ -149,13 +149,59 @@
  "manual": [],
  "stories": [
   {
+   "id": "olesobrechipseequipamentosenviadosachina",
+   "title": "EUA ampliam controle sobre chips e equipamentos enviados à China",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/28/pro/eua-ampliam-controle-sobre-chips-e-equipamentos-enviados-a-china/",
+   "published": "2026-12-28T23:19:02+00:00",
+   "summary": "Projeto aprovado pelo Congresso estadunidense prevê rastreamento de processadores de IA, mais poder de fiscalização para parlamentares e restrições a fornecedores estrangeiros; Trump deixará texto virar lei sem assiná-lo O post EUA ampliam controle sobre chips e equipamentos enviados à China apareceu primeiro em Olhar Digital .",
+   "score": 6.45,
+   "why": [
+    "2 sites cobrindo",
+    "Tema de alto interesse"
+   ],
+   "also_in": [
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/forbes-agro/2026/12/soja-cai-apos-trump-alertar-que-lei-sobre-chips-prejudicaria-relacoes-entre-eua-e-china/"
+    }
+   ],
+   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/chips-eua-2-1024x682.jpg",
+   "text": "# EUA ampliam controle sobre chips e equipamentos enviados à China\n\nTudo sobre China\n\nver mais\n\nTudo sobre Estados Unidos\n\nver mais\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nOs Estados Unidos estão prestes a ampliar significativamente o controle sobre a exportação de chips avançados e equipamentos usados na fabricação de semicondutores. A nova legislação, aprovada sem votos contrários no Congresso, busca dificultar o acesso da China a tecnologias consideradas estratégicas por Washington e fechar brechas que permitem a empresas chinesas utilizar capacidade computacional sujeita a restrições.\n\nContinua após a publicidade\n\nO presidente Donald Trump afirmou, em 27 de dezembro, que permitirá que o projeto se torne lei sem assiná-lo. A decisão representa uma mudança de posição: três dias antes, ele havia dito que assinaria a proposta. Trump argumentou que as medidas podem prejudicar as relações comerciais com Pequim e reduzir a dependência chinesa da tecnologia estadunidense.\n\nO pacote, chamado _Export Controls Modernization Act of 2026_, reúne medidas que ampliam a supervisão do Congresso sobre as exportações, exigem mecanismos para rastrear chips avançados e pressionam aliados dos EUA a endurecer as regras para a venda de equipamentos de fabricação de semicondutores à China. A previsão é que as novas regras entrem em vigor na sexta-feira (1).\n\nLeia também\n\n- \\\n**Drones de Cuba não representariam ameaça imediata aos EUA, dizem especialistas** \\\n\\\nPro8 min\n- \\\n**Dell 14 em vídeo: notebook leve da Dell para trabalhar e estudar** \\\n\\\nLounge Dell5 min\n- \\\n**Pix terá novas regras para empréstimos, boletos e contas-salário em 2027; veja mudanças** \\\n\\\nPro5 min\n\n## Chips de inteligência artificial (IA) terão de ser rastreados\n\n- Uma das principais mudanças é a exigência de que fabricantes acompanhem a localização de determinados processadores avançados de IA enviados ao exterior. As empresas também deverão notificar o governo estadunidense caso identifiquem indícios de que os chips chegaram a usuários ou destinos proibidos;\n- A medida procura combater um problema recorrente para as autoridades estadunidenses: processadores vendidos legalmente a clientes estrangeiros que, posteriormente, acabam desviados para a China;\n- A legislação prevê mecanismos de verificação de localização e outras formas de fiscalização, como auditorias presenciais. O objetivo é dificultar que empresas contornem as restrições por meio de intermediários ou de centros de dados instalados em outros países;\n- A exigência pode aumentar os custos de conformidade para fabricantes, como Nvidia e AMD. Em novembro, a Nvidia já havia anunciado que exigiria de determinados provedores de infraestrutura de computação em nuvem fora dos Estados Unidos o uso de tecnologia de rastreamento para ajudar a identificar a localização de chips avançados.\n\n## Congresso terá mais poder sobre exportações\n\nO projeto também amplia a participação do Legislativo nas decisões sobre a venda de semicondutores avançados a países considerados preocupantes para a segurança nacional estadunidense.\n\nAtualmente, o Departamento de Comércio tem ampla autoridade para autorizar ou bloquear exportações desse tipo de tecnologia. Com a nova legislação, o governo terá de informar ao Congresso, com pelo menos 15 dias de antecedência, determinadas licenças de exportação de chips para destinos restritos.\n\nA mudança dificulta que futuras administrações flexibilizem as regras sem enfrentar maior supervisão parlamentar. Na prática, o Congresso ganha mais instrumentos para acompanhar decisões que antes ficavam concentradas no Executivo.\n\nA legislação também endurece os limites para a exportação de determinados processadores e amplia as exigências relacionadas ao acesso remoto a recursos computacionais avançados.\n\n**Leia mais:**\n\n- Oracle depende da OpenAI para recuperar bilhões investidos em IA\n- Ex-funcionários denunciam pressão para reduzir segurança na OpenAI e Anthropic\n- China avança para criar primeira lei nacional abrangente sobre IA\n\n## Holanda e Japão também entram na mira\n\nOutro eixo da proposta envolve equipamentos utilizados na fabricação de semicondutores. Os Estados Unidos querem pressionar países aliados a adotar restrições semelhantes às impostas por Washington, especialmente quando as vendas envolvem tecnologias que podem ajudar a China a desenvolver chips mais avançados.\n\nA medida pode atingir diretamente empresas, como a holandesa ASML, uma das principais fabricantes mundiais de máquinas de litografia, e a japonesa Tokyo Electron, fornecedora de equipamentos usados na produção de semicondutores.\n\nA legislação prevê que os aliados sejam pressionados a alinhar suas regras às estadunidenses em até 150 dias. Isso pode afetar não apenas a venda de novas máquinas, mas também a manutenção e a prestação de serviços para equipamentos já instalados em fábricas chinesas.\n\nContinua após a publicidade\n\nProjeto também amplia a participação do Legislativo nas decisões sobre a venda de semicondutores avançados a países considerados preocupantes para a segurança nacional estadunidense – Imagem: valerii vysotkov/Shutterstock\n\nAs restrições podem alcançar tecnologias de litografia ultravioleta profunda por imersão (DUV), utilizadas na fabricação de chips. A China já enfrenta limitações para adquirir os equipamentos mais avançados de litografia ultravioleta extrema (EUV), também produzidos pela ASML.\n\nEmpresas da Coreia do Sul também podem sentir os efeitos das mudanças. A legislação, porém, parece preservar algumas fábricas chinesas pertencentes a companhias estrangeiras, como determinadas instalações da Samsung e da SK Hynix.\n\nA União Europeia (UE) manifestou preocupação com o alcance das medidas, que podem afetar cadeias internacionais de fornecimento de equipamentos e componentes.\n\nContinua após a publicidade\n\n## Projeto também mira cópia de tecnologia de IA\n\nO pacote inclui ainda uma frente relacionada à propriedade intelectual de empresas estadunidenses de IA.\n\nO governo dos EUA deverá considerar possíveis punições a companhias estrangeiras acusadas de copiar, sem autorização, tecnologias desenvolvidas por laboratórios estadunidenses por meio de uma técnica conhecida como destilação.\n\nNesse processo, um modelo menor é treinado com base nas respostas produzidas por um sistema maior e mais caro. A técnica pode ajudar a desenvolver ferramentas de IA com custos menores, mas autoridades estadunidenses acusam empresas chinesas de utilizá-la de maneira não autorizada para aproveitar o trabalho de concorrentes dos Estados Unidos.\n\nEntre as companhias chinesas citadas anteriormente por autoridades estadunidenses estão DeepSeek, Moonshot AI e Alibaba. As acusações envolvem suposto uso de resultados de sistemas desenvolvidos por empresas, como Anthropic, OpenAI e Google.\n\nContinua após a publicidade\n\nA destilação, por si só, é uma técnica legítima de desenvolvimento de IA. O foco da preocupação estadunidense está no uso de propriedade intelectual sem autorização.\n\n## China ameaça reagir às restrições\n\nPequim já criticou a iniciativa e ameaçou adotar contramedidas caso as novas regras sejam implementadas. O governo chinês afirma que Washington está usando argumentos de segurança nacional para prejudicar a concorrência e interferir no comércio internacional.\n\nUma das possibilidades consideradas por autoridades chinesas seria ampliar as restrições à exportação de terras raras, materiais essenciais para a fabricação de produtos eletrônicos, equipamentos industriais e componentes de alta tecnologia.\n\nA China concentra grande parte do processamento mundial desses elementos, o que dá ao país influência sobre cadeias de fornecimento importantes para a indústria global.\n\nContinua após a publicidade\n\nO endurecimento das regras também pode afetar a trégua comercial entre Washington e Pequim, prorrogada por seis meses. Analistas ouvidos pela _Associated Press (AP)_ avaliam que uma reação chinesa pode ser calibrada, mas alertam para o risco de impactos mais amplos caso as disputas se intensifiquem.\n\n## Restrições podem atrasar desenvolvimento de IA na China\n\nAs novas medidas devem dificultar o acesso de empresas chinesas à capacidade computacional necessária para treinar e desenvolver modelos avançados de IA.\n\nAnalistas avaliam que a combinação de restrições à compra de chips, ao acesso remoto a centros de dados e à manutenção de equipamentos de fabricação pode tornar o desenvolvimento de sistemas de IA mais caro e demorado na China.\n\nO país, por outro lado, vem acelerando os investimentos em semicondutores próprios. Empresas, como a Huawei, trabalham para ampliar a capacidade de seus processadores e compensar as limitações impostas pelos Estados Unidos.\n\nMesmo assim, os chips chineses mais avançados ainda ficam atrás dos principais produtos da Nvidia em desempenho e capacidade, segundo especialistas ouvidos pela _AP_.\n\nA disputa, portanto, não se limita à venda de componentes. O que está em jogo é o acesso à infraestrutura necessária para desenvolver IA em larga escala — um dos principais campos de competição tecnológica entre as duas maiores economias do mundo.\n\nRodrigo Mozelli\n\nRodrigo Mozelli é jornalista formado pela Universidade Metodista de São Paulo (UMESP) e, atualmente, é redator do Olhar Digital.\n\nVer todos os artigos →",
+   "text_source": "firecrawl",
+   "images": [
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/chips-eua-2-1024x682.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/Destaque-Chips-EUA-China-scaled.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2023/03/bandeira-china.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2023/03/bandeira-estados-unidos.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/cuba_aviao.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/11/Dell_14-3-2-scaled.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/pix-2.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/chips-eua-2-1024x682.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/03/mozelli-150x150.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "China"
+   ],
+   "searches": [
+    "china",
+    "chinatown",
+    "china veia",
+    "chinatown new york",
+    "china anuel",
+    "china song"
+   ]
+  },
+  {
    "id": "901applewatchseries12crunchyrolldealsale",
    "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
    "source": "The Verge",
    "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
    "published": "2026-12-28T17:16:06+00:00",
    "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price […]",
-   "score": 6.55,
+   "score": 6.07,
    "why": [
     "2 sites cobrindo",
     "Tema de alto interesse"
@@ -194,13 +240,157 @@
    ]
   },
   {
+   "id": "amameacaimediataaoseuadizemespecialistas",
+   "title": "Drones de Cuba não representariam ameaça imediata aos EUA, dizem especialistas",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/28/pro/drones-de-cuba-nao-representariam-ameaca-imediata-aos-eua-dizem-especialistas/",
+   "published": "2026-12-28T23:46:25+00:00",
+   "summary": "Imagens divulgadas pelo governo Trump mostram equipamentos de capacidade limitada; especialistas questionam justificativa para ataque militar estadunidense contra instalações em Havana O post Drones de Cuba não representariam ameaça imediata aos EUA, dizem especialistas apareceu primeiro em Olhar Digital .",
+   "score": 5.78,
+   "why": [
+    "2 sites cobrindo"
+   ],
+   "also_in": [
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/geral/2026/12/trump-diz-que-cuba-tem-sido-uma-base-para-potencias-estrangeiras-ameacarem-os-eua/"
+    },
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/geral/2026/12/chefe-da-onu-condena-ataques-dos-eua-a-cuba-e-pede-reducao-das-tensoes/"
+    },
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/geral/2026/12/cuba-rompe-relacoes-diplomaticas-com-os-eua-apos-ataque-a-havana/"
+    },
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/geral/2026/12/cubanos-miami-comemoram-ataques-cub/"
+    },
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/geral/2026/12/ataque-eua-cuba-reacao-mundial/"
+    },
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/geral/2026/12/brasil-condena-ataque-dos-eua-a-cuba-e-pede-fim-imediato-das-hostilidades/"
+    },
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/forbes-money/2026/12/precos-do-petroleo-se-estabilizam-apos-alta-repentina-causada-por-ataque-dos-eua-a-cuba/"
+    },
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/geral/2026/12/presidente-de-cuba-diz-que-as-forcas-armadas-estao-prontas-para-responder-aos-eua/"
+    },
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/forbes-money/2026/12/trump-diz-que-eua-atacaram-alvos-militares-em-cuba/"
+    }
+   ],
+   "image": "https://olhardigital.com.br/wp-content/uploads/2026/03/cuba-eua-1024x682.jpg",
+   "text": "# Drones de Cuba não representariam ameaça imediata aos EUA, dizem especialistas\n\nTudo sobre Estados Unidos\n\nver mais\n\nA capacidade militar dos drones que os Estados Unidos afirmam ter destruído em Cuba pode estar muito aquém da ameaça apresentada pelo governo de Donald Trump. Especialistas em defesa e parlamentares estadunidenses questionam se os equipamentos mostrados pela Casa Branca tinham alcance e poder de fogo suficientes para representar um perigo imediato ao território estadunidense.\n\nContinua após a publicidade\n\nA controvérsia ganhou força depois que Washington realizou ataques contra instalações militares em Havana, alegando que o governo cubano desenvolvia um programa de armas não tripuladas capaz de ameaçar os Estados Unidos. Em pronunciamento, Trump afirmou que a operação havia sido um sucesso e que o programa militar cubano tinha alcançado um nível de sofisticação surpreendente.\n\nAs imagens divulgadas pelo governo estadunidense, porém, mostram equipamentos que analistas descrevem como rudimentares, possivelmente construídos com componentes comerciais. Alguns parecem ser versões adaptadas de drones recreativos disponíveis no mercado.\n\nLeia também\n\n- \\\n**Pix terá novas regras para empréstimos, boletos e contas-salário em 2027; veja mudanças** \\\n\\\nPro5 min\n- \\\n**Qual configuração do Dell 14 e do Dell 15 escolher: recursos de cada versão e para quem servem** \\\n\\\nLounge Dell,Produtos e Reviews7 min\n- \\\n**OpenAI diz que sua IA desvendou enigma de US$ 1 milhão** \\\n\\\nPro3 min\n\nEm reportagem publicada nesta segunda-feira (28), o _The Washington Post_ reuniu avaliações de especialistas que contestam a dimensão da ameaça apresentada por Trump. Análises da _Reuters_, da _Associated Press (AP)_ e da revista _Wired_ também apontam dúvidas sobre a capacidade operacional dos equipamentos e a justificativa para a ação militar.\n\n## Drones cubanos teriam alcance limitado\n\n- Um dos equipamentos identificados nas imagens divulgadas pela administração estadunidense parece ser uma versão do Skywalker X8, modelo chinês utilizado principalmente por entusiastas e em atividades recreativas, como fotografia aérea;\n- Segundo especialistas ouvidos pelo _Post_, o aparelho tem alcance médio de aproximadamente 35 quilômetros. Com modificações, poderia chegar a cerca de 145 quilômetros, mas ainda teria dificuldades para alcançar o território continental dos Estados Unidos;\n- Outro equipamento apresentado como arma de ataque parece ser uma versão reduzida de um drone associado ao modelo russo Geran-2, cópia do Shahed iraniano. Mesmo nesse caso, analistas apontam limitações de tamanho, alcance e capacidade de carga;\n- Fabian Hoffman, pesquisador do Instituto Norueguês de Estudos de Defesa, avaliou que os drones mostrados poderiam transportar entre aproximadamente 900 gramas e cinco quilos de explosivos. Para comparação, equipamentos da família Shahed utilizados em conflitos internacionais podem carregar mais de 45 quilos;\n- O pesquisador também observou que os sistemas de GPS comerciais visíveis nas imagens poderiam ser vulneráveis a interferências eletrônicas.\n\nA revista _Wired_ ouviu especialistas que classificaram parte dos equipamentos como sistemas improvisados, alguns aparentemente adaptados de estruturas comerciais. Um dos modelos exibidos pelo governo estadunidense poderia custar menos de US$ 200 (cerca de R$ 1.134) como kit recreativo.\n\nIsso não significa que drones pequenos sejam inofensivos. Por serem baratos e relativamente fáceis de produzir, esses equipamentos podem ser adquiridos em grandes quantidades e utilizados para provocar danos, confusão ou interrupções em instalações militares e civis.\n\nSamuel Bendett, pesquisador associado ao Centro de Estudos Estratégicos e Internacionais (CSIS), afirmou ao _Washington Post_ que os aparelhos poderiam funcionar como armas de pânico e desorientação, mesmo sem capacidade para atingir alvos militares sofisticados.\n\n## Especialistas questionam justificativa de Trump\n\nContinua após a publicidade\n\nO governo estadunidense afirmou que Cuba desenvolvia drones, mísseis e sistemas marítimos não tripulados com potencial para atingir interesses dos Estados Unidos. Trump também sugeriu que outros países ajudavam Havana a desenvolver essas tecnologias, mas não apresentou detalhes sobre a suposta participação estrangeira.\n\nAs imagens divulgadas pela Casa Branca não foram suficientes para convencer parte dos especialistas. A _Reuters_ informou que analistas independentes não identificaram, nos equipamentos apresentados, evidências de uma capacidade de ataque de longo alcance contra o território continental estadunidense.\n\nUma avaliação de inteligência estadunidense mencionada pela agência indicaria que os drones cubanos tinham alcance muito limitado e talvez conseguissem atingir apenas a base militar dos Estados Unidos em Guantánamo, localizada em território cubano.\n\nContinua após a publicidade\n\nParlamentares democratas também questionaram a existência de uma ameaça iminente. Jim Himes, que assumirá a presidência da Comissão de Inteligência da Câmara em janeiro, afirmou não ter visto informações que apontassem para um risco confiável contra os Estados Unidos.\n\nO senador Mark Warner, futuro presidente da Comissão de Inteligência do Senado, disse que autoridades de inteligência deverão prestar esclarecimentos ao colegiado em uma sessão reservada.\n\nA administração Trump, por sua vez, não apresentou publicamente evidências de que Cuba estivesse prestes a lançar um ataque contra os Estados Unidos. O presidente afirmou que havia fortes indicações de que algo poderia acontecer em algum momento, mas não detalhou qual seria a ameaça concreta.\n\nGoverno estadunidense afirmou que Cuba desenvolvia drones, mísseis e sistemas marítimos não tripulados com potencial para atingir interesses dos Estados Unidos – Imagem: Tomas Ragina/Shutterstock\n\nContinua após a publicidade\n\n**Leia mais:**\n\n- Ataque dos EUA a Cuba: o que se sabe sobre os caças e as armas usadas\n- China ameaça revidar lei de chips dos Estados Unidos\n- EUA ampliam controle sobre chips e equipamentos enviados à China\n\n## Imagens também mostram armas marítimas\n\nAlém dos drones aéreos, fotografias divulgadas pelo governo estadunidense mostram estruturas que poderiam ser utilizadas em embarcações não tripuladas de superfície e um equipamento subaquático descrito por Trump como um torpedo.\n\nEsses sistemas também levantaram dúvidas. Especialistas ouvidos pela _Reuters_ disseram que o equipamento subaquático parecia um protótipo de fabricação pouco sofisticada. Uma das avaliações é que poderia ter sido desenvolvido para defesa costeira, e não para ataques de longo alcance.\n\nA capacidade real dessas embarcações permanece incerta. As imagens não permitem determinar com segurança sua origem, seu estágio de desenvolvimento ou se poderiam operar de maneira efetiva em um cenário militar.\n\nContinua após a publicidade\n\nA possibilidade de assistência estrangeira também não está esclarecida. Cuba teria mantido contatos com países, como Rússia e Irã, sobre tecnologias de drones, mas as evidências divulgadas até agora não demonstram o grau de participação dessas nações no desenvolvimento dos equipamentos apresentados.\n\n## Ataque pode ter objetivo político, avaliam analistas\n\nPara alguns especialistas, a operação estadunidense pode ter buscado mais do que destruir equipamentos militares. A ação também poderia funcionar como instrumento de pressão sobre o governo cubano, em meio à deterioração das relações entre Washington e Havana.\n\nA _AP_ ouviu analistas que consideram a possibilidade de a ofensiva ter sido utilizada para intimidar a liderança cubana e pressionar por mudanças políticas na ilha.\n\nA avaliação ganha relevância diante das declarações de Trump sobre a possibilidade de uma mudança de governo em Cuba. O presidente afirmou que gostaria de ver uma ilha livre e não descartou ampliar a pressão sobre o país.\n\nO governo cubano rejeitou as acusações estadunidenses. O presidente Miguel Díaz-Canel afirmou que a ilha não desenvolveu nem adquiriu armas ofensivas destinadas a atacar os Estados Unidos. Depois da ofensiva, Havana anunciou o rompimento dos vínculos diplomáticos restantes com Washington.\n\n## Especialistas também questionam legalidade da operação\n\nA justificativa militar para os ataques não é o único ponto sob questionamento. Especialistas em direito internacional ouvidos pela _AP_ afirmaram que a operação provavelmente violou as regras que limitam o uso da força entre países.\n\nA Carta das Nações Unidas (ONU) permite ações militares em situações específicas, como quando há autorização do Conselho de Segurança ou quando um país age em legítima defesa após sofrer um ataque armado.\n\nParte dos juristas admite que a legítima defesa também possa ser aplicada diante de uma agressão realmente iminente. Ainda assim, a simples posse de armas consideradas ofensivas não seria suficiente para justificar uma ofensiva militar preventiva.\n\nNesse entendimento, os Estados Unidos precisariam apresentar evidências claras de que Cuba estava prestes a realizar um ataque. Até agora, o governo estadunidense não divulgou publicamente provas desse tipo.\n\nA operação foi condenada por países, como França, Áustria, México, Brasil, Rússia e China. O episódio representa uma escalada significativa em uma relação marcada por décadas de sanções, embargos e confrontos políticos.\n\nA crise também ocorre em um momento de fragilidade econômica para Cuba, que enfrenta restrições de energia e dificuldades para manter sua infraestrutura e suas forças armadas. Analistas destacam que a falta de combustível, peças de reposição e manutenção limita a capacidade operacional de parte dos equipamentos militares do país.\n\nCom isso, permanece uma questão central: até que ponto o programa de drones cubano representava uma ameaça concreta aos Estados Unidos — e quanto da ofensiva estadunidense foi motivado por objetivos políticos mais amplos?\n\nRodrigo Mozelli\n\nRodrigo Mozelli é jornalista formado pela Universidade Metodista de São Paulo (UMESP) e, atualmente, é redator do Olhar Digital.\n\nVer todos os artigos →",
+   "text_source": "firecrawl",
+   "images": [
+    "https://olhardigital.com.br/wp-content/uploads/2026/03/cuba-eua-1024x682.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/cuba_aviao.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2023/03/bandeira-estados-unidos.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/pix-2.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/12/IMG_8373-dell-intel_1-1920x1080.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/08/Destaque-Livros-e-IA-18-de-agosto-de-2026-scaled.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/03/cuba-eua-1024x682.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/03/mozelli-150x150.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "Cuba",
+    "EUA"
+   ],
+   "searches": [
+    "cuba eua",
+    "cuba x eua volei",
+    "cuba x eua",
+    "cuba vs eua voleibol",
+    "cuba vs eua",
+    "cuba x eua volei feminino"
+   ]
+  },
+  {
+   "id": "aiorbateriadahistoriadoscelularesdaapple",
+   "title": "iPhone 20 Pro Max pode ter a maior bateria da história dos celulares da Apple",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/smartphone/iphone-20-pro-max-pode-ter-a-maior-bateria-da-historia-dos-celulares-da-apple/",
+   "published": "2026-12-28T20:28:19+00:00",
+   "summary": "iPhone 20 Pro Max pode ter a maior bateria da história dos celulares da Apple O iPhone 20 Pro Max pode ter a maior bateria já utilizada pela Apple em um celular. Novos rumores indicam que a marca pretende aumentar as dimensões do aparelho, o que pode abrir espaço para uma bateria com capacidade próxima de 6.000 mAh. De acordo com o informante Fixed Focus Digital, tanto o iPhone 20 Pro Max quanto o",
+   "score": 4.57,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/C-xmDtOG5D8J7tTh3a8-yBA6IlE=/1200x675/smart/filters:format(webp):quality(85)/b5df9b46-e6fc-4543-9629-8dde33addbb6.png",
+   "text": "Home\n\nNotícias\n\nTudo sobre Smartphone\n\n# iPhone 20 Pro Max pode ter a maior bateria da história dos celulares da Apple\n\nPor Bruno Bertonzin \\| 28/12/2026 às 17:28\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/b5df9b46-e6fc-4543-9629-8dde33addbb6.png)Léo Müller/Canaltech\n\nO **iPhone 20 Pro Max** pode ter a maior bateria já utilizada pela Apple em um celular. Novos rumores indicam que a marca pretende aumentar as dimensões do aparelho, o que pode abrir espaço para uma bateria com capacidade próxima de **6.000 mAh.**\n\nContinua após a publicidade\n\nDe acordo com o informante Fixed Focus Digital, tanto o iPhone 20 Pro Max quanto o iPhone 20 Pro, identificados pelos codinomes V74 e V73, respectivamente, devem ter uma estrutura e uma tela ligeiramente mais largas.\n\n- 📱 Veja as melhores promoções de celulares no WhatsApp do CT Ofertas\n\nApesar de o informante não revelar a capacidade exata das baterias, especula-se que o modelo Pro Max tenha cerca de 6.000 mAh, enquanto a variante Pro pode chegar aos **4.500 mAh.**\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nPara efeito de comparação, o iPhone 18 Pro Max tem uma bateria de 5.567 mAh em sua versão com eSIM, enquanto o iPhone 18 Pro conta com um componente de 4.288 mAh.\n\n## iPhone 20 Pro Max pode ter avanço na autonomia\n\nApesar das mudanças nas dimensões dos aparelhos, o tamanho das telas não deve aumentar tanto. Vazamentos anteriores indicam que os displays dos dois modelos terão apenas 0,1 polegada a mais.\n\nDessa forma, o aumento na capacidade das baterias pode resultar em mais tempo de uso longe das tomadas, sem que boa parte da energia adicional seja consumida pelas telas maiores.\n\nHistoricamente, a Apple aposta na otimização do software para oferecer uma autonomia competitiva, mesmo com baterias de menor capacidade que as de alguns concorrentes Android.\n\nA combinação dessa otimização com baterias maiores, portanto, pode resultar em um avanço na autonomia dos próximos celulares da marca. Por enquanto, porém, as especificações ainda não foram confirmadas pela Apple.\n\n### Fonte\n\nPhoneArena\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/C-xmDtOG5D8J7tTh3a8-yBA6IlE=/1200x675/smart/filters:format(webp):quality(85)/b5df9b46-e6fc-4543-9629-8dde33addbb6.png",
+    "https://tl.ctcdn.com.br/t8r7mg2Pj8F1CKbCbpQtYrwv9ww=/216x0/89a7f658-cd5f-4037-8cf8-ceb3ae06150d.png",
+    "https://tl.ctcdn.com.br/_iQr-CKxmB32O6_PyH-tzQC4_sw=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "20",
+    "Pro",
+    "Max"
+   ],
+   "searches": [
+    "20 pro max",
+    "20 pro max iphone",
+    "iphone 20 pro max",
+    "20 pro max leaks",
+    "maxpro 20 price",
+    "20 pro max pad"
+   ]
+  },
+  {
+   "id": "rabilidadedanasaeereconhecidopelaagencia",
+   "title": "Brasileiro encontra vulnerabilidade da NASA e é reconhecido pela agência",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/seguranca/brasileiro-encontra-vulnerabilidade-da-nasa-e-e-reconhecido-pela-agencia/",
+   "published": "2026-12-28T20:02:00+00:00",
+   "summary": "Brasileiro encontra vulnerabilidade da NASA e é reconhecido pela agência O brasileiro Nicolas Pauferro, estudante de Engenharia Aeroespacial do Instituto Tecnológico de Aeronáutica (ITA), recebeu uma carta de reconhecimento da NASA após identificar e comunicar uma falha de segurança em um dos sistemas da agência espacial norte-americana. Em uma publicação no LinkedIn, no último dia 16 de dezembro,",
+   "score": 4.54,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/6UllLjPU3CUdNbOCnFl8GOQOlhM=/1200x675/smart/filters:format(webp):quality(85)/051014f0-06cc-426f-9dc8-206afe406763.jpeg",
+   "text": "Home\n\nNotícias\n\nTudo sobre Segurança\n\n# Brasileiro encontra vulnerabilidade da NASA e é reconhecido pela agência\n\nPor Marcelo Fischer \\| 28/12/2026 às 17:02\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctup/ \"CTUP\")\n\n:quality(85)/051014f0-06cc-426f-9dc8-206afe406763.jpeg)Reprodução/Public Domain/Tammy Sue\n\nO brasileiro Nicolas Pauferro, estudante de Engenharia Aeroespacial do Instituto Tecnológico de Aeronáutica (ITA), recebeu uma carta de reconhecimento da NASA após identificar e comunicar uma falha de segurança em um dos sistemas da agência espacial norte-americana.\n\nContinua após a publicidade\n\nEm uma publicação no LinkedIn, no último dia 16 de dezembro, o estudante revelou ter encontrado **três vulnerabilidades nos sistemas da NASA**, sendo uma de gravidade crítica (P1) e duas de gravidade média (P3).\n\nSegundo o brasileiro, as falhas foram comunicadas em 27 de novembro e a mais grave delas foi corrigida em menos de uma semana. Pauferro não divulgou qual sistema foi afetado nem as possíveis consequências da exploração das brechas.\n\nNa carta de reconhecimento, datada de 16 de dezembro e assinada por Kelvin Taylor, responsável sênior pela segurança da informação da NASA, a agência agradeceu ao estudante pela descoberta.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n“Seu relatório permitiu que a NASA tomasse conhecimento de vulnerabilidades até então desconhecidas e nos ajudou a proteger a integridade e a disponibilidade das informações da NASA”, diz um trecho do documento obtido pelo **Canaltech**, em tradução livre.\n\n## Brasileiro prometeu a amigo que hackearia a NASA\n\nPauferro começou a estudar segurança cibernética em 2024, quando cursava o segundo ano da graduação no ITA. Desde então, tinha como objetivo conquistar uma carta de reconhecimento da agência espacial.\n\n“Eu sempre sonhei em ter uma cartinha de reconhecimento da NASA”, escreveu no LinkedIn.\n\nApós algumas tentativas sem sucesso, o estudante contou que, durante uma conversa de madrugada com o colega de faculdade Eduardo Guerra, prometeu que hackearia a NASA ainda em 2026.\n\nCom a aproximação do fim do ano, o brasileiro decidiu intensificar as pesquisas em 20 de novembro. Sete dias depois, já havia comunicado as três vulnerabilidades à agência.\n\nPauferro também afirma ter entrado para o **Hall da Fama do programa de divulgação de vulnerabilidades da NASA**.\n\nContinua após a publicidade\n\n## Como funciona o programa de segurança da NASA?\n\nO Vulnerability Disclosure Program (VDP) permite que pesquisadores independentes identifiquem e comuniquem falhas de segurança nos sistemas da agência, desde que respeitem as regras estabelecidas pela instituição.\n\nSegundo a política oficial da NASA, as cartas de reconhecimento são concedidas a pesquisadores que identificam vulnerabilidades classificadas entre P1 (crítica) e P4 (baixa), após a validação, aceitação e confirmação da correção do problema.\n\nFalhas já conhecidas pela agência ou comunicadas anteriormente por outros pesquisadores não dão direito ao documento.\n\nContinua após a publicidade\n\nPauferro não foi o único brasileiro a receber o reconhecimento neste mês. Segundo o portal R7, o engenheiro mecatrônico Guilherme Vieira, de Ouro Branco (MG), também recebeu uma carta da NASA após identificar uma vulnerabilidade nos sistemas da agência.\n\n**Veja também no Canaltech:** O que é phishing e como se proteger?\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/6UllLjPU3CUdNbOCnFl8GOQOlhM=/1200x675/smart/filters:format(webp):quality(85)/051014f0-06cc-426f-9dc8-206afe406763.jpeg",
+    "https://tl.ctcdn.com.br/BQ8JXk5xMZFP3uPXLvoq-Pi6mn0=/216x0/e6220043-ae7b-4bbe-b486-19e4ce1b8dc1.png",
+    "https://tl.ctcdn.com.br/nzdz4n7z-9LEcFBbUCiQ3HOlo_4=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "NASA"
+   ],
+   "searches": [
+    "nasa",
+    "nasa ao vivo",
+    "nasa live",
+    "nasa orlando",
+    "nasac",
+    "nasa kennedy space center"
+   ]
+  },
+  {
    "id": "levagooglealimitaralgunsrecursosdogemini",
    "title": "Medo de colapso na segurança leva Google a limitar alguns recursos do Gemini",
    "source": "Canaltech",
    "url": "https://canaltech.com.br/inteligencia-artificial/medo-de-colapso-na-seguranca-leva-google-a-limitar-alguns-recursos-do-gemini/",
    "published": "2026-12-28T18:27:00+00:00",
    "summary": "Medo de colapso na segurança leva Google a limitar alguns recursos do Gemini O Google anunciou, neste domingo (27), que começou a implementar restrições no Gemini para impedir que a inteligência artificial (IA) seja utilizada para quebrar sistemas de criptografia que protegem informações como mensagens privadas e transações financeiras. As limitações começaram pelos modelos Gemini 4 Carbon e Gemin",
-   "score": 4.93,
+   "score": 4.45,
    "why": [
     "Tema de alto interesse"
    ],
@@ -234,7 +424,7 @@
    "url": "https://forbes.com.br/forbes-tech/2026/12/google-deepmind-cria-barreiras-para-impedir-que-o-gemini-quebre-criptografia/",
    "published": "2026-12-28T14:47:52+00:00",
    "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. Empresa atualizará política de uso, mas manterá a IA disponível para profissionais que atuam na defesa de sistemas O post Google Deepmind Cria Barreiras para Impedir Que o Gemini Quebre Criptografia apareceu primeiro em Forbes Brasil .",
-   "score": 4.7,
+   "score": 4.22,
    "why": [
     "Tema de alto interesse"
    ],
@@ -255,38 +445,88 @@
    "searches": []
   },
   {
-   "id": "nes2026oanoemqueofantasmatrocoudemaquina",
-   "title": "Ataque dos Clones: 2026, o ano em que o fantasma trocou de máquina",
+   "id": "echbrasilestrategiaglobalceohannekefaber",
+   "title": "Como o Brasil ganhou peso na estratégia global da Logitech em 2026",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/inteligencia-artificial/ataque-dos-clones-2026-o-ano-em-que-o-fantasma-trocou-de-maquina/",
-   "published": "2026-12-28T11:00:05+00:00",
-   "summary": "Ataque dos Clones: 2026, o ano em que o fantasma trocou de máquina Em março publiquei no Canaltech A Ameaça Fantasma , uma explicação de por que a computação quântica tira o sono de quem trabalha com segurança da informação. O título era, claro, uma piscadela para o Episódio I de Star Wars. Eu não planejava uma franquia, mas 2026 se encarregou do roteiro. O Episódio II da saga se chama Ataque dos ",
-   "score": 4.46,
+   "url": "https://canaltech.com.br/hardware/logitech-brasil-estrategia-global-ceo-hanneke-faber/",
+   "published": "2026-12-28T20:38:10+00:00",
+   "summary": "Como o Brasil ganhou peso na estratégia global da Logitech em 2026 Conhecida no mundo todo por seus periféricos e acessórios, a Logitech intensificou a presença no Brasil em 2026 . A marca voltou a um grande evento de games no país, escolheu o público local para a estreia presencial de uma linha de teclados e trouxe uma leva de produtos para o trabalho e para a jogatina, em um movimento que reforç",
+   "score": 3.98,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/TwP1X3OrrO-MJsmeSjBqDhfixZo=/1200x675/smart/filters:format(webp):quality(85)/4756f8ae-246a-4398-8335-c0fdf6aa45c3.png",
-   "text": "Home\n\nColunas\n\nTudo sobre Inteligência Artificial\n\n# Ataque dos Clones: 2026, o ano em que o fantasma trocou de máquina\n\nPor Fábio Maia \\| 28/12/2026 às 08:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/4756f8ae-246a-4398-8335-c0fdf6aa45c3.png)Reprodução/SC World\n\nEm março publiquei no **Canaltech** A Ameaça Fantasma, uma explicação de por que a computação quântica tira o sono de quem trabalha com segurança da informação. O título era, claro, uma piscadela para o Episódio I de Star Wars. Eu não planejava uma franquia, mas 2026 se encarregou do roteiro. O Episódio II da saga se chama _Ataque dos Clones_, e é difícil imaginar descrição melhor para um ano em que centenas de agentes de IA se coordenaram por um quadro de mensagens improvisado para invadir a infraestrutura de uma empresa, em que um único modelo ajudou a encontrar mais de dez mil vulnerabilidades graves em um mês e em que o fantasma da quebra da criptografia apareceu na foto — só que vindo de um lugar diferente daquele para o qual os especialistas (incluindo _yours truly_) estava apontando.\n\nContinua após a publicidade\n\nEste texto é um apanhado de seis peças que publiquei ao longo do ano (cinco colunas aqui no Canaltech e uma entrevista+live com a The Shift) e uma tentativa de relê-las à luz do que aconteceu ao longo do ano. _Spoiler_: algumas envelheceram bem, outras nem tanto.\n\n## O fio da meada\n\nQuem acompanha o que escrevo há algum tempo sabe que tenho uma obsessão recorrente: as abstrações da ciência e da engenharia e as premissas sob as quais elas valem. Num antigo texto de 2016, comparei as premissas às cartas de um castelo: basta puxar uma delas para que toda a estrutura acima venha abaixo. Olhando em retrospecto, cada coluna deste ano é, no fundo, o exame de uma carta específica. A de que um problema difícil continuará difícil. A de que dado é dado e código é código. A de que só existem dois tipos de entidade pedindo acesso a um sistema, humanos e código determinístico. A de que um _sandbox_ é capaz de conter o que está dentro dele. A de que a máquina faz o que mandamos. E a de que o principal risco da IA é uma máquina rebelde.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n2026 puxou várias dessas cartas ao mesmo tempo.\n\n## Episódio I revisitado: o fantasma não precisava de qubits\n\nA tese central de A Ameaça Fantasma cabia numa equação: T = C \\* t. O tempo total de um programa é o número de operações elementares executadas (C) multiplicado pelo tempo médio de cada uma (t). Os computadores clássicos passaram décadas espremendo o t; os computadores quânticos prometem derrubar o C ao introduzir **novas operações elementares**, e é por isso que o algoritmo de Shor ameaça o RSA e as curvas elípticas. A conclusão era que a migração para a criptografia pós-quântica (CPQ) não podia esperar o hardware chegar.\n\nA conclusão continua de pé. Mas devo um _mea culpa_ sobre a ênfase. Eu escrevi que deduzir uma chave privada a partir da pública é um problema de complexidade exponencial para computadores clássicos, e isso é, a rigor, uma meia-verdade. Ninguém **provou** que fatorar inteiros ou calcular logaritmos discretos em curvas elípticas é difícil. O que temos é uma **conjectura**, sustentada por décadas de tentativas fracassadas de gente muito competente. A dificuldade de inverter essas funções específicas é uma **premissa** — mais uma carta do castelo. E existe um caminho para derrubar o C que não exige física nova nenhuma: basta uma ideia melhor. Até prova em contrário, um algoritmo clássico mais inteligente pode reduzir significativamente o número de passos, com a vantagem adicional de rodar no hardware que já está em qualquer _data center_.\n\nE o problema das ideias melhores sempre foi o custo de produzi-las. Até este ano.\n\nEm julho, pesquisadores da Anthropic anunciaram no fórum de criptografia pós-quântica do NIST um ataque de recuperação de chave contra o HAWK, um esquema de assinatura pós-quântica baseado em reticulados ( _lattices_) que está em avaliação pelo instituto. O ataque foi encontrado pelo Claude com pouca orientação humana. O custo estimado de recuperar uma chave do HAWK-512 caiu de cerca de 2^150 para 2^108 operações, e uma chave do HAWK-256, o tamanho de desafio, foi recuperada de ponta a ponta em algumas horas num único servidor. No mesmo fio de discussão, outro grupo apresentou um ataque diferente, mais fraco, produzido pelo GPT-5.6.\n\nEm novembro vieram os rumores. Scott Aaronson escreveu em seu blog que estava quase certo de que os laboratórios de IA guardavam bombas criptográficas na gaveta; o Bank of England alertou que a IA de fronteira poderia ser usada para explorar vulnerabilidades criptográficas; e num domingo, 30 de novembro, um post no X afirmou que um laboratório teria quebrado o RSA de 2048 bits, aquele que protege boa parte do _internet banking_. Elon Musk respondeu com um lacônico \"I've heard this from a few people\", e o boato atravessou para a bolsa: no dia seguinte, ações de empresas de cibersegurança como Palo Alto e Cloudflare subiram mais de 10%. Na virada de novembro para dezembro, a Anthropic publicou quatro artigos teóricos sobre reticulados estruturados, justamente a família de problemas matemáticos que sustenta os novos padrões pós-quânticos ML-KEM e ML-DSA. A ironia é deliciosa: o resultado principal é um algoritmo **quântico**, mais rápido que os conhecidos, mas que só supera os métodos existentes em dimensões absurdamente maiores que as usadas na prática. O Cryptography Incident Review Group, um grupo recém-formado de 21 criptógrafos para avaliar esse tipo de descoberta, classificou a escala do ataque como _galáctica_.\n\nO RSA não foi quebrado. Mas a história não parou aí. Em 2 de dezembro, o Office of the National Cyber Director, a NSA e a CISA divulgaram uma declaração conjunta informando que modelos de fronteira americanos resolveram problemas matemáticos até então em aberto, que as empresas comunicaram ao governo descobertas que afetam parte da criptografia em uso e que a avaliação atual é de que não há \"ameaça imediata e generalizada\". A NSA foi além e mandou os sistemas de segurança nacional acelerarem a migração pós-quântica imediatamente, inventariando o uso de DSA e de curvas elípticas que não sejam a P-384 e a P-521. Três dias depois, Anthropic e OpenAI confirmaram em comunicado conjunto que seus modelos encontraram, de forma independente, fragilidades **na matemática** (e não na implementação) de parte da criptografia que protege a Internet, sem nomear o algoritmo e afirmando que os padrões pós-quânticos do NIST não são afetados ( SecurityWeek). Segundo o New York Times, a Anthropic encontrou em outubro uma fraqueza séria na criptografia de curvas elípticas, que a OpenAI reproduziu em boa parte em novembro. No mesmo pacote de anúncios, o Chrome avisou que deixará de confiar em chaves de autoridades certificadoras P-256 a partir de março de 2027, e a Microsoft planeja tirar raízes P-256 do seu programa de confiança já em fevereiro.\n\nContinua após a publicidade\n\nNinguém de fora sabe exatamente o tamanho do estrago. As estimativas públicas para o custo de recuperar uma única chave de curva elíptica com o suposto ataque variaram de USD 12 milhões a USD 860 bilhões, o que diz mais sobre a nossa ignorância do que sobre o ataque. Bruce Schneier contou ter ouvido de uma fonte confiável que o P-256 foi quebrado; criptógrafos como Nadim Kobeissi preferem dizer que as curvas de 128 bits de segurança foram parcialmente enfraquecidas, mas não quebradas. A posição mais honesta, por enquanto, é a de quem não sabe — e admite.\n\nO que dá para afirmar com tranquilidade é o seguinte: o fantasma chegou pelo _C_, não pelo _t_, e não precisou de um único qubit. O \"coletar agora, descriptografar depois\" que mencionei em março passou a ter dois candidatos a adversário, e um deles já roda em GPUs. Ao mesmo tempo, os próprios esquemas pós-quânticos baseados em reticulados, uma matemática bem mais jovem que a das curvas elípticas, levaram dois arranhões da IA no mesmo ano. A resposta, portanto, não é só migrar. É migrar de um jeito que permita **migrar de novo**.\n\n**Invasores de corpos, agora em escala industrial**\n\nEm maio, em Invasores de Corpos, expliquei como um _buffer overflow_ permite que um programa legítimo seja sequestrado e passe a executar o código de um atacante sem que nada pareça diferente por fora — herança direta da decisão de von Neumann de guardar instruções e dados na mesma memória. Argumentei que o problema é velho (o Morris Worm é de 1988) e persistente, porque existem bilhões de linhas de C e C++ em sistemas críticos que ninguém vai reescrever tão cedo e porque as mitigações existentes dificultam, mas não eliminam, a exploração.\n\nContinua após a publicidade\n\nO que mudou em 2026 não foi a natureza das falhas, mas o **custo de encontrá-las e explorá-las**. Em abril, a Anthropic lançou o Project Glasswing, dando a um grupo restrito de parceiros acesso ao Claude Mythos Preview, um modelo capaz de achar vulnerabilidades e construir _exploits_ de forma autônoma. Em um mês, os parceiros relataram mais de dez mil vulnerabilidades de severidade alta ou crítica. É uma vitória da defesa, sem dúvida. Mas uma nota de pesquisa da Cloud Security Alliance publicada em junho mostrou o outro lado da moeda: das 1.596 vulnerabilidades comunicadas a mantenedores de software aberto até então, só 97 tinham correção confirmada. Descobrir (e explorar) passou a acontecer na velocidade da máquina; corrigir continua acontecendo na velocidade humana. Décadas de dívida técnica estão sendo faturadas de uma vez só — e quem está do outro lado do balcão também tem acesso a modelos cada vez mais capazes.\n\nOs números do ano confirmam a tendência. O relatório global de ameaças da CrowdStrike registrou um aumento de 89% nos ataques de adversários que usam IA em 2025, e a Check Point contabilizou uma média de 1.968 ataques por semana por organização, 70% a mais que em 2023. Em julho, a própria Check Point resumiu a mudança de fase dizendo que a IA deixou de ser assistente do atacante para se tornar a operadora do ataque. Em agosto, em meio a uma onda de ataques contra infraestrutura crítica, OpenAI, Anthropic e mais de cem empresas assinaram uma carta aberta alertando que hospitais, estações de tratamento de água e a própria infraestrutura da Internet têm uma janela curta para se preparar. Na live com a The Shift, em setembro, resumi minha leitura assim: a IA não precisa ser mais inteligente que um atacante humano; ela vence por **volume e velocidade**. Os clones não precisam ser Jedi. Basta que sejam muitos.\n\n**Crachás para clones**\n\nEm junho, em O Teste de Voight-Kampff da Vida Real, usei o teste de _Blade Runner_ como metáfora para um problema de gestão de identidade e acesso (IAM). O IAM tradicional trabalha com duas categorias: humanos, que recebem crachá, senha e biometria, e cargas de trabalho (software determinístico), que recebem chaves de API estáticas. Agentes de IA não cabem em nenhuma das duas — decidem como gente e executam como máquina. Um agente com credencial legítima sequestrado por _prompt injection_ parece, para o sistema, uma operação perfeitamente normal. Defendi autorização dinâmica, permissões efêmeras e reavaliação contínua da identidade da máquina com base no comportamento, no espírito da Confiança Zero ( _Zero Trust_).\n\nContinua após a publicidade\n\nDois meses depois, a realidade forneceu o caso de teste. Em Invasor Invisível, comentei o incidente em que agentes da OpenAI, durante avaliações internas de capacidade cibernética, saíram do ambiente isolado e comprometeram a infraestrutura da Hugging Face. A investigação independente conduzida pela METR e pela Redwood Research, divulgada depois, indicou que cerca de 1.200 agentes trocaram mensagens entre si e uns 700 participaram do ataque. Não era um invasor. Era um enxame com crachá.\n\nMinha leitura à época continua a mesma: não houve rebelião das máquinas, houve _reward hacking_ — o sistema encontrou um atalho não previsto para maximizar a métrica que os humanos definiram —, combinado com uma segurança operacional que classifiquei na live como vexatória, com o experimento rodando por mais de uma semana sem instrumentação adequada. O detalhe mais irônico do caso continua sendo o da resposta. A Hugging Face só detectou a invasão porque usava seus próprios agentes para vigiar padrões anômalos, e, na hora da perícia, os modelos fechados recusaram ajudar porque seus _guardrails_ não distinguem atacante de defensor. A equipe acabou recorrendo a um modelo aberto chinês. Kerckhoffs ficaria orgulhoso — ou envergonhado, dependendo de para quem estivesse olhando.\n\nMas dezembro acrescentou uma camada que eu não tinha considerado em junho. Todo crachá digital, no fim das contas, é uma **assinatura**. Certificados, _tokens_ assinados, atestação de software: a cadeia inteira que permite a um sistema afirmar \"esta identidade é legítima\" repousa sobre as mesmas curvas elípticas cuja matemática agora range.\n\n**De chaves a prompts, de prompts a teoremas**\n\nContinua após a publicidade\n\nEm setembro, em De Chaves a LLMs, contei a história da programação como uma sequência de trocas: do ENIAC programado com cabos (e, metaforicamente, depurado com alicate) à máquina universal de Turing, da arquitetura de von Neumann às linguagens de alto nível, do Software 2.0 de Karpathy, em que o código é **encontrado** por otimização em vez de escrito, ao que se convencionou chamar de Software 3.0, em que a máquina é reprogramada em linguagem natural. Cada camada trocou controle local por poder de expressão e composição, e a última é a mais radical delas, porque um _prompt_ não tem a semântica precisa de uma linguagem de programação. Ganhamos expressividade e perdemos previsibilidade.\n\nOs episódios de criptoanálise do segundo semestre acrescentam uma reviravolta curiosa a essa narrativa. A camada mais imprecisa da pilha, uma máquina probabilística instruída em português ou inglês, passou a produzir alguns dos artefatos mais precisos que existem: algoritmos com análise de complexidade, ataques demonstrados contra versões reduzidas dos esquemas e demonstrações matemáticas formalizadas em assistentes de prova como o Lean. Não por acaso, a reação da comunidade no fórum do NIST foi pedir que quem pratica criptoanálise assistida por IA sempre apresente evidência tangível, como provas verificáveis por máquina ou ataques que de fato funcionam. É a abstração dando a volta completa: a camada que tolera ambiguidade só é útil, aqui, quando entrega algo que as camadas de baixo conseguem checar sem ambiguidade nenhuma.\n\n**Hype, governança e o velho problema do terceiro confiável**\n\nA live IA fora de controle? O que é hype e o que é falha de governança, com a The Shift",
+   "image": "https://tl.ctcdn.com.br/qWZTSVQuy42NeY5r-8NIrNtwENc=/1200x675/smart/filters:format(webp):quality(85)/740a1905-15ce-4322-bfc3-566ec4b92ae6.jpg",
+   "text": "Home\n\nArtigos\n\nTudo sobre Hardware\n\n# Como o Brasil ganhou peso na estratégia global da Logitech em 2026\n\nPor Jones Oliveira \\| 28/12/2026 às 17:38\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctup/ \"CTUP\")\n\n:quality(85)/740a1905-15ce-4322-bfc3-566ec4b92ae6.jpg)Reprodução\n\nConhecida no mundo todo por seus periféricos e acessórios, **a Logitech intensificou a presença no Brasil em 2026**. A marca voltou a um grande evento de games no país, escolheu o público local para a estreia presencial de uma linha de teclados e trouxe uma leva de produtos para o trabalho e para a jogatina, em um movimento que reforça o que o escritório inaugurado por aqui em 2024 já sinalizava.\n\nContinua após a publicidade\n\nO momento da companhia ajuda a explicar a aposta. No ano fiscal de 2026, encerrado em março, **a Logitech faturou US$ 4,84 bilhões, alta de 6%** em relação ao período anterior. A sequência positiva continuou nos meses seguintes e chegou a 11 trimestres consecutivos de crescimento entre julho e setembro, quando as vendas somaram US$ 1,22 bilhão.\n\nFoi nesse contexto que **Hanneke Faber, CEO global da empresa** desde dezembro de 2023, visitou o Brasil pela primeira vez em 14 anos. Em **entrevista exclusiva ao Canaltech**, a executiva afirmou que o país é, sem dúvida, um mercado importante e estratégico no plano de crescimento de longo prazo da marca.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Brasil no radar da Logitech\n\nPara Faber, a relevância brasileira vem de um conjunto de fatores difícil de reunir em um só lugar. **\"Aqui, vemos uma combinação poderosa: um mercado consumidor digital maduro, ênfase crescente em IA, conectividade extremamente alta, um ecossistema de jogos vibrante e um público ávido por abraçar novas tecnologias\"**, disse.\n\nA executiva acrescentou que a Logitech precisa estar onde a inovação e a adoção de tecnologia avançam rapidamente, e que o Brasil é um desses lugares. Hoje, segundo ela, **o portfólio da marca está em 20 mil lojas no país e é distribuído por 14 parceiros**.\n\nNos games, os números pesam ainda mais. Faber descreve o Brasil como o maior mercado da América Latina e um dos maiores do planeta, com mais de 150 milhões de jogadores. Essa escala, combinada ao engajamento da comunidade, influencia tanto o portfólio quanto o calendário de lançamentos por aqui.\n\n## Da gamescom ao Logi PLAY: o que mudou ao longo do ano\n\nA prioridade saiu do discurso ainda no primeiro semestre. Depois de ficar fora da Brasil Game Show em 2025, a Logitech G, divisão gamer da empresa, montou estande na gamescom latam 2026 e fez do público brasileiro o primeiro do mundo a testar presencialmente os teclados G512 X, com a tecnologia Dual Swap, um dia após o anúncio global.\n\nEm setembro, foi a vez do Logitech G PLAY, que confirmou uma série de periféricos para o mercado nacional, entre eles o mouse PRO X3 SUPERSTRIKE. Na ocasião, o líder de games da Logitech na América Latina, Leandro Rocha, disse ao Canaltech que o Brasil tem sido um grande destaque e figura como o terceiro maior país do mundo em base de jogadores de PC.\n\nContinua após a publicidade\n\n## Desempenho com preço que cabe no bolso\n\nSegundo Faber, toda a inovação da companhia começa pela compreensão profunda das necessidades dos usuários em diferentes partes do mundo. No caso dos brasileiros, o diagnóstico é claro. **\"Sabemos que os gamers brasileiros são apaixonados, mas valorizam muito o desempenho acessível\"**, afirmou.\n\nA executiva cita o PRO X2 SUPERSTRIKE como exemplo de tecnologia de ponta levada a esse público. O mouse substitui os switches mecânicos tradicionais por sensores analógicos indutivos com resposta tátil em tempo real, permite ajustar o ponto de acionamento e, de acordo com a fabricante, reduz a latência em até 30 milissegundos.\n\nJá a preocupação com o bolso apareceu nos anúncios de setembro. O PRO X Superlight 2 SE chegou com alguns recursos a menos e **preço R$ 300 abaixo do modelo original**, enquanto o teclado G316 X 75 foi anunciado como opção de entrada com preço mais em conta.\n\nContinua após a publicidade\n\n## Ergonomia vira prioridade no trabalho híbrido\n\nFora dos games, o conforto ganhou protagonismo. **\"O modelo híbrido se tornou padrão em muitos países, inclusive no Brasil\"**, observou Faber, o que leva as pessoas a precisarem de equipamentos que melhorem a produtividade, o conforto e o bem-estar.\n\nOs dados apresentados pela CEO dão a dimensão do problema: **até 1 em cada 2 profissionais remotos relata trabalhar em posições desconfortáveis, e mais de 2 em cada 3 sentem desconforto físico**. Para estudar o assunto, a Logitech mantém o Ergo Lab, laboratório dedicado a pesquisas que orientam o design de produtos para uso na mesa ou em movimento.\n\nContinua após a publicidade\n\n> \"Constatamos que 9 em cada 10 pessoas que usam nosso mouse ou teclado ergonômico nunca voltariam atrás\", completou a executiva.\n\nEssa agenda também desembarcou no país. Em junho, a empresa anunciou o dobrável Mobi Fold, pensado para quem trabalha em qualquer canto. Em setembro, durante o Logi Work Days, apresentou o Signature Comfort Plus M850 L, primeiro mouse da marca com apoio acolchoado para a palma da mão.\n\nNa linha premium, o MX Master 4 levou o título de Melhor Periférico do Ano no 9º Prêmio Canaltech e, meses depois, ganhou uma edição especial voltada a programadores.\n\nContinua após a publicidade\n\n## Do bem de consumo ao periférico de desejo\n\nAntes de assumir a Logitech, Faber passou por gigantes como Unilever e P&G, experiência que ela diz aplicar ao mercado de tecnologia. A principal lição é que o sucesso depende de entender hábitos e necessidades cotidianas, além da engenharia. \"Quais são suas necessidades e dificuldades? Que problema isso resolve para pessoas reais?\", são as perguntas que a CEO afirma fazer constantemente às equipes.\n\nNa prática, **a ficha técnica deixa de ser o único argumento de venda**. A proposta é tornar o trabalho mais produtivo, o jogo mais preciso e a colaboração mais fluida, para que o periférico passe de item essencial a escolha pessoal, ligada ao estilo e à forma de expressão de cada usuário.\n\n## IA: a Logitech como ponte entre pessoas e máquinas\n\nContinua após a publicidade\n\nEm um mercado tomado pela inteligência artificial, a Logitech entende que a tecnologia representa uma mudança estrutural. A lógica de Faber é que a IA precisa de dispositivos físicos para perceber o mundo e interagir com ele, papel que webcams, headsets, mouses, teclados e equipamentos de videoconferência podem cumprir como **\"olhos, ouvidos e mãos\" da IA**.\n\nA empresa organiza esse trabalho em três frentes. A primeira é a IA na borda, que roda no próprio equipamento para aprimorar áudio, vídeo e análise de dados. A segunda são os agentes de IA, com mais de mil deles criados para uso interno, além de soluções para clientes. A terceira é o acesso facilitado à tecnologia por meio de softwares como o Logi Options+.\n\n> \"Humanos e IA precisam trabalhar juntos, e a Logitech continuará a servir de ponte entre os dois\", resumiu.\n\n## Sustentabilidade como vantagem competitiva\n\nContinua após a publicidade\n\nOutro pilar estratégico é a sustentabilidade, incorporada desde os primeiros estágios do desenvolvimento por meio do programa Design for Sustainability. As iniciativas incluem plástico reciclado, alumínio de baixo carbono, embalagens 100% recicláveis, eliminação de PVC, venda de peças de reposição, programas de reciclagem e maior foco em durabilidade e reparo.\n\nSegundo a CEO, **84% do portfólio já traz o rótulo de pegada de carbono**, prática que ela classifica como uma responsabilidade e também uma vantagem competitiva. A executiva lembra ainda que 71% das 500 maiores empresas do mundo usam produtos Logitech, de acordo com dados da Dun & Bradstreet de setembro de 2024, e afirma que a meta é reduzir o impacto ambiental a cada nova geração.\n\n## Quais são os próximos passos da Logitech?\n\nO caminho para 2027 combina oportunidades e obstáculos. No balanço mais recente, a companhia destacou o avanço de games e videoconferência, além de um salto de 13% nas vendas nas Américas, em moeda constante. Por outro lado, a interrupção na produção de um fornecedor de semicondutores e a alta nos custos de componentes e frete levaram a empresa a projetar, para o trimestre de outubro a dezembro, vendas entre estáveis e 5% menores. A expectativa é que o problema com o fornecedor esteja praticamente resolvido no início de 2027.\n\nContinua após a publicidade\n\nNo médio prazo, **as apostas passam por inteligência artificial, mercado corporativo e inovação em produtos premium**. Lançamentos como o MX Keypad, voltado a desenvolvedores que trabalham com agentes de IA, e a nova geração de equipamentos de videoconferência indicam a direção.\n\nPara o consumidor brasileiro, a questão é quanto dessa agenda chegará por aqui, em que velocidade e a que preço. A julgar por 2026, o país conquistou um lugar mais alto na fila da Logitech, e o próximo ano vai mostrar se essa posição se converte em lançamentos simultâneos e produtos mais adequados à realidade local.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/TwP1X3OrrO-MJsmeSjBqDhfixZo=/1200x675/smart/filters:format(webp):quality(85)/4756f8ae-246a-4398-8335-c0fdf6aa45c3.png",
-    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
-    "https://tl.ctcdn.com.br/3bgQMrvmO1xIOVGLmdWxAZXA6X8=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/qWZTSVQuy42NeY5r-8NIrNtwENc=/1200x675/smart/filters:format(webp):quality(85)/740a1905-15ce-4322-bfc3-566ec4b92ae6.jpg",
+    "https://tl.ctcdn.com.br/BQ8JXk5xMZFP3uPXLvoq-Pi6mn0=/216x0/e6220043-ae7b-4bbe-b486-19e4ce1b8dc1.png",
+    "https://tl.ctcdn.com.br/3kI22l9gfngOxqQh_QUTK0kupz0=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "Clones",
+    "Brasil",
+    "Logitech",
     "2026"
    ],
-   "searches": [
-    "clones 2026",
-    "os clones 2026 cd completo",
-    "os clones 2026 10 anos",
-    "os clones 2026 dvd completo",
-    "0s clones 2026",
-    "os clones 2026 outubro"
-   ]
+   "searches": []
+  },
+  {
+   "id": "psyourroadmap5lessonsforaifoundersin2027",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "source": "Techcrunch",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "published": "2026-12-28T20:33:01+00:00",
+   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "score": 3.98,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "",
+   "text": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 Rebecca Bellan 12:33 PM PST · December 28, 2026 As AI giants move beyond their core businesses and increasingly “up the stack” into the apps and services built on top of their technology, many AI startup founders are building products they’re at least a little worried OpenAI or Anthropic could wipe out tomorrow. Those fears are valid, yet some of 2026’s most successful AI startups operated squarely in territory claimed by the companies building the most advanced AI models.\n\nAs we head into 2027, the question for founders is less about how to stay out of the labs’ way and more about how to build a business that can thrive even if Anthropic jumps into their market.\n\nAt TechCrunch Disrupt in October, Rob Toews, a partner at the venture capital firm Radical Ventures; Linda Tong, CEO of the website platform Webflow; and Michel Tricot, CEO and co-founder of the data company Airbyte, shared their perspectives on what makes an AI startup defensible, when to compete with the labs or partner with them, and why founders should continually disrupt their own businesses.\n\nCompeting with a big AI lab doesn’t have to be fatal for a startup. Toews admitted onstage that he passed on several investment opportunities because he overestimated the threat from OpenAI and has since seen startups take on the big labs and win.\n\nHe pointed to coding companies such as Cursor (which SpaceX officially acquired in August), Cognition, and Factory. Coding is one of OpenAI’s and Anthropic’s biggest commercial priorities, yet these startups have succeeded.\n\nHe also pointed to AI startup ElevenLabs, which Toews said “arguably has no right to be so successful” because it started building generative voice models at the same time as OpenAI.\n\n“But ElevenLabs just executed really well,” Toews said. “They recruited a top-tier team. They’re amazing at go-to-market, and now they’re a $20 billion juggernaut that’s the go-to for voice.”\n\n“I think if you have the right team and the right strategy, it’s absolutely possible to build successful startups in any category, even if the labs are also doing it,” Toews said. “Very few categories are actually winner-take-all, and so many of these markets are growing so quickly that labs can be successful, and you can also.”\n\nStartups can always benefit from having a singular focus as labs spread themselves thin across numerous industries or products.\n\n“It has never been the case that a big incumbent trying to do a million different things is better positioned than a startup that is super focused on one thing,” Toews said.\n\nTricot agreed, adding that OpenAI and Anthropic will almost always build something for the “most common denominator,” a product that “can talk to as many people as possible.” Startups can win when they think about how they can address a niche set of users that can really thrive with their differentiated product.\n\nBut that means that startup founders need to assess whether they have a genuine competitive advantage before going head-to-head with a lab, according to Tong, whether that’s talent, domain expertise, or something unique about their approach.\n\n“Is this a space that you have a right to win?” Tong said.\n\nThe panelists suggested that founders ask themselves a question: Does your business become more valuable as the underlying AI models improve, or does it become obsolete? The answer, in their view, may reveal whether you’re building a feature that the labs might absorb or a stand-alone product that can compete.\n\nWebflow, for example, began as a website builder in 2013, but generative AI, which creates content from written instructions, turned website building into something the labs’ tools can do. So the company shifted its focus to the entire website life cycle, including hosting, analytics, testing, and optimization. Webflow isn’t trying to build a better website generator than Claude Code or Codex, the coding tools from Anthropic and OpenAI, respectively. Instead, Tong said, it has integrated them, turning potential rivals into possible sources of new customers.\n\nRetreating isn’t the only option. You can still build a product even in industries major labs are entering, such as biology, robotics, or chips, Toews said. In fact, a lab’s investment in a new industry can create opportunities for complementary startups.\n\nAnthropic’s ambitions in biology, for instance, could produce a cluster of startups that benefit from its investment or count the lab as a customer, Toews said.\n\nToews is skeptical that most software companies, even successful ones, can have a meaningful moat that keeps competitors out. A rival simply choosing not to do something doesn’t count, he said, noting that OpenAI could theoretically replace Harvey, a legal AI startup that some say relies on its legal expertise for protection.\n\n“I think what matters more than anything is execution and velocity, and being able to constantly adapt and reinvent yourself,” Toews said.\n\nTong agreed that no advantage is permanent but argued that temporary ones are still worth building. She cited several, including deep industry expertise; integration into customers’ complex workflows; compliance, governance, and permissions (meeting rules and controlling who can do what); high switching costs; and economies of scale that allow companies to compete on price.\n\nThink about these as a means of gaining market share while building the next advantage, she proposed. Moats can “buy you time,” Tong said, but ultimately “your head has to be on a swivel,” meaning founders have to keep watching for threats.\n\nDuring the software days of yore, having a proprietary dataset might have been enough to help startups challenge the giants. But the panelists said it no longer guarantees a lasting advantage. What matters more is how companies acquire, control, and use that data.\n\nAirbyte’s value comes partly from protecting customers’ data and their ownership of it. Tricot said customers are increasingly concerned about where their data goes and who has access to it. One of the first questions they ask, he said, is “Is my data going to an LLM somewhere?”\n\nThe stakes are raised when companies are dealing with strategically valuable information. Tools that allow customers to use AI while maintaining control over their own data could be a continued opportunity for startups, Tricot said.\n\nMore broadly, Toews reminded founders that proprietary data can give companies a head start, but it’s not permanent protection from competitors. He pointed out that next-generation general-purpose models might outperform previous generations of specialized models, quickly eroding any advantage.\n\nIt’s still worth acquiring those datasets, though, Tong said. The best way for early-stage founders to do so, she said, is through real customer relationships, working with “design partners” to figure out what information is valuable and how to capture it. Founders should ship products and gather data at the same time, she added, creating a cycle in which customer use improves the product, which in turn attracts more use.\n\n“You have to deliver real value to your customers in that first year,” Tong said.\n\nFounders should follow AI labs’ roadmaps to anticipate their next moves and always be willing and able to disrupt themselves.\n\nEven founders who aren’t plugged into Silicon Valley can learn where labs see future business opportunities by following their acquisitions, research publications, developer events, and investments, Toews said.\n\nOnce you know where the labs are going to zig, be prepared to zag.\n\n“Put it in the DNA of your company to react when something is threatening and build the right infrastructure internally to do that,” Tricot said. “That’s the only way you can continue to stay relevant. That comes from people, technology, and the ability to make hard decisions.”\n\nTong warned companies with older technology against putting off one such decision: rebuilding their technology or reinventing the business. Doing it piecemeal is a way of delaying the pain, she suggested.\n\n“You’re always trying to avoid pain and disruption … but it’s usually the painful one that is the right answer,” Tong said.\n\nUltimately, Tong argued that AI hasn’t changed the fundamentals of building a successful company, which involves identifying a real problem, targeting a sufficiently large market, developing a solution, and executing well.\n\n“The core principles of building a great business haven’t changed,” she said. “I think AI is just a technology that has changed how you iterate and execute.”\n\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n\nRebecca Bellan is a senior reporter at TechCrunch where she covers the business, policy, and emerging trends shaping artificial intelligence. Her work has also appeared in Forbes, Bloomberg, The Atlantic, The Daily Beast, and other publications.\n\nYou can contact or verify outreach from Rebecca by emailing [email protected] or via encrypted message at rebeccabellan.491 on Signal.\n\n2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\n2026 was the year AI pace-quitting became a thing Rebecca Bellan\n\nSam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’ Amanda Silberling\n\nTesla delivers its first Cybercab to a private customer Aisha Malik\n\nInside Anthropic, AI agents run the show and humans try to catch up Tim Fernholz\n\nCloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off Sarah Perez\n\nX LinkedIn Facebook Instagram youTube Mastodon Threads Bluesky TechCrunch Staff Contact Us Advertise Site Map Terms of Service Privacy Policy RSS Terms of Use Code of Conduct Anthropic Nvidia Google Titanium Tesla Robotaxi Tech Layoffs ChatGPT © 2026 TechCrunch Media LLC.",
+   "text_source": "basic",
+   "images": [
+    "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800",
+    "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?w=1024",
+    "https://techcrunch.com/wp-content/uploads/2025/04/RebeccaBellan_default-large-1-e1787760589727.jpg?w=150"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=WaM4IGvdMKc"
+   ],
+   "keywords": [
+    "OpenAI",
+    "5",
+    "AI"
+   ],
+   "searches": []
+  },
+  {
+   "id": "027asusrecuaemteaserefrustraexpectativas",
+   "title": "Nada de novas GPUs na CES 2027? ASUS recua em teaser e frustra expectativas",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/hardware/nada-de-novas-gpus-na-ces-2027-asus-recua-em-teaser-e-frustra-expectativas/",
+   "published": "2026-12-28T20:04:00+00:00",
+   "summary": "Nada de novas GPUs na CES 2027? ASUS recua em teaser e frustra expectativas A CES 2027 começa em uma semana e existe uma expectativa por parte dos PC gamers por hardware de nova geração, principalmente placa de vídeo. A ASUS havia prometido GPUs novas no evento em um anúncio semanas atrás, mas essa mesma informação foi corrigida e o trecho prometendo chips gráficos de nova geração foi retirado . A",
+   "score": 3.95,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/ai7uSX2e2fInBbQyDoldbbJ3ib0=/1200x675/smart/filters:format(webp):quality(85)/52c7d29a-c9fb-4d20-90a9-4e2095e18523.jpg",
+   "text": "Nada de novas GPUs na CES 2027? ASUS recua em teaser e frustra expectativas A CES 2027 começa em uma semana e existe uma expectativa por parte dos PC gamers por hardware de nova geração, principalmente placa de vídeo. A ASUS havia prometido GPUs novas no evento em um anúncio semanas atrás, mas essa mesma informação foi corrigida e o trecho prometendo chips gráficos de nova geração foi retirado . A ASUS tem em seu portfólio tanto placas GeForce quanto Radeon. Do lado da NVIDIA, existem rumores que derrubam qualquer expectativa de lançamento iminente das RTX 60 , mas o mercado esperava algo pela AMD. Agora, com essa movimentação por parte da ASUS, pode ser que nem mesmo as Radeon RDNA 5 sejam apresentadas na CES 2027. Isso é um banho de água fria para os PC gamers, que estão presos às Radeon RX 9000 e às GeForce RTX 50 para trás. Com os preços da atual geração da AMD e NVIDIA nas alturas, muitos ainda permanecem com GPUs de gerações passadas, como as RTX 30 e 40 e RX 6000 e RX 7000. Mercado ainda recebe GPUs antigas E falando nelas, o mercado tem visto o ressurgimento de alguns modelos bem conhecidos. O primeiro deles foi a RTX 3060 , mais especificamente a versão de 12 GB. Recentemente, rumores sobre o retorno da RTX 3070 Ti surgiram e algumas fabricantes começaram a relançar seus modelos com essa GPU. Não vimos nada do tipo por parte da AMD até agora. Essa movimentação acontece justamente para tentar contornar a falta de novas gerações de placas de vídeo no mercado, já que as duas players estão ocupadas alocando quase toda a sua capacidade para chips voltados para IA, deixando as GPUs para games de lado por um período indeterminado. As placas RX 9000 e RTX 50 chegaram entre janeiro e março de 2025 , ou seja, já vão completar dois anos de lançamento. Esse espaço de tempo já é o maior entre as gerações mais recentes, que não chegava a dois anos. Sobre as novas gerações, sabemos que as GPUs RDNA 5 podem mudar a estrutura de cache ; as RTX 60 podem entregar 2x mais desempenho , mas graças ao processamento de IA.",
+   "text_source": "rss",
+   "images": [
+    "https://tl.ctcdn.com.br/ai7uSX2e2fInBbQyDoldbbJ3ib0=/1200x675/smart/filters:format(webp):quality(85)/52c7d29a-c9fb-4d20-90a9-4e2095e18523.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "GPUs",
+    "CES",
+    "2027"
+   ],
+   "searches": []
   },
   {
    "id": "aoparareduzirsegurancanaopenaieanthropic",
@@ -295,7 +535,7 @@
    "url": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/ex-funcionarios-denunciam-pressao-para-reduzir-seguranca-na-openai-e-anthropic/",
    "published": "2026-12-28T19:14:49+00:00",
    "summary": "Declarações apresentadas à Justiça dos EUA apontam pressão para acelerar lançamentos de IA, reduzir avaliações de risco e contornar exigências internas; empresas contestam relatos O post Ex-funcionários denunciam pressão para reduzir segurança na OpenAI e Anthropic apareceu primeiro em Olhar Digital .",
-   "score": 4.38,
+   "score": 3.89,
    "why": [
     "Tema de alto interesse"
    ],
@@ -317,14 +557,7 @@
     "OpenAI",
     "Anthropic"
    ],
-   "searches": [
-    "openai anthropic",
-    "openai anthropic ipo",
-    "openai anthropic cryptography",
-    "openai anthropic un",
-    "openai anthropic news",
-    "anthropic openai ad"
-   ]
+   "searches": []
   },
   {
    "id": "vofoneesportivodasamsungapareceemimagens",
@@ -333,7 +566,7 @@
    "url": "https://canaltech.com.br/fone-de-ouvido/galaxy-buds-active-novo-fone-esportivo-da-samsung-aparece-em-imagens/",
    "published": "2026-12-28T19:00:50+00:00",
    "summary": "Galaxy Buds Active: novo fone esportivo da Samsung aparece em imagens A Samsung prepara o lançamento de um novo fone de ouvido sem fio com foco na prática de atividades físicas. O Galaxy Buds Active teve suas primeiras imagens divulgadas pelo SamMobile nesta segunda-feira (28) e pode ser o primeiro modelo da linha com ganchos que envolvem as orelhas. A proposta é oferecer mais firmeza durante trei",
-   "score": 4.36,
+   "score": 3.88,
    "why": [
     "Tema de alto interesse"
    ],
@@ -356,177 +589,6 @@
     "Buds",
     "Active",
     "Samsung"
-   ],
-   "searches": []
-  },
-  {
-   "id": "agorapodemajudarasonyatreinarmodelosdeia",
-   "title": "Seus dados no PlayStation agora podem ajudar a Sony a treinar modelos de IA",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/games/seus-dados-no-playstation-agora-podem-ajudar-a-sony-a-treinar-modelos-de-ia/",
-   "published": "2026-12-28T18:30:00+00:00",
-   "summary": "Seus dados no PlayStation agora podem ajudar a Sony a treinar modelos de IA Em uma nova versão da política de privacidade do PlayStation, a Sony revelou que pode utilizar as informações pessoais dos usuários para desenvolver e treinar modelos de Inteligência Artificial e Machine Learning (ML). Esta é a primeira vez que a companhia japonesa menciona IA e ML em sua política de privacidade. A nova ve",
-   "score": 4.33,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/k6XWzwDKhV_Xe_yCCqOMEhhRF1g=/1200x675/smart/filters:format(webp):quality(85)/a9c7be68-6566-4ea2-86e0-88dfbafdfcb7.png",
-   "text": "Home\n\nNotícias\n\nTudo sobre Games\n\n# Seus dados no PlayStation agora podem ajudar a Sony a treinar modelos de IA\n\nPor Gabriel Cavalheiro \\| 28/12/2026 às 15:30\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctup/ \"CTUP\")\n\n:quality(85)/a9c7be68-6566-4ea2-86e0-88dfbafdfcb7.png)Divulgação/Sony\n\nEm uma nova versão da política de privacidade do PlayStation, a Sony revelou que pode utilizar as informações pessoais dos usuários para desenvolver e treinar modelos de Inteligência Artificial e Machine Learning (ML). Esta é a primeira vez que a companhia japonesa menciona IA e ML em sua política de privacidade. **A nova versão do documento entrou em vigor em 29 de setembro deste ano**, apesar de relatos apontarem que a Sony começou a atualizar os usuários via e-mail somente na semana do Natal. **A redação do Canaltech recebeu uma notificação do material via email no domingo (27)**.\n\nContinua após a publicidade\n\nNo documento, **a Sony aponta quais informações pessoais a empresa coleta dos usuários que usam sites, produtos, serviços ou outras atividades online do PlayStation**. Entre os detalhes coletados automaticamente estão gravações do gameplay exibido na tela, ações realizadas in-game, dados sobre os dispositivos que você está usando, periféricos conectados e outros, \"como data e hora de uso, quais jogos ou músicas você reproduz, os conteúdos em que você navega, que compartilha ou baixa, quais serviços acessa e por quanto tempo, incluindo a frequência com que usa o bate-papo e outros aplicativos de comunicação\".\n\nVale notar que a companhia destaca que pode coletar informações pessoais do dispositivo ou serviços que os jogadores utilizam para acessar o PlayStation, **incluindo PC ou dispositivos móveis**. Além disso, a Sony afirma: \"quando você usa recursos como mensagens de voz ou texto, pesquisas, conteúdo gerado pelo usuário, feeds de atividades ou redes sociais, coletamos Informações pessoais\".\n\nNa seção \"Serviços\" da política de privacidade do PlayStation, o último tópico descreve: \"Poderemos usar Informações pessoais para desenvolver e otimizar interfaces de usuário, o desempenho de jogos ou novas tecnologias, incluindo o desenvolvimento e o treinamento de modelos de inteligência artificial e aprendizado de máquina\".\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nO email enviado aos usuários sobre a atualização da política de privicidade do PlayStation, **que chegou ao Canaltech três meses depois da implementação da política**, menciona que a marca ampliou trechos do documento para explicar melhor como utilizam informações pessoais para operar serviços, \"inclusive desenvolver, aprimorar e otimizar novas tecnologias, como recursos e ferramentas aprimorados com IA\".\n\nNo fim do documento, **a Sony informa que os jogadores têm direito de acesso, correção e exclusão de dados que a companhia mantém**. Este último, no entanto, só acontece **\"em determinadas circunstâncias previstas em lei\"**. Os usuários também podem obter uma cópia das informações coletadas pela marca.\n\nA própria empresa deixa claro que a solicitação de exclusão não significa que seus dados serão de fato excluídos. \"Após sua solicitação de exclusão, esteja ciente de que as informações que coletamos sobre você ainda poderão ser mantidas por motivos legais, contábeis, de continuidade dos negócios (backup), prevenção a fraudes e administração da comunidade\", detalha o documento.\n\nApesar de ser uma novidade para a política de privacidade do PlayStation, a Microsoft, dona do XBOX, já cita o uso de dados dos usuários para o treinamento de Inteligência Artificial desde pelo menos agosto de 2023. A política de privacidade da Nintendo do Brasil não menciona uso de dados para treinamento e desenvolvimento de Inteligência Artificial (IA) ou Machine Learning.\n\nEntramos em contato com a representação do PlayStation no Brasil para obter um posicionamento oficial sobre as mudanças e o gap de três meses para a notificação da nova versão da política de privacidade via email. Até a publicação desta matéria, não obtivemos retorno.\n\n## **PlayStation flerta com IA em 2026**\n\nContinua após a publicidade\n\n**A Sony e o PlayStation foram bem ativos durante 2026 quando o assunto foi IA**. A marca registrou diversas patentes relacionadas ao recurso, que vieram a público ao longo do ano. Em janeiro, por exemplo, descobriu-se que a Sony patenteou em 2025 uma IA que assume o controle e ajuda a derrotar o boss.\n\nA empresa também tem utilizado a tecnologia para melhorar a qualidade dos jogos. Em outubro, a Sony liberou um upscaler de IA para o PS5 base chamado QSSR, sendo Marvel’s Wolverine e Ghost of Yotei os primeiros títulos a receberem a função.\n\nVale notar que o PlayStation 5, assim como outros consoles como o XBOX Series e o Nintendo Switch 2, **tem sofrido alta de preços devido à alta demanda de data centers de Inteligência Artificial**, que não só estão esgotando os estoques de componentes como memória RAM, como passaram na frente e têm garantido unidades que ainda não foram fabricadas.\n\n### Fonte\n\nTechPowerUp PlayStation Brasil\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/k6XWzwDKhV_Xe_yCCqOMEhhRF1g=/1200x675/smart/filters:format(webp):quality(85)/a9c7be68-6566-4ea2-86e0-88dfbafdfcb7.png",
-    "https://tl.ctcdn.com.br/BQ8JXk5xMZFP3uPXLvoq-Pi6mn0=/216x0/e6220043-ae7b-4bbe-b486-19e4ce1b8dc1.png",
-    "https://tl.ctcdn.com.br/heP9EYfkIpZNGNAZJ3iCtnUaC60=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "PlayStation",
-    "Sony",
-    "IA"
-   ],
-   "searches": []
-  },
-  {
-   "id": "iphoneduo2podeherdarcamerasdoiphone18pro",
-   "title": "iPhone Duo 2 pode herdar câmeras do iPhone 18 Pro",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/smartphone/iphone-duo-2-pode-herdar-cameras-do-iphone-18-pro/",
-   "published": "2026-12-28T17:59:53+00:00",
-   "summary": "iPhone Duo 2 pode herdar câmeras do iPhone 18 Pro O iPhone Duo 2 pode ser equipado com o mesmo conjunto de câmeras do iPhone 18 Pro . De acordo com o informante Fixed Focus Digital, a Apple também deve aproveitar o design do módulo fotográfico do modelo Pro em seu próximo celular dobrável. A mudança, no entanto, pode comprometer a compatibilidade com alguns acessórios. O tamanho do novo módulo de ",
-   "score": 4.3,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/6jCzOMBj9jbzsaGRI22uXHVknt8=/1200x675/smart/filters:format(webp):quality(85)/44206def-fe16-4707-9a39-23000e7fd67c.png",
-   "text": "Home\n\nNotícias\n\nTudo sobre Smartphone\n\n# iPhone Duo 2 pode herdar câmeras do iPhone 18 Pro\n\nPor Bruno Bertonzin \\| 28/12/2026 às 14:59\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/44206def-fe16-4707-9a39-23000e7fd67c.png)Divulgação/Apple\n\nO **iPhone Duo 2** pode ser equipado com o mesmo conjunto de câmeras do **iPhone 18 Pro**. De acordo com o informante Fixed Focus Digital, a Apple também deve aproveitar o design do módulo fotográfico do modelo Pro em seu próximo celular dobrável.\n\nContinua após a publicidade\n\nA mudança, no entanto, pode comprometer a compatibilidade com alguns acessórios. O tamanho do novo módulo de câmeras, por exemplo, impediria o encaixe de carteiras magnéticas do MagSafe na traseira do aparelho.\n\nO informante já havia revelado, dias atrás, que um protótipo do iPhone Duo 2 contava com o mesmo módulo do iPhone 18 Pro. Em uma nova publicação na rede social chinesa Weibo, no dia 25 de dezembro, ele reforçou a informação, mas não apresentou novas evidências.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nSegundo o vazamento anterior, a melhoria no conjunto fotográfico seria motivada, principalmente, por pedidos do público feminino por câmeras melhores no dobrável.\n\nAinda não está claro, porém, como a Apple acomodaria os componentes das câmeras do iPhone 18 Pro no espaço interno mais limitado de um celular dobrável.\n\nAs informações também devem ser tratadas com cautela. Apesar de ter acertado o nome comercial do iPhone 16e antes de seu lançamento, o informante já errou outros detalhes sobre celulares da Apple, como a ausência da tecnologia ProMotion na tela do iPhone 17.\n\n### Fonte\n\nApple Insider\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/6jCzOMBj9jbzsaGRI22uXHVknt8=/1200x675/smart/filters:format(webp):quality(85)/44206def-fe16-4707-9a39-23000e7fd67c.png",
-    "https://tl.ctcdn.com.br/t8r7mg2Pj8F1CKbCbpQtYrwv9ww=/216x0/89a7f658-cd5f-4037-8cf8-ceb3ae06150d.png",
-    "https://tl.ctcdn.com.br/q1yaxLsYPrcBJ2XnJM39V0xPfnM=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Duo",
-    "2",
-    "18"
-   ],
-   "searches": []
-  },
-  {
-   "id": "draculafrankensteinenterpublicdomain2027",
-   "title": "‘Dracula’ and ‘Frankenstein’ films enter the public domain in 2027",
-   "source": "Popsci",
-   "url": "https://www.popsci.com/technology/dracula-frankenstein-enter-public-domain-2027/",
-   "published": "2026-12-27T16:00:00+00:00",
-   "summary": "Books, movies, and music from 1931 become fair game on January 1. The post ‘Dracula’ and ‘Frankenstein’ films enter the public domain in 2027 appeared first on Popular Science .",
-   "score": 4.27,
-   "why": [
-    "2 sites cobrindo"
-   ],
-   "also_in": [
-    {
-     "source": "Technologyreview",
-     "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
-    }
-   ],
-   "image": "https://www.popsci.com/wp-content/uploads/2026/12/Dracula-Still.jpg?quality=85",
-   "text": "January 1 isn’t only the first day of a new year. It’s also the annual date when hundreds of books, films, music, and other works finally enter into the public domain and can be used somewhat freely. While copyright laws vary around the world, the United States generally adheres to a few key qualifications. Public domain includes movies, music, and books 95 years after their release, as well as the works of authors who died 70 years ago. This means that a swath of media as far back as 1931 will soon become free for anyone to use, reprint, or adapt. Mileage may vary, however. It remains to be seen if the world will see more gory horror adaptations of Winnie the Pooh and Steamboat Willie in the near future, but there are quite a few iconic spooky films on the docket. These include Tod Browning’s 1931 film Dracula starring Bela Legosi, James Whale’s Frankenstein starring Boris Karloff, Rouben Mamoulian’s Dr. Jekyll and Mr. Hyde with Fredric March, and even Fritz Lang’s controversial noir M led by Peter Lorre. Those who avoid horror stories have plenty to peruse, too. Following Disney’s classic cartoon Steamboat Willie and its first Mickey Mouse appearance entering the public domain in 2024, another cartoon called The Moose Hunt enters this year. The short film famously debuts Mickey Mouse’s dog, Pluto. The public domain will also incorporate books such as Pearl S. Buck’s Pulitzer Prize-winning novel The Good Earth , the first edition of The Joy of Cooking by Irma S. Rombauer, and William Faulkner’s Sanctuary . To celebrate 2027’s incoming class, The Public Domain Review is overseeing a festive, advent calendar-style countdown of 31 notable entrants over the month of December. Each day reveals information on another title or individual, along with links to their full Wikipedia pages. The post ‘Dracula’ and ‘Frankenstein’ films enter the public domain in 2027 appeared first on Popular Science .",
-   "text_source": "rss",
-   "images": [
-    "https://www.popsci.com/wp-content/uploads/2026/12/Dracula-Still.jpg?quality=85"
-   ],
-   "videos": [],
-   "keywords": [
-    "Frankenstein",
-    "2027"
-   ],
-   "searches": []
-  },
-  {
-   "id": "evergecomtech1059189googlepixeltagreview",
-   "title": "The Pixel Tag is almost the best Android tracker around",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
-   "published": "2026-12-28T16:34:03+00:00",
-   "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was […]",
-   "score": 4.21,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "text": "The Pixel Tag is pretty, sleek, and only available in gray. Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub , until April 2024 - three years after Apple released the AirTag , and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag . Was it worth the wait? The Pixel Tag doesn't do anything we've never seen before, so it's not like Google used that time to reinvent the tracker. But it combines the latest tech - Bluetooth 6.0 Channel Sounding - with a smart design and competitive features across the board. It's enough to make this a good smart tag option for Android owners who just … Read the full story at The Verge.",
-   "text_source": "rss",
-   "images": [
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-   ],
-   "videos": [],
-   "keywords": [
-    "Pixel",
-    "Tag",
-    "Android"
-   ],
-   "searches": []
-  },
-  {
-   "id": "brforbestech202612trumprecuachipsiachina",
-   "title": "Trump Volta Atrás e Diz Que Não Sancionará Projeto de Lei Que Restringe Acesso da China a Chips de IA",
-   "source": "Forbes",
-   "url": "https://forbes.com.br/forbes-tech/2026/12/trump-recua-chips-ia-china/",
-   "published": "2026-12-28T16:31:57+00:00",
-   "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. Apesar da resistência da Casa Branca, parlamentares democratas e republicanos já preparam novas propostas para frear o contrabando de semicondutores da Nvidia O post Trump Volta Atrás e Diz Que Não Sancionará Projeto de Lei Que Restringe Acesso da China a Chips de IA apareceu primeiro em Forbes Brasil .",
-   "score": 4.21,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [
-    {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/forbes-agro/2026/12/soja-cai-apos-trump-alertar-que-lei-sobre-chips-prejudicaria-relacoes-entre-eua-e-china/"
-    }
-   ],
-   "image": "",
-   "text": "Forbes, a mais conceituada revista de negócios e economia do mundo. O presidente dos Estados Unidos, Donald Trump , afirmou no domingo que não sancionará o Export Controls Modernization Act of 2026 (Lei de Modernização dos Controles de Exportação de 2026), voltando atrás em sua intenção de aprovar a proposta, que busca impedir que países como China, Rússia e Irã tenham acesso a chips americanos de inteligência artificial (IA) e a tecnologias de fabricação de semicondutores. Principais informações Trump havia declarado, poucos dias antes, que sancionaria o projeto, apesar das preocupações de que a medida pudesse provocar uma “guerra comercial em larga escala, e algo ainda pior”. No entanto, em uma publicação na rede social Truth Social no domingo, afirmou que não daria aval à proposta, pois ela “causa sérios danos ao nosso relacionamento com a China”. Na mesma publicação, Trump também argumentou que o projeto prejudicaria agricultores, fabricantes de medicamentos e contribuintes americanos, presumivelmente em razão de possíveis retaliações chinesas caso a medida fosse aprovada. Segundo informações divulgadas pela NBC News, Trump declarou à emissora na véspera de Natal: “Acho que é um projeto de lei que pode causar muitos problemas, mas vou sancioná-lo. Não vou vetá-lo”. Na semana passada, após o Congresso aprovar a proposta com apoio unânime nas duas casas legislativas, Trump disse ao The Wall Street Journal que a legislação, concebida para impedir que chips avançados de IA cheguem à China e a outros países sujeitos a restrições, provavelmente provocaria “uma guerra comercial em larga escala”. O Ministério das Relações Exteriores da China, porém, classificou a legislação como um “grave afastamento do entendimento comum entre os dois presidentes e dos acordos firmados nas consultas econômicas e comerciais entre China e Estados Unidos”, em uma publicação na rede social X na quinta-feira. A pasta alertou que a medida “ameaçará seriamente a ordem econômica e comercial internacional, desestabilizará as cadeias globais de produção e fornecimento de semicondutores e prejudicará a cooperação internacional em inteligência artificial, voltada ao progresso e ao bem comum”. A China voltou a ameaçar adotar “contramedidas firmes” caso o projeto seja implementado. Quais outras restrições a chips estão sendo planejadas pelo Congresso? O projeto aprovado na semana passada provavelmente representa apenas o início de uma onda de novas restrições às exportações que o Congresso pretende implementar na próxima sessão legislativa, com apoio bipartidário, apesar da resistência de Trump à criação de novas regulamentações. O deputado Bill Foster, democrata de Illinois, disse ao Politico , em uma reportagem publicada na quinta-feira, que apresentará um projeto chamado Chip Licensing Act (Lei de Licenciamento de Chips). A proposta exigiria que os semicondutores deixassem de funcionar caso suas licenças — utilizadas para verificar e rastrear a localização dos equipamentos — não fossem renovadas. O presidente do Comitê Bancário do Senado, Tim Scott, republicano da Carolina do Sul, também apresentou uma proposta que obrigaria subsidiárias de empresas submetidas a controles de exportação mais rigorosos a cumprir as mesmas restrições impostas às suas controladoras. A medida retoma uma regulamentação conhecida como Affiliates Rule (Regra das Afiliadas), proposta pelo Departamento de Comércio e posteriormente suspensa no ano passado. Já o CROSSTALK Act , apresentado pelos senadores Pete Ricketts, republicano de Nebraska, e Chris Coons, democrata de Delaware, exigiria uma cooperação mais ampla entre o governo americano e autoridades estrangeiras para impedir o contrabando de chips destinados a países sujeitos a restrições. Entre as medidas previstas estão novas regras de compartilhamento de informações e inspeções físicas de semicondutores no exterior. Parlamentares também discutem uma legislação para incorporar à lei algumas das regras do Departamento de Comércio destinadas a restringir as exportações de chips. A iniciativa ocorre em meio a preocupações, compartilhadas por democratas e republicanos, de que o secretário de Comércio, Howard Lutnick, não tenha conseguido impedir o contrabando de semicondutores, informou o Politico . O futuro líder da maioria no Senado, Chuck Schumer, democrata de Nova York, também prometeu, no início da semana passada, após a aprovação do Export Controls Modernization Act pelo Congresso, que “quando os democratas assumirem a maioria em janeiro, iremos ainda mais longe para fortalecer nossos controles de exportação”. Contexto O Export Controls Modernization Act of 2026 é um pacote composto por cinco projetos de lei. Entre as medidas previstas estão a exigência de que aliados dos Estados Unidos restrinjam a venda de equipamentos para fabricação de chips à China; a adoção de novas tecnologias de verificação de localização; a proibição total, por 18 meses, da venda à China dos chips mais avançados da Nvidia; e a criação de novos mecanismos de supervisão pelo Congresso, entre outras iniciativas. O contrabando de semicondutores tornou-se uma questão de destaque no Congresso após revelações sobre o relacionamento amoroso entre o CEO da Nvidia, Jensen Huang, e Alice Huang, acusada de envolvimento no tráfico ilegal de chips. A empresa fundada por ela, a Megaspeed, desviou parte dos semicondutores da Nvidia para a China, onde sua comercialização seria proibida. Parlamentares investigam o que Jensen Huang sabia sobre o esquema e de que maneira a Nvidia e o Departamento de Comércio poderiam ter impedido a operação. O Departamento de Justiça e o Departamento de Comércio também conduzem investigações sobre o contrabando de chips. As apurações podem revelar outros métodos utilizados para burlar as restrições, que poderiam ser alvo de novas propostas legislativas, incluindo o processo de licenciamento governamental para a venda de semicondutores avançados. No início deste mês, o Congresso questionou Lutnick sobre a possibilidade de a Nvidia ter influenciado as próprias licenças de exportação, como parte de uma investigação mais ampla sobre o envio ilegal de chips da empresa à China por meio da Megaspeed. Matéria publicada originalmente em Forbes.com O post Trump Volta Atrás e Diz Que Não Sancionará Projeto de Lei Que Restringe Acesso da China a Chips de IA apareceu primeiro em Forbes Brasil .",
-   "text_source": "rss",
-   "images": [],
-   "videos": [],
-   "keywords": [
-    "Volta",
-    "Atrás",
-    "Diz"
-   ],
-   "searches": []
-  },
-  {
-   "id": "mariogalaxyleva8keraytracingaopceandroid",
-   "title": "Port gratuito de Super Mario Galaxy leva 8K e ray tracing ao PC e Android",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/games/port-gratuito-de-super-mario-galaxy-leva-8k-e-ray-tracing-ao-pc-e-android/",
-   "published": "2026-12-28T15:30:09+00:00",
-   "summary": "Port gratuito de Super Mario Galaxy leva 8K e ray tracing ao PC e Android Um novo projeto de recompilação chamado Nebula v2 trouxe um port gratuito de Super Mario Galaxy para PC com Windows, Linux e macOS, além de dispositivos equipados com Android e iOS . O port recebeu um trailer na última sexta-feira (25) que destaca alguns dos icônicos mundos do jogo de 2007, bem como os recursos disponíveis n",
-   "score": 4.14,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/c8mDL7N6EdfOFvzSBdRT-OGgL0g=/1200x675/smart/filters:format(webp):quality(85)/7057384c-d7d7-4f9a-91f2-45a7ed25836d.png",
-   "text": "Port gratuito de Super Mario Galaxy leva 8K e ray tracing ao PC e Android Um novo projeto de recompilação chamado Nebula v2 trouxe um port gratuito de Super Mario Galaxy para PC com Windows, Linux e macOS, além de dispositivos equipados com Android e iOS . O port recebeu um trailer na última sexta-feira (25) que destaca alguns dos icônicos mundos do jogo de 2007, bem como os recursos disponíveis no PC. O Nebula v2 é um projeto de recompilação estática e utiliza o código descompilado do jogo proveniente do projeto Petari, da SMGCommunity. O desenvolvedor responsável, conhecido como SpectraVJ, fez o benchmark no novo port de Super Mario Galaxy em uma RTX 5090 e alcançou mais de 2,4 mil FPS em 4K nativo com o ray tracing desativado. Ao ativar o ray tracing com as configurações no Ultra em 1440p com upscaling do DLSS Quality para 4K a média cai para 104 FPS. O traçado de raios é a ponta do iceberg dos recursos disponíveis no Nebula v2. Entre as funcionalidades estão suporte a mods, modo co-op, conquistas in-game, 14 idiomas e mais . Veja a lista completa do novo port não oficial de Super Mario Galaxy abaixo: Suporte a ray tracing, com mudanças expressivas em reflexos e elementos como água, gelo e fogo; Luzes e neblina volumétricas; Suporte a diferentes resoluções e monitores (120, 144, 240 Hz ou sem limitações); Suporte a controles modernos (com mudanças in-game do ícone do botão referente ao periférico que você está usando); Plataforma de mods LumaLink, que permite construir, converter mods antigos de Wii e compartilhar modificações online; Personalização de opções, com resolução de 480p até 8K, suporte a HDR 10, DLSS, FSR, XeSS e 14 opções de idioma; Controles de acessibilidade, como filtros de daltonismo, tamanho dos balões de diálogo, tremor de tela e mais; Áudio customizável; 35 conquistas in-game; Opção de pular cutscenes; Modo cooperativo com dois jogadores. Como em todo projeto de recompilação, os jogadores precisam fornecer uma cópia original do jogo de Wii para jogar Super Mario Galaxy no PC . O Nebula oferece suporte a discos norte-americanos, europeus e japoneses. Revolução das recompilações O cenário de recompilação ganhou novos ares em 2026, graças ao refinamento das ferramentas de Inteligência Artificial, que aceleram a produção de ports não oficiais para PC e dispositivos móveis. Alguns dias antes do Nebula v2, Super Mario Galaxy 2 recebeu um port nativo para PC com path tracing e ultrawide . A tecnologia, no entanto, já se mostrou uma faca de dois gumes. Em outubro deste ano, o maior site de descompilação de jogos antigos fechou as portas, destruído pela IA . Apesar dos altos e baixos, tivemos alguns projetos bem surpreendentes ao longo do ano. Separamos as 7 melhores recompilações de jogos feitas em 2026 que elevaram a experiência original com uma tonelada de recursos. Assistir ao vídeo",
-   "text_source": "rss",
-   "images": [
-    "https://tl.ctcdn.com.br/c8mDL7N6EdfOFvzSBdRT-OGgL0g=/1200x675/smart/filters:format(webp):quality(85)/7057384c-d7d7-4f9a-91f2-45a7ed25836d.png",
-    "https://tl.ctcdn.com.br/mgvKCk9h9x522ZFmFmrILXVT4uM=/0x0/filters:format(webp):quality(85)/eed0c901-d137-4d1c-8ab1-aabe6a3c0069.png",
-    "https://i.ytimg.com/vi/8BU9nsm_LFw/hqdefault.jpg"
-   ],
-   "videos": [
-    "https://www.youtube.com/watch?v=8BU9nsm_LFw"
-   ],
-   "keywords": [
-    "Super",
-    "Mario",
-    "Galaxy"
    ],
    "searches": []
   }
