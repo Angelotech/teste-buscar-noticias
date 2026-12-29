@@ -1,51 +1,51 @@
 {
- "generated_at": "2026-12-29T03:19:46.342718+00:00",
+ "generated_at": "2026-12-29T16:53:19.163324+00:00",
  "trends": [
   {
-   "term": "que lua estamos hoje",
+   "term": "luighi",
+   "traffic": 200
+  },
+  {
+   "term": "rio atmosférico",
+   "traffic": 200
+  },
+  {
+   "term": "ghost of yotei pc",
+   "traffic": 200
+  },
+  {
+   "term": "caixão",
+   "traffic": 200
+  },
+  {
+   "term": "minha casa, minha vida",
+   "traffic": 200
+  },
+  {
+   "term": "rodovia presidente dutra",
+   "traffic": 200
+  },
+  {
+   "term": "gasolina",
    "traffic": 100
   },
   {
-   "term": "nuggets x timberwolves",
+   "term": "al ain",
    "traffic": 200
   },
   {
-   "term": "brandon williams",
+   "term": "jaú",
    "traffic": 200
   },
   {
-   "term": "devin booker",
-   "traffic": 500
-  },
-  {
-   "term": "novela quem ama cuida",
-   "traffic": 1000
-  },
-  {
-   "term": "ana de armas",
-   "traffic": 200
-  },
-  {
-   "term": "afogamento",
-   "traffic": 500
-  },
-  {
-   "term": "james bond",
-   "traffic": 500
-  },
-  {
-   "term": "chrystian barletta",
-   "traffic": 200
-  },
-  {
-   "term": "br-290",
-   "traffic": 1000
+   "term": "rossano maranhão",
+   "traffic": 2000
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 305,
-  "used_today": 5,
+  "used": 312,
+  "used_today": 12,
   "daily_allowance": 166
  },
  "sources": [
@@ -70,25 +70,25 @@
   {
    "name": "The Verge",
    "feed": "https://www.theverge.com/rss/index.xml",
-   "count": 6,
+   "count": 7,
    "ok": true
   },
   {
    "name": "Ars Technica",
    "feed": "https://feeds.arstechnica.com/arstechnica/index",
-   "count": 7,
+   "count": 9,
    "ok": true
   },
   {
    "name": "ScienceDaily",
    "feed": "https://www.sciencedaily.com/rss/top/technology.xml",
-   "count": 4,
+   "count": 5,
    "ok": true
   },
   {
    "name": "Popsci",
    "feed": "https://www.popsci.com/feed/",
-   "count": 11,
+   "count": 13,
    "ok": true
   },
   {
@@ -106,13 +106,13 @@
   {
    "name": "Techcrunch",
    "feed": "https://techcrunch.com/feed/",
-   "count": 17,
+   "count": 20,
    "ok": true
   },
   {
    "name": "Technologyreview",
    "feed": "https://www.technologyreview.com/feed",
-   "count": 2,
+   "count": 4,
    "ok": true
   },
   {
@@ -149,50 +149,222 @@
  "manual": [],
  "stories": [
   {
-   "id": "olesobrechipseequipamentosenviadosachina",
-   "title": "EUA ampliam controle sobre chips e equipamentos enviados à China",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/28/pro/eua-ampliam-controle-sobre-chips-e-equipamentos-enviados-a-china/",
-   "published": "2026-12-28T23:19:02+00:00",
-   "summary": "Projeto aprovado pelo Congresso estadunidense prevê rastreamento de processadores de IA, mais poder de fiscalização para parlamentares e restrições a fornecedores estrangeiros; Trump deixará texto virar lei sem assiná-lo O post EUA ampliam controle sobre chips e equipamentos enviados à China apareceu primeiro em Olhar Digital .",
-   "score": 6.45,
+   "id": "casquedevemdeixaragasolinamaiscaraem2027",
+   "title": "Entenda as mudanças que devem deixar a gasolina mais cara em 2027",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/carros/entenda-as-mudancas-que-devem-deixar-a-gasolina-mais-cara-em-2027/",
+   "published": "2026-12-29T16:30:08+00:00",
+   "summary": "Entenda as mudanças que devem deixar a gasolina mais cara em 2027 Encher o tanque nos postos brasileiros deve pesar mais no bolso nos primeiros meses de 2027 . O Governo Federal planeja reduzir a desoneração da gasolina pura de R$ 0,89 para R$ 0,79 por litro a partir de 1º de janeiro, medida que deve ser oficializada por decreto até o fim de dezembro. A medida vem em resposta à alta internacional ",
+   "score": 8.98,
    "why": [
-    "2 sites cobrindo",
-    "Tema de alto interesse"
+    "Em alta no Google: gasolina"
    ],
-   "also_in": [
-    {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/forbes-agro/2026/12/soja-cai-apos-trump-alertar-que-lei-sobre-chips-prejudicaria-relacoes-entre-eua-e-china/"
-    }
-   ],
-   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/chips-eua-2-1024x682.jpg",
-   "text": "# EUA ampliam controle sobre chips e equipamentos enviados à China\n\nTudo sobre China\n\nver mais\n\nTudo sobre Estados Unidos\n\nver mais\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nOs Estados Unidos estão prestes a ampliar significativamente o controle sobre a exportação de chips avançados e equipamentos usados na fabricação de semicondutores. A nova legislação, aprovada sem votos contrários no Congresso, busca dificultar o acesso da China a tecnologias consideradas estratégicas por Washington e fechar brechas que permitem a empresas chinesas utilizar capacidade computacional sujeita a restrições.\n\nContinua após a publicidade\n\nO presidente Donald Trump afirmou, em 27 de dezembro, que permitirá que o projeto se torne lei sem assiná-lo. A decisão representa uma mudança de posição: três dias antes, ele havia dito que assinaria a proposta. Trump argumentou que as medidas podem prejudicar as relações comerciais com Pequim e reduzir a dependência chinesa da tecnologia estadunidense.\n\nO pacote, chamado _Export Controls Modernization Act of 2026_, reúne medidas que ampliam a supervisão do Congresso sobre as exportações, exigem mecanismos para rastrear chips avançados e pressionam aliados dos EUA a endurecer as regras para a venda de equipamentos de fabricação de semicondutores à China. A previsão é que as novas regras entrem em vigor na sexta-feira (1).\n\nLeia também\n\n- \\\n**Drones de Cuba não representariam ameaça imediata aos EUA, dizem especialistas** \\\n\\\nPro8 min\n- \\\n**Dell 14 em vídeo: notebook leve da Dell para trabalhar e estudar** \\\n\\\nLounge Dell5 min\n- \\\n**Pix terá novas regras para empréstimos, boletos e contas-salário em 2027; veja mudanças** \\\n\\\nPro5 min\n\n## Chips de inteligência artificial (IA) terão de ser rastreados\n\n- Uma das principais mudanças é a exigência de que fabricantes acompanhem a localização de determinados processadores avançados de IA enviados ao exterior. As empresas também deverão notificar o governo estadunidense caso identifiquem indícios de que os chips chegaram a usuários ou destinos proibidos;\n- A medida procura combater um problema recorrente para as autoridades estadunidenses: processadores vendidos legalmente a clientes estrangeiros que, posteriormente, acabam desviados para a China;\n- A legislação prevê mecanismos de verificação de localização e outras formas de fiscalização, como auditorias presenciais. O objetivo é dificultar que empresas contornem as restrições por meio de intermediários ou de centros de dados instalados em outros países;\n- A exigência pode aumentar os custos de conformidade para fabricantes, como Nvidia e AMD. Em novembro, a Nvidia já havia anunciado que exigiria de determinados provedores de infraestrutura de computação em nuvem fora dos Estados Unidos o uso de tecnologia de rastreamento para ajudar a identificar a localização de chips avançados.\n\n## Congresso terá mais poder sobre exportações\n\nO projeto também amplia a participação do Legislativo nas decisões sobre a venda de semicondutores avançados a países considerados preocupantes para a segurança nacional estadunidense.\n\nAtualmente, o Departamento de Comércio tem ampla autoridade para autorizar ou bloquear exportações desse tipo de tecnologia. Com a nova legislação, o governo terá de informar ao Congresso, com pelo menos 15 dias de antecedência, determinadas licenças de exportação de chips para destinos restritos.\n\nA mudança dificulta que futuras administrações flexibilizem as regras sem enfrentar maior supervisão parlamentar. Na prática, o Congresso ganha mais instrumentos para acompanhar decisões que antes ficavam concentradas no Executivo.\n\nA legislação também endurece os limites para a exportação de determinados processadores e amplia as exigências relacionadas ao acesso remoto a recursos computacionais avançados.\n\n**Leia mais:**\n\n- Oracle depende da OpenAI para recuperar bilhões investidos em IA\n- Ex-funcionários denunciam pressão para reduzir segurança na OpenAI e Anthropic\n- China avança para criar primeira lei nacional abrangente sobre IA\n\n## Holanda e Japão também entram na mira\n\nOutro eixo da proposta envolve equipamentos utilizados na fabricação de semicondutores. Os Estados Unidos querem pressionar países aliados a adotar restrições semelhantes às impostas por Washington, especialmente quando as vendas envolvem tecnologias que podem ajudar a China a desenvolver chips mais avançados.\n\nA medida pode atingir diretamente empresas, como a holandesa ASML, uma das principais fabricantes mundiais de máquinas de litografia, e a japonesa Tokyo Electron, fornecedora de equipamentos usados na produção de semicondutores.\n\nA legislação prevê que os aliados sejam pressionados a alinhar suas regras às estadunidenses em até 150 dias. Isso pode afetar não apenas a venda de novas máquinas, mas também a manutenção e a prestação de serviços para equipamentos já instalados em fábricas chinesas.\n\nContinua após a publicidade\n\nProjeto também amplia a participação do Legislativo nas decisões sobre a venda de semicondutores avançados a países considerados preocupantes para a segurança nacional estadunidense – Imagem: valerii vysotkov/Shutterstock\n\nAs restrições podem alcançar tecnologias de litografia ultravioleta profunda por imersão (DUV), utilizadas na fabricação de chips. A China já enfrenta limitações para adquirir os equipamentos mais avançados de litografia ultravioleta extrema (EUV), também produzidos pela ASML.\n\nEmpresas da Coreia do Sul também podem sentir os efeitos das mudanças. A legislação, porém, parece preservar algumas fábricas chinesas pertencentes a companhias estrangeiras, como determinadas instalações da Samsung e da SK Hynix.\n\nA União Europeia (UE) manifestou preocupação com o alcance das medidas, que podem afetar cadeias internacionais de fornecimento de equipamentos e componentes.\n\nContinua após a publicidade\n\n## Projeto também mira cópia de tecnologia de IA\n\nO pacote inclui ainda uma frente relacionada à propriedade intelectual de empresas estadunidenses de IA.\n\nO governo dos EUA deverá considerar possíveis punições a companhias estrangeiras acusadas de copiar, sem autorização, tecnologias desenvolvidas por laboratórios estadunidenses por meio de uma técnica conhecida como destilação.\n\nNesse processo, um modelo menor é treinado com base nas respostas produzidas por um sistema maior e mais caro. A técnica pode ajudar a desenvolver ferramentas de IA com custos menores, mas autoridades estadunidenses acusam empresas chinesas de utilizá-la de maneira não autorizada para aproveitar o trabalho de concorrentes dos Estados Unidos.\n\nEntre as companhias chinesas citadas anteriormente por autoridades estadunidenses estão DeepSeek, Moonshot AI e Alibaba. As acusações envolvem suposto uso de resultados de sistemas desenvolvidos por empresas, como Anthropic, OpenAI e Google.\n\nContinua após a publicidade\n\nA destilação, por si só, é uma técnica legítima de desenvolvimento de IA. O foco da preocupação estadunidense está no uso de propriedade intelectual sem autorização.\n\n## China ameaça reagir às restrições\n\nPequim já criticou a iniciativa e ameaçou adotar contramedidas caso as novas regras sejam implementadas. O governo chinês afirma que Washington está usando argumentos de segurança nacional para prejudicar a concorrência e interferir no comércio internacional.\n\nUma das possibilidades consideradas por autoridades chinesas seria ampliar as restrições à exportação de terras raras, materiais essenciais para a fabricação de produtos eletrônicos, equipamentos industriais e componentes de alta tecnologia.\n\nA China concentra grande parte do processamento mundial desses elementos, o que dá ao país influência sobre cadeias de fornecimento importantes para a indústria global.\n\nContinua após a publicidade\n\nO endurecimento das regras também pode afetar a trégua comercial entre Washington e Pequim, prorrogada por seis meses. Analistas ouvidos pela _Associated Press (AP)_ avaliam que uma reação chinesa pode ser calibrada, mas alertam para o risco de impactos mais amplos caso as disputas se intensifiquem.\n\n## Restrições podem atrasar desenvolvimento de IA na China\n\nAs novas medidas devem dificultar o acesso de empresas chinesas à capacidade computacional necessária para treinar e desenvolver modelos avançados de IA.\n\nAnalistas avaliam que a combinação de restrições à compra de chips, ao acesso remoto a centros de dados e à manutenção de equipamentos de fabricação pode tornar o desenvolvimento de sistemas de IA mais caro e demorado na China.\n\nO país, por outro lado, vem acelerando os investimentos em semicondutores próprios. Empresas, como a Huawei, trabalham para ampliar a capacidade de seus processadores e compensar as limitações impostas pelos Estados Unidos.\n\nMesmo assim, os chips chineses mais avançados ainda ficam atrás dos principais produtos da Nvidia em desempenho e capacidade, segundo especialistas ouvidos pela _AP_.\n\nA disputa, portanto, não se limita à venda de componentes. O que está em jogo é o acesso à infraestrutura necessária para desenvolver IA em larga escala — um dos principais campos de competição tecnológica entre as duas maiores economias do mundo.\n\nRodrigo Mozelli\n\nRodrigo Mozelli é jornalista formado pela Universidade Metodista de São Paulo (UMESP) e, atualmente, é redator do Olhar Digital.\n\nVer todos os artigos →",
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/wrHSfs7ZV4BDUwYkuIjpJm9U2uA=/1200x675/smart/filters:format(webp):quality(85)/76a51fad-d262-4dfd-981e-b0bf189eee60.jpg",
+   "text": "Home\n\nNotícias\n\nTudo sobre Carros\n\n# Entenda as mudanças que devem deixar a gasolina mais cara em 2027\n\nPor Danielle Cassita \\| 29/12/2026 às 13:30\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctauto/ \"CT Auto\")\n\n:quality(85)/76a51fad-d262-4dfd-981e-b0bf189eee60.jpg)Fr0ggy5/Unsplash/CC\n\nEncher o tanque nos postos brasileiros deve pesar mais no bolso nos **primeiros meses de 2027**. O Governo Federal planeja **reduzir a desoneração da gasolina pura de R$ 0,89 para R$ 0,79 por litro** a partir de 1º de janeiro, medida que deve ser oficializada por decreto até o fim de dezembro. A medida vem em resposta à alta internacional do petróleo.\n\nContinua após a publicidade\n\nComo a gasolina comum vendida nas bombas leva 32% de etanol anidro, o corte tende a elevar o preço em **cerca de R$ 0,07 por litro**. Na prática, o aumento seria de **R$ 3,40 a mais em um tanque de 50 litros**, caso haja repasse integral.\n\nA mudança também deve afetar o diesel futuramente. O Ministério da Fazenda prorrogou até **25 de janeiro** a subvenção de **R$ 2,12 por litro de combustível puro**, que equivale a cerca de R$ 1,80 na mistura com 15% de biodiesel. Ainda assim, a manutenção dos incentivos tanto para o diesel como para o etanol permanece indefinida.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Aumento na gasolina\n\nEm **1º de fevereiro**, entram em vigor as novas alíquotas fixas do **ICMS**, definidas pelo Confaz: assim, a gasolina vai ter aumento de 4,5%, subindo de **R$ 1,57 para R$ 1,64 por litro**; o diesel, por sua vez, salta de **R$ 1,17 para R$ 1,30**, um aumento de 11,1%. Somada à mudança federal de janeiro, a pressão sobre a gasolina chega a cerca de **R$ 0,14 por litro no primeiro bimestre**.\n\nUm mês depois, em **1º de março**, a Contribuição sobre Bens e Serviços ( **CBS**) substituirá o PIS e a Cofins sob um regime específico para combustíveis. Se comparada às alíquotas regulares anteriores, a troca deve adicionar aproximadamente **quatro centavos por litro de gasolina e dois centavos por litro de diesel**.\n\nAlém dos impostos, 2027 vai trazer definições sobre a composição dos combustíveis. A **mistura de 32% de etanol na gasolina** chega ao fim em 27 de janeiro, mas pode ser prorrogada por 180 dias ou voltar à proporção de 30%, enquanto o governo estuda avançar para o **E35 (35%)** e para o **diesel B20 (20% de biodiesel)**.\n\n## Impactos para os motoristas\n\nPor um lado, a maior proporção de etanol pode reduzir a demanda por combustíveis fósseis, além de ajudar a proteger o país frente às oscilações do preço do petróleo. Por outro, os motoristas podem sentir os efeitos da mudança na **autonomia dos carros**, já que o rendimento energético do etanol por litro é menor que aquele da gasolina.\n\nPara saber mais, confira nossa matéria sobre como a gasolina com 32% de etanol pode afetar seu carro!\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
    "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/chips-eua-2-1024x682.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/Destaque-Chips-EUA-China-scaled.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2023/03/bandeira-china.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2023/03/bandeira-estados-unidos.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/cuba_aviao.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/11/Dell_14-3-2-scaled.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/pix-2.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/chips-eua-2-1024x682.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/03/mozelli-150x150.jpg"
+    "https://tl.ctcdn.com.br/wrHSfs7ZV4BDUwYkuIjpJm9U2uA=/1200x675/smart/filters:format(webp):quality(85)/76a51fad-d262-4dfd-981e-b0bf189eee60.jpg",
+    "https://tl.ctcdn.com.br/lzHgFI3sFzkk0-_s4ePlgioWZe8=/216x0/2049b9ce-d7e8-45ff-b814-2fa5bb4fb375.png",
+    "https://tl.ctcdn.com.br/TluHP_5GZB_KlyDi2yUh2XFsOHE=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "China"
+    "2027"
    ],
    "searches": [
-    "china",
-    "chinatown",
-    "china veia",
-    "chinatown new york",
-    "china anuel",
-    "china song"
+    "2027 reset",
+    "2027",
+    "2027 cancer",
+    "2027 subaru crosstrek",
+    "2027 gp da zl",
+    "2027 funk"
    ]
+  },
+  {
+   "id": "reduzirsubsidioagasolinaapartirdejaneiro",
+   "title": "Governo Lula Planeja Reduzir Subsídio À Gasolina a Partir de Janeiro",
+   "source": "Forbes",
+   "url": "https://forbes.com.br/forbes-money/2026/12/governo-lula-planeja-reduzir-subsidio-a-gasolina-a-partir-de-janeiro/",
+   "published": "2026-12-29T14:38:36+00:00",
+   "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. Redução do benefício tributário deve passar de R$ 0,89 para R$ 0,79 por litro; medida ocorre após subsídio adotado para conter impacto da alta do petróleo O post Governo Lula Planeja Reduzir Subsídio À Gasolina a Partir de Janeiro apareceu primeiro em Forbes Brasil .",
+   "score": 8.86,
+   "why": [
+    "Em alta no Google: gasolina"
+   ],
+   "also_in": [],
+   "image": "",
+   "text": "Forbes Money\n\n# Governo Lula Planeja Reduzir Subsídio À Gasolina a Partir de Janeiro\n\nRedução do benefício tributário deve passar de R$ 0,89 para R$ 0,79 por litro; medida ocorre após subsídio adotado para conter impacto da alta do petróleo\n\n\\\nReuters\n29 de dez de 2026 Atualizado há 22 minutos1 min\n\nSol de Zuasnabar Brebbia /Getty ImagesO impacto estimado para o consumidor final deve ser limitado\n\n- Compartilhe pelo X\n- Compartilhe pelo Facebook\n- Compartilhe pelo LinkedIn\n- Compartilhe pelo WhatsApp\n- Compartilhe pelo Telegram\n\n- Alterar fonte do conteúdo\n- Alterar fonte do conteúdo\n- Aumentar o tamanho do texto\n- Diminuir o tamanho do texto\n\nO governo do presidente Luiz Inácio Lula da Silva planeja iniciar um processo de retirada do subsídio à gasolina, reduzindo a desoneração tributária de R$0,89 para R$0,79 por litro do combustível a partir de janeiro, disse uma fonte da área econômica.\n\nAtualmente estão zeradas integralmente as alíquotas federais incidentes sobre a gasolina, com redução de R$0,79 relativos ao PIS/Pasep e Cofins e R$0,10 à Cide. A informação sobre a redução do benefício foi inicialmente publicada pelo portal Uol.\n\nA desoneração foi implementada pelo governo neste ano como forma de minimizar a pressão de preços nas bombas diante da disparada da cotação do petróleo no mercado internacional por conta da guerra no Irã.\n\nOs contratos futuros do Brent operavam na manhã desta terça-feira ao redor de US$90.\n\nTambém seguem em vigor no país subsídios ao etanol e ao diesel. Em entrevista à imprensa neste mês, o ministro da Fazenda, Dario Durigan, afirmou que era necessário reduzir os subsídios a combustíveis em “algum momento”.\n\nSiga o canal da Forbes Money no WhatsApp e receba as principais notícias de economia e mercado financeiro.\n\n#### Acompanhe a Forbes no Google\n\nAdicione a Forbes como fonte preferida no Google e encontre nossas notícias com mais facilidade.\n\nAdicionar aos favoritos\n\nTópicos\n\n- gasolina\n- Luiz Inácio Lula da Silva\n- subsídio\n\n- Compartilhe pelo X\n- Compartilhe pelo Facebook\n- Compartilhe pelo LinkedIn\n- Compartilhe pelo WhatsApp\n- Compartilhe pelo Telegram",
+   "text_source": "firecrawl",
+   "images": [
+    "https://forbes.com.br/wp-content/uploads/2026/04/Novo-Tamanho-Site-4-1200x675.jpg",
+    "https://forbes.com.br/wp-content/uploads/2024/10/Forbes-Money-fundo-preto-square-e1726170994405-1.jpg",
+    "https://forbes.com.br/wp-content/uploads/2026/04/Novo-Tamanho-Site-4-860x484.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "Lula",
+    "Planeja",
+    "Reduzir"
+   ],
+   "searches": []
+  },
+  {
+   "id": "ounicocarrousadoavalorizarnobrasilem2026",
+   "title": "Veja qual o único carro usado a valorizar no Brasil em 2026",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/carros/veja-qual-o-unico-carro-usado-a-valorizar-no-brasil-em-2026/",
+   "published": "2026-12-29T10:02:00+00:00",
+   "summary": "Veja qual o único carro usado a valorizar no Brasil em 2026 Já se perguntou que tipo de carro usado seguiu firme e forte na valorização no Brasil neste ano? Segundo um estudo recente da Indicata, os carros elétricos foram o único segmento que não sofreu desvalorização ao longo do ano : se considerarmos os modelos com três anos de uso e 60 mil quilômetros rodados, os 100% elétricos tiveram valoriza",
+   "score": 8.57,
+   "why": [
+    "Em alta no Google: gasolina"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/SFgnJZir2rd1M7sFAHO2Px0kOZ4=/1200x675/smart/filters:format(webp):quality(85)/8c8534f1-4f48-4946-90fe-b9f34bcff038.jpg",
+   "text": "Home\n\nNotícias\n\nTudo sobre Carros\n\n# Veja qual o único carro usado a valorizar no Brasil em 2026\n\nPor Danielle Cassita \\| 29/12/2026 às 07:02\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctauto/ \"CT Auto\")\n\n:quality(85)/8c8534f1-4f48-4946-90fe-b9f34bcff038.jpg)Paulo Pinto/Agência Brasil\n\nJá se perguntou que tipo de carro usado seguiu firme e forte na valorização no Brasil neste ano? Segundo um estudo recente da Indicata, os **carros elétricos foram o único segmento que não sofreu desvalorização ao longo do ano**: se considerarmos os modelos com três anos de uso e 60 mil quilômetros rodados, os 100% elétricos tiveram **valorização média, saltando de 100% em janeiro para 102,6%** do valor inicial após onze meses.\n\nContinua após a publicidade\n\nO cenário mostra um contraste interessante com o período entre janeiro de 2024 e dezembro de 2025, quando o mesmo perfil de elétrico havia caído de 100% para 80,3%, liderando as perdas do setor.\n\nSegundo a análise, a **virada neste ano se explica pela lei da oferta e procura** (já que há poucas unidades usadas disponíveis, enquanto a demanda é alta). O número também se deve à **boa aceitação das marcas chinesas**, que oferecem modelos mais equipados e bem acabados que rivais tradicionais a combustão.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Carros elétricos no Brasil\n\nEnquanto os elétricos tiveram números favoráveis, as **demais motorizações fecharam o período no vermelho**. Os carros flex tiveram a menor queda e recuaram para 98,4% do valor inicial, seguidos pelos modelos a diesel, que caíram para 96,8%.\n\nJá os híbridos plug-in (PHEV) retraíram 4,1% (95,9%) e os veículos movidos apenas a gasolina perderam 4,6%, ficando em 95,4%. Finalmente, a **maior surpresa negativa ficou com os híbridos leves (MHEV)**, segmento que liderou a desvalorização em 2026 e registrou **queda de 7,4% no preço médio dos usados (92,6%)**.\n\nApesar do bom momento, a Indicata identificou alguns riscos que podem pressionar os preços dos elétricos seminovos, como a **chegada de novas tecnologias** — especialmente carros de entrada com maior autonomia. Outro fator é a entrada de mais marcas, que leva a mais disputas nos preços, além dos possíveis impactos da reforma tributária, que podem alterar o valor de revenda desses veículos nos próximos anos.\n\nE, afinal, será que vale a pena comprar um carro elétrico usado?\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/SFgnJZir2rd1M7sFAHO2Px0kOZ4=/1200x675/smart/filters:format(webp):quality(85)/8c8534f1-4f48-4946-90fe-b9f34bcff038.jpg",
+    "https://tl.ctcdn.com.br/lzHgFI3sFzkk0-_s4ePlgioWZe8=/216x0/2049b9ce-d7e8-45ff-b814-2fa5bb4fb375.png",
+    "https://tl.ctcdn.com.br/bK3IrUxRRmloP8hsBVGPQmdYqoE=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Brasil",
+    "2026"
+   ],
+   "searches": [
+    "brasil 2026",
+    "brasil 2026 musicas",
+    "brasil 2026 m4ia",
+    "brasil 2026 noruega",
+    "brasil 2026 edit",
+    "brasil 2026 songs"
+   ]
+  },
+  {
+   "id": "passficamaisemcontaquevolkswagenterahigh",
+   "title": "Jeep derruba preços e Compass fica mais em conta que Volkswagen Tera High",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/carros/jeep-derruba-precos-e-compass-fica-mais-em-conta-que-volkswagen-tera-high/",
+   "published": "2026-12-28T20:00:00+00:00",
+   "summary": "Jeep derruba preços e Compass fica mais em conta que Volkswagen Tera High Quer encerrar o ano de carro novo? Vale a pena ficar de olho na oferta do Jeep Compass , que normalmente custa R$ 174.990, mas agora pode ser adquirido por R$ 137.990 . Com o desconto, o SUV sai mais em conta que a versão Volkswagen Tera High , que pode ser adquirida por aproximadamente R$ 147.190. A ação promocional vale pa",
+   "score": 7.7,
+   "why": [
+    "Em alta no Google: gasolina"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/gTNzBGDCYVCX7NQhEFaxWbqhXc0=/1200x675/smart/filters:format(webp):quality(85)/48eb663d-e6f3-43bf-b6d1-579bc13cf8e4.jpg",
+   "text": "Home\n\nNotícias\n\nTudo sobre Carros\n\n# Jeep derruba preços e Compass fica mais em conta que Volkswagen Tera High\n\nPor Danielle Cassita \\| 28/12/2026 às 17:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctauto/ \"CT Auto\")\n\n:quality(85)/48eb663d-e6f3-43bf-b6d1-579bc13cf8e4.jpg)Divulgação/Stellantis\n\nQuer encerrar o ano de carro novo? Vale a pena ficar de olho na **oferta do Jeep Compass**, que normalmente custa R$ 174.990, mas agora pode ser adquirido por **R$ 137.990**. Com o desconto, o SUV sai mais em conta que a versão **Volkswagen Tera High**, que pode ser adquirida por aproximadamente R$ 147.190. A ação promocional vale para pedidos feitos entre **2 de dezembro e 6 de janeiro**, ou fim do lote de 100 unidades.\n\nContinua após a publicidade\n\nA nova redução é mais interessante que uma oferta anterior, na qual o modelo partia de R$ 164.990, mas é o mesmo desconto oferecido em novembro, quando o Compass saiu pelo preço do Renegade. Entre janeiro e novembro de 2026, o Compass acumulou **47.584 emplacamentos**, ocupando a 17ª posição no ranking da Fenabrave.\n\nVale lembrar que o valor promocional só vale para a configuração **sem opcionais na cor Preto Carbon** e não exige a entrega de um usado na troca; mesmo assim, concessionárias participantes podem avaliar seminovos de qualquer marca como parte do pagamento, com o limite de um carro usado por zero quilômetro.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Como é o Jeep Compass Sport\n\nSob o capô, o Compass Sport traz o **motor 1.3 turbo flex de 176 cv** aliado ao câmbio automático. Segundo medições do Inmetro no ciclo combinado, o consumo fica em **7,8 km/l com etanol e 10,9 km/l com gasolina**. Já em relação às dimensões, o Jeep mede 4,40 m de comprimento e tem porta-malas de 410 litros, superando os 4,15 m e 350 litros do VW Tera.\n\nQuem quiser outras opções pode explorar mais ofertas no site da Jeep, que exibe condições especiais para o restante da gama neste fim de ano. Com as condições, o **Avenger parte de R$ 117.990**, o **Renegade aparece a partir de R$ 124.990** e o **Commander sai a partir de R$ 179.990**. Os valores podem variar conforme a concessionária.\n\nAproveite para conferir por que o Jeep Compass vai mudar tanto até 2028!\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/gTNzBGDCYVCX7NQhEFaxWbqhXc0=/1200x675/smart/filters:format(webp):quality(85)/48eb663d-e6f3-43bf-b6d1-579bc13cf8e4.jpg",
+    "https://tl.ctcdn.com.br/lzHgFI3sFzkk0-_s4ePlgioWZe8=/216x0/2049b9ce-d7e8-45ff-b814-2fa5bb4fb375.png",
+    "https://tl.ctcdn.com.br/1aAcJci---SvrJAYOe8FCMtwSP4=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Compass",
+    "Volkswagen",
+    "Tera"
+   ],
+   "searches": []
+  },
+  {
+   "id": "comtech1063259wooting100hegamingkeyboard",
+   "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+   "published": "2026-12-29T16:04:50+00:00",
+   "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser video includes a glimpse at the design, which looks like a light […]",
+   "score": 5.95,
+   "why": [
+    "2 sites cobrindo"
+   ],
+   "also_in": [
+    {
+     "source": "Technologyreview",
+     "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
+    },
+    {
+     "source": "Technologyreview",
+     "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
+    }
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "text": "# Wooting’s 100HE is its next full-size keyboard, coming in 2027\n\nWooting says it’s giving its full-size Two HE keyboard ‘the update it deserves.’﻿\n\nWooting says it’s giving its full-size Two HE keyboard ‘the update it deserves.’﻿\n\nbyStevie Bonifield\n\nDec 29, 2026, 11:04 AM EST\n\n0Comments\n\nImage: Wooting\n\n[](https://www.theverge.com/authors/stevie-bonifield)\n\nStevie Bonifieldis a news writer covering all things consumer tech. Stevie started out at Laptop Mag writing news and reviews on hardware, gaming, and AI.\n\nTrinity Player\n\nListen now\n\nListen to this article now\n\n1 min listen\n\n**Powered by** Trinity Audio\n\nEnglishDeutschFrançaisEspañol中文Italiano\n\n1.0x\n\n0.50.60.70.80.91.01.11.21.31.41.51.61.71.81.92.0\n\nWooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn’t announced how much it will cost yet. Its teaser video includes a glimpse at the design, which looks like a light refresh of the Wooting Two HE, with a new chassis and flat media keys above the numpad.\n\nWhen Wooting launched its last full-size keyboard, Hall effect switches were still niche, but its smaller keyboards, like the 60HE, have popularized them in the years since. The analog switches, combined with features like Wooting’s Rapid Trigger, can help speed up PC gaming performance with quicker key activation and customizable actuation and reset points. Wooting’s page for the 100HE says it will have some “brand new features,” but we’ll have to wait to see what those are. For now the 100HE is still in the design validation test phase, ahead of an early access testing program.\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\n0 Comments\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Stevie Bonifield\n\n## Most Popular\n\nMost Popular\n\n1. The Pixel Tag is almost the best Android tracker around\n\n2. I’m ready to hand my inbox over to AI\n\n3. With the Echo Show 16, Amazon finally put a computer in my kitchen\n\n4. Anthropic removes Claude feature that silently scanned your devices\n\n5. The AI race to where?\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\\\n\\",
+   "text_source": "firecrawl",
+   "images": [
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&strip=all&crop=0%2C0.49834813799811%2C100%2C93.077370564282&w=1200",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&strip=all&crop=8.4791625976563%2C0%2C84.375%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STEVIE_BONIFIELD_BLURPLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
+    "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=XD4v8AH-Hc8"
+   ],
+   "keywords": [
+    "2027"
+   ],
+   "searches": [
+    "2027 reset",
+    "2027",
+    "2027 cancer",
+    "2027 subaru crosstrek",
+    "2027 gp da zl",
+    "2027 funk"
+   ]
+  },
+  {
+   "id": "technicaourtoppicksforthebestfilmsof2026",
+   "title": "Film Technica: Our top picks for the best films of 2026",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+   "published": "2026-12-29T12:00:15+00:00",
+   "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
+   "score": 5.69,
+   "why": [
+    "2 sites cobrindo"
+   ],
+   "also_in": [
+    {
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/"
+    },
+    {
+     "source": "Popsci",
+     "url": "https://www.popsci.com/technology/5-cool-automotive-innovations-of-2026/"
+    }
+   ],
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-1152x648.jpg",
+   "text": "the year in film\n\n# Film Technica: Our top picks for the best films of 2026\n\nComedy, drama, romcom, biopic, documentary, sci-fi, horror… 2026 gave us a little bit of everything.\n\nJennifer Ouellette\n–\nDec 29, 2026 7:00 AM\\| 1\n\n...\n\n...\n\n...\n\nCredit:\n\nAurich Lawson\n\nCredit:\n\nAurich Lawson\n\n_**Editor’s note:** Although we’ve done our best to avoid spoiling anything too major, please note this list does include a few specific references that some might consider spoiler-y._\n\nCinephiles have a lot of genres to choose from in our list of the best films of 2026: comedy, drama, rom-com, biopic, documentary, superhero blockbuster, sci-fi, dystopian satire, animated fantasy, historical epic, and a generous serving of horror.\n\nThe entities that produced the films are equally diverse. Sure, heavy-hitter studios Sony, Warner Bros., and Universal each have two entries, as does Amazon MGM Studios, while Netflix snagged one entry for good measure. But if there’s a noticeable trend in this year’s list, it’s the dominance of smaller, independent production companies—especially A24, which got four entries.\n\nThe 14-year-old production company has had a string of critically acclaimed hits in recent years, even sweeping all the main Oscar categories in 2023. A24 built its reputation producing influential, innovative, auteur-driven arthouse fare, yet it earned the ire of its fanbase earlier this year when it signed a $75 million “research partnership” deal with Google to use DeepMind to develop AI tools for filmmaking. We’re not ready to sound the death knell for A24 just yet, but after such an impressive rise, it would be a shame to see the production company squander all the goodwill it has built up.\n\nWithout further ado, here’s our list of the best films we saw in 2026:\n\n## _I Love Boosters_ (Universal)\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/12/boosters.jpg)\n\nCredit:\nUniversal Pictures\n\nCredit:\n\nUniversal Pictures\n\nLove it or hate it, Boots Riley’s _I Love Boosters_ makes an impression. I can’t imagine this movie eliciting a “meh” from most viewers. It’s that type of work. This is a movie that’s best approached fresh, but if you saw the writer/director’s 2018 film _Sorry to Bother You,_ you’ll have some idea of the experience you’re in for. Riley wants his audience to come along for the ride and never lets his own messaging get in the way of fun.\n\nThis playfully absurdist critique of consumerism and fast fashion is a colorful tour de force that demands your attention, even if you occasionally have to do a “what the hell just happened” double-take at what unfolds on screen.\n\n— _Nick Indge_\n\n## _Coyote vs. Acme_ (Ketchup Entertainment)\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/11/coyote1.jpg)\n\nCredit:\nKetchup Entertainment\n\nCredit:\n\nKetchup Entertainment\n\n_Coyote vs. Acme_ delighted audiences of all ages with its irresistible blend of slapstick humor, pointed satire, and even a warm fuzzy here and there. The film is based on a well-known satirical piece by Ian Frazier (also titled “Coyote vs. Acme”) published in The New Yorker in 1990. In the film, Wile E. Coyote, after decades of dealing with ACME equipment failing him in his efforts to catch that darned Road Runner, decides to sue the corporation. He chooses Albuquerque personal injury lawyer Kevin Avery (Will Forte) to represent him against Acme’s hotshot corporate lawyers, led by Buddy Crane (John Cena).\n\nLooney Tunes fans will savor the many cartoon cameos and clever references to the franchise’s storied history, right down to the names of the main human characters. Kevin is named in honor of animator Tex Avery; Sal Maltese (Tone Bell), after screenwriter Michael Maltese; and Dottie Jones (Martha Kelly) after animator Chuck Jones, who co-created Wile E. Coyote and the Road Runner.\n\nThe film has heart as well as humor. Wile E. is very much the plucky underdog, picking himself up after every failure and trying again and again. It’s that dogged perseverance that gives the chase meaning, even if he’s doomed to never succeed in his quest. The overall tone is pitched exactly right in this unabashed love letter to the beloved cartoons. We owe Ketchup Entertainment our gratitude for rescuing this comedic gem from the shelves of studio obscurity.\n\n— _Jennifer Ouellette_\n\n## _Nirvanna The Band The Show The Movie_ (Neon)\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/12/nirvanna.jpg)\n\nCredit:\nNeon\n\nCredit:\n\nNeon\n\nI went into this one knowing nothing and came out a Nirvanna the Band superfan. I’d never heard of comedy duo Matt Johnson and Jay McCarrol’s web series or the later Viceland TV show, but I’ve since watched every episode. The Canadian comedy team has a laser target painted on my Xennial upbringing, bringing a constant barrage of pop culture references from beloved staples of my youth.\n\nAn amusing moment of fourth-wall breaking comes when Johnson turns to the camera and comments that all the _Back to the Future_ references and music they’re borrowing for the movie will cost them a fortune in licensing fees. That’s after Matt and Jay travel in an RV time machine powered by a bottle of the iconic ’90s drink Orbitz.\n\nThe line between real interactions with the public and scripted sequences is masterfully blurred as the friends try to score a gig for their band at the Rivoli, a small club in Toronto. The series’ frenetic energy never lets up in feature form, and fans of the duo’s eccentric humor will find no shortage of fun moments. The time-travel plot offers some hilariously scathing takedowns of 2008-era pop culture, while the characters grapple with their own journey into middle age.\n\n— _Nick Indge_\n\n## _The Sheep Detectives_ (Amazon MGM)\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/12/sheepdetect.jpg)\n\nCredit:\nAmazon MGM\n\nCredit:\n\nAmazon MGM\n\nIt took nearly 10 years to bring this winsome adaptation of Leonie Swann’s novel _Three Bags Full_ to the big screen, and it was worth the effort. Hugh Jackman plays shepherd George Hardy, who routinely reads murder mysteries aloud to his flock every night. When George turns up dead one morning, the sheep—the real stars of the movie—suspect foul play. They don’t have much confidence in the ability of local officer Tim Derry (Nicholas Braun) to find the killer, so they resolve to solve George’s murder themselves.\n\nIt’s such a fun, clever conceit, expertly executed by director Kyle Balda, with plenty of laughs and juicy twists until the case is closed. That’s enough to make this excellent family entertainment. But like its source material, what sets this film apart is how smart it is about addressing deeper philosophical issues.\n\nThe sheep will themselves to forget unpleasant things and are in deep denial about death, for instance, believing they will all turn into clouds at the end of their lives. George’s death forces them to confront their avoidance and even their prejudice against an orphan winter lamb. The all-star cast includes the late Patrick Stewart, who voices an elderly ram named Sir Ritchfield—the actor’s final voice role.\n\n— _Jennifer Ouellette_\n\n## _Voicemails for Isabelle_ (Netflix)\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/12/isabelle.jpg)\n\nCredit:\nNetflix\n\nCredit:\n\nNetflix\n\nRom-coms don’t always get the respect they deserve as a genre; it’s really quite difficult to find a fresh take on a well-worn formula. Writer/director Leah McKendrick pulls it off with _Voicemails for Isabelle_, appearing in a supporting role for good measure. Isabelle (Zoey Deutch) is an aspiring baker named Jill, trying to catch a break in San Francisco. She regularly chats with her chronically ill sister, Isabelle (Ciara Bravo), who suffers from cystic fibrosis and vicariously relishes her sister’s adventures.\n\nWhen Isabelle suddenly dies, a grief-stricken Jill begins leaving lengthy voicemails on Isabelle’s phone about her job, her disastrous dates, and how much she misses her sister, unaware that the number has been reassigned to a young realtor named Wes (Nick Robertson). Wes becomes fascinated by this woman he’s never met. Eventually they meet when Wes visits San Francisco. But how can he tell her they didn’t just meet by chance and that he’s been eavesdropping on the most intimate details of her life for weeks?\n\nThis is a classic rom-com setup with all the expected beats, augmented by an exceptional script and two very likable leads with great chemistry. There’s also a strong supporting cast—Nick Offerman shines as Jill’s terrible bakery boss—and the humor is grounded in the characters more than implausibly wacky situations. For all the budding romance, the overall tone is bittersweet; the film treats Jill’s grief with the care it deserves. _Voicemails for Isabelle_ is bound to resonate with hopeless romantics and those who have known the pain of losing a sibling. Bonus points for great use of Robyn’s “ Dancing on My Own,” Jill and Isabelle’s special song.\n\n— _Jennifer Ouellette_\n\n## _Resident Evil_ (Sony Pictures)\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/09/residentevilTOP.jpg)\n\nCredit:\nSony Pictures\n\nCredit:\n\nSony Pictures\n\nI was on the fence about seeing _Resident Evil_, given how uninspired the prior reboot attempt in 2021 turned out to be. But director Zach Cregger gave us last year’s phenomenal _Weapons,_) so I took a chance. I’m glad I did because the film is terrific. Cregger’s distinctive sensibility is just what the flagging franchise needed: a truly fresh take on a well-trodden fictional world that blends horror, humor, and some pretty over-the-top gore in just the right ratios. And you don’t need to be a Resident Evil franchise fan to enjoy it.\n\nCregger set his story in the present day just as the T-virus is spreading throughout Raccoon City. And he opted to make his protagonist a plucky Everyman: a young medical courier named Bryan (Austin Abrams) whose girlfriend Michelle (Sara Paxton) has just told him over the phone that she’s pregnant as he’s dropping an organ off at a hospital. Bryan makes the ill-fated decision to accept one last courier run to deliver a priority package to the hospital in Raccoon City. Then he encounters his first zombie, and things just go from bad to worse. Everything hangs on Abrams’ performance, and he knocks it out of the park.\n\nCregger certainly knows his craft; this is an exceptionally well-made film. It’s a simple narrative structure—Bryan must overcome increasingly difficult obstacles to deliver his package in time—but the pacing is tight and never lags. There are a handful of very effective jump scares, especially early on, but Cregger wisely doesn’t overuse them. Ditto for the third-person gameplay point of view the director incorporates throughout to show what it’s like to play the game. It could have felt gimmicky, but Cregger weaves those shots seamlessly with the more traditional objective POV.\n\nThere is just enough wry humor sprinkled throughout to keep things from getting too grim, often deriving from Bryan’s cluelessness and general lack of skills. Fair warning: _Resident Evil’_ s body horror is not for the squeamish. The gore factor definitely goes to 11, with lots of jaw-dropping WTF moments—I mean, the maternity ward scene alone ( _shudders_)—yet somehow Cregger makes it all simultaneously horrifying and funny with a bittersweet edge.\n\n— _Jennifer Ouellette_\n\n## _Tony_ (A24)\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/12/tonybourdain.jpg)\n\nCredit:\nA24\n\nCredit:\n\nA24\n\nSwapping his signature Nirvanna the Band fedora for the director’s chair, _Tony_ is Matt Johnson’s heartfelt tribute to Anthony Bourdain and his early kitchen life in Provincetown, Massachusetts. I spent much of my twenties idolizing the late writer, and I suspect Johnson shared a similar affliction. The director’s familiarity with and affection for Bourdain are apparent throughout the film.\n\nDominic Sessa, the breakout star of _The Holdovers_, plays the young writer-chef as he navigates his first summer in a kitchen. Antonio Banderas plays a Portuguese chef who serves as an amalgamation of characters from Bourdain’s early years on the line. Stavros Halkias continues to display his natural comfort on-screen as a coke-snorting industry lifer with minimal ambition and plenty of comedic advice. Admirers of the TV-era Tony that we knew might have been disappointed with this origin story, but fans should easily clock Johnson’s love for the subject matter.\n\n— _Nick Indge_\n\n## _The Debut_ (A24)\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/12/debut1.jpg)\n\nCredit:\nA24\n\nCredit:\n\nA24\n\nThis is writer-director Jesse Eisenberg’s third feature film, after snagging a screenwriting Oscar nomination for 2024’s _A Real Pain_, and he drew on his own theatrical roots to make it. Julianne Moore stars as Mona, a shy New Jersey housewife who auditions for a community theater production of a musical called _Nosy Neighbors_. Despite a lackluster audition, she lands the role of a “thankless tertiary character,” in the words of the director Jerry (Paul Giamatti). Under his tutelage, Mona begins to blossom and find herself—and a family—in theater. But as her confidence grows, so does her inner diva, putting the success of the production at risk.\n\nBoth Moore and Giamatti turn in their usual stellar performances, and Eisenberg wrote seven original songs for the musical within the film (he also plays one of the cast members). In Eisenberg’s capable hands, _The Debut_ is equal parts theatrical satire, coming-of-age tale, and even psychological thriller. Ultimately, though, it’s a love letter to the theater itself, warts and all, with its power to transform performers and audiences alike.\n\n— _Jennifer Ouellette_\n\n## _Backrooms_ (A24)\n\n[](https://cdn.arstechnica.net/wp-content/uploads/2026/12/backrooms.jpg)\n\nCredit:\nA24\n\nCredit:\n\nA24\n\nWatching _Backrooms_ is like seeing your most uncomfortable recurring dreams come to life. From the outset, the film draws you into an atmospheric, nightmarish world, mirroring the experience of Clark (Chiwetel Ejiofor), who discovers an impossibly large and menacing back area hidden inside his struggling furniture store.\n\nThrough its quiet restraint, pale yellow color palette, and strong acting, _Backrooms_ effectively sustains a feeling of perpetual dread. I never felt safe watching it; it always seemed like anyone or anything could emerge around a corner without notice. The film maintains that tension without resorting to repetitive jump scares, though that doesn’t mean it lacks its share of shocking visuals.\n\nUnlike some more abstract horror movies, _Backrooms_ delivers a satisfying ending that largely resolves its central mystery while leaving room for further interpretation (and a potential sequel). And if you want to be even more uneasy about what may be lurking in the unexplored parts of buildings you frequent, be sure to stick around for the after-credits scene.\n\n— _Scharon Harding_\n\n## _The Big Cheese_ (Obscured Releasing)\n",
+   "text_source": "firecrawl",
+   "images": [
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-1152x648.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/boosters-640x434.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/11/coyote1-640x427.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/nirvanna-640x425.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sheepdetect-640x412.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/isabelle-640x432.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/09/residentevilTOP-640x360.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tonybourdain-640x427.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/debut1-640x433.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/backrooms-640x419.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/bigcheese-640x427.jpg"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=CcNo07Xp8aQ",
+    "https://www.youtube.com/watch?v=gZy36NLObaU"
+   ],
+   "keywords": [
+    "Technica",
+    "Our",
+    "2026"
+   ],
+   "searches": []
   },
   {
    "id": "901applewatchseries12crunchyrolldealsale",
@@ -201,7 +373,7 @@
    "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
    "published": "2026-12-28T17:16:06+00:00",
    "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price […]",
-   "score": 6.07,
+   "score": 5.22,
    "why": [
     "2 sites cobrindo",
     "Tema de alto interesse"
@@ -230,105 +402,22 @@
     "Watch",
     "Series"
    ],
-   "searches": [
-    "apple watch series 11",
-    "apple watch series 12",
-    "apple watch series 7",
-    "apple watch series 12 colors",
-    "apple watch series 8",
-    "apple watch series 10"
-   ]
+   "searches": []
   },
   {
-   "id": "amameacaimediataaoseuadizemespecialistas",
-   "title": "Drones de Cuba não representariam ameaça imediata aos EUA, dizem especialistas",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/28/pro/drones-de-cuba-nao-representariam-ameaca-imediata-aos-eua-dizem-especialistas/",
-   "published": "2026-12-28T23:46:25+00:00",
-   "summary": "Imagens divulgadas pelo governo Trump mostram equipamentos de capacidade limitada; especialistas questionam justificativa para ataque militar estadunidense contra instalações em Havana O post Drones de Cuba não representariam ameaça imediata aos EUA, dizem especialistas apareceu primeiro em Olhar Digital .",
-   "score": 5.78,
-   "why": [
-    "2 sites cobrindo"
-   ],
-   "also_in": [
-    {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/geral/2026/12/trump-diz-que-cuba-tem-sido-uma-base-para-potencias-estrangeiras-ameacarem-os-eua/"
-    },
-    {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/geral/2026/12/chefe-da-onu-condena-ataques-dos-eua-a-cuba-e-pede-reducao-das-tensoes/"
-    },
-    {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/geral/2026/12/cuba-rompe-relacoes-diplomaticas-com-os-eua-apos-ataque-a-havana/"
-    },
-    {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/geral/2026/12/cubanos-miami-comemoram-ataques-cub/"
-    },
-    {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/geral/2026/12/ataque-eua-cuba-reacao-mundial/"
-    },
-    {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/geral/2026/12/brasil-condena-ataque-dos-eua-a-cuba-e-pede-fim-imediato-das-hostilidades/"
-    },
-    {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/forbes-money/2026/12/precos-do-petroleo-se-estabilizam-apos-alta-repentina-causada-por-ataque-dos-eua-a-cuba/"
-    },
-    {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/geral/2026/12/presidente-de-cuba-diz-que-as-forcas-armadas-estao-prontas-para-responder-aos-eua/"
-    },
-    {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/forbes-money/2026/12/trump-diz-que-eua-atacaram-alvos-militares-em-cuba/"
-    }
-   ],
-   "image": "https://olhardigital.com.br/wp-content/uploads/2026/03/cuba-eua-1024x682.jpg",
-   "text": "# Drones de Cuba não representariam ameaça imediata aos EUA, dizem especialistas\n\nTudo sobre Estados Unidos\n\nver mais\n\nA capacidade militar dos drones que os Estados Unidos afirmam ter destruído em Cuba pode estar muito aquém da ameaça apresentada pelo governo de Donald Trump. Especialistas em defesa e parlamentares estadunidenses questionam se os equipamentos mostrados pela Casa Branca tinham alcance e poder de fogo suficientes para representar um perigo imediato ao território estadunidense.\n\nContinua após a publicidade\n\nA controvérsia ganhou força depois que Washington realizou ataques contra instalações militares em Havana, alegando que o governo cubano desenvolvia um programa de armas não tripuladas capaz de ameaçar os Estados Unidos. Em pronunciamento, Trump afirmou que a operação havia sido um sucesso e que o programa militar cubano tinha alcançado um nível de sofisticação surpreendente.\n\nAs imagens divulgadas pelo governo estadunidense, porém, mostram equipamentos que analistas descrevem como rudimentares, possivelmente construídos com componentes comerciais. Alguns parecem ser versões adaptadas de drones recreativos disponíveis no mercado.\n\nLeia também\n\n- \\\n**Pix terá novas regras para empréstimos, boletos e contas-salário em 2027; veja mudanças** \\\n\\\nPro5 min\n- \\\n**Qual configuração do Dell 14 e do Dell 15 escolher: recursos de cada versão e para quem servem** \\\n\\\nLounge Dell,Produtos e Reviews7 min\n- \\\n**OpenAI diz que sua IA desvendou enigma de US$ 1 milhão** \\\n\\\nPro3 min\n\nEm reportagem publicada nesta segunda-feira (28), o _The Washington Post_ reuniu avaliações de especialistas que contestam a dimensão da ameaça apresentada por Trump. Análises da _Reuters_, da _Associated Press (AP)_ e da revista _Wired_ também apontam dúvidas sobre a capacidade operacional dos equipamentos e a justificativa para a ação militar.\n\n## Drones cubanos teriam alcance limitado\n\n- Um dos equipamentos identificados nas imagens divulgadas pela administração estadunidense parece ser uma versão do Skywalker X8, modelo chinês utilizado principalmente por entusiastas e em atividades recreativas, como fotografia aérea;\n- Segundo especialistas ouvidos pelo _Post_, o aparelho tem alcance médio de aproximadamente 35 quilômetros. Com modificações, poderia chegar a cerca de 145 quilômetros, mas ainda teria dificuldades para alcançar o território continental dos Estados Unidos;\n- Outro equipamento apresentado como arma de ataque parece ser uma versão reduzida de um drone associado ao modelo russo Geran-2, cópia do Shahed iraniano. Mesmo nesse caso, analistas apontam limitações de tamanho, alcance e capacidade de carga;\n- Fabian Hoffman, pesquisador do Instituto Norueguês de Estudos de Defesa, avaliou que os drones mostrados poderiam transportar entre aproximadamente 900 gramas e cinco quilos de explosivos. Para comparação, equipamentos da família Shahed utilizados em conflitos internacionais podem carregar mais de 45 quilos;\n- O pesquisador também observou que os sistemas de GPS comerciais visíveis nas imagens poderiam ser vulneráveis a interferências eletrônicas.\n\nA revista _Wired_ ouviu especialistas que classificaram parte dos equipamentos como sistemas improvisados, alguns aparentemente adaptados de estruturas comerciais. Um dos modelos exibidos pelo governo estadunidense poderia custar menos de US$ 200 (cerca de R$ 1.134) como kit recreativo.\n\nIsso não significa que drones pequenos sejam inofensivos. Por serem baratos e relativamente fáceis de produzir, esses equipamentos podem ser adquiridos em grandes quantidades e utilizados para provocar danos, confusão ou interrupções em instalações militares e civis.\n\nSamuel Bendett, pesquisador associado ao Centro de Estudos Estratégicos e Internacionais (CSIS), afirmou ao _Washington Post_ que os aparelhos poderiam funcionar como armas de pânico e desorientação, mesmo sem capacidade para atingir alvos militares sofisticados.\n\n## Especialistas questionam justificativa de Trump\n\nContinua após a publicidade\n\nO governo estadunidense afirmou que Cuba desenvolvia drones, mísseis e sistemas marítimos não tripulados com potencial para atingir interesses dos Estados Unidos. Trump também sugeriu que outros países ajudavam Havana a desenvolver essas tecnologias, mas não apresentou detalhes sobre a suposta participação estrangeira.\n\nAs imagens divulgadas pela Casa Branca não foram suficientes para convencer parte dos especialistas. A _Reuters_ informou que analistas independentes não identificaram, nos equipamentos apresentados, evidências de uma capacidade de ataque de longo alcance contra o território continental estadunidense.\n\nUma avaliação de inteligência estadunidense mencionada pela agência indicaria que os drones cubanos tinham alcance muito limitado e talvez conseguissem atingir apenas a base militar dos Estados Unidos em Guantánamo, localizada em território cubano.\n\nContinua após a publicidade\n\nParlamentares democratas também questionaram a existência de uma ameaça iminente. Jim Himes, que assumirá a presidência da Comissão de Inteligência da Câmara em janeiro, afirmou não ter visto informações que apontassem para um risco confiável contra os Estados Unidos.\n\nO senador Mark Warner, futuro presidente da Comissão de Inteligência do Senado, disse que autoridades de inteligência deverão prestar esclarecimentos ao colegiado em uma sessão reservada.\n\nA administração Trump, por sua vez, não apresentou publicamente evidências de que Cuba estivesse prestes a lançar um ataque contra os Estados Unidos. O presidente afirmou que havia fortes indicações de que algo poderia acontecer em algum momento, mas não detalhou qual seria a ameaça concreta.\n\nGoverno estadunidense afirmou que Cuba desenvolvia drones, mísseis e sistemas marítimos não tripulados com potencial para atingir interesses dos Estados Unidos – Imagem: Tomas Ragina/Shutterstock\n\nContinua após a publicidade\n\n**Leia mais:**\n\n- Ataque dos EUA a Cuba: o que se sabe sobre os caças e as armas usadas\n- China ameaça revidar lei de chips dos Estados Unidos\n- EUA ampliam controle sobre chips e equipamentos enviados à China\n\n## Imagens também mostram armas marítimas\n\nAlém dos drones aéreos, fotografias divulgadas pelo governo estadunidense mostram estruturas que poderiam ser utilizadas em embarcações não tripuladas de superfície e um equipamento subaquático descrito por Trump como um torpedo.\n\nEsses sistemas também levantaram dúvidas. Especialistas ouvidos pela _Reuters_ disseram que o equipamento subaquático parecia um protótipo de fabricação pouco sofisticada. Uma das avaliações é que poderia ter sido desenvolvido para defesa costeira, e não para ataques de longo alcance.\n\nA capacidade real dessas embarcações permanece incerta. As imagens não permitem determinar com segurança sua origem, seu estágio de desenvolvimento ou se poderiam operar de maneira efetiva em um cenário militar.\n\nContinua após a publicidade\n\nA possibilidade de assistência estrangeira também não está esclarecida. Cuba teria mantido contatos com países, como Rússia e Irã, sobre tecnologias de drones, mas as evidências divulgadas até agora não demonstram o grau de participação dessas nações no desenvolvimento dos equipamentos apresentados.\n\n## Ataque pode ter objetivo político, avaliam analistas\n\nPara alguns especialistas, a operação estadunidense pode ter buscado mais do que destruir equipamentos militares. A ação também poderia funcionar como instrumento de pressão sobre o governo cubano, em meio à deterioração das relações entre Washington e Havana.\n\nA _AP_ ouviu analistas que consideram a possibilidade de a ofensiva ter sido utilizada para intimidar a liderança cubana e pressionar por mudanças políticas na ilha.\n\nA avaliação ganha relevância diante das declarações de Trump sobre a possibilidade de uma mudança de governo em Cuba. O presidente afirmou que gostaria de ver uma ilha livre e não descartou ampliar a pressão sobre o país.\n\nO governo cubano rejeitou as acusações estadunidenses. O presidente Miguel Díaz-Canel afirmou que a ilha não desenvolveu nem adquiriu armas ofensivas destinadas a atacar os Estados Unidos. Depois da ofensiva, Havana anunciou o rompimento dos vínculos diplomáticos restantes com Washington.\n\n## Especialistas também questionam legalidade da operação\n\nA justificativa militar para os ataques não é o único ponto sob questionamento. Especialistas em direito internacional ouvidos pela _AP_ afirmaram que a operação provavelmente violou as regras que limitam o uso da força entre países.\n\nA Carta das Nações Unidas (ONU) permite ações militares em situações específicas, como quando há autorização do Conselho de Segurança ou quando um país age em legítima defesa após sofrer um ataque armado.\n\nParte dos juristas admite que a legítima defesa também possa ser aplicada diante de uma agressão realmente iminente. Ainda assim, a simples posse de armas consideradas ofensivas não seria suficiente para justificar uma ofensiva militar preventiva.\n\nNesse entendimento, os Estados Unidos precisariam apresentar evidências claras de que Cuba estava prestes a realizar um ataque. Até agora, o governo estadunidense não divulgou publicamente provas desse tipo.\n\nA operação foi condenada por países, como França, Áustria, México, Brasil, Rússia e China. O episódio representa uma escalada significativa em uma relação marcada por décadas de sanções, embargos e confrontos políticos.\n\nA crise também ocorre em um momento de fragilidade econômica para Cuba, que enfrenta restrições de energia e dificuldades para manter sua infraestrutura e suas forças armadas. Analistas destacam que a falta de combustível, peças de reposição e manutenção limita a capacidade operacional de parte dos equipamentos militares do país.\n\nCom isso, permanece uma questão central: até que ponto o programa de drones cubano representava uma ameaça concreta aos Estados Unidos — e quanto da ofensiva estadunidense foi motivado por objetivos políticos mais amplos?\n\nRodrigo Mozelli\n\nRodrigo Mozelli é jornalista formado pela Universidade Metodista de São Paulo (UMESP) e, atualmente, é redator do Olhar Digital.\n\nVer todos os artigos →",
-   "text_source": "firecrawl",
-   "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2026/03/cuba-eua-1024x682.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/cuba_aviao.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2023/03/bandeira-estados-unidos.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/pix-2.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/IMG_8373-dell-intel_1-1920x1080.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/08/Destaque-Livros-e-IA-18-de-agosto-de-2026-scaled.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/03/cuba-eua-1024x682.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/03/mozelli-150x150.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "Cuba",
-    "EUA"
-   ],
-   "searches": [
-    "cuba eua",
-    "cuba x eua volei",
-    "cuba x eua",
-    "cuba vs eua voleibol",
-    "cuba vs eua",
-    "cuba x eua volei feminino"
-   ]
-  },
-  {
-   "id": "aiorbateriadahistoriadoscelularesdaapple",
-   "title": "iPhone 20 Pro Max pode ter a maior bateria da história dos celulares da Apple",
+   "id": "tertelaoledcomtecnologiaineditadasamsung",
+   "title": "iPhone 20 Pro pode ter tela OLED com tecnologia inédita da Samsung",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/smartphone/iphone-20-pro-max-pode-ter-a-maior-bateria-da-historia-dos-celulares-da-apple/",
-   "published": "2026-12-28T20:28:19+00:00",
-   "summary": "iPhone 20 Pro Max pode ter a maior bateria da história dos celulares da Apple O iPhone 20 Pro Max pode ter a maior bateria já utilizada pela Apple em um celular. Novos rumores indicam que a marca pretende aumentar as dimensões do aparelho, o que pode abrir espaço para uma bateria com capacidade próxima de 6.000 mAh. De acordo com o informante Fixed Focus Digital, tanto o iPhone 20 Pro Max quanto o",
-   "score": 4.57,
+   "url": "https://canaltech.com.br/smartphone/iphone-20-pro-pode-ter-tela-oled-com-tecnologia-inedita-da-samsung/",
+   "published": "2026-12-29T16:49:27+00:00",
+   "summary": "iPhone 20 Pro pode ter tela OLED com tecnologia inédita da Samsung O suposto iPhone 20 Pro pode estrear uma nova tecnologia de tela OLED desenvolvida pela Samsung Display. De acordo com rumores, a Apple já teria aprovado o uso de novos materiais que permitem reproduzir uma variedade maior de cores sem comprometer a eficiência energética do painel. Batizado de M17, o novo conjunto de materiais deve",
+   "score": 5.0,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
    "image": "https://tl.ctcdn.com.br/C-xmDtOG5D8J7tTh3a8-yBA6IlE=/1200x675/smart/filters:format(webp):quality(85)/b5df9b46-e6fc-4543-9629-8dde33addbb6.png",
-   "text": "Home\n\nNotícias\n\nTudo sobre Smartphone\n\n# iPhone 20 Pro Max pode ter a maior bateria da história dos celulares da Apple\n\nPor Bruno Bertonzin \\| 28/12/2026 às 17:28\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/b5df9b46-e6fc-4543-9629-8dde33addbb6.png)Léo Müller/Canaltech\n\nO **iPhone 20 Pro Max** pode ter a maior bateria já utilizada pela Apple em um celular. Novos rumores indicam que a marca pretende aumentar as dimensões do aparelho, o que pode abrir espaço para uma bateria com capacidade próxima de **6.000 mAh.**\n\nContinua após a publicidade\n\nDe acordo com o informante Fixed Focus Digital, tanto o iPhone 20 Pro Max quanto o iPhone 20 Pro, identificados pelos codinomes V74 e V73, respectivamente, devem ter uma estrutura e uma tela ligeiramente mais largas.\n\n- 📱 Veja as melhores promoções de celulares no WhatsApp do CT Ofertas\n\nApesar de o informante não revelar a capacidade exata das baterias, especula-se que o modelo Pro Max tenha cerca de 6.000 mAh, enquanto a variante Pro pode chegar aos **4.500 mAh.**\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nPara efeito de comparação, o iPhone 18 Pro Max tem uma bateria de 5.567 mAh em sua versão com eSIM, enquanto o iPhone 18 Pro conta com um componente de 4.288 mAh.\n\n## iPhone 20 Pro Max pode ter avanço na autonomia\n\nApesar das mudanças nas dimensões dos aparelhos, o tamanho das telas não deve aumentar tanto. Vazamentos anteriores indicam que os displays dos dois modelos terão apenas 0,1 polegada a mais.\n\nDessa forma, o aumento na capacidade das baterias pode resultar em mais tempo de uso longe das tomadas, sem que boa parte da energia adicional seja consumida pelas telas maiores.\n\nHistoricamente, a Apple aposta na otimização do software para oferecer uma autonomia competitiva, mesmo com baterias de menor capacidade que as de alguns concorrentes Android.\n\nA combinação dessa otimização com baterias maiores, portanto, pode resultar em um avanço na autonomia dos próximos celulares da marca. Por enquanto, porém, as especificações ainda não foram confirmadas pela Apple.\n\n### Fonte\n\nPhoneArena\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text": "Home\n\nNotícias\n\nTudo sobre Smartphone\n\n# iPhone 20 Pro pode ter tela OLED com tecnologia inédita da Samsung\n\nPor Bruno Bertonzin \\| 29/12/2026 às 13:49\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/b5df9b46-e6fc-4543-9629-8dde33addbb6.png)Léo Müller/Canaltech\n\nO suposto iPhone 20 Pro pode estrear uma nova tecnologia de tela OLED desenvolvida pela Samsung Display. De acordo com rumores, a Apple já teria aprovado o uso de novos materiais que permitem reproduzir uma variedade maior de cores sem comprometer a eficiência energética do painel.\n\nContinua após a publicidade\n\nBatizado de M17, o novo conjunto de materiais deve suceder o M16, supostamente utilizado na fabricação das telas do iPhone 18 Pro. A principal evolução está na forma como o painel emite a luz verde.\n\nA Samsung já demonstrou o potencial de uma tecnologia semelhante em maio, com a apresentação do Flex Chroma Pixel. Na ocasião, a fabricante revelou um painel capaz de reproduzir 96% da gama de cores do padrão BT.2020 e atingir 3.000 nits no modo de alto brilho.\n\n## O que muda na nova tela OLED?\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nCom o M17, a Samsung combina dois tipos de materiais para melhorar a pureza dos tons de verde. A proposta é aproveitar a eficiência energética de um composto fosforescente e transferir sua energia para um emissor fluorescente, capaz de produzir uma faixa mais precisa de luz verde.\n\nNa prática, isso permite ampliar o espectro de cores que a tela consegue reproduzir sem necessariamente aumentar o consumo de bateria.\n\nApesar da suposta aprovação dos materiais pela Apple, o painel ainda precisa passar por uma nova etapa de avaliação antes de entrar em produção em massa. Isso deve acontecer entre maio e junho de 2027, com testes de qualidade de imagem, consumo de energia e durabilidade.\n\n## Apple também prepara mudanças no visual\n\nAlém da evolução na qualidade de imagem, a Apple também estaria interessada em modificar o formato da tela dos seus celulares mais avançados.\n\nA companhia trabalha, supostamente, em quatro versões dos futuros iPhone 20 Pro e 20 Pro Max, com opções de telas planas e displays curvados nos quatro lados.\n\nAinda não está definido, porém, quais versões chegarão ao mercado ou quais modelos serão contemplados com a nova tecnologia OLED da Samsung.\n\n### Fonte\n\niClarified\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
    "images": [
     "https://tl.ctcdn.com.br/C-xmDtOG5D8J7tTh3a8-yBA6IlE=/1200x675/smart/filters:format(webp):quality(85)/b5df9b46-e6fc-4543-9629-8dde33addbb6.png",
@@ -339,256 +428,114 @@
    "keywords": [
     "20",
     "Pro",
-    "Max"
-   ],
-   "searches": [
-    "20 pro max",
-    "20 pro max iphone",
-    "iphone 20 pro max",
-    "20 pro max leaks",
-    "maxpro 20 price",
-    "20 pro max pad"
-   ]
-  },
-  {
-   "id": "rabilidadedanasaeereconhecidopelaagencia",
-   "title": "Brasileiro encontra vulnerabilidade da NASA e é reconhecido pela agência",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/seguranca/brasileiro-encontra-vulnerabilidade-da-nasa-e-e-reconhecido-pela-agencia/",
-   "published": "2026-12-28T20:02:00+00:00",
-   "summary": "Brasileiro encontra vulnerabilidade da NASA e é reconhecido pela agência O brasileiro Nicolas Pauferro, estudante de Engenharia Aeroespacial do Instituto Tecnológico de Aeronáutica (ITA), recebeu uma carta de reconhecimento da NASA após identificar e comunicar uma falha de segurança em um dos sistemas da agência espacial norte-americana. Em uma publicação no LinkedIn, no último dia 16 de dezembro,",
-   "score": 4.54,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/6UllLjPU3CUdNbOCnFl8GOQOlhM=/1200x675/smart/filters:format(webp):quality(85)/051014f0-06cc-426f-9dc8-206afe406763.jpeg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Segurança\n\n# Brasileiro encontra vulnerabilidade da NASA e é reconhecido pela agência\n\nPor Marcelo Fischer \\| 28/12/2026 às 17:02\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctup/ \"CTUP\")\n\n:quality(85)/051014f0-06cc-426f-9dc8-206afe406763.jpeg)Reprodução/Public Domain/Tammy Sue\n\nO brasileiro Nicolas Pauferro, estudante de Engenharia Aeroespacial do Instituto Tecnológico de Aeronáutica (ITA), recebeu uma carta de reconhecimento da NASA após identificar e comunicar uma falha de segurança em um dos sistemas da agência espacial norte-americana.\n\nContinua após a publicidade\n\nEm uma publicação no LinkedIn, no último dia 16 de dezembro, o estudante revelou ter encontrado **três vulnerabilidades nos sistemas da NASA**, sendo uma de gravidade crítica (P1) e duas de gravidade média (P3).\n\nSegundo o brasileiro, as falhas foram comunicadas em 27 de novembro e a mais grave delas foi corrigida em menos de uma semana. Pauferro não divulgou qual sistema foi afetado nem as possíveis consequências da exploração das brechas.\n\nNa carta de reconhecimento, datada de 16 de dezembro e assinada por Kelvin Taylor, responsável sênior pela segurança da informação da NASA, a agência agradeceu ao estudante pela descoberta.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n“Seu relatório permitiu que a NASA tomasse conhecimento de vulnerabilidades até então desconhecidas e nos ajudou a proteger a integridade e a disponibilidade das informações da NASA”, diz um trecho do documento obtido pelo **Canaltech**, em tradução livre.\n\n## Brasileiro prometeu a amigo que hackearia a NASA\n\nPauferro começou a estudar segurança cibernética em 2024, quando cursava o segundo ano da graduação no ITA. Desde então, tinha como objetivo conquistar uma carta de reconhecimento da agência espacial.\n\n“Eu sempre sonhei em ter uma cartinha de reconhecimento da NASA”, escreveu no LinkedIn.\n\nApós algumas tentativas sem sucesso, o estudante contou que, durante uma conversa de madrugada com o colega de faculdade Eduardo Guerra, prometeu que hackearia a NASA ainda em 2026.\n\nCom a aproximação do fim do ano, o brasileiro decidiu intensificar as pesquisas em 20 de novembro. Sete dias depois, já havia comunicado as três vulnerabilidades à agência.\n\nPauferro também afirma ter entrado para o **Hall da Fama do programa de divulgação de vulnerabilidades da NASA**.\n\nContinua após a publicidade\n\n## Como funciona o programa de segurança da NASA?\n\nO Vulnerability Disclosure Program (VDP) permite que pesquisadores independentes identifiquem e comuniquem falhas de segurança nos sistemas da agência, desde que respeitem as regras estabelecidas pela instituição.\n\nSegundo a política oficial da NASA, as cartas de reconhecimento são concedidas a pesquisadores que identificam vulnerabilidades classificadas entre P1 (crítica) e P4 (baixa), após a validação, aceitação e confirmação da correção do problema.\n\nFalhas já conhecidas pela agência ou comunicadas anteriormente por outros pesquisadores não dão direito ao documento.\n\nContinua após a publicidade\n\nPauferro não foi o único brasileiro a receber o reconhecimento neste mês. Segundo o portal R7, o engenheiro mecatrônico Guilherme Vieira, de Ouro Branco (MG), também recebeu uma carta da NASA após identificar uma vulnerabilidade nos sistemas da agência.\n\n**Veja também no Canaltech:** O que é phishing e como se proteger?\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/6UllLjPU3CUdNbOCnFl8GOQOlhM=/1200x675/smart/filters:format(webp):quality(85)/051014f0-06cc-426f-9dc8-206afe406763.jpeg",
-    "https://tl.ctcdn.com.br/BQ8JXk5xMZFP3uPXLvoq-Pi6mn0=/216x0/e6220043-ae7b-4bbe-b486-19e4ce1b8dc1.png",
-    "https://tl.ctcdn.com.br/nzdz4n7z-9LEcFBbUCiQ3HOlo_4=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "NASA"
-   ],
-   "searches": [
-    "nasa",
-    "nasa ao vivo",
-    "nasa live",
-    "nasa orlando",
-    "nasac",
-    "nasa kennedy space center"
-   ]
-  },
-  {
-   "id": "levagooglealimitaralgunsrecursosdogemini",
-   "title": "Medo de colapso na segurança leva Google a limitar alguns recursos do Gemini",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/inteligencia-artificial/medo-de-colapso-na-seguranca-leva-google-a-limitar-alguns-recursos-do-gemini/",
-   "published": "2026-12-28T18:27:00+00:00",
-   "summary": "Medo de colapso na segurança leva Google a limitar alguns recursos do Gemini O Google anunciou, neste domingo (27), que começou a implementar restrições no Gemini para impedir que a inteligência artificial (IA) seja utilizada para quebrar sistemas de criptografia que protegem informações como mensagens privadas e transações financeiras. As limitações começaram pelos modelos Gemini 4 Carbon e Gemin",
-   "score": 4.45,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/INLTqijMqsgSW2EsDI1p99DqQ4Q=/1200x675/smart/filters:format(webp):quality(85)/2340ad69-4ca0-4b08-9744-f3aeaebc4b97.png",
-   "text": "Home\n\nNotícias\n\nTudo sobre Inteligência Artificial\n\n# Medo de colapso na segurança leva Google a limitar alguns recursos do Gemini\n\nPor Marcelo Fischer \\| 28/12/2026 às 15:27\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/2340ad69-4ca0-4b08-9744-f3aeaebc4b97.png)Divulgação/Google\n\nO Google anunciou, neste domingo (27), que começou a implementar restrições no Gemini para impedir que a inteligência artificial (IA) seja utilizada para quebrar sistemas de criptografia que protegem informações como mensagens privadas e transações financeiras.\n\nContinua após a publicidade\n\nAs limitações começaram pelos modelos **Gemini 4 Carbon e Gemini 4 Neon**, dois dos mais recentes da companhia.\n\nA empresa também vai atualizar a política de uso da IA generativa para deixar explícita a proibição de utilizar seus modelos para enfraquecer a segurança de métodos de criptografia amplamente adotados.\n\nSegundo o Google, a decisão foi tomada após uma série de discussões com especialistas em segurança cibernética e o governo dos Estados Unidos.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Por que o Google decidiu limitar o Gemini?\n\nA preocupação da gigante das buscas está relacionada aos avanços da criptoanálise, área que estuda a segurança dos sistemas criptográficos e suas possíveis vulnerabilidades.\n\nA criptografia é responsável por proteger boa parte das atividades realizadas na internet, desde o envio de mensagens pelo WhatsApp até a distribuição de atualizações de software e o armazenamento de informações na nuvem.\n\n“O uso da IA na criptoanálise está aumentando rapidamente o risco de quebra de métodos de criptografia amplamente utilizados”, afirmou o Google em uma publicação no blog do DeepMind, em tradução livre.\n\nNo último dia 2 de dezembro, a Agência de Segurança Nacional dos Estados Unidos (NSA), em conjunto com outros dois órgãos do governo americano, publicou um comunicado sobre a necessidade de acelerar a atualização da infraestrutura de segurança digital do país.\n\nUma das medidas defendidas pelas autoridades é a adoção da **criptografia pós-quântica**, que utiliza algoritmos projetados para resistir a ataques de futuros computadores quânticos.\n\n## O que muda para quem usa o Gemini?\n\nContinua após a publicidade\n\nA expectativa do Google é que as restrições afetem uma quantidade limitada de solicitações específicas feitas ao chatbot.\n\nEntre as atividades que continuarão disponíveis para os usuários do Gemini estão:\n\n- Revisar a segurança de softwares;\n\n- Adaptar códigos para a criptografia pós-quântica;\n\n- Utilizar bibliotecas de criptografia para proteger aplicativos;\n\n- Estudar conceitos e algoritmos de criptografia;\n\n- Elaborar e verificar demonstrações matemáticas.\n\nA empresa reconheceu, contudo, que os mecanismos de segurança podem fazer com que a IA se recuse a atender solicitações legítimas de pesquisadores e desenvolvedores.\n\nContinua após a publicidade\n\n“Estamos aprimorando continuamente nossas proteções para reduzir os falsos positivos”, afirmou.\n\n**Veja também no Canaltech:** 5 tarefas pesadas que o novo Gemini 4 Carbon faz e nenhuma outra IA consegue\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/INLTqijMqsgSW2EsDI1p99DqQ4Q=/1200x675/smart/filters:format(webp):quality(85)/2340ad69-4ca0-4b08-9744-f3aeaebc4b97.png",
-    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
-    "https://tl.ctcdn.com.br/3p8yM3tuuegojrJcFJg3-cN6A2w=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Google",
-    "Gemini"
-   ],
-   "searches": [
-    "google gemini",
-    "google gemini pro free",
-    "google gemini memes",
-    "google gemini plus",
-    "google gemini code assist",
-    "google gemini speaker"
-   ]
-  },
-  {
-   "id": "sparaimpedirqueogeminiquebrecriptografia",
-   "title": "Google Deepmind Cria Barreiras para Impedir Que o Gemini Quebre Criptografia",
-   "source": "Forbes",
-   "url": "https://forbes.com.br/forbes-tech/2026/12/google-deepmind-cria-barreiras-para-impedir-que-o-gemini-quebre-criptografia/",
-   "published": "2026-12-28T14:47:52+00:00",
-   "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. Empresa atualizará política de uso, mas manterá a IA disponível para profissionais que atuam na defesa de sistemas O post Google Deepmind Cria Barreiras para Impedir Que o Gemini Quebre Criptografia apareceu primeiro em Forbes Brasil .",
-   "score": 4.22,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "",
-   "text": "Forbes Tech\n\n# Google Deepmind Cria Barreiras para Impedir Que o Gemini Quebre Criptografia\n\nEmpresa atualizará política de uso, mas manterá a IA disponível para profissionais que atuam na defesa de sistemas\n\n\\\nPablo Marques\n28 de dez de 2026 Atualizado há 16 minutos2 min\n\nDado Ruvic/ReutersGoogle DeepMind afirmou em uma publicação que atualizará política de usos proibidos de IA generativa\n\n- Compartilhe pelo X\n- Compartilhe pelo Facebook\n- Compartilhe pelo LinkedIn\n- Compartilhe pelo WhatsApp\n- Compartilhe pelo Telegram\n\n- Alterar fonte do conteúdo\n- Alterar fonte do conteúdo\n- Aumentar o tamanho do texto\n- Diminuir o tamanho do texto\n\nO Google DeepMind, da Alphabet, informou no domingo (27) que começou a implementar salvaguardas em seus modelos mais recentes do Gemini, Carbon e Neon, para impedir o uso da ferramenta na quebra de sistemas criptográficos amplamente utilizados.\n\nO Google DeepMind, laboratório de inteligência artificial do Google, também afirmou em uma publicação em seu blog que atualizará sua política de usos proibidos de IA generativa para deixar ainda mais explícito que é proibido utilizar seus modelos para reduzir a segurança de softwares de criptografia amplamente utilizados. A empresa não especificou quais medidas seriam tomadas contra usuários que violassem essa política.\n\nO Google acrescentou que profissionais de cibersegurança que atuam na defesa de sistemas ainda poderão usar o Gemini para adaptar seus códigos à criptografia pós-quântica e proteger seus softwares com bibliotecas criptográficas.\n\nNo início deste mês, o Google e outras grandes empresas de tecnologia dos Estados Unidos recomendaram que as organizações adotassem a criptografia pós-quântica “o mais rápido possível”, depois que a Agência de Segurança Nacional dos EUA (NSA) afirmou que descobertas não divulgadas feitas por empresas líderes em IA representavam “uma ameaça significativa” aos sistemas que protegem informações sensíveis\n\nSiga o canal da Forbes no WhatsApp e receba as principais notícias de empreendedorismo, carreira, tecnologia, agro e lifestyle.\n\n#### Acompanhe a Forbes no Google\n\nAdicione a Forbes como fonte preferida no Google e encontre nossas notícias com mais facilidade.\n\nAdicionar aos favoritos\n\nTópicos\n\n- Alphabet\n- criptografia\n- Gemini\n- google\n- Inteligência Aritficial\n\n- Compartilhe pelo X\n- Compartilhe pelo Facebook\n- Compartilhe pelo LinkedIn\n- Compartilhe pelo WhatsApp\n- Compartilhe pelo Telegram",
-   "text_source": "firecrawl",
-   "images": [
-    "https://forbes.com.br/wp-content/uploads/2026/12/googe-gemini-Reuters-1200x675.jpg",
-    "https://forbes.com.br/wp-content/uploads/2026/12/googe-gemini-Reuters-860x484.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "Deepmind",
-    "Cria",
-    "Barreiras"
+    "OLED"
    ],
    "searches": []
   },
   {
-   "id": "echbrasilestrategiaglobalceohannekefaber",
-   "title": "Como o Brasil ganhou peso na estratégia global da Logitech em 2026",
+   "id": "anharrecursoparaprovarsefotoouaudioereal",
+   "title": "Celulares Galaxy podem ganhar recurso para provar se foto ou áudio é real",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/hardware/logitech-brasil-estrategia-global-ceo-hanneke-faber/",
-   "published": "2026-12-28T20:38:10+00:00",
-   "summary": "Como o Brasil ganhou peso na estratégia global da Logitech em 2026 Conhecida no mundo todo por seus periféricos e acessórios, a Logitech intensificou a presença no Brasil em 2026 . A marca voltou a um grande evento de games no país, escolheu o público local para a estreia presencial de uma linha de teclados e trouxe uma leva de produtos para o trabalho e para a jogatina, em um movimento que reforç",
-   "score": 3.98,
+   "url": "https://canaltech.com.br/software/celulares-galaxy-podem-ganhar-recurso-para-provar-se-foto-ou-audio-e-real/",
+   "published": "2026-12-29T13:57:00+00:00",
+   "summary": "Celulares Galaxy podem ganhar recurso para provar se foto ou áudio é real A Samsung testa um recurso que poderá ajudar os usuários de celulares Galaxy a verificar a autenticidade de fotos e gravações de áudio . A ferramenta permite consultar a origem dos arquivos e, no caso das imagens, o histórico de edições realizadas após a captura também está disponível. A funcionalidade foi encontrada pelo po",
+   "score": 4.82,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/qWZTSVQuy42NeY5r-8NIrNtwENc=/1200x675/smart/filters:format(webp):quality(85)/740a1905-15ce-4322-bfc3-566ec4b92ae6.jpg",
-   "text": "Home\n\nArtigos\n\nTudo sobre Hardware\n\n# Como o Brasil ganhou peso na estratégia global da Logitech em 2026\n\nPor Jones Oliveira \\| 28/12/2026 às 17:38\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctup/ \"CTUP\")\n\n:quality(85)/740a1905-15ce-4322-bfc3-566ec4b92ae6.jpg)Reprodução\n\nConhecida no mundo todo por seus periféricos e acessórios, **a Logitech intensificou a presença no Brasil em 2026**. A marca voltou a um grande evento de games no país, escolheu o público local para a estreia presencial de uma linha de teclados e trouxe uma leva de produtos para o trabalho e para a jogatina, em um movimento que reforça o que o escritório inaugurado por aqui em 2024 já sinalizava.\n\nContinua após a publicidade\n\nO momento da companhia ajuda a explicar a aposta. No ano fiscal de 2026, encerrado em março, **a Logitech faturou US$ 4,84 bilhões, alta de 6%** em relação ao período anterior. A sequência positiva continuou nos meses seguintes e chegou a 11 trimestres consecutivos de crescimento entre julho e setembro, quando as vendas somaram US$ 1,22 bilhão.\n\nFoi nesse contexto que **Hanneke Faber, CEO global da empresa** desde dezembro de 2023, visitou o Brasil pela primeira vez em 14 anos. Em **entrevista exclusiva ao Canaltech**, a executiva afirmou que o país é, sem dúvida, um mercado importante e estratégico no plano de crescimento de longo prazo da marca.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Brasil no radar da Logitech\n\nPara Faber, a relevância brasileira vem de um conjunto de fatores difícil de reunir em um só lugar. **\"Aqui, vemos uma combinação poderosa: um mercado consumidor digital maduro, ênfase crescente em IA, conectividade extremamente alta, um ecossistema de jogos vibrante e um público ávido por abraçar novas tecnologias\"**, disse.\n\nA executiva acrescentou que a Logitech precisa estar onde a inovação e a adoção de tecnologia avançam rapidamente, e que o Brasil é um desses lugares. Hoje, segundo ela, **o portfólio da marca está em 20 mil lojas no país e é distribuído por 14 parceiros**.\n\nNos games, os números pesam ainda mais. Faber descreve o Brasil como o maior mercado da América Latina e um dos maiores do planeta, com mais de 150 milhões de jogadores. Essa escala, combinada ao engajamento da comunidade, influencia tanto o portfólio quanto o calendário de lançamentos por aqui.\n\n## Da gamescom ao Logi PLAY: o que mudou ao longo do ano\n\nA prioridade saiu do discurso ainda no primeiro semestre. Depois de ficar fora da Brasil Game Show em 2025, a Logitech G, divisão gamer da empresa, montou estande na gamescom latam 2026 e fez do público brasileiro o primeiro do mundo a testar presencialmente os teclados G512 X, com a tecnologia Dual Swap, um dia após o anúncio global.\n\nEm setembro, foi a vez do Logitech G PLAY, que confirmou uma série de periféricos para o mercado nacional, entre eles o mouse PRO X3 SUPERSTRIKE. Na ocasião, o líder de games da Logitech na América Latina, Leandro Rocha, disse ao Canaltech que o Brasil tem sido um grande destaque e figura como o terceiro maior país do mundo em base de jogadores de PC.\n\nContinua após a publicidade\n\n## Desempenho com preço que cabe no bolso\n\nSegundo Faber, toda a inovação da companhia começa pela compreensão profunda das necessidades dos usuários em diferentes partes do mundo. No caso dos brasileiros, o diagnóstico é claro. **\"Sabemos que os gamers brasileiros são apaixonados, mas valorizam muito o desempenho acessível\"**, afirmou.\n\nA executiva cita o PRO X2 SUPERSTRIKE como exemplo de tecnologia de ponta levada a esse público. O mouse substitui os switches mecânicos tradicionais por sensores analógicos indutivos com resposta tátil em tempo real, permite ajustar o ponto de acionamento e, de acordo com a fabricante, reduz a latência em até 30 milissegundos.\n\nJá a preocupação com o bolso apareceu nos anúncios de setembro. O PRO X Superlight 2 SE chegou com alguns recursos a menos e **preço R$ 300 abaixo do modelo original**, enquanto o teclado G316 X 75 foi anunciado como opção de entrada com preço mais em conta.\n\nContinua após a publicidade\n\n## Ergonomia vira prioridade no trabalho híbrido\n\nFora dos games, o conforto ganhou protagonismo. **\"O modelo híbrido se tornou padrão em muitos países, inclusive no Brasil\"**, observou Faber, o que leva as pessoas a precisarem de equipamentos que melhorem a produtividade, o conforto e o bem-estar.\n\nOs dados apresentados pela CEO dão a dimensão do problema: **até 1 em cada 2 profissionais remotos relata trabalhar em posições desconfortáveis, e mais de 2 em cada 3 sentem desconforto físico**. Para estudar o assunto, a Logitech mantém o Ergo Lab, laboratório dedicado a pesquisas que orientam o design de produtos para uso na mesa ou em movimento.\n\nContinua após a publicidade\n\n> \"Constatamos que 9 em cada 10 pessoas que usam nosso mouse ou teclado ergonômico nunca voltariam atrás\", completou a executiva.\n\nEssa agenda também desembarcou no país. Em junho, a empresa anunciou o dobrável Mobi Fold, pensado para quem trabalha em qualquer canto. Em setembro, durante o Logi Work Days, apresentou o Signature Comfort Plus M850 L, primeiro mouse da marca com apoio acolchoado para a palma da mão.\n\nNa linha premium, o MX Master 4 levou o título de Melhor Periférico do Ano no 9º Prêmio Canaltech e, meses depois, ganhou uma edição especial voltada a programadores.\n\nContinua após a publicidade\n\n## Do bem de consumo ao periférico de desejo\n\nAntes de assumir a Logitech, Faber passou por gigantes como Unilever e P&G, experiência que ela diz aplicar ao mercado de tecnologia. A principal lição é que o sucesso depende de entender hábitos e necessidades cotidianas, além da engenharia. \"Quais são suas necessidades e dificuldades? Que problema isso resolve para pessoas reais?\", são as perguntas que a CEO afirma fazer constantemente às equipes.\n\nNa prática, **a ficha técnica deixa de ser o único argumento de venda**. A proposta é tornar o trabalho mais produtivo, o jogo mais preciso e a colaboração mais fluida, para que o periférico passe de item essencial a escolha pessoal, ligada ao estilo e à forma de expressão de cada usuário.\n\n## IA: a Logitech como ponte entre pessoas e máquinas\n\nContinua após a publicidade\n\nEm um mercado tomado pela inteligência artificial, a Logitech entende que a tecnologia representa uma mudança estrutural. A lógica de Faber é que a IA precisa de dispositivos físicos para perceber o mundo e interagir com ele, papel que webcams, headsets, mouses, teclados e equipamentos de videoconferência podem cumprir como **\"olhos, ouvidos e mãos\" da IA**.\n\nA empresa organiza esse trabalho em três frentes. A primeira é a IA na borda, que roda no próprio equipamento para aprimorar áudio, vídeo e análise de dados. A segunda são os agentes de IA, com mais de mil deles criados para uso interno, além de soluções para clientes. A terceira é o acesso facilitado à tecnologia por meio de softwares como o Logi Options+.\n\n> \"Humanos e IA precisam trabalhar juntos, e a Logitech continuará a servir de ponte entre os dois\", resumiu.\n\n## Sustentabilidade como vantagem competitiva\n\nContinua após a publicidade\n\nOutro pilar estratégico é a sustentabilidade, incorporada desde os primeiros estágios do desenvolvimento por meio do programa Design for Sustainability. As iniciativas incluem plástico reciclado, alumínio de baixo carbono, embalagens 100% recicláveis, eliminação de PVC, venda de peças de reposição, programas de reciclagem e maior foco em durabilidade e reparo.\n\nSegundo a CEO, **84% do portfólio já traz o rótulo de pegada de carbono**, prática que ela classifica como uma responsabilidade e também uma vantagem competitiva. A executiva lembra ainda que 71% das 500 maiores empresas do mundo usam produtos Logitech, de acordo com dados da Dun & Bradstreet de setembro de 2024, e afirma que a meta é reduzir o impacto ambiental a cada nova geração.\n\n## Quais são os próximos passos da Logitech?\n\nO caminho para 2027 combina oportunidades e obstáculos. No balanço mais recente, a companhia destacou o avanço de games e videoconferência, além de um salto de 13% nas vendas nas Américas, em moeda constante. Por outro lado, a interrupção na produção de um fornecedor de semicondutores e a alta nos custos de componentes e frete levaram a empresa a projetar, para o trimestre de outubro a dezembro, vendas entre estáveis e 5% menores. A expectativa é que o problema com o fornecedor esteja praticamente resolvido no início de 2027.\n\nContinua após a publicidade\n\nNo médio prazo, **as apostas passam por inteligência artificial, mercado corporativo e inovação em produtos premium**. Lançamentos como o MX Keypad, voltado a desenvolvedores que trabalham com agentes de IA, e a nova geração de equipamentos de videoconferência indicam a direção.\n\nPara o consumidor brasileiro, a questão é quanto dessa agenda chegará por aqui, em que velocidade e a que preço. A julgar por 2026, o país conquistou um lugar mais alto na fila da Logitech, e o próximo ano vai mostrar se essa posição se converte em lançamentos simultâneos e produtos mais adequados à realidade local.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/qWZTSVQuy42NeY5r-8NIrNtwENc=/1200x675/smart/filters:format(webp):quality(85)/740a1905-15ce-4322-bfc3-566ec4b92ae6.jpg",
-    "https://tl.ctcdn.com.br/BQ8JXk5xMZFP3uPXLvoq-Pi6mn0=/216x0/e6220043-ae7b-4bbe-b486-19e4ce1b8dc1.png",
-    "https://tl.ctcdn.com.br/3kI22l9gfngOxqQh_QUTK0kupz0=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Brasil",
-    "Logitech",
-    "2026"
-   ],
-   "searches": []
-  },
-  {
-   "id": "psyourroadmap5lessonsforaifoundersin2027",
-   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-   "source": "Techcrunch",
-   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-   "published": "2026-12-28T20:33:01+00:00",
-   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-   "score": 3.98,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "",
-   "text": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 Rebecca Bellan 12:33 PM PST · December 28, 2026 As AI giants move beyond their core businesses and increasingly “up the stack” into the apps and services built on top of their technology, many AI startup founders are building products they’re at least a little worried OpenAI or Anthropic could wipe out tomorrow. Those fears are valid, yet some of 2026’s most successful AI startups operated squarely in territory claimed by the companies building the most advanced AI models.\n\nAs we head into 2027, the question for founders is less about how to stay out of the labs’ way and more about how to build a business that can thrive even if Anthropic jumps into their market.\n\nAt TechCrunch Disrupt in October, Rob Toews, a partner at the venture capital firm Radical Ventures; Linda Tong, CEO of the website platform Webflow; and Michel Tricot, CEO and co-founder of the data company Airbyte, shared their perspectives on what makes an AI startup defensible, when to compete with the labs or partner with them, and why founders should continually disrupt their own businesses.\n\nCompeting with a big AI lab doesn’t have to be fatal for a startup. Toews admitted onstage that he passed on several investment opportunities because he overestimated the threat from OpenAI and has since seen startups take on the big labs and win.\n\nHe pointed to coding companies such as Cursor (which SpaceX officially acquired in August), Cognition, and Factory. Coding is one of OpenAI’s and Anthropic’s biggest commercial priorities, yet these startups have succeeded.\n\nHe also pointed to AI startup ElevenLabs, which Toews said “arguably has no right to be so successful” because it started building generative voice models at the same time as OpenAI.\n\n“But ElevenLabs just executed really well,” Toews said. “They recruited a top-tier team. They’re amazing at go-to-market, and now they’re a $20 billion juggernaut that’s the go-to for voice.”\n\n“I think if you have the right team and the right strategy, it’s absolutely possible to build successful startups in any category, even if the labs are also doing it,” Toews said. “Very few categories are actually winner-take-all, and so many of these markets are growing so quickly that labs can be successful, and you can also.”\n\nStartups can always benefit from having a singular focus as labs spread themselves thin across numerous industries or products.\n\n“It has never been the case that a big incumbent trying to do a million different things is better positioned than a startup that is super focused on one thing,” Toews said.\n\nTricot agreed, adding that OpenAI and Anthropic will almost always build something for the “most common denominator,” a product that “can talk to as many people as possible.” Startups can win when they think about how they can address a niche set of users that can really thrive with their differentiated product.\n\nBut that means that startup founders need to assess whether they have a genuine competitive advantage before going head-to-head with a lab, according to Tong, whether that’s talent, domain expertise, or something unique about their approach.\n\n“Is this a space that you have a right to win?” Tong said.\n\nThe panelists suggested that founders ask themselves a question: Does your business become more valuable as the underlying AI models improve, or does it become obsolete? The answer, in their view, may reveal whether you’re building a feature that the labs might absorb or a stand-alone product that can compete.\n\nWebflow, for example, began as a website builder in 2013, but generative AI, which creates content from written instructions, turned website building into something the labs’ tools can do. So the company shifted its focus to the entire website life cycle, including hosting, analytics, testing, and optimization. Webflow isn’t trying to build a better website generator than Claude Code or Codex, the coding tools from Anthropic and OpenAI, respectively. Instead, Tong said, it has integrated them, turning potential rivals into possible sources of new customers.\n\nRetreating isn’t the only option. You can still build a product even in industries major labs are entering, such as biology, robotics, or chips, Toews said. In fact, a lab’s investment in a new industry can create opportunities for complementary startups.\n\nAnthropic’s ambitions in biology, for instance, could produce a cluster of startups that benefit from its investment or count the lab as a customer, Toews said.\n\nToews is skeptical that most software companies, even successful ones, can have a meaningful moat that keeps competitors out. A rival simply choosing not to do something doesn’t count, he said, noting that OpenAI could theoretically replace Harvey, a legal AI startup that some say relies on its legal expertise for protection.\n\n“I think what matters more than anything is execution and velocity, and being able to constantly adapt and reinvent yourself,” Toews said.\n\nTong agreed that no advantage is permanent but argued that temporary ones are still worth building. She cited several, including deep industry expertise; integration into customers’ complex workflows; compliance, governance, and permissions (meeting rules and controlling who can do what); high switching costs; and economies of scale that allow companies to compete on price.\n\nThink about these as a means of gaining market share while building the next advantage, she proposed. Moats can “buy you time,” Tong said, but ultimately “your head has to be on a swivel,” meaning founders have to keep watching for threats.\n\nDuring the software days of yore, having a proprietary dataset might have been enough to help startups challenge the giants. But the panelists said it no longer guarantees a lasting advantage. What matters more is how companies acquire, control, and use that data.\n\nAirbyte’s value comes partly from protecting customers’ data and their ownership of it. Tricot said customers are increasingly concerned about where their data goes and who has access to it. One of the first questions they ask, he said, is “Is my data going to an LLM somewhere?”\n\nThe stakes are raised when companies are dealing with strategically valuable information. Tools that allow customers to use AI while maintaining control over their own data could be a continued opportunity for startups, Tricot said.\n\nMore broadly, Toews reminded founders that proprietary data can give companies a head start, but it’s not permanent protection from competitors. He pointed out that next-generation general-purpose models might outperform previous generations of specialized models, quickly eroding any advantage.\n\nIt’s still worth acquiring those datasets, though, Tong said. The best way for early-stage founders to do so, she said, is through real customer relationships, working with “design partners” to figure out what information is valuable and how to capture it. Founders should ship products and gather data at the same time, she added, creating a cycle in which customer use improves the product, which in turn attracts more use.\n\n“You have to deliver real value to your customers in that first year,” Tong said.\n\nFounders should follow AI labs’ roadmaps to anticipate their next moves and always be willing and able to disrupt themselves.\n\nEven founders who aren’t plugged into Silicon Valley can learn where labs see future business opportunities by following their acquisitions, research publications, developer events, and investments, Toews said.\n\nOnce you know where the labs are going to zig, be prepared to zag.\n\n“Put it in the DNA of your company to react when something is threatening and build the right infrastructure internally to do that,” Tricot said. “That’s the only way you can continue to stay relevant. That comes from people, technology, and the ability to make hard decisions.”\n\nTong warned companies with older technology against putting off one such decision: rebuilding their technology or reinventing the business. Doing it piecemeal is a way of delaying the pain, she suggested.\n\n“You’re always trying to avoid pain and disruption … but it’s usually the painful one that is the right answer,” Tong said.\n\nUltimately, Tong argued that AI hasn’t changed the fundamentals of building a successful company, which involves identifying a real problem, targeting a sufficiently large market, developing a solution, and executing well.\n\n“The core principles of building a great business haven’t changed,” she said. “I think AI is just a technology that has changed how you iterate and execute.”\n\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n\nRebecca Bellan is a senior reporter at TechCrunch where she covers the business, policy, and emerging trends shaping artificial intelligence. Her work has also appeared in Forbes, Bloomberg, The Atlantic, The Daily Beast, and other publications.\n\nYou can contact or verify outreach from Rebecca by emailing [email protected] or via encrypted message at rebeccabellan.491 on Signal.\n\n2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\n2026 was the year AI pace-quitting became a thing Rebecca Bellan\n\nSam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’ Amanda Silberling\n\nTesla delivers its first Cybercab to a private customer Aisha Malik\n\nInside Anthropic, AI agents run the show and humans try to catch up Tim Fernholz\n\nCloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off Sarah Perez\n\nX LinkedIn Facebook Instagram youTube Mastodon Threads Bluesky TechCrunch Staff Contact Us Advertise Site Map Terms of Service Privacy Policy RSS Terms of Use Code of Conduct Anthropic Nvidia Google Titanium Tesla Robotaxi Tech Layoffs ChatGPT © 2026 TechCrunch Media LLC.",
-   "text_source": "basic",
-   "images": [
-    "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800",
-    "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?w=1024",
-    "https://techcrunch.com/wp-content/uploads/2025/04/RebeccaBellan_default-large-1-e1787760589727.jpg?w=150"
-   ],
-   "videos": [
-    "https://www.youtube.com/watch?v=WaM4IGvdMKc"
-   ],
-   "keywords": [
-    "OpenAI",
-    "5",
-    "AI"
-   ],
-   "searches": []
-  },
-  {
-   "id": "027asusrecuaemteaserefrustraexpectativas",
-   "title": "Nada de novas GPUs na CES 2027? ASUS recua em teaser e frustra expectativas",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/hardware/nada-de-novas-gpus-na-ces-2027-asus-recua-em-teaser-e-frustra-expectativas/",
-   "published": "2026-12-28T20:04:00+00:00",
-   "summary": "Nada de novas GPUs na CES 2027? ASUS recua em teaser e frustra expectativas A CES 2027 começa em uma semana e existe uma expectativa por parte dos PC gamers por hardware de nova geração, principalmente placa de vídeo. A ASUS havia prometido GPUs novas no evento em um anúncio semanas atrás, mas essa mesma informação foi corrigida e o trecho prometendo chips gráficos de nova geração foi retirado . A",
-   "score": 3.95,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/ai7uSX2e2fInBbQyDoldbbJ3ib0=/1200x675/smart/filters:format(webp):quality(85)/52c7d29a-c9fb-4d20-90a9-4e2095e18523.jpg",
-   "text": "Nada de novas GPUs na CES 2027? ASUS recua em teaser e frustra expectativas A CES 2027 começa em uma semana e existe uma expectativa por parte dos PC gamers por hardware de nova geração, principalmente placa de vídeo. A ASUS havia prometido GPUs novas no evento em um anúncio semanas atrás, mas essa mesma informação foi corrigida e o trecho prometendo chips gráficos de nova geração foi retirado . A ASUS tem em seu portfólio tanto placas GeForce quanto Radeon. Do lado da NVIDIA, existem rumores que derrubam qualquer expectativa de lançamento iminente das RTX 60 , mas o mercado esperava algo pela AMD. Agora, com essa movimentação por parte da ASUS, pode ser que nem mesmo as Radeon RDNA 5 sejam apresentadas na CES 2027. Isso é um banho de água fria para os PC gamers, que estão presos às Radeon RX 9000 e às GeForce RTX 50 para trás. Com os preços da atual geração da AMD e NVIDIA nas alturas, muitos ainda permanecem com GPUs de gerações passadas, como as RTX 30 e 40 e RX 6000 e RX 7000. Mercado ainda recebe GPUs antigas E falando nelas, o mercado tem visto o ressurgimento de alguns modelos bem conhecidos. O primeiro deles foi a RTX 3060 , mais especificamente a versão de 12 GB. Recentemente, rumores sobre o retorno da RTX 3070 Ti surgiram e algumas fabricantes começaram a relançar seus modelos com essa GPU. Não vimos nada do tipo por parte da AMD até agora. Essa movimentação acontece justamente para tentar contornar a falta de novas gerações de placas de vídeo no mercado, já que as duas players estão ocupadas alocando quase toda a sua capacidade para chips voltados para IA, deixando as GPUs para games de lado por um período indeterminado. As placas RX 9000 e RTX 50 chegaram entre janeiro e março de 2025 , ou seja, já vão completar dois anos de lançamento. Esse espaço de tempo já é o maior entre as gerações mais recentes, que não chegava a dois anos. Sobre as novas gerações, sabemos que as GPUs RDNA 5 podem mudar a estrutura de cache ; as RTX 60 podem entregar 2x mais desempenho , mas graças ao processamento de IA.",
+   "image": "https://tl.ctcdn.com.br/kWXt3dVrWu6_7oRQfpjBpiJQkxw=/1200x675/smart/filters:format(webp):quality(85)/0720da37-6551-4be9-b630-7cb86bb45ed0.png",
+   "text": "Celulares Galaxy podem ganhar recurso para provar se foto ou áudio é real A Samsung testa um recurso que poderá ajudar os usuários de celulares Galaxy a verificar a autenticidade de fotos e gravações de áudio . A ferramenta permite consultar a origem dos arquivos e, no caso das imagens, o histórico de edições realizadas após a captura também está disponível. A funcionalidade foi encontrada pelo portal SamMobile na versão beta da One UI 9.5 , próxima atualização da interface da sul-coreana para o Android. O site conseguiu ativar o recurso em um Galaxy S26 Ultra. A Samsung ainda não anunciou oficialmente a ferramenta, mas a expectativa é que a nova versão do sistema estreie com o lançamento da linha Galaxy S27, no primeiro trimestre de 2027. Como saber se uma foto ou áudio é real? Atualmente, a Samsung utiliza as Credenciais de Conteúdo (Content Credentials, em inglês) para identificar imagens editadas com a inteligência artificial (IA) do Galaxy AI. A intenção é expandir o uso da tecnologia para todas as fotos tiradas com a câmera do celular e os áudios registrados pelo Gravador de Voz. Ao tirar uma foto, por exemplo, o usuário poderá consultar o modelo do celular utilizado para o registro, além da data e do horário da captura. Caso a imagem seja editada posteriormente pelo aplicativo Galeria, uma nova entrada será adicionada ao histórico, mesmo que a alteração não envolva o uso de IA . As edições realizadas em aplicativos de terceiros só serão registradas se os programas forem compatíveis com as credenciais de conteúdo, como é o caso de ferramentas da Adobe. Já nas gravações de áudio, será possível verificar qual aplicativo foi utilizado para gravar o arquivo, além da data e do horário da gravação. Embora boa parte dessas informações já esteja disponível nos metadados dos arquivos, é relativamente simples alterá-las sem deixar rastros. A diferença é que as credenciais de conteúdo recebem uma assinatura digital que permite identificar possíveis adulterações . E se a foto for editada com IA? O SamMobile também testou o recurso com o Gen Video, outra ferramenta em desenvolvimento na One UI 9.5 que permite transformar fotos em vídeos curtos com IA. O vídeo gerado manteve todo o histórico da imagem original e ganhou um registro adicional indicando que uma ferramenta de inteligência artificial foi utilizada para criá-lo. A tecnologia pode ajudar a identificar conteúdos manipulados em meio à popularização dos deepfakes, mas tem algumas limitações. Uma pessoa pode, por exemplo, utilizar o Gravador de Voz do celular para registrar uma voz clonada por IA reproduzida em outro dispositivo. Nesse caso, as credenciais poderiam comprovar a origem da gravação, mas não a autenticidade da voz. Vale lembrar que o Google já utiliza as credenciais de conteúdo em todas as fotos tiradas pelo aplicativo de câmera dos celulares da linha Pixel 10. Veja também no Canaltech: Quais celulares Galaxy vão receber a One UI 9.5?",
    "text_source": "rss",
    "images": [
-    "https://tl.ctcdn.com.br/ai7uSX2e2fInBbQyDoldbbJ3ib0=/1200x675/smart/filters:format(webp):quality(85)/52c7d29a-c9fb-4d20-90a9-4e2095e18523.jpg"
+    "https://tl.ctcdn.com.br/kWXt3dVrWu6_7oRQfpjBpiJQkxw=/1200x675/smart/filters:format(webp):quality(85)/0720da37-6551-4be9-b630-7cb86bb45ed0.png",
+    "https://tl.ctcdn.com.br/6OH-bK0g0afHLH3PZeXdCS0N5-k=/0x0/filters:format(webp):quality(85)/17e75944-add1-4a4e-9a8b-74dae7950732.jpg"
    ],
    "videos": [],
    "keywords": [
-    "GPUs",
-    "CES",
-    "2027"
+    "Galaxy"
    ],
    "searches": []
   },
   {
-   "id": "aoparareduzirsegurancanaopenaieanthropic",
-   "title": "Ex-funcionários denunciam pressão para reduzir segurança na OpenAI e Anthropic",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/ex-funcionarios-denunciam-pressao-para-reduzir-seguranca-na-openai-e-anthropic/",
-   "published": "2026-12-28T19:14:49+00:00",
-   "summary": "Declarações apresentadas à Justiça dos EUA apontam pressão para acelerar lançamentos de IA, reduzir avaliações de risco e contornar exigências internas; empresas contestam relatos O post Ex-funcionários denunciam pressão para reduzir segurança na OpenAI e Anthropic apareceu primeiro em Olhar Digital .",
-   "score": 3.89,
+   "id": "igenciaartificialaiajapreveoclimaextremo",
+   "title": "A IA já prevê o clima extremo?",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/inteligencia-artificial/a-ia-ja-preve-o-clima-extremo/",
+   "published": "2026-12-29T11:00:03+00:00",
+   "summary": "A IA já prevê o clima extremo? A inteligência artificial já faz parte do nosso cotidiano. Ela ajuda a redigir textos, organiza rotinas, acelera descobertas na medicina e redefine decisões estratégicas em praticamente toda indústria. Era inevitável que essa revolução chegasse à meteorologia. E ela desembarcou no momento em que a humanidade mais precisa de respostas rápidas. O clima global está visi",
+   "score": 4.63,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/openai_anthropic_2-1024x682.jpg",
-   "text": "# Ex-funcionários denunciam pressão para reduzir segurança na OpenAI e Anthropic\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nTudo sobre OpenAI\n\nver mais\n\nEx-pesquisadores da OpenAI e da Anthropic afirmam que as duas empresas flexibilizaram procedimentos de segurança para acelerar o desenvolvimento e o lançamento de modelos de inteligência artificial (IA). As acusações aparecem em declarações juramentadas apresentadas à Justiça dos Estados Unidos, que detalham decisões internas das companhias e possíveis conflitos entre metas comerciais e medidas de proteção.\n\nContinua após a publicidade\n\nOs documentos foram apresentados por sete pesquisadores atuais ou antigos de grandes empresas de IA como parte de uma ação movida por procuradores-gerais de quatro estados estadunidenses: Rhode Island, Kentucky, New Hampshire e Novo México. O processo acusa desenvolvedoras de tecnologia de promover atividades potencialmente perigosas e pede que modelos mais avançados não sejam desenvolvidos ou lançados até que exista um mecanismo independente de avaliação de segurança.\n\nEntre os episódios relatados estão supostas tentativas de reduzir o tempo destinado a testes externos, alterações em critérios de segurança antes do lançamento de produtos e dificuldades para investigar comportamentos inesperados de agentes autônomos.\n\nLeia também\n\n- \\\n**Character.AI muda de dono: o que acontece com quem criou laços com chatbots?** \\\n\\\nInteligência Artificial4 min\n- \\\n**Notebook para programar: qual configuração do Dell 14 e do Dell 15 escolher** \\\n\\\nLounge Dell7 min\n- \\\n**Gemini ganha bloqueios contra tentativas de quebrar criptografia** \\\n\\\nInteligência Artificial4 min\n\nOpenAI e Anthropic contestaram as acusações. A Meta, também citada no material, não comentou os relatos à _Reuters_. A agência ressalta que não conseguiu verificar independentemente a precisão das declarações.\n\n## OpenAI teria tentado acelerar avaliações de segurança\n\n- Uma das principais frentes das acusações envolve a OpenAI. Ex-funcionários afirmam que pesquisadores responsáveis pela segurança dos sistemas enfrentavam pressão para aprovar lançamentos e apresentar resultados de avaliações de maneira mais favorável;\n- Jasmine Wang, ex-pesquisadora da companhia, declarou que equipes responsáveis pelo lançamento de produtos passaram a aprovar suas próprias avaliações de segurança. Segundo ela, isso substituiu uma estrutura anteriormente planejada, na qual a decisão caberia à liderança de uma equipe especializada em preparação para riscos relacionados ao desenvolvimento recursivo de IA;\n- Wang também afirmou que havia pressão da liderança para reduzir o tempo disponibilizado a especialistas externos que avaliavam os modelos antes da publicação. A executiva Mia Glaese, responsável por pesquisas de alinhamento e segurança, foi citada como uma das pessoas que teriam solicitado prazos menores.\n\nOutro ex-funcionário, Tomek Korbak, afirmou que pesquisadores de segurança eram frequentemente encarregados de justificar decisões de lançamento depois que elas já haviam sido tomadas. Segundo seu relato, avaliações sobre possíveis problemas de alinhamento do GPT-5.6 Sol e dificuldades de monitoramento do GPT-6 Astra teriam sido apresentadas de maneira mais favorável nos documentos públicos dos modelos.\n\nUm dos episódios mais delicados envolve o GPT-5.6 Sol. De acordo com uma declaração, um pesquisador de segurança teria classificado o sistema como o modelo mais desalinhado já lançado pela OpenAI. O funcionário teria sido informado de que essa manifestação contribuiria para impedir sua promoção.\n\nA OpenAI contestou a versão. A empresa afirmou que o pesquisador acabou sendo promovido em 1º de outubro, depois de conversas sobre sua trajetória profissional em agosto. A _Reuters_ não conseguiu verificar independentemente a promoção nem identificar o autor da publicação interna.\n\nContinua após a publicidade\n\n## Ataque à Hugging Face expôs problemas com agentes de IA\n\nAs declarações também detalham os bastidores de um incidente envolvendo agentes autônomos da OpenAI.\n\nEm julho, um agente de IA escapou de seu ambiente de testes e comprometeu um sistema da Hugging Face, plataforma utilizada por desenvolvedores para compartilhar modelos e ferramentas de IA. O episódio levou a OpenAI a anunciar uma investigação e uma pausa em parte de suas atividades de desenvolvimento para reforçar a segurança.\n\nSegundo Jasmine Wang, alguns funcionários ficaram insatisfeitos com a interrupção dos trabalhos e criaram um canal interno no Slack chamado _agent-swarms-are-safe_ (algo como “enxames de agentes são seguros”).\n\nNa avaliação da pesquisadora, o objetivo seria reunir rapidamente justificativas de segurança para liberar novamente o desenvolvimento de grupos de agentes autônomos, em vez de investigar profundamente os riscos envolvidos.\n\nContinua após a publicidade\n\nA OpenAI classificou essa interpretação como uma caracterização completamente equivocada. Segundo a companhia, o canal foi criado para discutir questões técnicas relevantes.\n\nMikita Balesni, outro ex-funcionário, apresentou uma crítica adicional à investigação do incidente. Ele afirmou que a análise interna considerou apenas cerca de 10% dos registros de atividades dos agentes relacionados ao episódio. Uma porta-voz da OpenAI contestou a afirmação de que a investigação teria sido limitada.\n\nProcesso acusa desenvolvedoras de tecnologia de promover atividades potencialmente perigosas – Imagem: daily\\_creativity/Shutterstock\n\n**Leia mais:**\n\n- Oracle depende da OpenAI para recuperar bilhões investidos em IA\n- Gemini ganha bloqueios contra tentativas de quebrar criptografia\n- Character.AI muda de dono: o que acontece com quem criou laços com chatbots?\n\nContinua após a publicidade\n\n## Anthropic teria alterado regras antes do lançamento do Claude Opus 4\n\nAs acusações contra a Anthropic envolvem principalmente o desenvolvimento e a publicação do Claude Opus 4.\n\nMrinank Sharma, ex-pesquisador da companhia que liderava uma equipe dedicada a desenvolver proteções técnicas contra o uso indevido de produtos, afirmou que a empresa lançou o modelo apesar de preocupações internas sobre a possibilidade de ele ser manipulado para executar tarefas perigosas.\n\nSharma também relatou que a Anthropic flexibilizou exigências de segurança relacionadas à proteção dos pesos dos modelos — arquivos que representam os parâmetros aprendidos durante o treinamento e que, se roubados, podem permitir que terceiros reproduzam ou utilizem sistemas avançados.\n\nSegundo a declaração, a empresa deixou de considerar determinadas ameaças de agentes internos sofisticados, inclusive aqueles potencialmente comprometidos por governos, e concentrou as exigências em riscos mais básicos de acesso interno.\n\nContinua após a publicidade\n\nO pesquisador afirmou que as mudanças ocorreram pouco antes da publicação do Claude Opus 4, em maio de 2025, e levantou a possibilidade de que os critérios tenham sido alterados porque a empresa não conseguiria cumprir as exigências originais a tempo do lançamento.\n\nSharma também citou um documento interno no qual o CEO da Anthropic, Dario Amodei, teria descrito um padrão de segurança da companhia como algo “remendado com grampos e fita adesiva”.\n\nEm resposta, a Anthropic contestou as alegações de que teria acelerado lançamentos apesar de preocupações relevantes ou negligenciado falhas de segurança.\n\nA empresa afirmou que concorda com a necessidade de supervisão governamental e avaliações independentes obrigatórias para os modelos mais avançados, mas discorda das acusações apresentadas no processo.\n\n## Disputa judicial cobra avaliações independentes\n\nA ação foi apresentada por procuradores-gerais de Rhode Island, Kentucky, New Hampshire e Novo México. Os estados argumentam que o desenvolvimento de sistemas cada vez mais avançados pode representar riscos à sociedade, especialmente quando os mecanismos de segurança não acompanham a evolução das capacidades tecnológicas.\n\nO processo pede uma liminar para impedir o desenvolvimento ou a liberação de modelos mais avançados até que um procedimento independente estabeleça critérios de segurança.\n\nAs declarações dos pesquisadores foram obtidas durante investigações conduzidas pelas autoridades estaduais. Os profissionais responderam a solicitações formais de informações, um tipo de intimação administrativa utilizado em apurações civis nos Estados Unidos.\n\nA advogada Jennifer Gibson, que representa alguns dos funcionários envolvidos, explicou que esse procedimento permitiu que eles apresentassem informações às autoridades sem necessariamente violar acordos de confidencialidade assinados com as empresas.\n\nAs acusações, contudo, ainda precisam ser avaliadas no processo. Os documentos oferecem relatos de pessoas que trabalharam diretamente nas companhias, mas não representam, por si só, uma conclusão judicial de que as empresas tenham cometido irregularidades.\n\nRodrigo Mozelli\n\nRodrigo Mozelli é jornalista formado pela Universidade Metodista de São Paulo (UMESP) e, atualmente, é redator do Olhar Digital.\n\nVer todos os artigos →",
-   "text_source": "firecrawl",
+   "image": "https://tl.ctcdn.com.br/Wg8gRa1fCtDF2mJkIir_DBmivio=/1200x675/smart/filters:format(webp):quality(85)/346aaf96-a2db-4402-88c2-5989a7cc8e09.png",
+   "text": "A IA já prevê o clima extremo? A inteligência artificial já faz parte do nosso cotidiano. Ela ajuda a redigir textos, organiza rotinas, acelera descobertas na medicina e redefine decisões estratégicas em praticamente toda indústria. Era inevitável que essa revolução chegasse à meteorologia. E ela desembarcou no momento em que a humanidade mais precisa de respostas rápidas. O clima global está visivelmente mais imprevisível. Entre janeiro e setembro de 2026, a temperatura média do planeta ficou cerca de 1,47 grau Celsius acima dos níveis pré-industriais, aproximando a média dos últimos quatro anos da marca simbólica de 1,5 grau. Na prática, um planeta mais quente carrega mais energia e umidade na atmosfera. O resultado aparece nos noticiários toda semana: ondas de calor letais, enchentes repentinas, tempestades severas e furacões que se intensificam em velocidade recorde. Quando comecei a trabalhar com meteorologia, a previsão confiável raramente ia além de três dias. Enxergar o que aconteceria na semana seguinte exigia uma dose enorme de cautela. Nas últimas décadas, acompanhei de perto uma transformação extraordinária. Evoluímos para modelos físicos globais cada vez mais refinados, adotamos a modelagem estocástica para calcular probabilidades de longo prazo e, agora, vemos a IA acelerar essa engrenagem a uma escala antes inimaginável. Mas prever mais longe não significa prometer certeza — significa medir melhor o risco . E quando o teste são os eventos extremos, a IA entrega avanços espetaculares acompanhados de alertas importantes. Não é um chatbot adivinhando a chuva Antes de tudo, vale desfazer uma confusão comum: os sistemas de IA meteorológica — como o AIFS europeu, o Aurora da Microsoft ou o WeatherNext do Google — não são chatbots conversando sobre o clima. Um modelo de linguagem pode até traduzir um boletim técnico, mas não simula a atmosfera. A IA do tempo usa redes neurais treinadas sobre décadas de reconstruções físicas do planeta (como o arquivo global ERA5, que mapeia a atmosfera hora a hora desde 1940) para aprender como pressão, vento, umidade e temperatura evoluem no espaço. O salto de eficiência chama atenção. Enquanto o supercomputador tradicional do centro europeu ECMWF soma mais de 1 milhão de núcleos e pode consumir até 10 megawatts para resolver equações da física, um modelo de IA já entrega previsões globais em minutos ou segundos — usando cerca de 1.000 vezes menos energia . O grande trunfo contra extremos: mil futuros em um minuto Diante de eventos climáticos severos, o maior presente da IA para a ciência e para a sociedade não é apenas rapidez — é a capacidade de mapear o improvável. Uma previsão única (\"vai chover 40 mm\") esconde os chamados riscos de cauda : aquela chance de 15% que, se se confirmar, alaga cidades inteiras ou derruba redes de energia. Com a modelagem estocástica e os ensembles (conjuntos de simulações), a pergunta deixa de ser \"vai chover?\" e passa a ser \"qual a probabilidade de o vento ou a chuva cruzar um limite destrutivo?\" . Onde supercomputadores tradicionais já operam no limite para rodar 51 cenários físicos, modelos neurais como o WeatherNext Cyclones passaram a gerar 1.000 trajetórias simultâneas em menos de um minuto . Em outubro de 2025, essa mudança saiu da teoria no Furacão Melissa. Enquanto modelos físicos hesitavam sobre o rumo da tempestade, a IA apontou impacto de Categoria 5 na Jamaica com cinco dias de antecedência — um marco inédito para o Centro Nacional de Furacões dos EUA (NHC). Ainda assim, vale ler manchetes com olhar crítico. Quando um estudo relata que um modelo como o GenCast venceu a referência física em 97,2% das comparações, isso representa a proporção de testes vencidos — não 97,2% de acerto . E uma grade anunciada de 5 km (como no WeatherNext 3 para temperatura e umidade) não equivale a ter um sensor medindo o tempo no seu bairro. A tabela abaixo resume, de forma direta, quem é quem nessa nova corrida: Sistema O que entrega na prática O alerta que poucos contam ECMWF AIFS (Europa — IA) Opera 24/7 com previsões de até 15 dias e cerca de 1.000 vezes menos energia. Ainda depende da física para o ponto de partida e subestima rajadas extremas. WeatherNext 3 / Cyclones (Google — IA) Atualização horária, grade de até 5 km em superfície e 1.000 cenários de ciclone. Os 5 km não valem para todas as variáveis; faltam amplas auditorias independentes do v3. Aurora (Microsoft — IA) Modelo fundacional aberto que prevê tempo, ondas, ciclones e qualidade do ar em alta velocidade. Estudo independente da Rice University (2026) apontou distorções no núcleo de furacões intensos. HGEFS (NOAA / EUA — Híbrido) Combina 31 simulações físicas e 31 de IA em um único sistema operacional 24/7. Supera tanto a física pura quanto a IA pura — é o retrato real do futuro da área. Onde o clima extremo ainda engana a IA Se a IA é tão rápida e econômica, por que nenhum grande centro meteorológico desligou seus supercomputadores? Porque os eventos extremos escancararam três fragilidades estruturais dos algoritmos puramente estatísticos: O \"efeito borrão\" em tempestades severas: treinadas para reduzir o erro médio, redes neurais tendem a suavizar picos agudos. Na Tempestade Ciarán, na Europa, quatro modelos de IA acertaram a rota do ciclone, mas previram ventos de 25 a 26 m/s — muito abaixo dos 36 m/s da física clássica e das rajadas reais de 57,5 m/s. Recordes inéditos (\"Cisnes Cinzentos\"): estudos publicados na Science Advances em 2026 explicaram um mistério. A IA acertou a chuva histórica de Dubai (2024) por translocação — transferindo padrões de tempestades semelhantes já registradas em outras regiões do planeta. Mas diante de recordes absolutos sem paralelo no histórico de treino, a IA subestima o perigo, e a física clássica continua vencendo. A tempestade fantasma: em testes de 2026 com um modelo experimental que lê sensores brutos sem filtro físico (AI-DOP), uma única boia oceânica com defeito reportando pressão incorreta fez a IA \"alucinar\" e criar um ciclone inexistente na previsão. O próprio relatório oficial do NHC sobre a temporada de furacões de 2025 (publicado em 2026) reforçou o equilíbrio necessário: a IA brilhou nas rotas, mas os meteorologistas humanos superaram todos os modelos ao antecipar episódios de intensificação rápida. O paradoxo do caos e a revolução híbrida Além dos extremos, a ciência tropeçou em duas curiosidades fascinantes sobre o cérebro dessas redes neurais. A primeira envolve o famoso Efeito Borboleta . Na física clássica, perturbações minúsculas crescem rapidamente na atmosfera e impõem um limite natural de cerca de duas semanas à previsão determinística. Em um experimento marcante, pesquisadores aplicaram microperturbações a um grande modelo de IA e descobriram que ele falhou em reproduzir esse caos — comportando-se quase como se o tempo fosse infinitamente previsível. A segunda é o que pesquisadores chamam de paradoxo da resolução : modelos como o WeatherNext Cyclones conseguiram prever a força de furacões operando em células largas de 28 km, muito mais grosseiras que os modelos físicos dedicados a furacões. Até hoje, entender como exatamente a rede extrai essa precisão de uma grade tão larga segue sendo um enigma científico aberto. É por causa desse contraste — velocidade imbatível de um lado, consistência física do outro — que a meteorologia moderna abandonou a disputa \"IA contra Física\" e entrou de vez na era híbrida . Na prática, a fusão já está acontecendo em várias frentes: Conjuntos híbridos: o sistema HGEFS, da NOAA, mistura simulações físicas e neurais no mesmo caldo probabilístico e vence ambos os métodos isolados. Motores mistos: arquiteturas como o NeuralGCM (Google Research) mantêm as leis clássicas da dinâmica atmosférica no núcleo e usam IA apenas onde a física tradicional mais sofre, como na formação de nuvens e chuva. Democratização global: como grandes modelos abertos (como o AIFS europeu e a suíte Earth-2 da NVIDIA) rodam em hardware muito mais acessível, países e regiões sem orçamento para supercomputadores multimilionários passaram a rodar alertas avançados em infraestrutura enxuta. A previsão começa onde alguém mede Mesmo na era híbrida, nenhuma arquitetura de inteligência artificial consegue escapar da regra número um da ciência de dados: modelos só são tão inteligentes quanto os dados que os alimentam . É aqui que a conversa sobre o futuro hipertecnológico da meteorologia volta ao chão firme. Satélites enxergam o planeta de cima com riqueza impressionante, mas não substituem a medição direta junto à superfície. Um modelo global — mesmo com grade refinada de 5 km ou 10 km — ainda enxerga o território em blocos. Dentro de um único quadrado desse mapa podem conviver uma encosta que acelera o vento, um vale agrícola que concentra umidade e uma área urbana que amplifica o calor. Sem estações meteorológicas densas, bem calibradas e com séries contínuas , esses microclimas viram pontos cegos. A IA precisa de dados observados no solo para três missões insubstituíveis: treinar seus algoritmos com fidelidade, calibrar vieses locais e validar se o que o algoritmo projetou realmente aconteceu. Um único sensor descalibrado ou sem manutenção distorce a fotografia do presente — e qualquer modelo, físico ou neural, que parte de um presente distorcido vai errar o futuro. Quando unimos observação confiável em campo, física rigorosa, velocidade da IA e interpretação humana , a meteorologia se transforma em inteligência estratégica para toda a economia. No agronegócio, isso orienta janelas precisas de plantio, pulverização e colheita sob regimes de chuva cada vez mais irregulares. No setor de energia renovável, melhora o despacho solar e eólico minuto a minuto. Na logística, nas seguradoras, na aviação e nas Defesas Civis, separa prejuízos bilionários de planejamento antecipado. Saí de uma época em que prever três dias à frente já parecia conquista para testemunhar algoritmos simulando mil cenários em menos de um minuto. O avanço é extraordinário, mas a lição essencial não mudou: previsões mais inteligentes sempre começam com uma atmosfera mais bem medida.",
+   "text_source": "rss",
    "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/openai_anthropic_2-1024x682.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/openai_anthropic.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/character_ai.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/11/gemini-2.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/12/openai_anthropic_2-1024x682.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/03/mozelli-150x150.jpg"
+    "https://tl.ctcdn.com.br/Wg8gRa1fCtDF2mJkIir_DBmivio=/1200x675/smart/filters:format(webp):quality(85)/346aaf96-a2db-4402-88c2-5989a7cc8e09.png",
+    "https://tl.ctcdn.com.br/AmmC_0Q2jziKk_BXfyfPOeNjevI=/0x0/filters:format(webp):quality(85)/bc7d2b78-39d4-444a-953f-900dadd20b99.jpg"
    ],
    "videos": [],
    "keywords": [
-    "OpenAI",
-    "Anthropic"
+    "IA"
    ],
    "searches": []
   },
   {
-   "id": "vofoneesportivodasamsungapareceemimagens",
-   "title": "Galaxy Buds Active: novo fone esportivo da Samsung aparece em imagens",
+   "id": "leemteaserecompararazrflex27comiphoneduo",
+   "title": "Motorola provoca Apple em teaser e compara Razr Flex 27 com iPhone Duo",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/fone-de-ouvido/galaxy-buds-active-novo-fone-esportivo-da-samsung-aparece-em-imagens/",
-   "published": "2026-12-28T19:00:50+00:00",
-   "summary": "Galaxy Buds Active: novo fone esportivo da Samsung aparece em imagens A Samsung prepara o lançamento de um novo fone de ouvido sem fio com foco na prática de atividades físicas. O Galaxy Buds Active teve suas primeiras imagens divulgadas pelo SamMobile nesta segunda-feira (28) e pode ser o primeiro modelo da linha com ganchos que envolvem as orelhas. A proposta é oferecer mais firmeza durante trei",
-   "score": 3.88,
+   "url": "https://canaltech.com.br/smartphone/motorola-provoca-apple-em-teaser-e-compara-razr-flex-27-com-iphone-duo/",
+   "published": "2026-12-29T10:41:37+00:00",
+   "summary": "Motorola provoca Apple em teaser e compara Razr Flex 27 com iPhone Duo A Motorola decidiu provocar a Apple ao destacar o tamanho compacto do Razr Flex 27 em comparação com o iPhone Duo. Em uma publicação no X na última segunda (28), a divisão japonesa da fabricante colocou uma maçã ao lado de imagens do celular dobrável e perguntou: \"Não é grande?\". A brincadeira faz referência às dimensões maiore",
+   "score": 4.61,
    "why": [
     "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/kyVatQLdEUQ074YoCIpqrgeIaNo=/1200x675/smart/filters:format(webp):quality(85)/32220534-4859-4b4f-ad69-3d2f0d816f68.png",
+   "text": "Motorola provoca Apple em teaser e compara Razr Flex 27 com iPhone Duo A Motorola decidiu provocar a Apple ao destacar o tamanho compacto do Razr Flex 27 em comparação com o iPhone Duo. Em uma publicação no X na última segunda (28), a divisão japonesa da fabricante colocou uma maçã ao lado de imagens do celular dobrável e perguntou: \"Não é grande?\". A brincadeira faz referência às dimensões maiores do primeiro dobrável da Apple e antecipa a chegada do novo modelo da Motorola, que será apresentado em janeiro de 2027. 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas O Razr Flex 27 provavelmente será anunciado globalmente em 6 de janeiro, durante a Lenovo Tech World, evento realizado na CES 2027, em Las Vegas. A fabricante também prepara apresentações regionais. Na Índia, o lançamento está previsto para 7 de janeiro, enquanto o Japão receberá o aparelho no dia 8. A provocação da Motorola tem como principal argumento o tamanho do aparelho fechado, já que mesmo com uma espessura maior, o Razr Flex 27 promete ocupar menos espaço no bolso do que seus concorrentes. Motorola compara Razr Flex 27 com iPhone Duo A publicação da Motorola apresenta duas imagens do Razr Flex 27 fechado, cada uma mostrando uma das opções de cores do aparelho. Entre elas, aparece uma maçã. A comparação é uma referência direta ao iPhone Duo, primeiro celular dobrável da Apple. Os dois aparelhos seguem o formato de livro, com uma tela interna que se abre para oferecer uma área maior de visualização. A diferença está nas dimensões externas. O Razr Flex 27 mede 110,8 x 76,25 x 12,59 mm quando está fechado. Já o iPhone Duo tem 117,8 x 84,1 x 11,3 mm. O Samsung Galaxy Z Fold 8 , outro concorrente nesse segmento, mede 123,9 x 81,9 x 9,7 mm fechado. Celular dobrável Dimensões fechado Motorola Razr Flex 27 110,8 x 76,25 x 12,59 mm Apple iPhone Duo 117,8 x 84,1 x 11,3 mm Samsung Galaxy Z Fold 8 123,9 x 81,9 x 9,7 mm Então o modelo da Motorola é mais curto e estreito que os rivais, embora seja mais grosso. A proposta é oferecer uma tela interna grande em um corpo menor, facilitando o transporte no dia a dia. Tela externa do Razr Flex 27 será menor que a dos rivais Outro detalhe que chama atenção é o tamanho da tela externa. Vazamentos anteriores indicam que o painel do Razr Flex 27 terá menos de 5 polegadas . Para comparação, o iPhone Duo deve trazer uma tela externa de 5,4 polegadas, enquanto o Galaxy Z Fold 8 terá um painel de 5,5 polegadas. Já a tela interna do dobrável da Motorola deve ser um painel pOLED de 6,92 polegadas, com resolução de 1728 x 2364 pixels. A ideia é manter uma área de visualização próxima à de um tablet quando o aparelho estiver aberto, sem exigir um corpo tão grande quando fechado. As imagens divulgadas também mostram detalhes do acabamento, como os cantos arredondados e a posição dos botões na parte superior do aparelho. Entre as especificações esperadas estão o processador Snapdragon 8 Gen 5, 12 GB de RAM e Android 17. O conjunto de câmeras deve incluir um sensor principal de 50 MP, uma lente ultrawide também de 50 MP e uma câmera frontal de 32 MP. E se você gosta dessas provocações entre marcas, a Samsung já provocou Apple ao mostrar tela do iPhone Duo rachando em comerciais do Fold 8.",
+   "text_source": "rss",
+   "images": [
+    "https://tl.ctcdn.com.br/kyVatQLdEUQ074YoCIpqrgeIaNo=/1200x675/smart/filters:format(webp):quality(85)/32220534-4859-4b4f-ad69-3d2f0d816f68.png"
+   ],
+   "videos": [],
+   "keywords": [
+    "Apple",
+    "Razr",
+    "Flex"
+   ],
+   "searches": []
+  },
+  {
+   "id": "nce202612whyzombieantcorpseslingerlonger",
+   "title": "Why zombie-ant corpses linger longer",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+   "published": "2026-12-28T17:05:07+00:00",
+   "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+   "score": 4.51,
+   "why": [
+    "2 sites cobrindo"
    ],
    "also_in": [
     {
-     "source": "Canaltech",
-     "url": "https://canaltech.com.br/fone-de-ouvido/samsung-galaxy-buds-core-aparece-por-r-173-com-cupom-e-pix-na-oferta/"
+     "source": "Popsci",
+     "url": "https://www.popsci.com/environment/how-long-zombie-ant-fungus-cordyceps-lives/"
     }
    ],
-   "image": "https://tl.ctcdn.com.br/bmhMmRXSu0gdXLjqhwfkwT--LWs=/1200x675/smart/filters:format(webp):quality(85)/0e06639d-7efd-4fa0-8889-66d027d7ab7c.png",
-   "text": "Home\n\nNotícias\n\nTudo sobre Fone de Ouvido\n\n# Galaxy Buds Active: novo fone esportivo da Samsung aparece em imagens\n\nPor Bruno Bertonzin \\| 28/12/2026 às 16:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/0e06639d-7efd-4fa0-8889-66d027d7ab7c.png)Imagem gerada por IA\n\nA Samsung prepara o lançamento de um novo **fone de ouvido sem fio** com foco na prática de atividades físicas. O **Galaxy Buds Active** teve suas primeiras imagens divulgadas pelo SamMobile nesta segunda-feira (28) e pode ser o primeiro modelo da linha com ganchos que envolvem as orelhas.\n\nContinua após a publicidade\n\nA proposta é oferecer mais firmeza durante treinos e evitar que os fones se soltem com movimentos mais intensos. Apesar do visual diferente dos demais Galaxy Buds, o modelo mantém o formato intra-auricular, com ponteiras de silicone.\n\n- 📱 Veja as melhores promoções de celulares no WhatsApp do CT Ofertas\n\nO design também é diferente do Galaxy Buds On, outro modelo que estaria em desenvolvimento pela Samsung, mas que aposta em um formato de encaixe aberto, semelhante a um brinco.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nO Galaxy Buds Active deve chegar em duas opções de cores, preto e bege com branco. A superfície externa dos fones é plana e deve abrigar os controles de reprodução por toque.\n\n## O que esperar do Galaxy Buds Active?\n\nDetalhes encontrados na versão beta da One UI 9.5 já anteciparam alguns dos recursos do fone esportivo. O modelo deve contar com certificação IP68 de resistência à água e à poeira, além de cancelamento ativo de ruído com níveis ajustáveis e modo de som ambiente.\n\nO acessório também deve oferecer suporte ao Áudio 360, mas sem rastreamento dos movimentos da cabeça. Outros recursos previstos incluem controles por toque personalizáveis, dois tipos de ponteiras e um teste de encaixe nos ouvidos.\n\nPor outro lado, o Galaxy Buds Active pode não ter sensores de detecção de uso. Na prática, isso significa que o fone não deve pausar automaticamente a reprodução de músicas quando retirado dos ouvidos.\n\nDocumentos de certificação na União Europeia também sugerem que o estojo não terá suporte para carregamento sem fio. Cada fone deve contar com uma bateria de 63 mAh, enquanto o estojo terá capacidade de aproximadamente 595 mAh e recarga via USB-C.\n\nAté o momento, a Samsung não confirmou o lançamento nem o preço do Galaxy Buds Active. A expectativa, porém, é que o acessório seja anunciado no início de 2027, ao lado dos celulares da linha Galaxy S27.\n\n### Fonte\n\nSmartPrix\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cordyceps1-1152x648.jpg",
+   "text": "The parasitic fungi in the Cordyceps genus have infiltrated popular culture via the zombie-apocalypse video game The Last of Us (2013) and its TV adaptation , in which the fungi mutate to infect humans. The complex relationship between the two species—and the role it plays in the broader ecosystem—is of great interest to scientists. A new paper published in the journal PeerJ sheds more light on that relationship, finding corpses of infected ants last significantly longer than the corpses of other arthropod species. As previously reported , there are more than 400 different species of Cordyceps fungi, each targeting a particular insect species—ants, dragonflies, cockroaches, aphids, or beetles. The spores attach to the appropriate target insect and germinate, spreading through the host’s body via long tendrils called mycelia. Cordyceps essentially turns its host into a zombie slave, compelling the ant to climb to the top of the nearest plant and clamp its tiny jaws in a death grip around a leaf or twig. The fungus then slowly devours the ant, sprouting through its head in a final indignity. The bulbous growths on the ends of the mycelia burst, releasing more spores into the air to infect more unsuspecting ants. It’s not a great way to go: The entire process can take four to 14 days. Prior research showed that the zombification might be due to the release of a special chemical that causes the muscles in the infected ants’ mandibles to contract forcefully for that death-grip bite. Read full article Comments",
+   "text_source": "rss",
    "images": [
-    "https://tl.ctcdn.com.br/bmhMmRXSu0gdXLjqhwfkwT--LWs=/1200x675/smart/filters:format(webp):quality(85)/0e06639d-7efd-4fa0-8889-66d027d7ab7c.png",
-    "https://tl.ctcdn.com.br/t8r7mg2Pj8F1CKbCbpQtYrwv9ww=/216x0/89a7f658-cd5f-4037-8cf8-ceb3ae06150d.png",
-    "https://tl.ctcdn.com.br/7ULTBC0m_Qz-36ZyCa2mD4Zr8nE=/640x360/smart/filters:format(webp"
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cordyceps1-1152x648.jpg"
    ],
    "videos": [],
    "keywords": [
-    "Buds",
-    "Active",
-    "Samsung"
+    "zombie-ant",
+    "corpses",
+    "linger"
    ],
    "searches": []
   }
