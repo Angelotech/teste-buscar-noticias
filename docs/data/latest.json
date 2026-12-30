@@ -1,51 +1,51 @@
 {
- "generated_at": "2026-12-29T16:53:19.163324+00:00",
+ "generated_at": "2026-12-30T01:44:23.286094+00:00",
  "trends": [
   {
-   "term": "luighi",
+   "term": "alexandr wang",
    "traffic": 200
   },
   {
-   "term": "rio atmosférico",
-   "traffic": 200
-  },
-  {
-   "term": "ghost of yotei pc",
-   "traffic": 200
-  },
-  {
-   "term": "caixão",
-   "traffic": 200
-  },
-  {
-   "term": "minha casa, minha vida",
-   "traffic": 200
-  },
-  {
-   "term": "rodovia presidente dutra",
-   "traffic": 200
-  },
-  {
-   "term": "gasolina",
+   "term": "terreiro de candomblé",
    "traffic": 100
   },
   {
-   "term": "al ain",
+   "term": "vanessa giácomo",
+   "traffic": 100
+  },
+  {
+   "term": "dia de sorte 1384",
    "traffic": 200
   },
   {
-   "term": "jaú",
+   "term": "globo",
+   "traffic": 5000
+  },
+  {
+   "term": "arnold schwarzenegger",
    "traffic": 200
   },
   {
-   "term": "rossano maranhão",
-   "traffic": 2000
+   "term": "governo",
+   "traffic": 1000
+  },
+  {
+   "term": "kit harington",
+   "traffic": 100
+  },
+  {
+   "term": "diário oficial do estado de são paulo",
+   "traffic": 5000
+  },
+  {
+   "term": "previsão do tempo londrina",
+   "traffic": 500
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 312,
-  "used_today": 12,
+  "used": 318,
+  "used_today": 18,
   "daily_allowance": 166
  },
  "sources": [
@@ -65,7 +65,7 @@
    "name": "TecMundo",
    "feed": "https://rss.tecmundo.com.br/feed",
    "count": 0,
-   "ok": true
+   "ok": false
   },
   {
    "name": "The Verge",
@@ -76,7 +76,7 @@
   {
    "name": "Ars Technica",
    "feed": "https://feeds.arstechnica.com/arstechnica/index",
-   "count": 9,
+   "count": 11,
    "ok": true
   },
   {
@@ -88,7 +88,7 @@
   {
    "name": "Popsci",
    "feed": "https://www.popsci.com/feed/",
-   "count": 13,
+   "count": 14,
    "ok": true
   },
   {
@@ -106,7 +106,7 @@
   {
    "name": "Techcrunch",
    "feed": "https://techcrunch.com/feed/",
-   "count": 20,
+   "count": 18,
    "ok": true
   },
   {
@@ -136,7 +136,7 @@
   {
    "name": "Spaceflightnow",
    "feed": "https://spaceflightnow.com/feed/",
-   "count": 2,
+   "count": 3,
    "ok": true
   },
   {
@@ -155,11 +155,17 @@
    "url": "https://canaltech.com.br/carros/entenda-as-mudancas-que-devem-deixar-a-gasolina-mais-cara-em-2027/",
    "published": "2026-12-29T16:30:08+00:00",
    "summary": "Entenda as mudanças que devem deixar a gasolina mais cara em 2027 Encher o tanque nos postos brasileiros deve pesar mais no bolso nos primeiros meses de 2027 . O Governo Federal planeja reduzir a desoneração da gasolina pura de R$ 0,89 para R$ 0,79 por litro a partir de 1º de janeiro, medida que deve ser oficializada por decreto até o fim de dezembro. A medida vem em resposta à alta internacional ",
-   "score": 8.98,
+   "score": 11.92,
    "why": [
-    "Em alta no Google: gasolina"
+    "2 sites cobrindo",
+    "Em alta no Google: governo"
    ],
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/forbes-tech/2026/12/inteligencia-artificial-em-2027-entenda-as-5-licoes-de-2026-para-as-empresas/"
+    }
+   ],
    "image": "https://tl.ctcdn.com.br/wrHSfs7ZV4BDUwYkuIjpJm9U2uA=/1200x675/smart/filters:format(webp):quality(85)/76a51fad-d262-4dfd-981e-b0bf189eee60.jpg",
    "text": "Home\n\nNotícias\n\nTudo sobre Carros\n\n# Entenda as mudanças que devem deixar a gasolina mais cara em 2027\n\nPor Danielle Cassita \\| 29/12/2026 às 13:30\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctauto/ \"CT Auto\")\n\n:quality(85)/76a51fad-d262-4dfd-981e-b0bf189eee60.jpg)Fr0ggy5/Unsplash/CC\n\nEncher o tanque nos postos brasileiros deve pesar mais no bolso nos **primeiros meses de 2027**. O Governo Federal planeja **reduzir a desoneração da gasolina pura de R$ 0,89 para R$ 0,79 por litro** a partir de 1º de janeiro, medida que deve ser oficializada por decreto até o fim de dezembro. A medida vem em resposta à alta internacional do petróleo.\n\nContinua após a publicidade\n\nComo a gasolina comum vendida nas bombas leva 32% de etanol anidro, o corte tende a elevar o preço em **cerca de R$ 0,07 por litro**. Na prática, o aumento seria de **R$ 3,40 a mais em um tanque de 50 litros**, caso haja repasse integral.\n\nA mudança também deve afetar o diesel futuramente. O Ministério da Fazenda prorrogou até **25 de janeiro** a subvenção de **R$ 2,12 por litro de combustível puro**, que equivale a cerca de R$ 1,80 na mistura com 15% de biodiesel. Ainda assim, a manutenção dos incentivos tanto para o diesel como para o etanol permanece indefinida.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Aumento na gasolina\n\nEm **1º de fevereiro**, entram em vigor as novas alíquotas fixas do **ICMS**, definidas pelo Confaz: assim, a gasolina vai ter aumento de 4,5%, subindo de **R$ 1,57 para R$ 1,64 por litro**; o diesel, por sua vez, salta de **R$ 1,17 para R$ 1,30**, um aumento de 11,1%. Somada à mudança federal de janeiro, a pressão sobre a gasolina chega a cerca de **R$ 0,14 por litro no primeiro bimestre**.\n\nUm mês depois, em **1º de março**, a Contribuição sobre Bens e Serviços ( **CBS**) substituirá o PIS e a Cofins sob um regime específico para combustíveis. Se comparada às alíquotas regulares anteriores, a troca deve adicionar aproximadamente **quatro centavos por litro de gasolina e dois centavos por litro de diesel**.\n\nAlém dos impostos, 2027 vai trazer definições sobre a composição dos combustíveis. A **mistura de 32% de etanol na gasolina** chega ao fim em 27 de janeiro, mas pode ser prorrogada por 180 dias ou voltar à proporção de 30%, enquanto o governo estuda avançar para o **E35 (35%)** e para o **diesel B20 (20% de biodiesel)**.\n\n## Impactos para os motoristas\n\nPor um lado, a maior proporção de etanol pode reduzir a demanda por combustíveis fósseis, além de ajudar a proteger o país frente às oscilações do preço do petróleo. Por outro, os motoristas podem sentir os efeitos da mudança na **autonomia dos carros**, já que o rendimento energético do etanol por litro é menor que aquele da gasolina.\n\nPara saber mais, confira nossa matéria sobre como a gasolina com 32% de etanol pode afetar seu carro!\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
@@ -173,13 +179,189 @@
     "2027"
    ],
    "searches": [
-    "2027 reset",
     "2027",
-    "2027 cancer",
-    "2027 subaru crosstrek",
+    "2027 new songs",
     "2027 gp da zl",
-    "2027 funk"
+    "2027 funk",
+    "2027 honda odyssey",
+    "2027 kia telluride"
    ]
+  },
+  {
+   "id": "tschiefaiofficerpaintedadifferentpicture",
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "source": "Techcrunch",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "published": "2026-12-30T00:02:26+00:00",
+   "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+   "score": 9.75,
+   "why": [
+    "Em alta no Google: alexandr wang",
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "",
+   "text": "**Image Credits:** Ludovic Marin/AFP / Getty Images\n\nAI\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture\n\nConnie Loizos\n\n4:02 PM PST · December 29, 2026\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nThe New York Times reported Tuesday on private remarks that Wang, Meta’s 29-year-old chief AI officer, made to startup founders this past summer at an event hosted by the investment firm Greenoaks, and they differ pretty dramatically from what his employer has been saying.\n\nWhile Mark Zuckerberg has publicly argued that AI should empower workers rather than replace them, Wang told his audience that AI will be better than people at building businesses, and that tech giants like Meta could hollow out the economy. In a prediction that may be even harder for Americans to believe, given how rarely Washington agrees on anything, he said governments would redistribute the enormous wealth AI creates. “Maybe the world just looks like Norway or something,” he said, according to a recording the Times obtained.\n\nWang later apologized on X for his language, which included referring to humans as “stupid” and “retards.” Wrote Wang, “It was totally dumb and wrong and that’s on me.” But he said the Times used excerpts that were “clearly taken out of context,” and that while he takes AI’s risks seriously, he firmly believes they can be mitigated.\n\nHe has backup from his interviewer, Greenoaks founder Neil Mehta. “I deliberately challenged him to be provocative and explore uncomfortable scenarios about the future of AI,” Mehta said through the X account of his communications team, adding that the goal of the talk was to get founders thinking critically about AI’s implications for work and society.\n\nAs for whether Wang is really a humanist or a misanthrope, that maybe depends on whether you believe he was playing provocateur. Either way, some of these ideas aren’t new. People in the effective altruism movement, which got its name in 2011 and which Wang praised during the conversation, have been wrestling with how AI could upend humanity’s future for more than a decade.\n\nOthers in Silicon Valley saw some of this coming, too. All the way back in 2015, Steve Jurvetson, a venture capitalist who has long run in the same circles as Elon Musk and some of the smartest people in AI, told TechCrunch that automation would widen the gap between rich and poor faster than people imagined, with a few winner-take-all companies dominating. “I think entrepreneurship will feel like winning the lottery,” he said at the time. As for people who neither start companies nor write code, he wondered what would be left for them to do.\n\nTopics\n\nAI\n\n_When you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence._\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nConnie Loizos\n\nEditor in Chief & General Manager\n\nConnie Loizos on TwitterConnie Loizos on BlueskyConnie Loizos on LinkedinConnie Loizos's site\n\nLoizos has been reporting on Silicon Valley since the late ’90s, when she joined the original Red Herring magazine. Previously the Silicon Valley Editor of TechCrunch, she was named Editor in Chief and General Manager of TechCrunch in September 2023. She’s also the founder of StrictlyVC, a daily e-newsletter and lecture series acquired by Yahoo in August 2023 and now operated as a sub brand of TechCrunch.\n\nYou can contact or verify outreach from Connie by emailing connie@strictlyvc.com or connie@techcrunch.com, or via encrypted message at ConnieLoizos.53 on Signal.\n\nView Bio\n\n2027\n\n**San Francisco**\n\n**Get an Early Peek at the Next TechCrunch Disrupt**\n\nDisrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line.\n\n**Sign up for our waitlist**\n\n**Register Now**\n\n## Most Popular\n\n- ### Elizabeth Holmes has a new legal team\n\n  - Anthony Ha\n\n- ### Google says it’s adding guardrails to prevent Gemini from weakening cryptography\n\n  - Anthony Ha\n\n- ### It’s a tough time for influencers\n\n  - Anthony Ha\n\n- ### 2026 was the year AI pace-quitting became a thing\n\n  - Rebecca Bellan\n\n- ### Popular to-do app Things now works with ChatGPT and Claude\n\n  - Sarah Perez\n\n- ### Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’\n\n  - Amanda Silberling\n\n- ### Tesla delivers its first Cybercab to a private customer\n\n  - Aisha Malik\n\nKeep reading\n\n**Image Credits:** Javier Zayas Photography / Getty Images\n\nAI\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# AI’s gift to workers in 2027 could be more security holes to patch\n\nConnie Loizos\n\n2:30 PM PST · December 28, 2026\n\nThe year started off awash in tech layoffs, including Amazon’s January announcement that it would cut about 16,000 corporate jobs. But looking back, the picture doesn’t scream job apocalypse, at least not yet.\n\nIt’s true that plenty of jobs were cut. U.S. tech employers announced 178,450 job cuts through November, up 16%, according to Challenger, Gray & Christmas. But not all were pinned on AI. (At least, some companies appeared to grow savvier about not blaming it as anger over AI layoffs ballooned.)\n\nThe clearest squeeze is on new programmers, The Wall Street Journal reports in a look back at 2026. Research from MIT and Microsoft found that tech companies using AI tools hired far fewer junior programmers. Senior hiring held up, though, particularly for people with more experience and education. Not every entry-level tech job suffered, either, per the same research, which found that hiring was unaffected in less coding-heavy roles like maintaining the servers and networks that keep websites running. Someone has to battle the bots, right?\n\nAs for 2027, it could bring more opportunities in cybersecurity. As the Journal notes, nearly 19,000 security flaws have been identified so far this month alone, up from about 5,400 a year earlier, according to Epoch AI, a nonprofit research group that tracks AI trends.\n\nThe surge isn’t just a December thing. The federal government’s National Vulnerability Database published records of more than 107,000 software flaws from January through November, more than double its total for all of 2025, and finding them is only the start, of course. Security teams still have to decide which ones are urgent and fix them, while attackers use AI to move quickly, too. The result is so-called panic patching.\n\nWhile it’s depressing for the rest of us, who are right now nervous about everything from our online privacy to our bank accounts, the longer-range outlook for cybersecurity jobs is bright. In projections released in August, the Bureau of Labor Statistics forecast that employment of information security analysts will grow 21% over the next decade, compared with 3% for all occupations.\n\nTopics\n\nAI\n\n_When you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence._\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nConnie Loizos\n\nEditor in Chief & General Manager\n\nConnie Loizos on TwitterConnie Loizos on BlueskyConnie Loizos on LinkedinConnie Loizos's site\n\nLoizos has been reporting on Silicon Valley since the late ’90s, when she joined the original Red Herring magazine. Previously the Silicon Valley Editor of TechCrunch, she was named Editor in Chief and General Manager of TechCrunch in September 2023. She’s also the founder of StrictlyVC, a daily e-newsletter and lecture series acquired by Yahoo in August 2023 and now operated as a sub brand of TechCrunch.\n\nYou can contact or verify outreach from Connie by emailing connie@strictlyvc.com or connie@techcrunch.com, or via encrypted message at ConnieLoizos.53 on Signal.\n\nView Bio\n\n### Newsletters\n\nSee More\n\nSubscribe for the industry’s biggest tech news\n\nKeep reading\n\n**Image Credits:** Alex Wroblewski AFP / Getty Images\n\nAI\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# Nvidia’s biggest startup bets since 2023, from AI labs to robots\n\nAmanda Silberling\n\nMarina Temkin\n\n8:05 AM PST · December 29, 2026\n\nNo company has capitalized on the AI revolution more dramatically than Nvidia. Its revenue, profitability, and cash reserves have skyrocketed since the introduction of ChatGPT over four years ago — and the many competitive generative AI services that have launched since.\n\nThat’s why when Nvidia found itself embroiled in crisis at the end of 2026, the reverberations extended far beyond the company itself. Nvidia’s high-performance GPUs power the most influential technology companies in the world, but its ballooning fortunes have also supplied AI startups with hefty investments that accelerate the industry’s momentum.\n\nAfter news broke of CEO Jensen Huang’s affair with a woman who the U.S. government believes is a Chinese spy, Nvidia’s seemingly invincible stock took a nose dive, declining about 40% from its peak in October to the end of 2026. But even as Huang testified in Congress this month about potentially endangering U.S. national security, Nvidia still has about a $3.4 trillion market cap.\n\nNvidia is among the busiest investors in the AI industry. According to PitchBook data, Nvidia participated in 139 investment deals in 2026, 67 venture capital deals in 2025, and 54 deals in 2024. Note that these investments exclude those made by its formal corporate VC fund, NVentures, which has also significantly increased its investment pace. (PitchBook says NVentures engaged in 30 deals in 2025, compared to just one in 2022.)\n\nWe don’t know how Nvidia’s investment strategies might change in 2027, given the tumult the company now finds itself in. Nvidia was so wildly active as an investor in 2026 that it’s hard to imagine how it could outpace itself anyway, so it’s more likely the company will slow down, at least a little bit.\n\nDuring the brief period when Colette Kress was CEO of Nvidia, she said on a quarterly earnings call that Nvidia is “rigorously evaluating future investments, commitments, and guarantees.” In the past, the company had stated that the goal of its corporate investing is to expand the AI ecosystem by backing startups it considers to be “game changers and market makers.”\n\nBelow is a list of startups that have raised rounds exceeding $100 million since 2023 where Nvidia is a named participant. This list shows just how far and wide Nvidia has spread its tentacles in the tech industry, beyond supplying its products. It’s worth noting that this list grown drastically since it was first published in early 2025; it’s become more sprawling and encyclopedic with each update, representing just how omnipresent Nvidia is across AI.\n\n## The billion-dollar-round club\n\n**OpenAI:** Nvidia backed the ChatGPT maker for the first time in October 2024, reportedly writing a $100 million check as part of a colossal $6.6 billion round that valued the company at $157 billion. The chipmaker’s investment was dwarfed by OpenAI’s other backers, notably Thrive, which invested $1.3 billion according to The New York Times. While PitchBook data indicates Nvidia did not participate in OpenAI’s $40 billion funding round that closed in March 2025, the company announced in September 2025 that it would invest up to $100 billion in OpenAI over time, structured as a strategic partnership to deploy massive AI infrastructure. In March 2026, Nvidia invested $30 billion into OpenAI’s mammoth $122 billion funding round.\n\n**Anthropic:** In November 2025, Nvidia made its first direct investment in the AI lab, committing up to $10 billion as part of a strategic round that included a $5 billion check from Microsoft. In a “circular” spending agreement, Anthropic committed to spending $30 billion on Microsoft Azure compute capacity, as well as to buy Nvidia’s future Grace Blackwell and Vera Rubin systems. In February 2026, Anthropic announced a $30 billion round that included Nvidia’s previously announced funding. The company ended up going public in November 2026, a time when the stock market faced uncertainty due to the controversies surrounding Nvidia.\n\n**Hugging Face:** Do acquisitions count? We’d be remiss not to mention that Nvidia acquired the AI developer platform for $12.93 billion in September 2026. Nvidia had previously participated in Hugging Face’s $235 million Series D round in August 2023, which valued the company then at $4.5 billion.\n\n**Groq:** Groq was poised to challenge Nvidia’s dominance, raising an impressive $750 million round in September 2025. Instead, Nvidia would take a more dramatic stake in the company, entering a non-exclusive licensing deal with Groq worth $20 billion in the last week of 2025. This wasn’t quite an acquihire, though Nvidia hired Groq founder Jonathan Ross, president Sunny Madra, and others as part of the deal. This deal marked Nvidia’s biggest ever.\n\n**Cursor:** In November 2025, Nvidia made its first strategic investment in the AI-powered code assistant, participating in a massive $2.3 billion Series D round co-led by Accel and Coatue. While Nvidia has long been an enterprise customer, the round marked its official entry as a shareholder alongside Google. The deal valued Cursor at $29.3 billion, a nearly 15-fold increase since the start of 2025, but Cursor’s value would only continue to rise. Nvidia was rumored to be involved with Cursor’s attempt to secure another $2 billion in fresh capital in April 2026, but that deal never panned out — SpaceXAI ended up buying the company for $60 billion in August 2026.\n\nSpace **XAI:** In 2024, OpenAI tried to persuade its investors not to invest in any of its rivals. But Nvidia participated in the $6 billion round of Elon Musk’s xAI in December 2024, anyway, then contributed again to xAI’s $20 billion round in January 2026. By February 2026, xAI merged with Musk’s SpaceX, and in June, the combined company went public.\n\n**Mistral AI:** Nvidia has been a repeated investor in Mistral, the France-based large language model (LLM) developer, most recently participating in the company’s €3 billion (~$3.58 billion) Series D round in September 2026.\n\n**Reflection AI**: In October 2025, Nvidia was one of the most significant investors in Reflection AI, contributing to a $2 billion funding round that valued the one-year-old startup at $8 billion. Reflection AI is positioning itself as a U.S.-based competitor to Chinese DeepSeek, whose open-source LLM offers a less-expensive alternative to closed source models from companies such as OpenAI and Anthropic.\n\n**Thinking Machines Lab**: Nvidia was among a long list of investors that backed Thinking Machines Lab, co-founded by former OpenAI chief technology officer Mira Mu",
+   "text_source": "firecrawl",
+   "images": [
+    "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024",
+    "https://techcrunch.com/wp-content/uploads/2025/01/Connie-Loizos-1.jpg?w=150",
+    "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?w=1024",
+    "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024",
+    "https://techcrunch.com/wp-content/uploads/2024/05/AS-headshot-2026-5-e1784563584242.jpg?w=150",
+    "https://techcrunch.com/wp-content/uploads/2025/08/IMG_0758.jpg?w=150",
+    "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=708",
+    "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?w=683",
+    "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?w=708",
+    "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?w=1024",
+    "https://techcrunch.com/wp-content/uploads/2026/02/Prince-andrew-Getty.jpg?w=680",
+    "https://techcrunch.com/wp-content/uploads/2026/03/police-waymo-Getty.jpg?w=680"
+   ],
+   "videos": [],
+   "keywords": [
+    "AI",
+    "AI"
+   ],
+   "searches": [
+    "ai ai ai",
+    "ai ai que loucura",
+    "ai ai ai meme",
+    "ai ai ana",
+    "ai ai bebe",
+    "ai ai ai ui ui"
+   ]
+  },
+  {
+   "id": "izquetecnologiavaitornarhumanosobsoletos",
+   "title": "Chefe de IA da Meta diz que tecnologia vai tornar humanos obsoletos",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/29/inteligencia-artificial/chefe-de-ia-da-meta-diz-que-tecnologia-vai-tornar-humanos-obsoletos/",
+   "published": "2026-12-29T23:28:59+00:00",
+   "summary": "Durante encontro privado, Alexandr Wang fez declarações provocativas sobre o futuro da economia e o papel das pessoas em uma sociedade dominada pela tecnologia O post Chefe de IA da Meta diz que tecnologia vai tornar humanos obsoletos apareceu primeiro em Olhar Digital .",
+   "score": 9.71,
+   "why": [
+    "Em alta no Google: alexandr wang",
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://olhardigital.com.br/wp-content/uploads/2025/08/Alexandr-Wang-1024x576.jpg",
+   "text": "# Chefe de IA da Meta diz que tecnologia vai tornar humanos obsoletos\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nAlexandr Wang, diretor de inteligência artificial (IA) da Meta, afirmou que sistemas de IA devem superar os seres humanos na criação e administração de empresas, tornando empreendedores e trabalhadores obsoletos. Durante um encontro privado com fundadores de startups do Vale do Silício, no verão do Hemisfério Norte, o executivo de 29 anos fez declarações provocativas sobre o futuro da economia e o papel das pessoas em uma sociedade dominada pela tecnologia.\n\nContinua após a publicidade\n\nAs falas foram reveladas pelo _The New York Times_, que obteve e verificou uma gravação de uma discussão de aproximadamente 45 minutos. Em determinado momento, Wang usou um insulto ofensivo para se referir aos seres humanos e afirmou que a IA certamente seria melhor do que eles na construção de negócios.\n\n“Todos nós vamos reconhecer que, obviamente, a IA será melhor em ganhar dinheiro do que nós”, disse o executivo. “Somos tão estúpidos. A IA definitivamente será melhor em construir empresas do que os humanos.”\n\nLeia também\n\n- \\\n**Dell 15: o notebook de 15,6 polegadas pensado para produtividade no dia a dia** \\\n\\\nLounge Dell9 min\n- \\\n**CEO da Microsoft questiona se IA está realmente melhorando a vida das pessoas** \\\n\\\nInteligência Artificial5 min\n- \\\n**Senado libera até R$ 9,8 mil mensais para senadores contratarem serviços de IA** \\\n\\\nInteligência Artificial4 min\n\nWang também questionou o próprio modelo econômico baseado no empreendedorismo. Segundo ele, em algum momento ficará evidente que o capitalismo não é o objetivo adequado para organizar a sociedade diante das transformações provocadas pela IA.\n\n## Executivo vê grandes empresas de IA como forças dominantes\n\n- Durante o encontro, Wang explicou por que decidiu ingressar na Meta. Na avaliação dele, um pequeno grupo de laboratórios de IA deve concentrar um poder cada vez maior sobre a economia global;\n- O executivo afirmou ter desenvolvido a sensação de que essas gigantes poderiam esvaziar gradualmente a sociedade e a economia, concentrando os benefícios da tecnologia. Diante desse cenário, disse que tinha duas opções: ficar de fora e ser deixado para trás ou participar diretamente daquele que considera um dos acontecimentos mais importantes da história da humanidade;\n- Wang também contou que, ao chegar à Meta, pretendia reformular profundamente a estrutura responsável pelo desenvolvimento de IA da companhia. Ele descreveu o trabalho anterior como um desastre e afirmou que queria substituir os responsáveis por uma nova equipe, recrutando pesquisadores de empresas, como OpenAI e Google;\n- O executivo também fez críticas ao Llama 4, modelo desenvolvido pela Meta, que classificou como um produto ruim. Desde então, a nova equipe lançou modelos mais competitivos em relação aos oferecidos por rivais, como Anthropic e OpenAI, além do Muse, assistente pessoal de IA da companhia.\n\n## Meta tenta conciliar discurso de empoderamento e substituição\n\nAs declarações de Wang contrastam com a mensagem que Mark Zuckerberg, CEO da Meta, vem defendendo publicamente. Nos últimos meses, o empresário afirmou que os principais laboratórios de IA deveriam desenvolver tecnologias capazes de ampliar as possibilidades dos trabalhadores, em vez de simplesmente substituí-los.\n\nEm resposta ao _Times_, Wang disse que suas falas foram feitas no contexto de um debate e que ele havia sido convidado a explorar cenários provocativos sobre o futuro da IA.\n\nO executivo também afirmou que os trechos divulgados foram retirados de contexto. Segundo ele, a Meta leva a sério os riscos associados à tecnologia e trabalha diariamente para reduzi-los. Wang acrescentou que continua otimista quanto ao potencial da IA de ampliar a autonomia e as capacidades das pessoas.\n\nDurante o encontro, Wang explicou por que decidiu ingressar na Meta – Imagem: Web Summit Qatar/Flickr\n\n**Leia mais:**\n\n- Ex-funcionários denunciam pressão para reduzir segurança na OpenAI e Anthropic\n- Anthropic remove ferramenta que monitorava computadores de usuários do Claude\n- CEO da Microsoft questiona se IA está realmente melhorando a vida das pessoas\n\n## IA poderia gerar riqueza e transformar governos\n\nDurante a conversa com os empreendedores, Wang também abordou possíveis mudanças econômicas provocadas pela IA. Segundo ele, a tecnologia pode gerar uma quantidade tão grande de riqueza que os governos precisariam se transformar em estruturas de assistência social, redistribuindo os recursos produzidos.\n\nNesse cenário, as pessoas precisariam encontrar novas formas de contribuir para a sociedade e dar sentido à própria existência. Wang sugeriu que atividades comunitárias, como cantar para outras pessoas, poderiam se tornar maneiras de promover o bem-estar humano.\n\nContinua após a publicidade\n\nA visão tem pontos em comum com declarações de Dario Amodei, CEO da Anthropic, que defende acelerar o desenvolvimento da IA diante de seu potencial para impulsionar a economia e ajudar a combater doenças. Amodei, porém, também já pediu que o setor encontre maneiras de controlar o ritmo dessa evolução.\n\nWang demonstrou simpatia por ideias associadas ao altruísmo eficaz, corrente de pensamento influente em empresas de IA que busca maximizar os benefícios sociais por meio de decisões orientadas por evidências e cálculos. Ele afirmou que seus representantes geralmente estão certos sobre quase tudo.\n\nApesar do otimismo com a abundância que a tecnologia poderia proporcionar, o executivo reconheceu que existem riscos capazes de comprometer esse futuro. Entre os exemplos citados estão ameaças biológicas, colapso social e uma guerra de grandes proporções entre Estados Unidos e China.\n\nContinua após a publicidade\n\n## De fundador de startup a chefe de IA da Meta\n\nAntes de ingressar na Meta, Wang fundou a Scale AI, empresa especializada em coletar e organizar dados utilizados no treinamento de sistemas de IA. Ele deixou o Instituto de Tecnologia de Massachusetts (MIT, na sigla em inglês) após um ano para se dedicar ao negócio.\n\nEm 2025, porém, o executivo passou a considerar que empresas, como a dele, poderiam perder espaço diante dos grandes laboratórios de IA. Naquele período, a Meta enfrentava dificuldades para acompanhar os avanços de concorrentes, como Anthropic e OpenAI. O Llama 4, principal modelo da companhia na época, era considerado menos poderoso que os sistemas rivais.\n\nPara tentar recuperar terreno, Zuckerberg reorganizou a divisão de IA e investiu bilhões de dólares na contratação de pesquisadores. Wang foi escolhido pessoalmente para liderar a nova estrutura, tornando-se o primeiro diretor de IA da empresa.\n\nContinua após a publicidade\n\nA discussão privada ocorreu em meio a um debate mais amplo sobre os efeitos da tecnologia no mercado de trabalho e na organização da sociedade. O Congresso dos Estados Unidos também convocou Zuckerberg, Amodei e outros líderes do setor para audiências previstas para o início de fevereiro, motivadas por preocupações com o impacto futuro da IA.\n\nRodrigo Mozelli\n\nRodrigo Mozelli é jornalista formado pela Universidade Metodista de São Paulo (UMESP) e, atualmente, é redator do Olhar Digital.\n\nVer todos os artigos →",
+   "text_source": "firecrawl",
+   "images": [
+    "https://olhardigital.com.br/wp-content/uploads/2025/08/Alexandr-Wang-1024x576.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/alexandr_wang_meta-scaled-e1798586715111.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/Dell_15-3-1.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/satya_nadella.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/senado.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2025/08/Alexandr-Wang-1024x576.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/03/mozelli-150x150.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "IA",
+    "Meta"
+   ],
+   "searches": [
+    "ia meta",
+    "ia meta whatsapp",
+    "ia meta muse",
+    "ai meta",
+    "ai metal",
+    "ai meta gen 3"
+   ]
+  },
+  {
+   "id": "igence1063402metaaialexandrwangrecording",
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "published": "2026-12-29T23:02:50+00:00",
+   "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
+   "score": 9.68,
+   "why": [
+    "Em alta no Google: alexandr wang",
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "text": "# Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work\n\nAlexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of context.’\n\nAlexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of context.’\n\nbyRichard Lawler\n\nDec 29, 2026, 5:44 PM EST\n\n32Comments (All New)\n\n_Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026._Photo: Bloomberg via Getty Images\n\n[](https://www.theverge.com/authors/richard-lawler)\n\nRichard Lawleris a senior editor following news across tech, culture, policy, and entertainment. He joined The Verge in 2021 after several years covering news at Engadget.\n\nAlexandr Wang, Meta’s 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would “obviously” outrun their capabilities at some point, reports _The New York Times_. In a recording obtained by the paper, he said, “We’re such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans.”\n\nThe quotes have a different tone from the way Meta and Mark Zuckerberg have preferred to portray its AI goals in public. Recently, Zuckerberg wrote about entrepreneurship, for example , saying in his manifesto that “everyone will have powerful tools to create new businesses and the economy will become more entrepreneurial… Many ideas that would have been too hard or expensive to try before will now be possible.”\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\n### Related\n\n- Four takeaways from Mark Zuckerberg’s massive AI manifesto\n- The AI race to where?\n\nIn a statement (included in full below), Wang said excerpts of his comments made in the spirit of debate intended to explore provocative scenarios were “clearly taken out of context,” and that “I take seriously the risks associated with AI and believe it is important to discuss and debate them, but I firmly believe those risks can be mitigated, which is the work we’re doing every day in our lab.”\n\nHe later tweeted the statement, adding that “I apologize for language I used at a private event last summer.\n\nSubscribe to The Vergeto continue reading.\n\n## Most Popular\n\nMost Popular\n\n1. Anthropic removes Claude feature that silently scanned your devices\n\n2. Claude’s office suite is a logical step toward workplace slopification\n\n3. The Pixel Tag is almost the best Android tracker around\n\n4. With the Echo Show 16, Amazon finally put a computer in my kitchen\n\n5. Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\\\n\\",
+   "text_source": "firecrawl",
+   "images": [
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0.012500000000003%2C0%2C99.975%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/RICHARD_BLURPLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
+    "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+   ],
+   "videos": [],
+   "keywords": [
+    "AI"
+   ],
+   "searches": [
+    "ai ce me liga",
+    "ainda bem",
+    "ai",
+    "ailson e ailsinho",
+    "air supply",
+    "ainda que a figueira não floresça"
+   ]
+  },
+  {
+   "id": "radeficitprimarioder906bilhoesemnovembro",
+   "title": "Governo Central Registra Déficit Primário de R$ 9,06 Bilhões em Novembro",
+   "source": "Forbes",
+   "url": "https://forbes.com.br/forbes-money/2026/12/governo-central-registra-deficit-primario-de-r-906-bilhoes-em-novembro/",
+   "published": "2026-12-29T19:59:27+00:00",
+   "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. Resultado ficou próximo das expectativas do mercado e apresentou melhora em relação a novembro de 2025 O post Governo Central Registra Déficit Primário de R$ 9,06 Bilhões em Novembro apareceu primeiro em Forbes Brasil .",
+   "score": 9.14,
+   "why": [
+    "Em alta no Google: governo"
+   ],
+   "also_in": [],
+   "image": "",
+   "text": "Forbes Money\n\n# Governo Central Registra Déficit Primário de R$ 9,06 Bilhões em Novembro\n\nResultado ficou próximo das expectativas do mercado e apresentou melhora em relação a novembro de 2025\n\n\\\nReuters\n29 de dez de 2026 Atualizado há 5 horas2 min\n\nGetty ImagesGoverno Central registra déficit primário de R$ 9,06 bilhões em novembro e acumula saldo negativo de R$ 23,8 bilhões em 12 meses\n\n- Compartilhe pelo X\n- Compartilhe pelo Facebook\n- Compartilhe pelo LinkedIn\n- Compartilhe pelo WhatsApp\n- Compartilhe pelo Telegram\n\n- Alterar fonte do conteúdo\n- Alterar fonte do conteúdo\n- Aumentar o tamanho do texto\n- Diminuir o tamanho do texto\n\nO **Governo Central registrou um déficit primário de R$ 9,061 bilhões em novembro**, segundo dados divulgados pelo Tesouro Nacional nesta terça-feira (29). O resultado ficou próximo das expectativas do mercado e foi melhor do que o registrado no mesmo período de 2025. Na ocasião, o saldo negativo havia atingido R$ 20,148 bilhões.\n\nEconomistas consultados pela Reuters projetavam um déficit de R$ 9,234 bilhões para novembro. O indicador reúne as contas do Tesouro Nacional, do Banco Central e da Previdência Social.\n\nNo acumulado de 12 meses, o Governo Central registrou **déficit primário de R$ 23,8 bilhões**, equivalente a 0,18% do Produto Interno Bruto (PIB).\n\n## **Receita líquida do Governo Central cresce 10,5%**\n\nAs receitas líquidas do Governo Central somaram **R$ 193,321 bilhões em novembro**. O montante representa um crescimento real de 10,5% em relação ao mesmo período de 2025.\n\nO indicador desconsidera as transferências de recursos para governos regionais.\n\nEntre os principais destaques, o Tesouro Nacional apontou um crescimento de 7,1% na arrecadação do Imposto de Renda.\n\nJá a receita com o **Imposto de Importação avançou 30,8%** na comparação anual. Em contrapartida, a arrecadação da Cofins apresentou queda de 15,6%.\n\n## **Despesas do Governo Central avançam 3,2%**\n\nAs **despesas totais do Governo Central atingiram R$ 202,382 bilhões em novembro**, com crescimento real de 3,2% na comparação com o mesmo mês de 2025.\n\nO aumento foi impulsionado principalmente pela elevação dos gastos com benefícios previdenciários e créditos extraordinários.\n\nAs despesas com abono salarial e seguro-desemprego também contribuíram para o avanço.\n\nA meta fiscal de 2026 estabelece um **superávit primário de 0,25% do PIB**. No entanto, existe uma margem de tolerância de 0,25 ponto percentual, que permite o cumprimento da meta mesmo com um resultado primário igual a zero, considerando as regras de apuração. Além disso, algumas despesas públicas não são contabilizadas para fins de cumprimento da meta fiscal.\n\nSiga o canal da Forbes Money no WhatsApp e receba as principais notícias de economia e mercado financeiro.\n\n#### Acompanhe a Forbes no Google\n\nAdicione a Forbes como fonte preferida no Google e encontre nossas notícias com mais facilidade.\n\nAdicionar aos favoritos\n\nTópicos\n\n- Contas Públicas\n- Déficit\n- governo\n\n- Compartilhe pelo X\n- Compartilhe pelo Facebook\n- Compartilhe pelo LinkedIn\n- Compartilhe pelo WhatsApp\n- Compartilhe pelo Telegram",
+   "text_source": "firecrawl",
+   "images": [
+    "https://forbes.com.br/wp-content/uploads/2026/10/Novo-Tamanho-Site-2026-10-15T140349.658-1200x675.png",
+    "https://forbes.com.br/wp-content/uploads/2022/12/Forbes-Money-fundo-preto-square-e1726170984258-150x150.png",
+    "https://forbes.com.br/wp-content/uploads/2026/10/Novo-Tamanho-Site-2026-10-15T140349.658-860x484.png"
+   ],
+   "videos": [],
+   "keywords": [
+    "Central",
+    "Registra",
+    "Déficit"
+   ],
+   "searches": []
+  },
+  {
+   "id": "companharsituacaoemcubaaposataquesdoseua",
+   "title": "Fabricante de Rum Pernod Ricard Diz Acompanhar Situação em Cuba após Ataques dos EUA",
+   "source": "Forbes",
+   "url": "https://forbes.com.br/geral/2026/12/fabricante-de-rum-pernod-ricard-diz-acompanhar-situacao-em-cuba-apos-ataques-dos-eua/",
+   "published": "2026-12-29T14:51:52+00:00",
+   "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. Joint venture com o governo cubano produz 2,8 milhões de caixas de rum por ano e representa 5% dos volumes das marcas internacionais de destilados e champanhe do grupo O post Fabricante de Rum Pernod Ricard Diz Acompanhar Situação em Cuba após Ataques dos EUA apareceu primeiro em Forbes Brasil .",
+   "score": 8.82,
+   "why": [
+    "Em alta no Google: governo"
+   ],
+   "also_in": [],
+   "image": "",
+   "text": "Geral\n\n# Fabricante de Rum Pernod Ricard Diz Acompanhar Situação em Cuba após Ataques dos EUA\n\nJoint venture com o governo cubano produz 2,8 milhões de caixas de rum por ano e representa 5% dos volumes das marcas internacionais de destilados e champanhe do grupo\n\n\\\nReuters\n29 de dez de 2026 Atualizado há 10 segundos2 min\n\nREUTERS/Norlys PerezGarrafas de rum Havana Club antes de serem embaladas na Destilaria Havana Club, em San José de las Lajas\n\n- Compartilhe pelo X\n- Compartilhe pelo Facebook\n- Compartilhe pelo LinkedIn\n- Compartilhe pelo WhatsApp\n- Compartilhe pelo Telegram\n\n- Alterar fonte do conteúdo\n- Alterar fonte do conteúdo\n- Aumentar o tamanho do texto\n- Diminuir o tamanho do texto\n\nA Pernod Ricard, que produz rum cubano em uma joint venture com o governo de Cuba desde a década de 1990, afirmou nesta terça-feira que está “acompanhando de perto” a situação após os ataques dos Estados Unidos contra a ilha.\n\nAeronaves de guerra dos EUA bombardearam na segunda-feira instalações militares em Havana, capital de Cuba, em uma ação que o presidente Donald Trump classificou como resposta a uma “ameaça direta” que o país representava para os norte-americanos. Cuba afirmou que o ataque foi injustificado, e outros países também criticaram a ação.\n\nA joint venture Havana Club é um negócio relativamente pequeno para a Pernod Ricard, mas uma fonte significativa de divisas para o governo comunista de Cuba.\n\nA Pernod não informou quantas pessoas empregava em Cuba para produzir o Havana Club, mas um porta-voz da empresa disse à Reuters que a segurança de todos os seus funcionários e de suas famílias era a “prioridade máxima” da empresa e que ela estava acompanhando a situação.\n\nA Pernod Ricard é a segunda maior fabricante mundial de bebidas destiladas, atrás apenas da Diageo.\n\nAs 2,8 milhões de caixas de Havana Club vendidas no ano fiscal de 2025/26 para mais de 120 países, excluindo os EUA, representam apenas 5% dos volumes vendidos por suas marcas internacionais de bebidas destiladas e champanhe, que a empresa descreve como estratégicas.\n\nOs maiores mercados de exportação da marca incluem França, Alemanha, Itália e Espanha.\n\nSiga o canal da Forbes no WhatsApp e receba as principais notícias de empreendedorismo, carreira, tecnologia, agro e lifestyle.\n\n#### Acompanhe a Forbes no Google\n\nAdicione a Forbes como fonte preferida no Google e encontre nossas notícias com mais facilidade.\n\nAdicionar aos favoritos\n\nTópicos\n\n- Cuba\n- estados unidos\n- Pernod Ricard\n- rum\n\n- Compartilhe pelo X\n- Compartilhe pelo Facebook\n- Compartilhe pelo LinkedIn\n- Compartilhe pelo WhatsApp\n- Compartilhe pelo Telegram",
+   "text_source": "firecrawl",
+   "images": [
+    "https://forbes.com.br/wp-content/uploads/2026/12/Fileiras-de-Garrafas-de-Rum-MAXIMO-1200x675.png",
+    "https://forbes.com.br/wp-content/uploads/2024/08/Forbes-Money-fundo-preto-square-e1669395378618-1.webp",
+    "https://forbes.com.br/wp-content/uploads/2026/12/Fileiras-de-Garrafas-de-Rum-MAXIMO-860x484.png"
+   ],
+   "videos": [],
+   "keywords": [
+    "Rum",
+    "Pernod",
+    "Ricard"
+   ],
+   "searches": []
   },
   {
    "id": "reduzirsubsidioagasolinaapartirdejaneiro",
@@ -188,9 +370,9 @@
    "url": "https://forbes.com.br/forbes-money/2026/12/governo-lula-planeja-reduzir-subsidio-a-gasolina-a-partir-de-janeiro/",
    "published": "2026-12-29T14:38:36+00:00",
    "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. Redução do benefício tributário deve passar de R$ 0,89 para R$ 0,79 por litro; medida ocorre após subsídio adotado para conter impacto da alta do petróleo O post Governo Lula Planeja Reduzir Subsídio À Gasolina a Partir de Janeiro apareceu primeiro em Forbes Brasil .",
-   "score": 8.86,
+   "score": 8.81,
    "why": [
-    "Em alta no Google: gasolina"
+    "Em alta no Google: governo"
    ],
    "also_in": [],
    "image": "",
@@ -210,112 +392,32 @@
    "searches": []
   },
   {
-   "id": "ounicocarrousadoavalorizarnobrasilem2026",
-   "title": "Veja qual o único carro usado a valorizar no Brasil em 2026",
+   "id": "sentendaregradoprogramamoverquefoiadiada",
+   "title": "Carros importados até 45% mais caros? Entenda regra do programa Mover que foi adiada",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/carros/veja-qual-o-unico-carro-usado-a-valorizar-no-brasil-em-2026/",
-   "published": "2026-12-29T10:02:00+00:00",
-   "summary": "Veja qual o único carro usado a valorizar no Brasil em 2026 Já se perguntou que tipo de carro usado seguiu firme e forte na valorização no Brasil neste ano? Segundo um estudo recente da Indicata, os carros elétricos foram o único segmento que não sofreu desvalorização ao longo do ano : se considerarmos os modelos com três anos de uso e 60 mil quilômetros rodados, os 100% elétricos tiveram valoriza",
-   "score": 8.57,
+   "url": "https://canaltech.com.br/carros/carros-importados-ate-45-mais-caros-entenda-regra-do-programa-mover-que-foi-adiada/",
+   "published": "2026-12-29T14:05:00+00:00",
+   "summary": "Carros importados até 45% mais caros? Entenda regra do programa Mover que foi adiada A regulamentação do bônus e cobranças do programa Mobilidade Verde e Inovação (Mover) vai ocorrer depois do prazo previsto. O Governo Federal adiou a decisão, que pode trazer contrapartidas de até 25% da receita com a comercialização de veículos no Brasil. Embora a determinação tenha sido postergada, a proposta se",
+   "score": 8.77,
    "why": [
-    "Em alta no Google: gasolina"
+    "Em alta no Google: governo"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/SFgnJZir2rd1M7sFAHO2Px0kOZ4=/1200x675/smart/filters:format(webp):quality(85)/8c8534f1-4f48-4946-90fe-b9f34bcff038.jpg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Carros\n\n# Veja qual o único carro usado a valorizar no Brasil em 2026\n\nPor Danielle Cassita \\| 29/12/2026 às 07:02\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctauto/ \"CT Auto\")\n\n:quality(85)/8c8534f1-4f48-4946-90fe-b9f34bcff038.jpg)Paulo Pinto/Agência Brasil\n\nJá se perguntou que tipo de carro usado seguiu firme e forte na valorização no Brasil neste ano? Segundo um estudo recente da Indicata, os **carros elétricos foram o único segmento que não sofreu desvalorização ao longo do ano**: se considerarmos os modelos com três anos de uso e 60 mil quilômetros rodados, os 100% elétricos tiveram **valorização média, saltando de 100% em janeiro para 102,6%** do valor inicial após onze meses.\n\nContinua após a publicidade\n\nO cenário mostra um contraste interessante com o período entre janeiro de 2024 e dezembro de 2025, quando o mesmo perfil de elétrico havia caído de 100% para 80,3%, liderando as perdas do setor.\n\nSegundo a análise, a **virada neste ano se explica pela lei da oferta e procura** (já que há poucas unidades usadas disponíveis, enquanto a demanda é alta). O número também se deve à **boa aceitação das marcas chinesas**, que oferecem modelos mais equipados e bem acabados que rivais tradicionais a combustão.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Carros elétricos no Brasil\n\nEnquanto os elétricos tiveram números favoráveis, as **demais motorizações fecharam o período no vermelho**. Os carros flex tiveram a menor queda e recuaram para 98,4% do valor inicial, seguidos pelos modelos a diesel, que caíram para 96,8%.\n\nJá os híbridos plug-in (PHEV) retraíram 4,1% (95,9%) e os veículos movidos apenas a gasolina perderam 4,6%, ficando em 95,4%. Finalmente, a **maior surpresa negativa ficou com os híbridos leves (MHEV)**, segmento que liderou a desvalorização em 2026 e registrou **queda de 7,4% no preço médio dos usados (92,6%)**.\n\nApesar do bom momento, a Indicata identificou alguns riscos que podem pressionar os preços dos elétricos seminovos, como a **chegada de novas tecnologias** — especialmente carros de entrada com maior autonomia. Outro fator é a entrada de mais marcas, que leva a mais disputas nos preços, além dos possíveis impactos da reforma tributária, que podem alterar o valor de revenda desses veículos nos próximos anos.\n\nE, afinal, será que vale a pena comprar um carro elétrico usado?\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "image": "https://tl.ctcdn.com.br/C7uxVffYhpbYcltbNBsetad4bsg=/1200x675/smart/filters:format(webp):quality(85)/9d777846-bc27-4cdb-bbbc-35ede7f31261.png",
+   "text": "Home\n\nNotícias\n\nTudo sobre Carros\n\n# Carros importados até 45% mais caros? Entenda regra do programa Mover que foi adiada\n\nPor Danielle Cassita \\| 29/12/2026 às 11:05\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctauto/ \"CT Auto\")\n\n:quality(85)/9d777846-bc27-4cdb-bbbc-35ede7f31261.png)Nabeel Syed/Unsplash\n\nA regulamentação do bônus e cobranças do programa **Mobilidade Verde e Inovação (Mover)** vai ocorrer depois do prazo previsto. O Governo Federal adiou a decisão, que pode trazer contrapartidas de até **25% da receita** com a comercialização de veículos no Brasil. Embora a determinação tenha sido postergada, a proposta segue em debate e preocupa diretamente importadoras e fabricantes de luxo.\n\nContinua após a publicidade\n\nNo momento, o texto é discutido pelo Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC). De forma resumida, a regulamentação determina obrigações para **fabricantes e importadoras** que não atenderem determinados **requisitos de produção, pesquisa, desenvolvimento tecnológico e eficiência ambiental**: se não conseguirem compensar os valores previstos, estas companhias podem precisar de **aportes financeiros ou investimentos** nas modalidades admitidas pela regulamentação.\n\nA proposta original previa aplicação gradual de **5% a partir de janeiro de 2027**, subindo para 10% em fevereiro, 15% em março e 25% em abril. Como os créditos para abater a cobrança dependem de pesquisa, engenharia e nacionalização de peças, empresas que apenas importam veículos enfrentam dificuldades para cumprir os critérios.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Carros importados mais caros?\n\nSegundo Marcelo Godoy, presidente da Associação Brasileira das Empresas Importadoras e Fabricantes de Veículos Automotores ( **Abeifa**), a mudança poderia forçar reajustes entre **33% e 45% nos preços ao consumidor**. O efeito atingiria marcas de nicho, como Ferrari e Porsche, mas também afetaria as montadoras chinesas que ainda estruturam fábricas no país.\n\nApesar de responderem por cerca de **1% das vendas nacionais**, as associadas da Abeifa sustentam entre 90 mil e 100 mil empregos diretos e indiretos e arrecadam de **R$ 8 bilhões a R$ 10 bilhões em impostos** — de acordo com Godoy, a Volvo, sozinha, recolheu cerca de R$ 1,2 bilhão em 2026.\n\nCaso ocorra uma retração das operações, os efeitos não seriam sentidos somente por novos compradores. Além de menor ritmo na chegada de novas tecnologias ao país, a falta de concessionárias e de oficinas autorizadas suficientes pode levar proprietários atuais a enfrentar **falta de peças, manutenção mais difícil e desvalorização no mercado de usados**.\n\nCom o adiamento, o setor tenta negociar **critérios proporcionais ao volume de vendas** de cada operação. Sem a definição oficial de critérios e o cronograma de aplicação, tanto os consumidores quanto as fabricantes seguem sem meios de determinar o impacto exato da mudança nos preços e comercialização de carros importados no país.\n\nE não pense que esta questão é nova: confira nossa matéria que explicou por que ficaria mais difícil comprar carro elétrico no Brasil em 2023.\n\n### Fonte\n\nMotor1\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/SFgnJZir2rd1M7sFAHO2Px0kOZ4=/1200x675/smart/filters:format(webp):quality(85)/8c8534f1-4f48-4946-90fe-b9f34bcff038.jpg",
+    "https://tl.ctcdn.com.br/C7uxVffYhpbYcltbNBsetad4bsg=/1200x675/smart/filters:format(webp):quality(85)/9d777846-bc27-4cdb-bbbc-35ede7f31261.png",
     "https://tl.ctcdn.com.br/lzHgFI3sFzkk0-_s4ePlgioWZe8=/216x0/2049b9ce-d7e8-45ff-b814-2fa5bb4fb375.png",
-    "https://tl.ctcdn.com.br/bK3IrUxRRmloP8hsBVGPQmdYqoE=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/l9UaLKrTU5H9Wq3JUkQgfAcp9KE=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "Brasil",
-    "2026"
-   ],
-   "searches": [
-    "brasil 2026",
-    "brasil 2026 musicas",
-    "brasil 2026 m4ia",
-    "brasil 2026 noruega",
-    "brasil 2026 edit",
-    "brasil 2026 songs"
-   ]
-  },
-  {
-   "id": "passficamaisemcontaquevolkswagenterahigh",
-   "title": "Jeep derruba preços e Compass fica mais em conta que Volkswagen Tera High",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/carros/jeep-derruba-precos-e-compass-fica-mais-em-conta-que-volkswagen-tera-high/",
-   "published": "2026-12-28T20:00:00+00:00",
-   "summary": "Jeep derruba preços e Compass fica mais em conta que Volkswagen Tera High Quer encerrar o ano de carro novo? Vale a pena ficar de olho na oferta do Jeep Compass , que normalmente custa R$ 174.990, mas agora pode ser adquirido por R$ 137.990 . Com o desconto, o SUV sai mais em conta que a versão Volkswagen Tera High , que pode ser adquirida por aproximadamente R$ 147.190. A ação promocional vale pa",
-   "score": 7.7,
-   "why": [
-    "Em alta no Google: gasolina"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/gTNzBGDCYVCX7NQhEFaxWbqhXc0=/1200x675/smart/filters:format(webp):quality(85)/48eb663d-e6f3-43bf-b6d1-579bc13cf8e4.jpg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Carros\n\n# Jeep derruba preços e Compass fica mais em conta que Volkswagen Tera High\n\nPor Danielle Cassita \\| 28/12/2026 às 17:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctauto/ \"CT Auto\")\n\n:quality(85)/48eb663d-e6f3-43bf-b6d1-579bc13cf8e4.jpg)Divulgação/Stellantis\n\nQuer encerrar o ano de carro novo? Vale a pena ficar de olho na **oferta do Jeep Compass**, que normalmente custa R$ 174.990, mas agora pode ser adquirido por **R$ 137.990**. Com o desconto, o SUV sai mais em conta que a versão **Volkswagen Tera High**, que pode ser adquirida por aproximadamente R$ 147.190. A ação promocional vale para pedidos feitos entre **2 de dezembro e 6 de janeiro**, ou fim do lote de 100 unidades.\n\nContinua após a publicidade\n\nA nova redução é mais interessante que uma oferta anterior, na qual o modelo partia de R$ 164.990, mas é o mesmo desconto oferecido em novembro, quando o Compass saiu pelo preço do Renegade. Entre janeiro e novembro de 2026, o Compass acumulou **47.584 emplacamentos**, ocupando a 17ª posição no ranking da Fenabrave.\n\nVale lembrar que o valor promocional só vale para a configuração **sem opcionais na cor Preto Carbon** e não exige a entrega de um usado na troca; mesmo assim, concessionárias participantes podem avaliar seminovos de qualquer marca como parte do pagamento, com o limite de um carro usado por zero quilômetro.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Como é o Jeep Compass Sport\n\nSob o capô, o Compass Sport traz o **motor 1.3 turbo flex de 176 cv** aliado ao câmbio automático. Segundo medições do Inmetro no ciclo combinado, o consumo fica em **7,8 km/l com etanol e 10,9 km/l com gasolina**. Já em relação às dimensões, o Jeep mede 4,40 m de comprimento e tem porta-malas de 410 litros, superando os 4,15 m e 350 litros do VW Tera.\n\nQuem quiser outras opções pode explorar mais ofertas no site da Jeep, que exibe condições especiais para o restante da gama neste fim de ano. Com as condições, o **Avenger parte de R$ 117.990**, o **Renegade aparece a partir de R$ 124.990** e o **Commander sai a partir de R$ 179.990**. Os valores podem variar conforme a concessionária.\n\nAproveite para conferir por que o Jeep Compass vai mudar tanto até 2028!\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/gTNzBGDCYVCX7NQhEFaxWbqhXc0=/1200x675/smart/filters:format(webp):quality(85)/48eb663d-e6f3-43bf-b6d1-579bc13cf8e4.jpg",
-    "https://tl.ctcdn.com.br/lzHgFI3sFzkk0-_s4ePlgioWZe8=/216x0/2049b9ce-d7e8-45ff-b814-2fa5bb4fb375.png",
-    "https://tl.ctcdn.com.br/1aAcJci---SvrJAYOe8FCMtwSP4=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Compass",
-    "Volkswagen",
-    "Tera"
+    "45",
+    "Entenda",
+    "Mover"
    ],
    "searches": []
-  },
-  {
-   "id": "comtech1063259wooting100hegamingkeyboard",
-   "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-   "published": "2026-12-29T16:04:50+00:00",
-   "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser video includes a glimpse at the design, which looks like a light […]",
-   "score": 5.95,
-   "why": [
-    "2 sites cobrindo"
-   ],
-   "also_in": [
-    {
-     "source": "Technologyreview",
-     "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
-    },
-    {
-     "source": "Technologyreview",
-     "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
-    }
-   ],
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "text": "# Wooting’s 100HE is its next full-size keyboard, coming in 2027\n\nWooting says it’s giving its full-size Two HE keyboard ‘the update it deserves.’﻿\n\nWooting says it’s giving its full-size Two HE keyboard ‘the update it deserves.’﻿\n\nbyStevie Bonifield\n\nDec 29, 2026, 11:04 AM EST\n\n0Comments\n\nImage: Wooting\n\n[](https://www.theverge.com/authors/stevie-bonifield)\n\nStevie Bonifieldis a news writer covering all things consumer tech. Stevie started out at Laptop Mag writing news and reviews on hardware, gaming, and AI.\n\nTrinity Player\n\nListen now\n\nListen to this article now\n\n1 min listen\n\n**Powered by** Trinity Audio\n\nEnglishDeutschFrançaisEspañol中文Italiano\n\n1.0x\n\n0.50.60.70.80.91.01.11.21.31.41.51.61.71.81.92.0\n\nWooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn’t announced how much it will cost yet. Its teaser video includes a glimpse at the design, which looks like a light refresh of the Wooting Two HE, with a new chassis and flat media keys above the numpad.\n\nWhen Wooting launched its last full-size keyboard, Hall effect switches were still niche, but its smaller keyboards, like the 60HE, have popularized them in the years since. The analog switches, combined with features like Wooting’s Rapid Trigger, can help speed up PC gaming performance with quicker key activation and customizable actuation and reset points. Wooting’s page for the 100HE says it will have some “brand new features,” but we’ll have to wait to see what those are. For now the 100HE is still in the design validation test phase, ahead of an early access testing program.\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\n0 Comments\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Stevie Bonifield\n\n## Most Popular\n\nMost Popular\n\n1. The Pixel Tag is almost the best Android tracker around\n\n2. I’m ready to hand my inbox over to AI\n\n3. With the Echo Show 16, Amazon finally put a computer in my kitchen\n\n4. Anthropic removes Claude feature that silently scanned your devices\n\n5. The AI race to where?\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\\\n\\",
-   "text_source": "firecrawl",
-   "images": [
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&strip=all&crop=0%2C0.49834813799811%2C100%2C93.077370564282&w=1200",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&strip=all&crop=8.4791625976563%2C0%2C84.375%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STEVIE_BONIFIELD_BLURPLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
-    "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard"
-   ],
-   "videos": [
-    "https://www.youtube.com/watch?v=XD4v8AH-Hc8"
-   ],
-   "keywords": [
-    "2027"
-   ],
-   "searches": [
-    "2027 reset",
-    "2027",
-    "2027 cancer",
-    "2027 subaru crosstrek",
-    "2027 gp da zl",
-    "2027 funk"
-   ]
   },
   {
    "id": "technicaourtoppicksforthebestfilmsof2026",
@@ -324,9 +426,9 @@
    "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
    "published": "2026-12-29T12:00:15+00:00",
    "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
-   "score": 5.69,
+   "score": 8.14,
    "why": [
-    "2 sites cobrindo"
+    "3 sites cobrindo"
    ],
    "also_in": [
     {
@@ -335,7 +437,19 @@
     },
     {
      "source": "Popsci",
+     "url": "https://www.popsci.com/gear/5-wellness-game-changers-of-2026/"
+    },
+    {
+     "source": "Popsci",
      "url": "https://www.popsci.com/technology/5-cool-automotive-innovations-of-2026/"
+    },
+    {
+     "source": "Popsci",
+     "url": "https://www.popsci.com/technology/best-retro-websites-2026/"
+    },
+    {
+     "source": "Techcrunch",
+     "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
     }
    ],
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-1152x648.jpg",
@@ -367,175 +481,94 @@
    "searches": []
   },
   {
-   "id": "901applewatchseries12crunchyrolldealsale",
-   "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+   "id": "comtech1063259wooting100hegamingkeyboard",
+   "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
    "source": "The Verge",
-   "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-   "published": "2026-12-28T17:16:06+00:00",
-   "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price […]",
-   "score": 5.22,
-   "why": [
-    "2 sites cobrindo",
-    "Tema de alto interesse"
-   ],
-   "also_in": [
-    {
-     "source": "Popsci",
-     "url": "https://www.popsci.com/technology/best-retro-websites-2026/"
-    }
-   ],
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "text": "# The Apple Watch Series 12 is back to its best price ahead of the new year\n\nWe also found deals on Crunchyroll subscriptions and Anker’s tiny 65W charger.\n\nWe also found deals on Crunchyroll subscriptions and Anker’s tiny 65W charger.\n\nbySheena Vasani\n\nDec 28, 2026, 12:16 PM EST\n\n0Comments\n\nIf you buy something from a link, The Verge may earn a commission. See our ethics statement.\n\n_The Apple Watch Series 12 is on sale in multiple colors and sizes._Image: The Verge\n\n[](https://www.theverge.com/authors/sheena-vasani)\n\nSheena Vasaniwrites about tech news, reviews gadgets, and helps readers save money by highlighting deals and product recommendations for _The Verge_.\n\nIf you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled **Apple Watch Series 12** for $299 ($100 off), which is its best price to date. The 46mm version is also on sale for $349 ($100 off) at Amazon, Best Buy, and Target.\n\n[](https://www.amazon.com/gp/product/B0HJB63G4M?tag=theverge02-20&ascsubtag=__vg0000zwD__1062901__989479________________google.com)[](https://www.amazon.com/gp/product/B0HJB63G4M?tag=theverge02-20&ascsubtag=__vg0000zwD__1062901__989479________________google.com)\n\n### Apple Watch Series 12\n\n$299$39925% off\n\n$299\n\n$299 at Amazon (42mm, GPS) $299 at Best Buy (42mm, GPS) $300 at Target (42mm, GPS)\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\nIf you’re looking to build healthier habits in 2027, Apple’s latest flagship smartwatch offers a number of ways to do so. Along with tracking a wide variety of workouts and providing daily sleep scores, the Series 12 monitors your heart rate more frequently than its predecessor, giving you a better picture of how it fluctuates throughout the day. Its new Readiness app can also help you figure out whether to increase the intensity of your workouts or give your body more time to recover. The watch can even alert you to potential signs of hypertension and sleep apnea, helping you catch health issues you might otherwise overlook.\n\n### Related\n\n- The Verge Best of 2026\n- I let Apple’s always-listening AI summarize my life for two weeks\n\nThe Series 12 introduces several improvements that make it more useful to use on a daily basis, too. Notably, it now features the S11 chip, which enables Apple’s new AI-powered Audio Intelligence features. The watch can alert you to sounds you might not otherwise hear, such as a doorbell ringing, while new pinch gestures make it easier to control the wearable. If you miss something someone just said, for instance, Live Rewind can retrieve a transcript of the preceding 15 seconds, while Siri Recap can help you recall what was discussed throughout the day. The latter two features are currently in beta, however, as Apple recently delayed their public release.\n\n##### Read our Apple Watch Series 12 review.\n\n* * *\n\n## Three more ways to save\n\n- If none of the Apple Watch colors on sale appeal to you or you simply want more variety, Woot is also selling **Apple’s Sport Band** for $14.99 ($34 off) through January 1st. Depending on the size you choose, the soft, durable band is available in a range of colors, including red, black, purple, white, and blue. The bands are also compatible with a range of older Apple Watch models, as well as the Apple Watch Ultra lineup.\n- **Crunchyroll** is offering up to 60 percent off its premium subscriptions for four months through January 4th. The Fan tier starts at $3.99 ($6 off) a month while the Mega Fan and Ultimate Fan tiers are down to $5.99 ($8 off)) and $8.99 ($9 off) a month, respectively. All three plans offer ad-free access to Crunchyroll’s massive anime library, offline viewing, and access to new episodes shortly after they air in Japan. The pricier tiers also let you stream on more devices simultaneously and offer access to Crunchyroll’s Game Vault.\n- **Anker’s Nano Charger Neo** is on sale at Amazon and Anker for $15.99 ($10 off), which is its lowest price to date. The tiny USB-C charger delivers up to 65W of power, making it capable of charging everything from a smartphone to a laptop. It also features a foldable plug that rotates up to 180 degrees, making it easier to use outlets in tight spaces, like behind a couch.\n\n0 Comments\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Sheena Vasani\n\n## Get the best deals in your inbox\n\nCreate a free account and sign up for Verge Shopping, our newsletter featuring the best deals on products we’ve tested and recommend.\n\nor\n\nAlready have an account? Sign In\n\n## Most Popular\n\nMost Popular\n\n1. The latest Yoto Mini is my kid’s favorite (and only) gadget\n\n2. The Pixel Tag is almost the best Android tracker around\n\n3. Europe finally builds world-class EVs — but will Americans pay the price?\n\n4. How China’s EVs became an existential threat to the US\n\n5. I’m ready to hand my inbox over to AI\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\\\n\\",
-   "text_source": "firecrawl",
-   "images": [
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.webp?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/SHEENA_BLURPLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268734_iPhone_2026_event_handson_ADiBenedetto_0018.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268734_iPhone_2026_event_handson_ADiBenedetto_0018.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale"
-   ],
-   "videos": [],
-   "keywords": [
-    "Apple",
-    "Watch",
-    "Series"
-   ],
-   "searches": []
-  },
-  {
-   "id": "tertelaoledcomtecnologiaineditadasamsung",
-   "title": "iPhone 20 Pro pode ter tela OLED com tecnologia inédita da Samsung",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/smartphone/iphone-20-pro-pode-ter-tela-oled-com-tecnologia-inedita-da-samsung/",
-   "published": "2026-12-29T16:49:27+00:00",
-   "summary": "iPhone 20 Pro pode ter tela OLED com tecnologia inédita da Samsung O suposto iPhone 20 Pro pode estrear uma nova tecnologia de tela OLED desenvolvida pela Samsung Display. De acordo com rumores, a Apple já teria aprovado o uso de novos materiais que permitem reproduzir uma variedade maior de cores sem comprometer a eficiência energética do painel. Batizado de M17, o novo conjunto de materiais deve",
-   "score": 5.0,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/C-xmDtOG5D8J7tTh3a8-yBA6IlE=/1200x675/smart/filters:format(webp):quality(85)/b5df9b46-e6fc-4543-9629-8dde33addbb6.png",
-   "text": "Home\n\nNotícias\n\nTudo sobre Smartphone\n\n# iPhone 20 Pro pode ter tela OLED com tecnologia inédita da Samsung\n\nPor Bruno Bertonzin \\| 29/12/2026 às 13:49\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/b5df9b46-e6fc-4543-9629-8dde33addbb6.png)Léo Müller/Canaltech\n\nO suposto iPhone 20 Pro pode estrear uma nova tecnologia de tela OLED desenvolvida pela Samsung Display. De acordo com rumores, a Apple já teria aprovado o uso de novos materiais que permitem reproduzir uma variedade maior de cores sem comprometer a eficiência energética do painel.\n\nContinua após a publicidade\n\nBatizado de M17, o novo conjunto de materiais deve suceder o M16, supostamente utilizado na fabricação das telas do iPhone 18 Pro. A principal evolução está na forma como o painel emite a luz verde.\n\nA Samsung já demonstrou o potencial de uma tecnologia semelhante em maio, com a apresentação do Flex Chroma Pixel. Na ocasião, a fabricante revelou um painel capaz de reproduzir 96% da gama de cores do padrão BT.2020 e atingir 3.000 nits no modo de alto brilho.\n\n## O que muda na nova tela OLED?\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nCom o M17, a Samsung combina dois tipos de materiais para melhorar a pureza dos tons de verde. A proposta é aproveitar a eficiência energética de um composto fosforescente e transferir sua energia para um emissor fluorescente, capaz de produzir uma faixa mais precisa de luz verde.\n\nNa prática, isso permite ampliar o espectro de cores que a tela consegue reproduzir sem necessariamente aumentar o consumo de bateria.\n\nApesar da suposta aprovação dos materiais pela Apple, o painel ainda precisa passar por uma nova etapa de avaliação antes de entrar em produção em massa. Isso deve acontecer entre maio e junho de 2027, com testes de qualidade de imagem, consumo de energia e durabilidade.\n\n## Apple também prepara mudanças no visual\n\nAlém da evolução na qualidade de imagem, a Apple também estaria interessada em modificar o formato da tela dos seus celulares mais avançados.\n\nA companhia trabalha, supostamente, em quatro versões dos futuros iPhone 20 Pro e 20 Pro Max, com opções de telas planas e displays curvados nos quatro lados.\n\nAinda não está definido, porém, quais versões chegarão ao mercado ou quais modelos serão contemplados com a nova tecnologia OLED da Samsung.\n\n### Fonte\n\niClarified\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/C-xmDtOG5D8J7tTh3a8-yBA6IlE=/1200x675/smart/filters:format(webp):quality(85)/b5df9b46-e6fc-4543-9629-8dde33addbb6.png",
-    "https://tl.ctcdn.com.br/t8r7mg2Pj8F1CKbCbpQtYrwv9ww=/216x0/89a7f658-cd5f-4037-8cf8-ceb3ae06150d.png",
-    "https://tl.ctcdn.com.br/_iQr-CKxmB32O6_PyH-tzQC4_sw=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "20",
-    "Pro",
-    "OLED"
-   ],
-   "searches": []
-  },
-  {
-   "id": "anharrecursoparaprovarsefotoouaudioereal",
-   "title": "Celulares Galaxy podem ganhar recurso para provar se foto ou áudio é real",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/software/celulares-galaxy-podem-ganhar-recurso-para-provar-se-foto-ou-audio-e-real/",
-   "published": "2026-12-29T13:57:00+00:00",
-   "summary": "Celulares Galaxy podem ganhar recurso para provar se foto ou áudio é real A Samsung testa um recurso que poderá ajudar os usuários de celulares Galaxy a verificar a autenticidade de fotos e gravações de áudio . A ferramenta permite consultar a origem dos arquivos e, no caso das imagens, o histórico de edições realizadas após a captura também está disponível. A funcionalidade foi encontrada pelo po",
-   "score": 4.82,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/kWXt3dVrWu6_7oRQfpjBpiJQkxw=/1200x675/smart/filters:format(webp):quality(85)/0720da37-6551-4be9-b630-7cb86bb45ed0.png",
-   "text": "Celulares Galaxy podem ganhar recurso para provar se foto ou áudio é real A Samsung testa um recurso que poderá ajudar os usuários de celulares Galaxy a verificar a autenticidade de fotos e gravações de áudio . A ferramenta permite consultar a origem dos arquivos e, no caso das imagens, o histórico de edições realizadas após a captura também está disponível. A funcionalidade foi encontrada pelo portal SamMobile na versão beta da One UI 9.5 , próxima atualização da interface da sul-coreana para o Android. O site conseguiu ativar o recurso em um Galaxy S26 Ultra. A Samsung ainda não anunciou oficialmente a ferramenta, mas a expectativa é que a nova versão do sistema estreie com o lançamento da linha Galaxy S27, no primeiro trimestre de 2027. Como saber se uma foto ou áudio é real? Atualmente, a Samsung utiliza as Credenciais de Conteúdo (Content Credentials, em inglês) para identificar imagens editadas com a inteligência artificial (IA) do Galaxy AI. A intenção é expandir o uso da tecnologia para todas as fotos tiradas com a câmera do celular e os áudios registrados pelo Gravador de Voz. Ao tirar uma foto, por exemplo, o usuário poderá consultar o modelo do celular utilizado para o registro, além da data e do horário da captura. Caso a imagem seja editada posteriormente pelo aplicativo Galeria, uma nova entrada será adicionada ao histórico, mesmo que a alteração não envolva o uso de IA . As edições realizadas em aplicativos de terceiros só serão registradas se os programas forem compatíveis com as credenciais de conteúdo, como é o caso de ferramentas da Adobe. Já nas gravações de áudio, será possível verificar qual aplicativo foi utilizado para gravar o arquivo, além da data e do horário da gravação. Embora boa parte dessas informações já esteja disponível nos metadados dos arquivos, é relativamente simples alterá-las sem deixar rastros. A diferença é que as credenciais de conteúdo recebem uma assinatura digital que permite identificar possíveis adulterações . E se a foto for editada com IA? O SamMobile também testou o recurso com o Gen Video, outra ferramenta em desenvolvimento na One UI 9.5 que permite transformar fotos em vídeos curtos com IA. O vídeo gerado manteve todo o histórico da imagem original e ganhou um registro adicional indicando que uma ferramenta de inteligência artificial foi utilizada para criá-lo. A tecnologia pode ajudar a identificar conteúdos manipulados em meio à popularização dos deepfakes, mas tem algumas limitações. Uma pessoa pode, por exemplo, utilizar o Gravador de Voz do celular para registrar uma voz clonada por IA reproduzida em outro dispositivo. Nesse caso, as credenciais poderiam comprovar a origem da gravação, mas não a autenticidade da voz. Vale lembrar que o Google já utiliza as credenciais de conteúdo em todas as fotos tiradas pelo aplicativo de câmera dos celulares da linha Pixel 10. Veja também no Canaltech: Quais celulares Galaxy vão receber a One UI 9.5?",
-   "text_source": "rss",
-   "images": [
-    "https://tl.ctcdn.com.br/kWXt3dVrWu6_7oRQfpjBpiJQkxw=/1200x675/smart/filters:format(webp):quality(85)/0720da37-6551-4be9-b630-7cb86bb45ed0.png",
-    "https://tl.ctcdn.com.br/6OH-bK0g0afHLH3PZeXdCS0N5-k=/0x0/filters:format(webp):quality(85)/17e75944-add1-4a4e-9a8b-74dae7950732.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "Galaxy"
-   ],
-   "searches": []
-  },
-  {
-   "id": "igenciaartificialaiajapreveoclimaextremo",
-   "title": "A IA já prevê o clima extremo?",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/inteligencia-artificial/a-ia-ja-preve-o-clima-extremo/",
-   "published": "2026-12-29T11:00:03+00:00",
-   "summary": "A IA já prevê o clima extremo? A inteligência artificial já faz parte do nosso cotidiano. Ela ajuda a redigir textos, organiza rotinas, acelera descobertas na medicina e redefine decisões estratégicas em praticamente toda indústria. Era inevitável que essa revolução chegasse à meteorologia. E ela desembarcou no momento em que a humanidade mais precisa de respostas rápidas. O clima global está visi",
-   "score": 4.63,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/Wg8gRa1fCtDF2mJkIir_DBmivio=/1200x675/smart/filters:format(webp):quality(85)/346aaf96-a2db-4402-88c2-5989a7cc8e09.png",
-   "text": "A IA já prevê o clima extremo? A inteligência artificial já faz parte do nosso cotidiano. Ela ajuda a redigir textos, organiza rotinas, acelera descobertas na medicina e redefine decisões estratégicas em praticamente toda indústria. Era inevitável que essa revolução chegasse à meteorologia. E ela desembarcou no momento em que a humanidade mais precisa de respostas rápidas. O clima global está visivelmente mais imprevisível. Entre janeiro e setembro de 2026, a temperatura média do planeta ficou cerca de 1,47 grau Celsius acima dos níveis pré-industriais, aproximando a média dos últimos quatro anos da marca simbólica de 1,5 grau. Na prática, um planeta mais quente carrega mais energia e umidade na atmosfera. O resultado aparece nos noticiários toda semana: ondas de calor letais, enchentes repentinas, tempestades severas e furacões que se intensificam em velocidade recorde. Quando comecei a trabalhar com meteorologia, a previsão confiável raramente ia além de três dias. Enxergar o que aconteceria na semana seguinte exigia uma dose enorme de cautela. Nas últimas décadas, acompanhei de perto uma transformação extraordinária. Evoluímos para modelos físicos globais cada vez mais refinados, adotamos a modelagem estocástica para calcular probabilidades de longo prazo e, agora, vemos a IA acelerar essa engrenagem a uma escala antes inimaginável. Mas prever mais longe não significa prometer certeza — significa medir melhor o risco . E quando o teste são os eventos extremos, a IA entrega avanços espetaculares acompanhados de alertas importantes. Não é um chatbot adivinhando a chuva Antes de tudo, vale desfazer uma confusão comum: os sistemas de IA meteorológica — como o AIFS europeu, o Aurora da Microsoft ou o WeatherNext do Google — não são chatbots conversando sobre o clima. Um modelo de linguagem pode até traduzir um boletim técnico, mas não simula a atmosfera. A IA do tempo usa redes neurais treinadas sobre décadas de reconstruções físicas do planeta (como o arquivo global ERA5, que mapeia a atmosfera hora a hora desde 1940) para aprender como pressão, vento, umidade e temperatura evoluem no espaço. O salto de eficiência chama atenção. Enquanto o supercomputador tradicional do centro europeu ECMWF soma mais de 1 milhão de núcleos e pode consumir até 10 megawatts para resolver equações da física, um modelo de IA já entrega previsões globais em minutos ou segundos — usando cerca de 1.000 vezes menos energia . O grande trunfo contra extremos: mil futuros em um minuto Diante de eventos climáticos severos, o maior presente da IA para a ciência e para a sociedade não é apenas rapidez — é a capacidade de mapear o improvável. Uma previsão única (\"vai chover 40 mm\") esconde os chamados riscos de cauda : aquela chance de 15% que, se se confirmar, alaga cidades inteiras ou derruba redes de energia. Com a modelagem estocástica e os ensembles (conjuntos de simulações), a pergunta deixa de ser \"vai chover?\" e passa a ser \"qual a probabilidade de o vento ou a chuva cruzar um limite destrutivo?\" . Onde supercomputadores tradicionais já operam no limite para rodar 51 cenários físicos, modelos neurais como o WeatherNext Cyclones passaram a gerar 1.000 trajetórias simultâneas em menos de um minuto . Em outubro de 2025, essa mudança saiu da teoria no Furacão Melissa. Enquanto modelos físicos hesitavam sobre o rumo da tempestade, a IA apontou impacto de Categoria 5 na Jamaica com cinco dias de antecedência — um marco inédito para o Centro Nacional de Furacões dos EUA (NHC). Ainda assim, vale ler manchetes com olhar crítico. Quando um estudo relata que um modelo como o GenCast venceu a referência física em 97,2% das comparações, isso representa a proporção de testes vencidos — não 97,2% de acerto . E uma grade anunciada de 5 km (como no WeatherNext 3 para temperatura e umidade) não equivale a ter um sensor medindo o tempo no seu bairro. A tabela abaixo resume, de forma direta, quem é quem nessa nova corrida: Sistema O que entrega na prática O alerta que poucos contam ECMWF AIFS (Europa — IA) Opera 24/7 com previsões de até 15 dias e cerca de 1.000 vezes menos energia. Ainda depende da física para o ponto de partida e subestima rajadas extremas. WeatherNext 3 / Cyclones (Google — IA) Atualização horária, grade de até 5 km em superfície e 1.000 cenários de ciclone. Os 5 km não valem para todas as variáveis; faltam amplas auditorias independentes do v3. Aurora (Microsoft — IA) Modelo fundacional aberto que prevê tempo, ondas, ciclones e qualidade do ar em alta velocidade. Estudo independente da Rice University (2026) apontou distorções no núcleo de furacões intensos. HGEFS (NOAA / EUA — Híbrido) Combina 31 simulações físicas e 31 de IA em um único sistema operacional 24/7. Supera tanto a física pura quanto a IA pura — é o retrato real do futuro da área. Onde o clima extremo ainda engana a IA Se a IA é tão rápida e econômica, por que nenhum grande centro meteorológico desligou seus supercomputadores? Porque os eventos extremos escancararam três fragilidades estruturais dos algoritmos puramente estatísticos: O \"efeito borrão\" em tempestades severas: treinadas para reduzir o erro médio, redes neurais tendem a suavizar picos agudos. Na Tempestade Ciarán, na Europa, quatro modelos de IA acertaram a rota do ciclone, mas previram ventos de 25 a 26 m/s — muito abaixo dos 36 m/s da física clássica e das rajadas reais de 57,5 m/s. Recordes inéditos (\"Cisnes Cinzentos\"): estudos publicados na Science Advances em 2026 explicaram um mistério. A IA acertou a chuva histórica de Dubai (2024) por translocação — transferindo padrões de tempestades semelhantes já registradas em outras regiões do planeta. Mas diante de recordes absolutos sem paralelo no histórico de treino, a IA subestima o perigo, e a física clássica continua vencendo. A tempestade fantasma: em testes de 2026 com um modelo experimental que lê sensores brutos sem filtro físico (AI-DOP), uma única boia oceânica com defeito reportando pressão incorreta fez a IA \"alucinar\" e criar um ciclone inexistente na previsão. O próprio relatório oficial do NHC sobre a temporada de furacões de 2025 (publicado em 2026) reforçou o equilíbrio necessário: a IA brilhou nas rotas, mas os meteorologistas humanos superaram todos os modelos ao antecipar episódios de intensificação rápida. O paradoxo do caos e a revolução híbrida Além dos extremos, a ciência tropeçou em duas curiosidades fascinantes sobre o cérebro dessas redes neurais. A primeira envolve o famoso Efeito Borboleta . Na física clássica, perturbações minúsculas crescem rapidamente na atmosfera e impõem um limite natural de cerca de duas semanas à previsão determinística. Em um experimento marcante, pesquisadores aplicaram microperturbações a um grande modelo de IA e descobriram que ele falhou em reproduzir esse caos — comportando-se quase como se o tempo fosse infinitamente previsível. A segunda é o que pesquisadores chamam de paradoxo da resolução : modelos como o WeatherNext Cyclones conseguiram prever a força de furacões operando em células largas de 28 km, muito mais grosseiras que os modelos físicos dedicados a furacões. Até hoje, entender como exatamente a rede extrai essa precisão de uma grade tão larga segue sendo um enigma científico aberto. É por causa desse contraste — velocidade imbatível de um lado, consistência física do outro — que a meteorologia moderna abandonou a disputa \"IA contra Física\" e entrou de vez na era híbrida . Na prática, a fusão já está acontecendo em várias frentes: Conjuntos híbridos: o sistema HGEFS, da NOAA, mistura simulações físicas e neurais no mesmo caldo probabilístico e vence ambos os métodos isolados. Motores mistos: arquiteturas como o NeuralGCM (Google Research) mantêm as leis clássicas da dinâmica atmosférica no núcleo e usam IA apenas onde a física tradicional mais sofre, como na formação de nuvens e chuva. Democratização global: como grandes modelos abertos (como o AIFS europeu e a suíte Earth-2 da NVIDIA) rodam em hardware muito mais acessível, países e regiões sem orçamento para supercomputadores multimilionários passaram a rodar alertas avançados em infraestrutura enxuta. A previsão começa onde alguém mede Mesmo na era híbrida, nenhuma arquitetura de inteligência artificial consegue escapar da regra número um da ciência de dados: modelos só são tão inteligentes quanto os dados que os alimentam . É aqui que a conversa sobre o futuro hipertecnológico da meteorologia volta ao chão firme. Satélites enxergam o planeta de cima com riqueza impressionante, mas não substituem a medição direta junto à superfície. Um modelo global — mesmo com grade refinada de 5 km ou 10 km — ainda enxerga o território em blocos. Dentro de um único quadrado desse mapa podem conviver uma encosta que acelera o vento, um vale agrícola que concentra umidade e uma área urbana que amplifica o calor. Sem estações meteorológicas densas, bem calibradas e com séries contínuas , esses microclimas viram pontos cegos. A IA precisa de dados observados no solo para três missões insubstituíveis: treinar seus algoritmos com fidelidade, calibrar vieses locais e validar se o que o algoritmo projetou realmente aconteceu. Um único sensor descalibrado ou sem manutenção distorce a fotografia do presente — e qualquer modelo, físico ou neural, que parte de um presente distorcido vai errar o futuro. Quando unimos observação confiável em campo, física rigorosa, velocidade da IA e interpretação humana , a meteorologia se transforma em inteligência estratégica para toda a economia. No agronegócio, isso orienta janelas precisas de plantio, pulverização e colheita sob regimes de chuva cada vez mais irregulares. No setor de energia renovável, melhora o despacho solar e eólico minuto a minuto. Na logística, nas seguradoras, na aviação e nas Defesas Civis, separa prejuízos bilionários de planejamento antecipado. Saí de uma época em que prever três dias à frente já parecia conquista para testemunhar algoritmos simulando mil cenários em menos de um minuto. O avanço é extraordinário, mas a lição essencial não mudou: previsões mais inteligentes sempre começam com uma atmosfera mais bem medida.",
-   "text_source": "rss",
-   "images": [
-    "https://tl.ctcdn.com.br/Wg8gRa1fCtDF2mJkIir_DBmivio=/1200x675/smart/filters:format(webp):quality(85)/346aaf96-a2db-4402-88c2-5989a7cc8e09.png",
-    "https://tl.ctcdn.com.br/AmmC_0Q2jziKk_BXfyfPOeNjevI=/0x0/filters:format(webp):quality(85)/bc7d2b78-39d4-444a-953f-900dadd20b99.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "IA"
-   ],
-   "searches": []
-  },
-  {
-   "id": "leemteaserecompararazrflex27comiphoneduo",
-   "title": "Motorola provoca Apple em teaser e compara Razr Flex 27 com iPhone Duo",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/smartphone/motorola-provoca-apple-em-teaser-e-compara-razr-flex-27-com-iphone-duo/",
-   "published": "2026-12-29T10:41:37+00:00",
-   "summary": "Motorola provoca Apple em teaser e compara Razr Flex 27 com iPhone Duo A Motorola decidiu provocar a Apple ao destacar o tamanho compacto do Razr Flex 27 em comparação com o iPhone Duo. Em uma publicação no X na última segunda (28), a divisão japonesa da fabricante colocou uma maçã ao lado de imagens do celular dobrável e perguntou: \"Não é grande?\". A brincadeira faz referência às dimensões maiore",
-   "score": 4.61,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/kyVatQLdEUQ074YoCIpqrgeIaNo=/1200x675/smart/filters:format(webp):quality(85)/32220534-4859-4b4f-ad69-3d2f0d816f68.png",
-   "text": "Motorola provoca Apple em teaser e compara Razr Flex 27 com iPhone Duo A Motorola decidiu provocar a Apple ao destacar o tamanho compacto do Razr Flex 27 em comparação com o iPhone Duo. Em uma publicação no X na última segunda (28), a divisão japonesa da fabricante colocou uma maçã ao lado de imagens do celular dobrável e perguntou: \"Não é grande?\". A brincadeira faz referência às dimensões maiores do primeiro dobrável da Apple e antecipa a chegada do novo modelo da Motorola, que será apresentado em janeiro de 2027. 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas O Razr Flex 27 provavelmente será anunciado globalmente em 6 de janeiro, durante a Lenovo Tech World, evento realizado na CES 2027, em Las Vegas. A fabricante também prepara apresentações regionais. Na Índia, o lançamento está previsto para 7 de janeiro, enquanto o Japão receberá o aparelho no dia 8. A provocação da Motorola tem como principal argumento o tamanho do aparelho fechado, já que mesmo com uma espessura maior, o Razr Flex 27 promete ocupar menos espaço no bolso do que seus concorrentes. Motorola compara Razr Flex 27 com iPhone Duo A publicação da Motorola apresenta duas imagens do Razr Flex 27 fechado, cada uma mostrando uma das opções de cores do aparelho. Entre elas, aparece uma maçã. A comparação é uma referência direta ao iPhone Duo, primeiro celular dobrável da Apple. Os dois aparelhos seguem o formato de livro, com uma tela interna que se abre para oferecer uma área maior de visualização. A diferença está nas dimensões externas. O Razr Flex 27 mede 110,8 x 76,25 x 12,59 mm quando está fechado. Já o iPhone Duo tem 117,8 x 84,1 x 11,3 mm. O Samsung Galaxy Z Fold 8 , outro concorrente nesse segmento, mede 123,9 x 81,9 x 9,7 mm fechado. Celular dobrável Dimensões fechado Motorola Razr Flex 27 110,8 x 76,25 x 12,59 mm Apple iPhone Duo 117,8 x 84,1 x 11,3 mm Samsung Galaxy Z Fold 8 123,9 x 81,9 x 9,7 mm Então o modelo da Motorola é mais curto e estreito que os rivais, embora seja mais grosso. A proposta é oferecer uma tela interna grande em um corpo menor, facilitando o transporte no dia a dia. Tela externa do Razr Flex 27 será menor que a dos rivais Outro detalhe que chama atenção é o tamanho da tela externa. Vazamentos anteriores indicam que o painel do Razr Flex 27 terá menos de 5 polegadas . Para comparação, o iPhone Duo deve trazer uma tela externa de 5,4 polegadas, enquanto o Galaxy Z Fold 8 terá um painel de 5,5 polegadas. Já a tela interna do dobrável da Motorola deve ser um painel pOLED de 6,92 polegadas, com resolução de 1728 x 2364 pixels. A ideia é manter uma área de visualização próxima à de um tablet quando o aparelho estiver aberto, sem exigir um corpo tão grande quando fechado. As imagens divulgadas também mostram detalhes do acabamento, como os cantos arredondados e a posição dos botões na parte superior do aparelho. Entre as especificações esperadas estão o processador Snapdragon 8 Gen 5, 12 GB de RAM e Android 17. O conjunto de câmeras deve incluir um sensor principal de 50 MP, uma lente ultrawide também de 50 MP e uma câmera frontal de 32 MP. E se você gosta dessas provocações entre marcas, a Samsung já provocou Apple ao mostrar tela do iPhone Duo rachando em comerciais do Fold 8.",
-   "text_source": "rss",
-   "images": [
-    "https://tl.ctcdn.com.br/kyVatQLdEUQ074YoCIpqrgeIaNo=/1200x675/smart/filters:format(webp):quality(85)/32220534-4859-4b4f-ad69-3d2f0d816f68.png"
-   ],
-   "videos": [],
-   "keywords": [
-    "Apple",
-    "Razr",
-    "Flex"
-   ],
-   "searches": []
-  },
-  {
-   "id": "nce202612whyzombieantcorpseslingerlonger",
-   "title": "Why zombie-ant corpses linger longer",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-   "published": "2026-12-28T17:05:07+00:00",
-   "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
-   "score": 4.51,
+   "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+   "published": "2026-12-29T16:04:50+00:00",
+   "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser video includes a glimpse at the design, which looks like a light […]",
+   "score": 5.4,
    "why": [
     "2 sites cobrindo"
    ],
    "also_in": [
     {
-     "source": "Popsci",
-     "url": "https://www.popsci.com/environment/how-long-zombie-ant-fungus-cordyceps-lives/"
+     "source": "Technologyreview",
+     "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
+    },
+    {
+     "source": "Technologyreview",
+     "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
     }
    ],
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cordyceps1-1152x648.jpg",
-   "text": "The parasitic fungi in the Cordyceps genus have infiltrated popular culture via the zombie-apocalypse video game The Last of Us (2013) and its TV adaptation , in which the fungi mutate to infect humans. The complex relationship between the two species—and the role it plays in the broader ecosystem—is of great interest to scientists. A new paper published in the journal PeerJ sheds more light on that relationship, finding corpses of infected ants last significantly longer than the corpses of other arthropod species. As previously reported , there are more than 400 different species of Cordyceps fungi, each targeting a particular insect species—ants, dragonflies, cockroaches, aphids, or beetles. The spores attach to the appropriate target insect and germinate, spreading through the host’s body via long tendrils called mycelia. Cordyceps essentially turns its host into a zombie slave, compelling the ant to climb to the top of the nearest plant and clamp its tiny jaws in a death grip around a leaf or twig. The fungus then slowly devours the ant, sprouting through its head in a final indignity. The bulbous growths on the ends of the mycelia burst, releasing more spores into the air to infect more unsuspecting ants. It’s not a great way to go: The entire process can take four to 14 days. Prior research showed that the zombification might be due to the release of a special chemical that causes the muscles in the infected ants’ mandibles to contract forcefully for that death-grip bite. Read full article Comments",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "text": "# Wooting’s 100HE is its next full-size keyboard, coming in 2027\n\nWooting says it’s giving its full-size Two HE keyboard ‘the update it deserves.’﻿\n\nWooting says it’s giving its full-size Two HE keyboard ‘the update it deserves.’﻿\n\nbyStevie Bonifield\n\nDec 29, 2026, 11:04 AM EST\n\n0Comments\n\nImage: Wooting\n\n[](https://www.theverge.com/authors/stevie-bonifield)\n\nStevie Bonifieldis a news writer covering all things consumer tech. Stevie started out at Laptop Mag writing news and reviews on hardware, gaming, and AI.\n\nTrinity Player\n\nListen now\n\nListen to this article now\n\n1 min listen\n\n**Powered by** Trinity Audio\n\nEnglishDeutschFrançaisEspañol中文Italiano\n\n1.0x\n\n0.50.60.70.80.91.01.11.21.31.41.51.61.71.81.92.0\n\nWooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn’t announced how much it will cost yet. Its teaser video includes a glimpse at the design, which looks like a light refresh of the Wooting Two HE, with a new chassis and flat media keys above the numpad.\n\nWhen Wooting launched its last full-size keyboard, Hall effect switches were still niche, but its smaller keyboards, like the 60HE, have popularized them in the years since. The analog switches, combined with features like Wooting’s Rapid Trigger, can help speed up PC gaming performance with quicker key activation and customizable actuation and reset points. Wooting’s page for the 100HE says it will have some “brand new features,” but we’ll have to wait to see what those are. For now the 100HE is still in the design validation test phase, ahead of an early access testing program.\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\n0 Comments\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Stevie Bonifield\n\n## Most Popular\n\nMost Popular\n\n1. The Pixel Tag is almost the best Android tracker around\n\n2. I’m ready to hand my inbox over to AI\n\n3. With the Echo Show 16, Amazon finally put a computer in my kitchen\n\n4. Anthropic removes Claude feature that silently scanned your devices\n\n5. The AI race to where?\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\\\n\\",
+   "text_source": "firecrawl",
+   "images": [
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&strip=all&crop=0%2C0.49834813799811%2C100%2C93.077370564282&w=1200",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&strip=all&crop=8.4791625976563%2C0%2C84.375%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STEVIE_BONIFIELD_BLURPLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
+    "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=XD4v8AH-Hc8"
+   ],
+   "keywords": [
+    "2027"
+   ],
+   "searches": []
+  },
+  {
+   "id": "inenogeminiparaconversarcomiaseminternet",
+   "title": "Google testa modo offline no Gemini para conversar com IA sem internet",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/inteligencia-artificial/google-testa-modo-offline-no-gemini-para-conversar-com-ia-sem-internet/",
+   "published": "2026-12-29T20:03:00+00:00",
+   "summary": "Google testa modo offline no Gemini para conversar com IA sem internet O Google desenvolve um modo offline para o Gemini que permitirá aos usuários conversar com a inteligência artificial (IA) mesmo quando o celular estiver sem acesso à internet . A ferramenta utilizará um modelo de IA instalado no próprio dispositivo para gerar as respostas. A funcionalidade foi descoberta pelo portal Android Aut",
+   "score": 4.64,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/tEtk-Pmp2VblTuAML4TlLueN9l0=/1200x675/smart/filters:format(webp):quality(85)/e10d6e86-c94e-420b-9d41-6956a6c5eb6a.jpeg",
+   "text": "Google testa modo offline no Gemini para conversar com IA sem internet O Google desenvolve um modo offline para o Gemini que permitirá aos usuários conversar com a inteligência artificial (IA) mesmo quando o celular estiver sem acesso à internet . A ferramenta utilizará um modelo de IA instalado no próprio dispositivo para gerar as respostas. A funcionalidade foi descoberta pelo portal Android Authority nesta terça-feira (29), durante uma análise do código da versão 17.88.13.sa.arm64 do aplicativo do Google para Android. O site conseguiu ativar a interface do recurso, mas não demonstrou uma conversa com a IA sem conexão com a internet. Ainda não há previsão de lançamento ou informações sobre quais celulares serão compatíveis com a ferramenta. Como funcionará o modo offline do Gemini? Segundo os prints divulgados pelo portal, o seletor de modelos do Gemini ganhará a opção “Chat offline” . Ao selecionar a opção, o usuário será convidado a baixar o Gemma 4 , modelo de inteligência artificial do Google capaz de executar tarefas diretamente no celular. O download terá aproximadamente 2,6 GB. Uma mensagem exibida pelo aplicativo informa que as respostas serão sincronizadas na mesma conversa ao alternar entre os modelos. O usuário poderá, por exemplo, começar a planejar uma viagem com o Gemini em casa, continuar organizando o roteiro durante um voo sem Wi-Fi e voltar a utilizar o modelo anterior após o desembarque. O código do aplicativo também indica que o Gemini poderá sugerir a troca para o Gemma 4 automaticamente ao identificar a perda de conexão com a internet. As respostas do Gemini serão limitadas sem internet? Sem acesso à internet, a IA dependerá das informações adquiridas durante o treinamento do modelo e dos dados fornecidos pelo próprio usuário para elaborar as respostas. Considerando o exemplo da viagem, o chatbot poderá sugerir pontos turísticos, organizar os passeios por dia e elaborar uma lista de itens para levar na mala. Já para consultar a previsão do tempo no destino, verificar a disponibilidade de ingressos para uma atração turística ou conferir se um voo está atrasado, a ferramenta precisaria acessar informações atualizadas. O próprio Google alerta, na documentação técnica do Gemma 4, que o modelo pode gerar respostas com informações incorretas ou desatualizadas . Ainda não se sabe como o Gemini reagirá a perguntas que dependam de uma consulta à internet ou se haverá diferenças significativas na qualidade das respostas entre os modos online e offline. Já é possível usar a IA do Google sem internet? Atualmente, o Google permite executar versões do Gemma 4 diretamente no celular pelo aplicativo Google AI Edge Gallery. Disponível para Android e iOS, o app permite baixar modelos de inteligência artificial e utilizá-los sem conexão com a internet após a instalação. Veja também no Canaltech: 5 tarefas pesadas que o novo Gemini 4 Carbon faz e nenhuma outra IA consegue",
    "text_source": "rss",
    "images": [
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cordyceps1-1152x648.jpg"
+    "https://tl.ctcdn.com.br/tEtk-Pmp2VblTuAML4TlLueN9l0=/1200x675/smart/filters:format(webp):quality(85)/e10d6e86-c94e-420b-9d41-6956a6c5eb6a.jpeg",
+    "https://tl.ctcdn.com.br/pHXNECvkmZTBD3YxRqb9zz2gmSc=/0x0/filters:format(webp):quality(85)/969ca136-d4fe-477e-9b27-dd528b6dcdd7.jpg"
    ],
    "videos": [],
    "keywords": [
-    "zombie-ant",
-    "corpses",
-    "linger"
+    "Gemini",
+    "IA"
+   ],
+   "searches": []
+  },
+  {
+   "id": "tebookgamerde17maislevedomundocomrtx5060",
+   "title": "LG anuncia notebook gamer de 17\" mais leve do mundo com RTX 5060",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/notebook/lg-anuncia-notebook-gamer-de-17-mais-leve-do-mundo-com-rtx-5060/",
+   "published": "2026-12-29T18:32:00+00:00",
+   "summary": "LG anuncia notebook gamer de 17\" mais leve do mundo com RTX 5060 O mercado de notebooks tem recebido modelos incrivelmente leves já há alguns anos; o ASUS Zenbook A14 chegou pesando menos de 1 kg em 2025, por exemplo. Agora, até mesmo modelos com tela consideravelmente maiores, como 17 polegadas , também já se aproximam dessa marca, como o novo LG Gram Pro 17 , um modelo grande e com uma RTX 5060 ",
+   "score": 4.55,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/uqv09Nr88DI9GYs_u2L30Lh4aBY=/1200x675/smart/filters:format(webp):quality(85)/0d6cda13-2127-403b-8a09-e5bb6e0c6207.jpg",
+   "text": "LG anuncia notebook gamer de 17\" mais leve do mundo com RTX 5060 O mercado de notebooks tem recebido modelos incrivelmente leves já há alguns anos; o ASUS Zenbook A14 chegou pesando menos de 1 kg em 2025, por exemplo. Agora, até mesmo modelos com tela consideravelmente maiores, como 17 polegadas , também já se aproximam dessa marca, como o novo LG Gram Pro 17 , um modelo grande e com uma RTX 5060 embarcada, pesando cerca de 1,5 kg . Mais especificamente com 1.570 gramas , uma redução de 169 gramas em relação aos 1.739 g da edição de 2026, o LG Gram Pro 17 será o grande destaque da fabricante na CES 2027. O segredo para combinar tela grande, GPU dedicada GeForce RTX 5060 e uma bateria de 90 Wh em um chassi tão leve é o uso do Aerominum refinado . Inspirado em materiais aeroespaciais, o composto entrega 56% mais resistência que o alumínio 5052 comum e aproximadamente 135% mais resistência a riscos em comparação com ligas de magnésio. Voltado tanto para criadores de conteúdo quanto para jogos, o modelo manteve o tamanho da tela de 17 polegadas, mas deu um salto na resolução: agora o painel sensível ao toque IPS entrega 2.880 x 1.800 pixels (WQXGA+) , superando os 2.560 x 1.600 da geração anterior. A tela conta ainda com acabamento antirreflexo, suporte a taxa de atualização variável (VRR) e 99% de cobertura da gama DCI-P3, enquanto o resfriamento fica por conta de um sistema com duas ventoinhas. Linha renovada com foco em IA local e segurança Além da versão com placa de vídeo dedicada, a LG levará à feira o LG Gram Pro 17 equipado apenas com processador Intel Core Ultra, o LG Gram Pro 16 (com opções de CPUs Intel ou AMD, tela OLED de 500 nits, 12,9 mm de espessura e cerca de 1.199 g) e o LG Gram Pro 14 , que pesa nada menos que 950 gramas mesmo trazendo painel OLED, bateria de 71 Wh e sistema de resfriamento duplo. A nova geração também traz um pacote mais amplo de inteligência artificial e segurança liderado pelo agente LG gram Claw, além do AI gram chat On-Device e do gram Note, que priorizam o processamento local no próprio notebook para economizar tokens e proteger a privacidade. Na parte de segurança física e digital, o Monitoring Mode envia alertas ao celular se o cabo de energia for desconectado ou o aparelho for movido; o Secure Lock permite bloquear ou apagar dados remotamente, e o obturador da webcam fecha automaticamente junto com a tampa. Além da LG, diferentes marcas têm revelado os seus produtos antes da CES 2027, entre elas a ASRock, que terá na feira várias placas-mãe Z990 , coolers, monitores e mais.",
+   "text_source": "rss",
+   "images": [
+    "https://tl.ctcdn.com.br/uqv09Nr88DI9GYs_u2L30Lh4aBY=/1200x675/smart/filters:format(webp):quality(85)/0d6cda13-2127-403b-8a09-e5bb6e0c6207.jpg",
+    "https://tl.ctcdn.com.br/zDq1drVTDUuhWMCptPdQS7jq3yU=/0x0/filters:format(webp):quality(85)/08efde92-5107-4591-92cf-e221731a8b16.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "17",
+    "RTX",
+    "5060"
    ],
    "searches": []
   }
