@@ -1,52 +1,52 @@
 {
- "generated_at": "2026-12-30T01:44:23.286094+00:00",
+ "generated_at": "2026-12-30T18:32:59.826955+00:00",
  "trends": [
   {
-   "term": "alexandr wang",
+   "term": "fogo",
+   "traffic": 500
+  },
+  {
+   "term": "elina svitolina",
    "traffic": 200
   },
   {
-   "term": "terreiro de candomblé",
+   "term": "alex telles",
+   "traffic": 200
+  },
+  {
+   "term": "lima duarte",
+   "traffic": 200
+  },
+  {
+   "term": "final fantasy tactics",
    "traffic": 100
   },
   {
-   "term": "vanessa giácomo",
-   "traffic": 100
+   "term": "kim jong-un",
+   "traffic": 500
   },
   {
-   "term": "dia de sorte 1384",
-   "traffic": 200
-  },
-  {
-   "term": "globo",
-   "traffic": 5000
-  },
-  {
-   "term": "arnold schwarzenegger",
-   "traffic": 200
-  },
-  {
-   "term": "governo",
+   "term": "santa catarina",
    "traffic": 1000
   },
   {
-   "term": "kit harington",
+   "term": "binance",
    "traffic": 100
   },
   {
-   "term": "diário oficial do estado de são paulo",
-   "traffic": 5000
+   "term": "lucas moura",
+   "traffic": 500
   },
   {
-   "term": "previsão do tempo londrina",
+   "term": "forças armadas de cuba",
    "traffic": 500
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 318,
-  "used_today": 18,
-  "daily_allowance": 166
+  "used": 325,
+  "used_today": 7,
+  "daily_allowance": 241
  },
  "sources": [
   {
@@ -64,31 +64,31 @@
   {
    "name": "TecMundo",
    "feed": "https://rss.tecmundo.com.br/feed",
-   "count": 0,
-   "ok": false
+   "count": 1,
+   "ok": true
   },
   {
    "name": "The Verge",
    "feed": "https://www.theverge.com/rss/index.xml",
-   "count": 7,
+   "count": 8,
    "ok": true
   },
   {
    "name": "Ars Technica",
    "feed": "https://feeds.arstechnica.com/arstechnica/index",
-   "count": 11,
+   "count": 8,
    "ok": true
   },
   {
    "name": "ScienceDaily",
    "feed": "https://www.sciencedaily.com/rss/top/technology.xml",
-   "count": 5,
+   "count": 6,
    "ok": true
   },
   {
    "name": "Popsci",
    "feed": "https://www.popsci.com/feed/",
-   "count": 14,
+   "count": 13,
    "ok": true
   },
   {
@@ -106,13 +106,13 @@
   {
    "name": "Techcrunch",
    "feed": "https://techcrunch.com/feed/",
-   "count": 18,
+   "count": 20,
    "ok": true
   },
   {
    "name": "Technologyreview",
    "feed": "https://www.technologyreview.com/feed",
-   "count": 4,
+   "count": 5,
    "ok": true
   },
   {
@@ -149,275 +149,52 @@
  "manual": [],
  "stories": [
   {
-   "id": "casquedevemdeixaragasolinamaiscaraem2027",
-   "title": "Entenda as mudanças que devem deixar a gasolina mais cara em 2027",
+   "id": "rancaincidentesciberneticosmarcantes2026",
+   "title": "7 incidentes cibernéticos que marcaram 2026",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/carros/entenda-as-mudancas-que-devem-deixar-a-gasolina-mais-cara-em-2027/",
-   "published": "2026-12-29T16:30:08+00:00",
-   "summary": "Entenda as mudanças que devem deixar a gasolina mais cara em 2027 Encher o tanque nos postos brasileiros deve pesar mais no bolso nos primeiros meses de 2027 . O Governo Federal planeja reduzir a desoneração da gasolina pura de R$ 0,89 para R$ 0,79 por litro a partir de 1º de janeiro, medida que deve ser oficializada por decreto até o fim de dezembro. A medida vem em resposta à alta internacional ",
-   "score": 11.92,
+   "url": "https://canaltech.com.br/seguranca/incidentes-ciberneticos-marcantes-2026/",
+   "published": "2026-12-30T18:30:04+00:00",
+   "summary": "7 incidentes cibernéticos que marcaram 2026 Hackers conseguiram roubar US$ 6,3 bilhões em criptomoedas, invadir sistemas do governo dos Estados Unidos e até descongelar alimentos em supermercados europeus em 2026. No Brasil, criminosos também tiveram acesso a dados pessoais de milhões de consumidores e provocaram a suspensão temporária do Pix em um dos maiores bancos do país. O ano também foi marc",
+   "score": 16.4,
    "why": [
-    "2 sites cobrindo",
-    "Em alta no Google: governo"
+    "3 sites cobrindo",
+    "Em alta no Google: binance",
+    "Tema de alto interesse"
    ],
    "also_in": [
     {
+     "source": "Olhar Digital",
+     "url": "https://olhardigital.com.br/2026/12/30/pro/retrospectiva-2026-big-techs/"
+    },
+    {
      "source": "Forbes",
-     "url": "https://forbes.com.br/forbes-tech/2026/12/inteligencia-artificial-em-2027-entenda-as-5-licoes-de-2026-para-as-empresas/"
+     "url": "https://forbes.com.br/forbes-tech/2026/12/relembre-as-tendencias-de-inteligencia-artificial-que-marcaram-2026/"
+    },
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/forbes-wsb/2026/12/10-acontecimentos-que-marcaram-o-bourbon-nos-eua-em-2026-e-o-que-esperar-de-2027/"
     }
    ],
-   "image": "https://tl.ctcdn.com.br/wrHSfs7ZV4BDUwYkuIjpJm9U2uA=/1200x675/smart/filters:format(webp):quality(85)/76a51fad-d262-4dfd-981e-b0bf189eee60.jpg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Carros\n\n# Entenda as mudanças que devem deixar a gasolina mais cara em 2027\n\nPor Danielle Cassita \\| 29/12/2026 às 13:30\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctauto/ \"CT Auto\")\n\n:quality(85)/76a51fad-d262-4dfd-981e-b0bf189eee60.jpg)Fr0ggy5/Unsplash/CC\n\nEncher o tanque nos postos brasileiros deve pesar mais no bolso nos **primeiros meses de 2027**. O Governo Federal planeja **reduzir a desoneração da gasolina pura de R$ 0,89 para R$ 0,79 por litro** a partir de 1º de janeiro, medida que deve ser oficializada por decreto até o fim de dezembro. A medida vem em resposta à alta internacional do petróleo.\n\nContinua após a publicidade\n\nComo a gasolina comum vendida nas bombas leva 32% de etanol anidro, o corte tende a elevar o preço em **cerca de R$ 0,07 por litro**. Na prática, o aumento seria de **R$ 3,40 a mais em um tanque de 50 litros**, caso haja repasse integral.\n\nA mudança também deve afetar o diesel futuramente. O Ministério da Fazenda prorrogou até **25 de janeiro** a subvenção de **R$ 2,12 por litro de combustível puro**, que equivale a cerca de R$ 1,80 na mistura com 15% de biodiesel. Ainda assim, a manutenção dos incentivos tanto para o diesel como para o etanol permanece indefinida.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Aumento na gasolina\n\nEm **1º de fevereiro**, entram em vigor as novas alíquotas fixas do **ICMS**, definidas pelo Confaz: assim, a gasolina vai ter aumento de 4,5%, subindo de **R$ 1,57 para R$ 1,64 por litro**; o diesel, por sua vez, salta de **R$ 1,17 para R$ 1,30**, um aumento de 11,1%. Somada à mudança federal de janeiro, a pressão sobre a gasolina chega a cerca de **R$ 0,14 por litro no primeiro bimestre**.\n\nUm mês depois, em **1º de março**, a Contribuição sobre Bens e Serviços ( **CBS**) substituirá o PIS e a Cofins sob um regime específico para combustíveis. Se comparada às alíquotas regulares anteriores, a troca deve adicionar aproximadamente **quatro centavos por litro de gasolina e dois centavos por litro de diesel**.\n\nAlém dos impostos, 2027 vai trazer definições sobre a composição dos combustíveis. A **mistura de 32% de etanol na gasolina** chega ao fim em 27 de janeiro, mas pode ser prorrogada por 180 dias ou voltar à proporção de 30%, enquanto o governo estuda avançar para o **E35 (35%)** e para o **diesel B20 (20% de biodiesel)**.\n\n## Impactos para os motoristas\n\nPor um lado, a maior proporção de etanol pode reduzir a demanda por combustíveis fósseis, além de ajudar a proteger o país frente às oscilações do preço do petróleo. Por outro, os motoristas podem sentir os efeitos da mudança na **autonomia dos carros**, já que o rendimento energético do etanol por litro é menor que aquele da gasolina.\n\nPara saber mais, confira nossa matéria sobre como a gasolina com 32% de etanol pode afetar seu carro!\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "image": "https://tl.ctcdn.com.br/gGPilgPlb-Wfx7RYF04HKSVnvgc=/1200x675/smart/filters:format(webp):quality(85)/53dee3d4-b2d5-4dfe-bfa7-5f05e7056eab.png",
+   "text": "Home\n\nListas\n\nTudo sobre Segurança\n\n# 7 incidentes cibernéticos que marcaram 2026\n\nPor Marcelo Fischer • Editado por Jones Oliveira \\| 30/12/2026 às 15:30\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctup/ \"CTUP\")\n\n:quality(85)/53dee3d4-b2d5-4dfe-bfa7-5f05e7056eab.png)TheDigitalArtist/Pixabay\n\nHackers conseguiram roubar US$ 6,3 bilhões em criptomoedas, invadir sistemas do governo dos Estados Unidos e até descongelar alimentos em supermercados europeus em 2026. No Brasil, criminosos também tiveram acesso a dados pessoais de milhões de consumidores e provocaram a suspensão temporária do Pix em um dos maiores bancos do país.\n\nContinua após a publicidade\n\nO ano também foi marcado pelo uso de agentes de inteligência artificial (IA) em ataques cibernéticos, pela atuação de grupos hackers ligados a governos e por tentativas de extorsão contra grandes empresas de tecnologia.\n\nA seguir, o **Canaltech** relembra sete incidentes cibernéticos que marcaram 2026, no Brasil e no mundo.\n\n## 1\\. Hackers roubam US$ 6,3 bilhões da Binance em 20 minutos\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nA Binance, maior corretora de criptomoedas do mundo, foi vítima do maior roubo da história do setor. Em 29 de outubro, criminosos conseguiram retirar **US$ 6,3 bilhões (cerca de R$ 34 bilhões, na cotação da época)** em ativos digitais da plataforma em apenas 20 minutos.\n\nAs investigações iniciais da empresa apontaram que os invasores podem ter comprometido o computador de um dos engenheiros da companhia para realizar saques não autorizados.\n\nDois dias após o ataque, o FBI, a polícia federal dos Estados Unidos, atribuiu o roubo à Coreia do Norte. O órgão identificou a atuação de hackers norte-coreanos que monitora sob o nome TraderTraitor.\n\nA Binance informou que conseguiu congelar cerca de US$ 3 bilhões em criptomoedas com a ajuda de empresas parceiras e que utilizaria recursos próprios e de um fundo de emergência para cobrir as perdas dos usuários.\n\nPara efeito de comparação, o valor roubado da corretora representa mais da metade dos US$ 10 bilhões em criptomoedas desviados por hackers em 2026, segundo levantamento da empresa de análise de blockchain Chainalysis divulgado em dezembro.\n\n## 2\\. Hackers descongelam alimentos e atingem bancos de sangue na Europa\n\nEm outubro, um ataque hacker atingiu os sistemas de refrigeração de supermercados na França, Bélgica e Holanda. Os criminosos conseguiram controlar remotamente a temperatura de geladeiras e freezers, provocando o descongelamento e a perda de alimentos.\n\nContinua após a publicidade\n\nNa França, os equipamentos chegaram a atingir **50 °C**. Somente o Carrefour informou que 80 unidades foram afetadas pelo ataque.\n\nEm novembro, um fornecedor de equipamentos de refrigeração de três unidades do serviço francês de sangue (EFS) também foi alvo de um ataque cibernético.\n\nOs refrigeradores armazenavam bolsas de plasma destinadas a transfusões e à fabricação de medicamentos. O material precisou ser transferido ou protegido, mas, segundo a instituição, nenhuma bolsa foi perdida e o abastecimento dos hospitais não foi interrompido.\n\nEm 14 de dezembro, a União Europeia anunciou sanções contra três iranianos e uma unidade cibernética da Guarda Revolucionária do Irã. O bloco atribuiu ao grupo a sabotagem dos sistemas de refrigeração de **700 supermercados franceses**, além de ataques contra pequenas instalações hidrelétricas.\n\nContinua após a publicidade\n\n## 3\\. iFood expõe dados de clientes, entregadores e restaurantes\n\nO iFood confirmou, em 19 de novembro, que sofreu um ataque hacker que expôs informações pessoais de consumidores, entregadores e representantes de restaurantes parceiros. A invasão ocorreu cinco dias antes, em 14 de novembro.\n\nOs dados acessados pelos criminosos variaram conforme o perfil dos usuários:\n\n- **Clientes e usuários do iFood Benefícios:** números de telefone;\n\n- **Representantes de restaurantes:** telefone, CPF ou ambos;\n\n- **Entregadores:** nome, e-mail, telefone, CPF e, em determinados casos, números da agência e da conta bancária utilizada para receber os pagamentos.\n\nContinua após a publicidade\n\nSegundo a plataforma, os invasores não tiveram acesso a senhas, cartões de crédito, informações biométricas ou outros meios de pagamento.\n\nO iFood notificou a Agência Nacional de Proteção de Dados (ANPD) e anunciou o envio de e-mails às pessoas afetadas. Na ocasião, a empresa não divulgou quantos usuários tiveram informações expostas.\n\n## 4\\. Hackers usam IA para invadir sistemas do governo dos EUA\n\nContinua após a publicidade\n\nUma onda de ataques cibernéticos com o auxílio de inteligência artificial atingiu órgãos federais, estaduais e municipais dos Estados Unidos em dezembro.\n\nEntre os alvos estava um **sistema de comunicação de emergência do Departamento de Justiça americano**, utilizado para enviar alertas aos funcionários do governo em situações de crise, segundo informações da agência Reuters.\n\nOs criminosos exploraram uma vulnerabilidade no Internet Information Services (IIS), software da Microsoft utilizado para hospedar sites e aplicações. A falha foi divulgada em 9 de dezembro.\n\nSegundo a empresa de cibersegurança Gambit Security, os hackers utilizaram IA para analisar vulnerabilidades e identificar outros possíveis alvos. A companhia também identificou o roubo de números de telefone e mensagens de texto.\n\nContinua após a publicidade\n\nO Departamento de Justiça confirmou que o incidente atingiu um sistema antigo que já estava em processo de desativação. O órgão retirou a ferramenta do ar e informou que não houve interrupções significativas nos serviços.\n\n## 5\\. Hackers chantageiam a Rockstar e revelam quanto GTA Online fatura\n\nEm abril, a Rockstar Games, desenvolvedora de GTA 6, confirmou que hackers tiveram acesso a informações internas da companhia após uma invasão envolvendo um fornecedor de tecnologia.\n\nO grupo hacker ShinyHunters assumiu a autoria do ataque e estabeleceu um prazo até 14 de abril para que a empresa pagasse um resgate. Caso contrário, os criminosos ameaçavam divulgar os arquivos obtidos.\n\nContinua após a publicidade\n\nOs dados começaram a circular na internet um dia antes do fim do prazo e revelaram informações sobre o desempenho financeiro de GTA Online e Red Dead Online.\n\nSegundo os documentos vazados, **GTA Online faturava aproximadamente US$ 1,3 milhão por dia**, em média, entre setembro de 2025 e abril de 2026.\n\nA Rockstar afirmou que os criminosos acessaram uma quantidade limitada de informações corporativas e que o incidente não afetou os jogadores nem as operações da empresa.\n\nContinua após a publicidade\n\n## 6\\. Ataque hacker desvia R$ 100 milhões do BTG Pactual\n\nO BTG Pactual suspendeu temporariamente as operações via Pix em 22 de março após identificar movimentações atípicas em seus sistemas. Segundo a Agência Brasil, um ataque hacker provocou o **desvio de aproximadamente R$ 100 milhões** da instituição financeira.\n\nO banco informou que a falha ocorreu em seu ambiente interno e que a infraestrutura do Pix, administrada pelo Banco Central, não foi comprometida.\n\nA suspensão das transferências foi uma medida preventiva adotada pela instituição, que começou a restabelecer o serviço no dia seguinte.\n\nContinua após a publicidade\n\nSegundo o BTG Pactual, os clientes não foram afetados pela invasão. O banco informou que trabalhava para recuperar os recursos desviados, mas não divulgou oficialmente quanto conseguiu reaver na ocasião.\n\n## 7\\. Caixa Vida e Previdência sofre vazamento de dados de 7,6 milhões de clientes\n\nA Caixa Vida e Previdência (CVP), empresa que comercializa seguros de vida e planos de previdência privada, sofreu um ataque cibernético em 6 de novembro.\n\nOs criminosos conseguiram acessar e copiar informações de uma base cadastral que reunia dados de antigos clientes e de **todos os 7,6 milhões de clientes ativos da companhia**.\n\nA investigação identificou a exposição de nomes e CPFs. Parte dos registros também continha endereços, números de telefone, e-mails e datas de nascimento.\n\nEm comunicado ao mercado divulgado em 12 de novembro, a Caixa Seguridade informou que as análises preliminares não encontraram evidências de comprometimento de senhas, informações bancárias, valores de apólices ou saldos de planos de previdência.\n\nA empresa notificou a ANPD e disponibilizou um canal de atendimento para esclarecer dúvidas dos consumidores. A companhia contratou uma consultoria externa de segurança da informação para investigar as circunstâncias do ataque.\n\n**Veja também no Canaltech:** O que é phishing e como se proteger?",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/wrHSfs7ZV4BDUwYkuIjpJm9U2uA=/1200x675/smart/filters:format(webp):quality(85)/76a51fad-d262-4dfd-981e-b0bf189eee60.jpg",
-    "https://tl.ctcdn.com.br/lzHgFI3sFzkk0-_s4ePlgioWZe8=/216x0/2049b9ce-d7e8-45ff-b814-2fa5bb4fb375.png",
-    "https://tl.ctcdn.com.br/TluHP_5GZB_KlyDi2yUh2XFsOHE=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/gGPilgPlb-Wfx7RYF04HKSVnvgc=/1200x675/smart/filters:format(webp):quality(85)/53dee3d4-b2d5-4dfe-bfa7-5f05e7056eab.png",
+    "https://tl.ctcdn.com.br/BQ8JXk5xMZFP3uPXLvoq-Pi6mn0=/216x0/e6220043-ae7b-4bbe-b486-19e4ce1b8dc1.png",
+    "https://tl.ctcdn.com.br/V9R3OALMJ2ch_va5SZjEkkIomDI=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "2027"
+    "2026"
    ],
    "searches": [
-    "2027",
-    "2027 new songs",
-    "2027 gp da zl",
-    "2027 funk",
-    "2027 honda odyssey",
-    "2027 kia telluride"
+    "2026",
+    "2026 music",
+    "2026 songs",
+    "2026 world cup song",
+    "2026 funk",
+    "2026 mc tuto"
    ]
-  },
-  {
-   "id": "tschiefaiofficerpaintedadifferentpicture",
-   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-   "source": "Techcrunch",
-   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-   "published": "2026-12-30T00:02:26+00:00",
-   "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-   "score": 9.75,
-   "why": [
-    "Em alta no Google: alexandr wang",
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "",
-   "text": "**Image Credits:** Ludovic Marin/AFP / Getty Images\n\nAI\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture\n\nConnie Loizos\n\n4:02 PM PST · December 29, 2026\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nThe New York Times reported Tuesday on private remarks that Wang, Meta’s 29-year-old chief AI officer, made to startup founders this past summer at an event hosted by the investment firm Greenoaks, and they differ pretty dramatically from what his employer has been saying.\n\nWhile Mark Zuckerberg has publicly argued that AI should empower workers rather than replace them, Wang told his audience that AI will be better than people at building businesses, and that tech giants like Meta could hollow out the economy. In a prediction that may be even harder for Americans to believe, given how rarely Washington agrees on anything, he said governments would redistribute the enormous wealth AI creates. “Maybe the world just looks like Norway or something,” he said, according to a recording the Times obtained.\n\nWang later apologized on X for his language, which included referring to humans as “stupid” and “retards.” Wrote Wang, “It was totally dumb and wrong and that’s on me.” But he said the Times used excerpts that were “clearly taken out of context,” and that while he takes AI’s risks seriously, he firmly believes they can be mitigated.\n\nHe has backup from his interviewer, Greenoaks founder Neil Mehta. “I deliberately challenged him to be provocative and explore uncomfortable scenarios about the future of AI,” Mehta said through the X account of his communications team, adding that the goal of the talk was to get founders thinking critically about AI’s implications for work and society.\n\nAs for whether Wang is really a humanist or a misanthrope, that maybe depends on whether you believe he was playing provocateur. Either way, some of these ideas aren’t new. People in the effective altruism movement, which got its name in 2011 and which Wang praised during the conversation, have been wrestling with how AI could upend humanity’s future for more than a decade.\n\nOthers in Silicon Valley saw some of this coming, too. All the way back in 2015, Steve Jurvetson, a venture capitalist who has long run in the same circles as Elon Musk and some of the smartest people in AI, told TechCrunch that automation would widen the gap between rich and poor faster than people imagined, with a few winner-take-all companies dominating. “I think entrepreneurship will feel like winning the lottery,” he said at the time. As for people who neither start companies nor write code, he wondered what would be left for them to do.\n\nTopics\n\nAI\n\n_When you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence._\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nConnie Loizos\n\nEditor in Chief & General Manager\n\nConnie Loizos on TwitterConnie Loizos on BlueskyConnie Loizos on LinkedinConnie Loizos's site\n\nLoizos has been reporting on Silicon Valley since the late ’90s, when she joined the original Red Herring magazine. Previously the Silicon Valley Editor of TechCrunch, she was named Editor in Chief and General Manager of TechCrunch in September 2023. She’s also the founder of StrictlyVC, a daily e-newsletter and lecture series acquired by Yahoo in August 2023 and now operated as a sub brand of TechCrunch.\n\nYou can contact or verify outreach from Connie by emailing connie@strictlyvc.com or connie@techcrunch.com, or via encrypted message at ConnieLoizos.53 on Signal.\n\nView Bio\n\n2027\n\n**San Francisco**\n\n**Get an Early Peek at the Next TechCrunch Disrupt**\n\nDisrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line.\n\n**Sign up for our waitlist**\n\n**Register Now**\n\n## Most Popular\n\n- ### Elizabeth Holmes has a new legal team\n\n  - Anthony Ha\n\n- ### Google says it’s adding guardrails to prevent Gemini from weakening cryptography\n\n  - Anthony Ha\n\n- ### It’s a tough time for influencers\n\n  - Anthony Ha\n\n- ### 2026 was the year AI pace-quitting became a thing\n\n  - Rebecca Bellan\n\n- ### Popular to-do app Things now works with ChatGPT and Claude\n\n  - Sarah Perez\n\n- ### Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’\n\n  - Amanda Silberling\n\n- ### Tesla delivers its first Cybercab to a private customer\n\n  - Aisha Malik\n\nKeep reading\n\n**Image Credits:** Javier Zayas Photography / Getty Images\n\nAI\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# AI’s gift to workers in 2027 could be more security holes to patch\n\nConnie Loizos\n\n2:30 PM PST · December 28, 2026\n\nThe year started off awash in tech layoffs, including Amazon’s January announcement that it would cut about 16,000 corporate jobs. But looking back, the picture doesn’t scream job apocalypse, at least not yet.\n\nIt’s true that plenty of jobs were cut. U.S. tech employers announced 178,450 job cuts through November, up 16%, according to Challenger, Gray & Christmas. But not all were pinned on AI. (At least, some companies appeared to grow savvier about not blaming it as anger over AI layoffs ballooned.)\n\nThe clearest squeeze is on new programmers, The Wall Street Journal reports in a look back at 2026. Research from MIT and Microsoft found that tech companies using AI tools hired far fewer junior programmers. Senior hiring held up, though, particularly for people with more experience and education. Not every entry-level tech job suffered, either, per the same research, which found that hiring was unaffected in less coding-heavy roles like maintaining the servers and networks that keep websites running. Someone has to battle the bots, right?\n\nAs for 2027, it could bring more opportunities in cybersecurity. As the Journal notes, nearly 19,000 security flaws have been identified so far this month alone, up from about 5,400 a year earlier, according to Epoch AI, a nonprofit research group that tracks AI trends.\n\nThe surge isn’t just a December thing. The federal government’s National Vulnerability Database published records of more than 107,000 software flaws from January through November, more than double its total for all of 2025, and finding them is only the start, of course. Security teams still have to decide which ones are urgent and fix them, while attackers use AI to move quickly, too. The result is so-called panic patching.\n\nWhile it’s depressing for the rest of us, who are right now nervous about everything from our online privacy to our bank accounts, the longer-range outlook for cybersecurity jobs is bright. In projections released in August, the Bureau of Labor Statistics forecast that employment of information security analysts will grow 21% over the next decade, compared with 3% for all occupations.\n\nTopics\n\nAI\n\n_When you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence._\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nConnie Loizos\n\nEditor in Chief & General Manager\n\nConnie Loizos on TwitterConnie Loizos on BlueskyConnie Loizos on LinkedinConnie Loizos's site\n\nLoizos has been reporting on Silicon Valley since the late ’90s, when she joined the original Red Herring magazine. Previously the Silicon Valley Editor of TechCrunch, she was named Editor in Chief and General Manager of TechCrunch in September 2023. She’s also the founder of StrictlyVC, a daily e-newsletter and lecture series acquired by Yahoo in August 2023 and now operated as a sub brand of TechCrunch.\n\nYou can contact or verify outreach from Connie by emailing connie@strictlyvc.com or connie@techcrunch.com, or via encrypted message at ConnieLoizos.53 on Signal.\n\nView Bio\n\n### Newsletters\n\nSee More\n\nSubscribe for the industry’s biggest tech news\n\nKeep reading\n\n**Image Credits:** Alex Wroblewski AFP / Getty Images\n\nAI\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# Nvidia’s biggest startup bets since 2023, from AI labs to robots\n\nAmanda Silberling\n\nMarina Temkin\n\n8:05 AM PST · December 29, 2026\n\nNo company has capitalized on the AI revolution more dramatically than Nvidia. Its revenue, profitability, and cash reserves have skyrocketed since the introduction of ChatGPT over four years ago — and the many competitive generative AI services that have launched since.\n\nThat’s why when Nvidia found itself embroiled in crisis at the end of 2026, the reverberations extended far beyond the company itself. Nvidia’s high-performance GPUs power the most influential technology companies in the world, but its ballooning fortunes have also supplied AI startups with hefty investments that accelerate the industry’s momentum.\n\nAfter news broke of CEO Jensen Huang’s affair with a woman who the U.S. government believes is a Chinese spy, Nvidia’s seemingly invincible stock took a nose dive, declining about 40% from its peak in October to the end of 2026. But even as Huang testified in Congress this month about potentially endangering U.S. national security, Nvidia still has about a $3.4 trillion market cap.\n\nNvidia is among the busiest investors in the AI industry. According to PitchBook data, Nvidia participated in 139 investment deals in 2026, 67 venture capital deals in 2025, and 54 deals in 2024. Note that these investments exclude those made by its formal corporate VC fund, NVentures, which has also significantly increased its investment pace. (PitchBook says NVentures engaged in 30 deals in 2025, compared to just one in 2022.)\n\nWe don’t know how Nvidia’s investment strategies might change in 2027, given the tumult the company now finds itself in. Nvidia was so wildly active as an investor in 2026 that it’s hard to imagine how it could outpace itself anyway, so it’s more likely the company will slow down, at least a little bit.\n\nDuring the brief period when Colette Kress was CEO of Nvidia, she said on a quarterly earnings call that Nvidia is “rigorously evaluating future investments, commitments, and guarantees.” In the past, the company had stated that the goal of its corporate investing is to expand the AI ecosystem by backing startups it considers to be “game changers and market makers.”\n\nBelow is a list of startups that have raised rounds exceeding $100 million since 2023 where Nvidia is a named participant. This list shows just how far and wide Nvidia has spread its tentacles in the tech industry, beyond supplying its products. It’s worth noting that this list grown drastically since it was first published in early 2025; it’s become more sprawling and encyclopedic with each update, representing just how omnipresent Nvidia is across AI.\n\n## The billion-dollar-round club\n\n**OpenAI:** Nvidia backed the ChatGPT maker for the first time in October 2024, reportedly writing a $100 million check as part of a colossal $6.6 billion round that valued the company at $157 billion. The chipmaker’s investment was dwarfed by OpenAI’s other backers, notably Thrive, which invested $1.3 billion according to The New York Times. While PitchBook data indicates Nvidia did not participate in OpenAI’s $40 billion funding round that closed in March 2025, the company announced in September 2025 that it would invest up to $100 billion in OpenAI over time, structured as a strategic partnership to deploy massive AI infrastructure. In March 2026, Nvidia invested $30 billion into OpenAI’s mammoth $122 billion funding round.\n\n**Anthropic:** In November 2025, Nvidia made its first direct investment in the AI lab, committing up to $10 billion as part of a strategic round that included a $5 billion check from Microsoft. In a “circular” spending agreement, Anthropic committed to spending $30 billion on Microsoft Azure compute capacity, as well as to buy Nvidia’s future Grace Blackwell and Vera Rubin systems. In February 2026, Anthropic announced a $30 billion round that included Nvidia’s previously announced funding. The company ended up going public in November 2026, a time when the stock market faced uncertainty due to the controversies surrounding Nvidia.\n\n**Hugging Face:** Do acquisitions count? We’d be remiss not to mention that Nvidia acquired the AI developer platform for $12.93 billion in September 2026. Nvidia had previously participated in Hugging Face’s $235 million Series D round in August 2023, which valued the company then at $4.5 billion.\n\n**Groq:** Groq was poised to challenge Nvidia’s dominance, raising an impressive $750 million round in September 2025. Instead, Nvidia would take a more dramatic stake in the company, entering a non-exclusive licensing deal with Groq worth $20 billion in the last week of 2025. This wasn’t quite an acquihire, though Nvidia hired Groq founder Jonathan Ross, president Sunny Madra, and others as part of the deal. This deal marked Nvidia’s biggest ever.\n\n**Cursor:** In November 2025, Nvidia made its first strategic investment in the AI-powered code assistant, participating in a massive $2.3 billion Series D round co-led by Accel and Coatue. While Nvidia has long been an enterprise customer, the round marked its official entry as a shareholder alongside Google. The deal valued Cursor at $29.3 billion, a nearly 15-fold increase since the start of 2025, but Cursor’s value would only continue to rise. Nvidia was rumored to be involved with Cursor’s attempt to secure another $2 billion in fresh capital in April 2026, but that deal never panned out — SpaceXAI ended up buying the company for $60 billion in August 2026.\n\nSpace **XAI:** In 2024, OpenAI tried to persuade its investors not to invest in any of its rivals. But Nvidia participated in the $6 billion round of Elon Musk’s xAI in December 2024, anyway, then contributed again to xAI’s $20 billion round in January 2026. By February 2026, xAI merged with Musk’s SpaceX, and in June, the combined company went public.\n\n**Mistral AI:** Nvidia has been a repeated investor in Mistral, the France-based large language model (LLM) developer, most recently participating in the company’s €3 billion (~$3.58 billion) Series D round in September 2026.\n\n**Reflection AI**: In October 2025, Nvidia was one of the most significant investors in Reflection AI, contributing to a $2 billion funding round that valued the one-year-old startup at $8 billion. Reflection AI is positioning itself as a U.S.-based competitor to Chinese DeepSeek, whose open-source LLM offers a less-expensive alternative to closed source models from companies such as OpenAI and Anthropic.\n\n**Thinking Machines Lab**: Nvidia was among a long list of investors that backed Thinking Machines Lab, co-founded by former OpenAI chief technology officer Mira Mu",
-   "text_source": "firecrawl",
-   "images": [
-    "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024",
-    "https://techcrunch.com/wp-content/uploads/2025/01/Connie-Loizos-1.jpg?w=150",
-    "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?w=1024",
-    "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024",
-    "https://techcrunch.com/wp-content/uploads/2024/05/AS-headshot-2026-5-e1784563584242.jpg?w=150",
-    "https://techcrunch.com/wp-content/uploads/2025/08/IMG_0758.jpg?w=150",
-    "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=708",
-    "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?w=683",
-    "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?w=708",
-    "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?w=1024",
-    "https://techcrunch.com/wp-content/uploads/2026/02/Prince-andrew-Getty.jpg?w=680",
-    "https://techcrunch.com/wp-content/uploads/2026/03/police-waymo-Getty.jpg?w=680"
-   ],
-   "videos": [],
-   "keywords": [
-    "AI",
-    "AI"
-   ],
-   "searches": [
-    "ai ai ai",
-    "ai ai que loucura",
-    "ai ai ai meme",
-    "ai ai ana",
-    "ai ai bebe",
-    "ai ai ai ui ui"
-   ]
-  },
-  {
-   "id": "izquetecnologiavaitornarhumanosobsoletos",
-   "title": "Chefe de IA da Meta diz que tecnologia vai tornar humanos obsoletos",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/29/inteligencia-artificial/chefe-de-ia-da-meta-diz-que-tecnologia-vai-tornar-humanos-obsoletos/",
-   "published": "2026-12-29T23:28:59+00:00",
-   "summary": "Durante encontro privado, Alexandr Wang fez declarações provocativas sobre o futuro da economia e o papel das pessoas em uma sociedade dominada pela tecnologia O post Chefe de IA da Meta diz que tecnologia vai tornar humanos obsoletos apareceu primeiro em Olhar Digital .",
-   "score": 9.71,
-   "why": [
-    "Em alta no Google: alexandr wang",
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://olhardigital.com.br/wp-content/uploads/2025/08/Alexandr-Wang-1024x576.jpg",
-   "text": "# Chefe de IA da Meta diz que tecnologia vai tornar humanos obsoletos\n\nTudo sobre Inteligência Artificial\n\nver mais\n\nAlexandr Wang, diretor de inteligência artificial (IA) da Meta, afirmou que sistemas de IA devem superar os seres humanos na criação e administração de empresas, tornando empreendedores e trabalhadores obsoletos. Durante um encontro privado com fundadores de startups do Vale do Silício, no verão do Hemisfério Norte, o executivo de 29 anos fez declarações provocativas sobre o futuro da economia e o papel das pessoas em uma sociedade dominada pela tecnologia.\n\nContinua após a publicidade\n\nAs falas foram reveladas pelo _The New York Times_, que obteve e verificou uma gravação de uma discussão de aproximadamente 45 minutos. Em determinado momento, Wang usou um insulto ofensivo para se referir aos seres humanos e afirmou que a IA certamente seria melhor do que eles na construção de negócios.\n\n“Todos nós vamos reconhecer que, obviamente, a IA será melhor em ganhar dinheiro do que nós”, disse o executivo. “Somos tão estúpidos. A IA definitivamente será melhor em construir empresas do que os humanos.”\n\nLeia também\n\n- \\\n**Dell 15: o notebook de 15,6 polegadas pensado para produtividade no dia a dia** \\\n\\\nLounge Dell9 min\n- \\\n**CEO da Microsoft questiona se IA está realmente melhorando a vida das pessoas** \\\n\\\nInteligência Artificial5 min\n- \\\n**Senado libera até R$ 9,8 mil mensais para senadores contratarem serviços de IA** \\\n\\\nInteligência Artificial4 min\n\nWang também questionou o próprio modelo econômico baseado no empreendedorismo. Segundo ele, em algum momento ficará evidente que o capitalismo não é o objetivo adequado para organizar a sociedade diante das transformações provocadas pela IA.\n\n## Executivo vê grandes empresas de IA como forças dominantes\n\n- Durante o encontro, Wang explicou por que decidiu ingressar na Meta. Na avaliação dele, um pequeno grupo de laboratórios de IA deve concentrar um poder cada vez maior sobre a economia global;\n- O executivo afirmou ter desenvolvido a sensação de que essas gigantes poderiam esvaziar gradualmente a sociedade e a economia, concentrando os benefícios da tecnologia. Diante desse cenário, disse que tinha duas opções: ficar de fora e ser deixado para trás ou participar diretamente daquele que considera um dos acontecimentos mais importantes da história da humanidade;\n- Wang também contou que, ao chegar à Meta, pretendia reformular profundamente a estrutura responsável pelo desenvolvimento de IA da companhia. Ele descreveu o trabalho anterior como um desastre e afirmou que queria substituir os responsáveis por uma nova equipe, recrutando pesquisadores de empresas, como OpenAI e Google;\n- O executivo também fez críticas ao Llama 4, modelo desenvolvido pela Meta, que classificou como um produto ruim. Desde então, a nova equipe lançou modelos mais competitivos em relação aos oferecidos por rivais, como Anthropic e OpenAI, além do Muse, assistente pessoal de IA da companhia.\n\n## Meta tenta conciliar discurso de empoderamento e substituição\n\nAs declarações de Wang contrastam com a mensagem que Mark Zuckerberg, CEO da Meta, vem defendendo publicamente. Nos últimos meses, o empresário afirmou que os principais laboratórios de IA deveriam desenvolver tecnologias capazes de ampliar as possibilidades dos trabalhadores, em vez de simplesmente substituí-los.\n\nEm resposta ao _Times_, Wang disse que suas falas foram feitas no contexto de um debate e que ele havia sido convidado a explorar cenários provocativos sobre o futuro da IA.\n\nO executivo também afirmou que os trechos divulgados foram retirados de contexto. Segundo ele, a Meta leva a sério os riscos associados à tecnologia e trabalha diariamente para reduzi-los. Wang acrescentou que continua otimista quanto ao potencial da IA de ampliar a autonomia e as capacidades das pessoas.\n\nDurante o encontro, Wang explicou por que decidiu ingressar na Meta – Imagem: Web Summit Qatar/Flickr\n\n**Leia mais:**\n\n- Ex-funcionários denunciam pressão para reduzir segurança na OpenAI e Anthropic\n- Anthropic remove ferramenta que monitorava computadores de usuários do Claude\n- CEO da Microsoft questiona se IA está realmente melhorando a vida das pessoas\n\n## IA poderia gerar riqueza e transformar governos\n\nDurante a conversa com os empreendedores, Wang também abordou possíveis mudanças econômicas provocadas pela IA. Segundo ele, a tecnologia pode gerar uma quantidade tão grande de riqueza que os governos precisariam se transformar em estruturas de assistência social, redistribuindo os recursos produzidos.\n\nNesse cenário, as pessoas precisariam encontrar novas formas de contribuir para a sociedade e dar sentido à própria existência. Wang sugeriu que atividades comunitárias, como cantar para outras pessoas, poderiam se tornar maneiras de promover o bem-estar humano.\n\nContinua após a publicidade\n\nA visão tem pontos em comum com declarações de Dario Amodei, CEO da Anthropic, que defende acelerar o desenvolvimento da IA diante de seu potencial para impulsionar a economia e ajudar a combater doenças. Amodei, porém, também já pediu que o setor encontre maneiras de controlar o ritmo dessa evolução.\n\nWang demonstrou simpatia por ideias associadas ao altruísmo eficaz, corrente de pensamento influente em empresas de IA que busca maximizar os benefícios sociais por meio de decisões orientadas por evidências e cálculos. Ele afirmou que seus representantes geralmente estão certos sobre quase tudo.\n\nApesar do otimismo com a abundância que a tecnologia poderia proporcionar, o executivo reconheceu que existem riscos capazes de comprometer esse futuro. Entre os exemplos citados estão ameaças biológicas, colapso social e uma guerra de grandes proporções entre Estados Unidos e China.\n\nContinua após a publicidade\n\n## De fundador de startup a chefe de IA da Meta\n\nAntes de ingressar na Meta, Wang fundou a Scale AI, empresa especializada em coletar e organizar dados utilizados no treinamento de sistemas de IA. Ele deixou o Instituto de Tecnologia de Massachusetts (MIT, na sigla em inglês) após um ano para se dedicar ao negócio.\n\nEm 2025, porém, o executivo passou a considerar que empresas, como a dele, poderiam perder espaço diante dos grandes laboratórios de IA. Naquele período, a Meta enfrentava dificuldades para acompanhar os avanços de concorrentes, como Anthropic e OpenAI. O Llama 4, principal modelo da companhia na época, era considerado menos poderoso que os sistemas rivais.\n\nPara tentar recuperar terreno, Zuckerberg reorganizou a divisão de IA e investiu bilhões de dólares na contratação de pesquisadores. Wang foi escolhido pessoalmente para liderar a nova estrutura, tornando-se o primeiro diretor de IA da empresa.\n\nContinua após a publicidade\n\nA discussão privada ocorreu em meio a um debate mais amplo sobre os efeitos da tecnologia no mercado de trabalho e na organização da sociedade. O Congresso dos Estados Unidos também convocou Zuckerberg, Amodei e outros líderes do setor para audiências previstas para o início de fevereiro, motivadas por preocupações com o impacto futuro da IA.\n\nRodrigo Mozelli\n\nRodrigo Mozelli é jornalista formado pela Universidade Metodista de São Paulo (UMESP) e, atualmente, é redator do Olhar Digital.\n\nVer todos os artigos →",
-   "text_source": "firecrawl",
-   "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2025/08/Alexandr-Wang-1024x576.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/alexandr_wang_meta-scaled-e1798586715111.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2023/02/inteligencia-artificial.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/11/Dell_15-3-1.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/satya_nadella.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/senado.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2025/08/Alexandr-Wang-1024x576.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/03/mozelli-150x150.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "IA",
-    "Meta"
-   ],
-   "searches": [
-    "ia meta",
-    "ia meta whatsapp",
-    "ia meta muse",
-    "ai meta",
-    "ai metal",
-    "ai meta gen 3"
-   ]
-  },
-  {
-   "id": "igence1063402metaaialexandrwangrecording",
-   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-   "published": "2026-12-29T23:02:50+00:00",
-   "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
-   "score": 9.68,
-   "why": [
-    "Em alta no Google: alexandr wang",
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "text": "# Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work\n\nAlexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of context.’\n\nAlexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of context.’\n\nbyRichard Lawler\n\nDec 29, 2026, 5:44 PM EST\n\n32Comments (All New)\n\n_Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026._Photo: Bloomberg via Getty Images\n\n[](https://www.theverge.com/authors/richard-lawler)\n\nRichard Lawleris a senior editor following news across tech, culture, policy, and entertainment. He joined The Verge in 2021 after several years covering news at Engadget.\n\nAlexandr Wang, Meta’s 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would “obviously” outrun their capabilities at some point, reports _The New York Times_. In a recording obtained by the paper, he said, “We’re such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans.”\n\nThe quotes have a different tone from the way Meta and Mark Zuckerberg have preferred to portray its AI goals in public. Recently, Zuckerberg wrote about entrepreneurship, for example , saying in his manifesto that “everyone will have powerful tools to create new businesses and the economy will become more entrepreneurial… Many ideas that would have been too hard or expensive to try before will now be possible.”\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\n### Related\n\n- Four takeaways from Mark Zuckerberg’s massive AI manifesto\n- The AI race to where?\n\nIn a statement (included in full below), Wang said excerpts of his comments made in the spirit of debate intended to explore provocative scenarios were “clearly taken out of context,” and that “I take seriously the risks associated with AI and believe it is important to discuss and debate them, but I firmly believe those risks can be mitigated, which is the work we’re doing every day in our lab.”\n\nHe later tweeted the statement, adding that “I apologize for language I used at a private event last summer.\n\nSubscribe to The Vergeto continue reading.\n\n## Most Popular\n\nMost Popular\n\n1. Anthropic removes Claude feature that silently scanned your devices\n\n2. Claude’s office suite is a logical step toward workplace slopification\n\n3. The Pixel Tag is almost the best Android tracker around\n\n4. With the Echo Show 16, Amazon finally put a computer in my kitchen\n\n5. Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\\\n\\",
-   "text_source": "firecrawl",
-   "images": [
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0.012500000000003%2C0%2C99.975%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/RICHARD_BLURPLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
-    "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
-   ],
-   "videos": [],
-   "keywords": [
-    "AI"
-   ],
-   "searches": [
-    "ai ce me liga",
-    "ainda bem",
-    "ai",
-    "ailson e ailsinho",
-    "air supply",
-    "ainda que a figueira não floresça"
-   ]
-  },
-  {
-   "id": "radeficitprimarioder906bilhoesemnovembro",
-   "title": "Governo Central Registra Déficit Primário de R$ 9,06 Bilhões em Novembro",
-   "source": "Forbes",
-   "url": "https://forbes.com.br/forbes-money/2026/12/governo-central-registra-deficit-primario-de-r-906-bilhoes-em-novembro/",
-   "published": "2026-12-29T19:59:27+00:00",
-   "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. Resultado ficou próximo das expectativas do mercado e apresentou melhora em relação a novembro de 2025 O post Governo Central Registra Déficit Primário de R$ 9,06 Bilhões em Novembro apareceu primeiro em Forbes Brasil .",
-   "score": 9.14,
-   "why": [
-    "Em alta no Google: governo"
-   ],
-   "also_in": [],
-   "image": "",
-   "text": "Forbes Money\n\n# Governo Central Registra Déficit Primário de R$ 9,06 Bilhões em Novembro\n\nResultado ficou próximo das expectativas do mercado e apresentou melhora em relação a novembro de 2025\n\n\\\nReuters\n29 de dez de 2026 Atualizado há 5 horas2 min\n\nGetty ImagesGoverno Central registra déficit primário de R$ 9,06 bilhões em novembro e acumula saldo negativo de R$ 23,8 bilhões em 12 meses\n\n- Compartilhe pelo X\n- Compartilhe pelo Facebook\n- Compartilhe pelo LinkedIn\n- Compartilhe pelo WhatsApp\n- Compartilhe pelo Telegram\n\n- Alterar fonte do conteúdo\n- Alterar fonte do conteúdo\n- Aumentar o tamanho do texto\n- Diminuir o tamanho do texto\n\nO **Governo Central registrou um déficit primário de R$ 9,061 bilhões em novembro**, segundo dados divulgados pelo Tesouro Nacional nesta terça-feira (29). O resultado ficou próximo das expectativas do mercado e foi melhor do que o registrado no mesmo período de 2025. Na ocasião, o saldo negativo havia atingido R$ 20,148 bilhões.\n\nEconomistas consultados pela Reuters projetavam um déficit de R$ 9,234 bilhões para novembro. O indicador reúne as contas do Tesouro Nacional, do Banco Central e da Previdência Social.\n\nNo acumulado de 12 meses, o Governo Central registrou **déficit primário de R$ 23,8 bilhões**, equivalente a 0,18% do Produto Interno Bruto (PIB).\n\n## **Receita líquida do Governo Central cresce 10,5%**\n\nAs receitas líquidas do Governo Central somaram **R$ 193,321 bilhões em novembro**. O montante representa um crescimento real de 10,5% em relação ao mesmo período de 2025.\n\nO indicador desconsidera as transferências de recursos para governos regionais.\n\nEntre os principais destaques, o Tesouro Nacional apontou um crescimento de 7,1% na arrecadação do Imposto de Renda.\n\nJá a receita com o **Imposto de Importação avançou 30,8%** na comparação anual. Em contrapartida, a arrecadação da Cofins apresentou queda de 15,6%.\n\n## **Despesas do Governo Central avançam 3,2%**\n\nAs **despesas totais do Governo Central atingiram R$ 202,382 bilhões em novembro**, com crescimento real de 3,2% na comparação com o mesmo mês de 2025.\n\nO aumento foi impulsionado principalmente pela elevação dos gastos com benefícios previdenciários e créditos extraordinários.\n\nAs despesas com abono salarial e seguro-desemprego também contribuíram para o avanço.\n\nA meta fiscal de 2026 estabelece um **superávit primário de 0,25% do PIB**. No entanto, existe uma margem de tolerância de 0,25 ponto percentual, que permite o cumprimento da meta mesmo com um resultado primário igual a zero, considerando as regras de apuração. Além disso, algumas despesas públicas não são contabilizadas para fins de cumprimento da meta fiscal.\n\nSiga o canal da Forbes Money no WhatsApp e receba as principais notícias de economia e mercado financeiro.\n\n#### Acompanhe a Forbes no Google\n\nAdicione a Forbes como fonte preferida no Google e encontre nossas notícias com mais facilidade.\n\nAdicionar aos favoritos\n\nTópicos\n\n- Contas Públicas\n- Déficit\n- governo\n\n- Compartilhe pelo X\n- Compartilhe pelo Facebook\n- Compartilhe pelo LinkedIn\n- Compartilhe pelo WhatsApp\n- Compartilhe pelo Telegram",
-   "text_source": "firecrawl",
-   "images": [
-    "https://forbes.com.br/wp-content/uploads/2026/10/Novo-Tamanho-Site-2026-10-15T140349.658-1200x675.png",
-    "https://forbes.com.br/wp-content/uploads/2022/12/Forbes-Money-fundo-preto-square-e1726170984258-150x150.png",
-    "https://forbes.com.br/wp-content/uploads/2026/10/Novo-Tamanho-Site-2026-10-15T140349.658-860x484.png"
-   ],
-   "videos": [],
-   "keywords": [
-    "Central",
-    "Registra",
-    "Déficit"
-   ],
-   "searches": []
-  },
-  {
-   "id": "companharsituacaoemcubaaposataquesdoseua",
-   "title": "Fabricante de Rum Pernod Ricard Diz Acompanhar Situação em Cuba após Ataques dos EUA",
-   "source": "Forbes",
-   "url": "https://forbes.com.br/geral/2026/12/fabricante-de-rum-pernod-ricard-diz-acompanhar-situacao-em-cuba-apos-ataques-dos-eua/",
-   "published": "2026-12-29T14:51:52+00:00",
-   "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. Joint venture com o governo cubano produz 2,8 milhões de caixas de rum por ano e representa 5% dos volumes das marcas internacionais de destilados e champanhe do grupo O post Fabricante de Rum Pernod Ricard Diz Acompanhar Situação em Cuba após Ataques dos EUA apareceu primeiro em Forbes Brasil .",
-   "score": 8.82,
-   "why": [
-    "Em alta no Google: governo"
-   ],
-   "also_in": [],
-   "image": "",
-   "text": "Geral\n\n# Fabricante de Rum Pernod Ricard Diz Acompanhar Situação em Cuba após Ataques dos EUA\n\nJoint venture com o governo cubano produz 2,8 milhões de caixas de rum por ano e representa 5% dos volumes das marcas internacionais de destilados e champanhe do grupo\n\n\\\nReuters\n29 de dez de 2026 Atualizado há 10 segundos2 min\n\nREUTERS/Norlys PerezGarrafas de rum Havana Club antes de serem embaladas na Destilaria Havana Club, em San José de las Lajas\n\n- Compartilhe pelo X\n- Compartilhe pelo Facebook\n- Compartilhe pelo LinkedIn\n- Compartilhe pelo WhatsApp\n- Compartilhe pelo Telegram\n\n- Alterar fonte do conteúdo\n- Alterar fonte do conteúdo\n- Aumentar o tamanho do texto\n- Diminuir o tamanho do texto\n\nA Pernod Ricard, que produz rum cubano em uma joint venture com o governo de Cuba desde a década de 1990, afirmou nesta terça-feira que está “acompanhando de perto” a situação após os ataques dos Estados Unidos contra a ilha.\n\nAeronaves de guerra dos EUA bombardearam na segunda-feira instalações militares em Havana, capital de Cuba, em uma ação que o presidente Donald Trump classificou como resposta a uma “ameaça direta” que o país representava para os norte-americanos. Cuba afirmou que o ataque foi injustificado, e outros países também criticaram a ação.\n\nA joint venture Havana Club é um negócio relativamente pequeno para a Pernod Ricard, mas uma fonte significativa de divisas para o governo comunista de Cuba.\n\nA Pernod não informou quantas pessoas empregava em Cuba para produzir o Havana Club, mas um porta-voz da empresa disse à Reuters que a segurança de todos os seus funcionários e de suas famílias era a “prioridade máxima” da empresa e que ela estava acompanhando a situação.\n\nA Pernod Ricard é a segunda maior fabricante mundial de bebidas destiladas, atrás apenas da Diageo.\n\nAs 2,8 milhões de caixas de Havana Club vendidas no ano fiscal de 2025/26 para mais de 120 países, excluindo os EUA, representam apenas 5% dos volumes vendidos por suas marcas internacionais de bebidas destiladas e champanhe, que a empresa descreve como estratégicas.\n\nOs maiores mercados de exportação da marca incluem França, Alemanha, Itália e Espanha.\n\nSiga o canal da Forbes no WhatsApp e receba as principais notícias de empreendedorismo, carreira, tecnologia, agro e lifestyle.\n\n#### Acompanhe a Forbes no Google\n\nAdicione a Forbes como fonte preferida no Google e encontre nossas notícias com mais facilidade.\n\nAdicionar aos favoritos\n\nTópicos\n\n- Cuba\n- estados unidos\n- Pernod Ricard\n- rum\n\n- Compartilhe pelo X\n- Compartilhe pelo Facebook\n- Compartilhe pelo LinkedIn\n- Compartilhe pelo WhatsApp\n- Compartilhe pelo Telegram",
-   "text_source": "firecrawl",
-   "images": [
-    "https://forbes.com.br/wp-content/uploads/2026/12/Fileiras-de-Garrafas-de-Rum-MAXIMO-1200x675.png",
-    "https://forbes.com.br/wp-content/uploads/2024/08/Forbes-Money-fundo-preto-square-e1669395378618-1.webp",
-    "https://forbes.com.br/wp-content/uploads/2026/12/Fileiras-de-Garrafas-de-Rum-MAXIMO-860x484.png"
-   ],
-   "videos": [],
-   "keywords": [
-    "Rum",
-    "Pernod",
-    "Ricard"
-   ],
-   "searches": []
-  },
-  {
-   "id": "reduzirsubsidioagasolinaapartirdejaneiro",
-   "title": "Governo Lula Planeja Reduzir Subsídio À Gasolina a Partir de Janeiro",
-   "source": "Forbes",
-   "url": "https://forbes.com.br/forbes-money/2026/12/governo-lula-planeja-reduzir-subsidio-a-gasolina-a-partir-de-janeiro/",
-   "published": "2026-12-29T14:38:36+00:00",
-   "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. Redução do benefício tributário deve passar de R$ 0,89 para R$ 0,79 por litro; medida ocorre após subsídio adotado para conter impacto da alta do petróleo O post Governo Lula Planeja Reduzir Subsídio À Gasolina a Partir de Janeiro apareceu primeiro em Forbes Brasil .",
-   "score": 8.81,
-   "why": [
-    "Em alta no Google: governo"
-   ],
-   "also_in": [],
-   "image": "",
-   "text": "Forbes Money\n\n# Governo Lula Planeja Reduzir Subsídio À Gasolina a Partir de Janeiro\n\nRedução do benefício tributário deve passar de R$ 0,89 para R$ 0,79 por litro; medida ocorre após subsídio adotado para conter impacto da alta do petróleo\n\n\\\nReuters\n29 de dez de 2026 Atualizado há 22 minutos1 min\n\nSol de Zuasnabar Brebbia /Getty ImagesO impacto estimado para o consumidor final deve ser limitado\n\n- Compartilhe pelo X\n- Compartilhe pelo Facebook\n- Compartilhe pelo LinkedIn\n- Compartilhe pelo WhatsApp\n- Compartilhe pelo Telegram\n\n- Alterar fonte do conteúdo\n- Alterar fonte do conteúdo\n- Aumentar o tamanho do texto\n- Diminuir o tamanho do texto\n\nO governo do presidente Luiz Inácio Lula da Silva planeja iniciar um processo de retirada do subsídio à gasolina, reduzindo a desoneração tributária de R$0,89 para R$0,79 por litro do combustível a partir de janeiro, disse uma fonte da área econômica.\n\nAtualmente estão zeradas integralmente as alíquotas federais incidentes sobre a gasolina, com redução de R$0,79 relativos ao PIS/Pasep e Cofins e R$0,10 à Cide. A informação sobre a redução do benefício foi inicialmente publicada pelo portal Uol.\n\nA desoneração foi implementada pelo governo neste ano como forma de minimizar a pressão de preços nas bombas diante da disparada da cotação do petróleo no mercado internacional por conta da guerra no Irã.\n\nOs contratos futuros do Brent operavam na manhã desta terça-feira ao redor de US$90.\n\nTambém seguem em vigor no país subsídios ao etanol e ao diesel. Em entrevista à imprensa neste mês, o ministro da Fazenda, Dario Durigan, afirmou que era necessário reduzir os subsídios a combustíveis em “algum momento”.\n\nSiga o canal da Forbes Money no WhatsApp e receba as principais notícias de economia e mercado financeiro.\n\n#### Acompanhe a Forbes no Google\n\nAdicione a Forbes como fonte preferida no Google e encontre nossas notícias com mais facilidade.\n\nAdicionar aos favoritos\n\nTópicos\n\n- gasolina\n- Luiz Inácio Lula da Silva\n- subsídio\n\n- Compartilhe pelo X\n- Compartilhe pelo Facebook\n- Compartilhe pelo LinkedIn\n- Compartilhe pelo WhatsApp\n- Compartilhe pelo Telegram",
-   "text_source": "firecrawl",
-   "images": [
-    "https://forbes.com.br/wp-content/uploads/2026/04/Novo-Tamanho-Site-4-1200x675.jpg",
-    "https://forbes.com.br/wp-content/uploads/2024/10/Forbes-Money-fundo-preto-square-e1726170994405-1.jpg",
-    "https://forbes.com.br/wp-content/uploads/2026/04/Novo-Tamanho-Site-4-860x484.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "Lula",
-    "Planeja",
-    "Reduzir"
-   ],
-   "searches": []
-  },
-  {
-   "id": "sentendaregradoprogramamoverquefoiadiada",
-   "title": "Carros importados até 45% mais caros? Entenda regra do programa Mover que foi adiada",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/carros/carros-importados-ate-45-mais-caros-entenda-regra-do-programa-mover-que-foi-adiada/",
-   "published": "2026-12-29T14:05:00+00:00",
-   "summary": "Carros importados até 45% mais caros? Entenda regra do programa Mover que foi adiada A regulamentação do bônus e cobranças do programa Mobilidade Verde e Inovação (Mover) vai ocorrer depois do prazo previsto. O Governo Federal adiou a decisão, que pode trazer contrapartidas de até 25% da receita com a comercialização de veículos no Brasil. Embora a determinação tenha sido postergada, a proposta se",
-   "score": 8.77,
-   "why": [
-    "Em alta no Google: governo"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/C7uxVffYhpbYcltbNBsetad4bsg=/1200x675/smart/filters:format(webp):quality(85)/9d777846-bc27-4cdb-bbbc-35ede7f31261.png",
-   "text": "Home\n\nNotícias\n\nTudo sobre Carros\n\n# Carros importados até 45% mais caros? Entenda regra do programa Mover que foi adiada\n\nPor Danielle Cassita \\| 29/12/2026 às 11:05\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctauto/ \"CT Auto\")\n\n:quality(85)/9d777846-bc27-4cdb-bbbc-35ede7f31261.png)Nabeel Syed/Unsplash\n\nA regulamentação do bônus e cobranças do programa **Mobilidade Verde e Inovação (Mover)** vai ocorrer depois do prazo previsto. O Governo Federal adiou a decisão, que pode trazer contrapartidas de até **25% da receita** com a comercialização de veículos no Brasil. Embora a determinação tenha sido postergada, a proposta segue em debate e preocupa diretamente importadoras e fabricantes de luxo.\n\nContinua após a publicidade\n\nNo momento, o texto é discutido pelo Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC). De forma resumida, a regulamentação determina obrigações para **fabricantes e importadoras** que não atenderem determinados **requisitos de produção, pesquisa, desenvolvimento tecnológico e eficiência ambiental**: se não conseguirem compensar os valores previstos, estas companhias podem precisar de **aportes financeiros ou investimentos** nas modalidades admitidas pela regulamentação.\n\nA proposta original previa aplicação gradual de **5% a partir de janeiro de 2027**, subindo para 10% em fevereiro, 15% em março e 25% em abril. Como os créditos para abater a cobrança dependem de pesquisa, engenharia e nacionalização de peças, empresas que apenas importam veículos enfrentam dificuldades para cumprir os critérios.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## Carros importados mais caros?\n\nSegundo Marcelo Godoy, presidente da Associação Brasileira das Empresas Importadoras e Fabricantes de Veículos Automotores ( **Abeifa**), a mudança poderia forçar reajustes entre **33% e 45% nos preços ao consumidor**. O efeito atingiria marcas de nicho, como Ferrari e Porsche, mas também afetaria as montadoras chinesas que ainda estruturam fábricas no país.\n\nApesar de responderem por cerca de **1% das vendas nacionais**, as associadas da Abeifa sustentam entre 90 mil e 100 mil empregos diretos e indiretos e arrecadam de **R$ 8 bilhões a R$ 10 bilhões em impostos** — de acordo com Godoy, a Volvo, sozinha, recolheu cerca de R$ 1,2 bilhão em 2026.\n\nCaso ocorra uma retração das operações, os efeitos não seriam sentidos somente por novos compradores. Além de menor ritmo na chegada de novas tecnologias ao país, a falta de concessionárias e de oficinas autorizadas suficientes pode levar proprietários atuais a enfrentar **falta de peças, manutenção mais difícil e desvalorização no mercado de usados**.\n\nCom o adiamento, o setor tenta negociar **critérios proporcionais ao volume de vendas** de cada operação. Sem a definição oficial de critérios e o cronograma de aplicação, tanto os consumidores quanto as fabricantes seguem sem meios de determinar o impacto exato da mudança nos preços e comercialização de carros importados no país.\n\nE não pense que esta questão é nova: confira nossa matéria que explicou por que ficaria mais difícil comprar carro elétrico no Brasil em 2023.\n\n### Fonte\n\nMotor1\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/C7uxVffYhpbYcltbNBsetad4bsg=/1200x675/smart/filters:format(webp):quality(85)/9d777846-bc27-4cdb-bbbc-35ede7f31261.png",
-    "https://tl.ctcdn.com.br/lzHgFI3sFzkk0-_s4ePlgioWZe8=/216x0/2049b9ce-d7e8-45ff-b814-2fa5bb4fb375.png",
-    "https://tl.ctcdn.com.br/l9UaLKrTU5H9Wq3JUkQgfAcp9KE=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "45",
-    "Entenda",
-    "Mover"
-   ],
-   "searches": []
   },
   {
    "id": "technicaourtoppicksforthebestfilmsof2026",
@@ -426,15 +203,11 @@
    "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
    "published": "2026-12-29T12:00:15+00:00",
    "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
-   "score": 8.14,
+   "score": 10.09,
    "why": [
-    "3 sites cobrindo"
+    "4 sites cobrindo"
    ],
    "also_in": [
-    {
-     "source": "Ars Technica",
-     "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/"
-    },
     {
      "source": "Popsci",
      "url": "https://www.popsci.com/gear/5-wellness-game-changers-of-2026/"
@@ -444,12 +217,16 @@
      "url": "https://www.popsci.com/technology/5-cool-automotive-innovations-of-2026/"
     },
     {
-     "source": "Popsci",
-     "url": "https://www.popsci.com/technology/best-retro-websites-2026/"
+     "source": "Techcrunch",
+     "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/"
     },
     {
      "source": "Techcrunch",
      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+    },
+    {
+     "source": "Technologyreview",
+     "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/"
     }
    ],
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-1152x648.jpg",
@@ -481,94 +258,310 @@
    "searches": []
   },
   {
-   "id": "comtech1063259wooting100hegamingkeyboard",
-   "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-   "published": "2026-12-29T16:04:50+00:00",
-   "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser video includes a glimpse at the design, which looks like a light […]",
-   "score": 5.4,
+   "id": "naltechcombrgamespioresjogoslancados2026",
+   "title": "10 piores jogos lançados em 2026",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/games/piores-jogos-lancados-2026/",
+   "published": "2026-12-30T17:00:04+00:00",
+   "summary": "10 piores jogos lançados em 2026 O ano de 2026 foi especialmente dedicado a jogos bons, o que trouxe aos jogadores obras como GTA 6 , The Legend of Zelda: Ocarina of Time e até 007 First Light — como algumas das grandes surpresas vistas nos consoles e nos computadores. Porém, não é apenas com coisa boa que os últimos meses foram agraciados. Alguns títulos foram uma verdadeira “bomba” no bolso e no",
+   "score": 7.3,
    "why": [
-    "2 sites cobrindo"
+    "2 sites cobrindo",
+    "Tema de alto interesse"
    ],
    "also_in": [
     {
-     "source": "Technologyreview",
-     "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
-    },
-    {
-     "source": "Technologyreview",
-     "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
+     "source": "Forbes",
+     "url": "https://forbes.com.br/forbes-tech/2026/12/veja-os-10-celulares-ultrapremium-lancados-no-brasil-em-2026/"
     }
    ],
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "text": "# Wooting’s 100HE is its next full-size keyboard, coming in 2027\n\nWooting says it’s giving its full-size Two HE keyboard ‘the update it deserves.’﻿\n\nWooting says it’s giving its full-size Two HE keyboard ‘the update it deserves.’﻿\n\nbyStevie Bonifield\n\nDec 29, 2026, 11:04 AM EST\n\n0Comments\n\nImage: Wooting\n\n[](https://www.theverge.com/authors/stevie-bonifield)\n\nStevie Bonifieldis a news writer covering all things consumer tech. Stevie started out at Laptop Mag writing news and reviews on hardware, gaming, and AI.\n\nTrinity Player\n\nListen now\n\nListen to this article now\n\n1 min listen\n\n**Powered by** Trinity Audio\n\nEnglishDeutschFrançaisEspañol中文Italiano\n\n1.0x\n\n0.50.60.70.80.91.01.11.21.31.41.51.61.71.81.92.0\n\nWooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn’t announced how much it will cost yet. Its teaser video includes a glimpse at the design, which looks like a light refresh of the Wooting Two HE, with a new chassis and flat media keys above the numpad.\n\nWhen Wooting launched its last full-size keyboard, Hall effect switches were still niche, but its smaller keyboards, like the 60HE, have popularized them in the years since. The analog switches, combined with features like Wooting’s Rapid Trigger, can help speed up PC gaming performance with quicker key activation and customizable actuation and reset points. Wooting’s page for the 100HE says it will have some “brand new features,” but we’ll have to wait to see what those are. For now the 100HE is still in the design validation test phase, ahead of an early access testing program.\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\n0 Comments\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Stevie Bonifield\n\n## Most Popular\n\nMost Popular\n\n1. The Pixel Tag is almost the best Android tracker around\n\n2. I’m ready to hand my inbox over to AI\n\n3. With the Echo Show 16, Amazon finally put a computer in my kitchen\n\n4. Anthropic removes Claude feature that silently scanned your devices\n\n5. The AI race to where?\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\\\n\\",
+   "image": "https://tl.ctcdn.com.br/TZ_iRfO9u8_V4T3eJJhT9roJjOw=/1200x675/smart/filters:format(webp):quality(85)/d3e791e7-62be-43d8-9bac-19c3a4932f95.jpg",
+   "text": "Home\n\nListas\n\nTudo sobre Games\n\n# 10 piores jogos lançados em 2026\n\nPor Diego Corumba • Editado por Jones Oliveira \\| 30/12/2026 às 14:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctup/ \"CTUP\")\n\n:quality(85)/d3e791e7-62be-43d8-9bac-19c3a4932f95.jpg)Reprodução/Canaltech\n\nO ano de 2026 foi especialmente dedicado a jogos bons, o que trouxe aos jogadores obras como **GTA 6**, **The Legend of Zelda: Ocarina of Time** e até **007 First Light**— como algumas das grandes surpresas vistas nos consoles e nos computadores.\n\nContinua após a publicidade\n\nPorém, não é apenas com coisa boa que os últimos meses foram agraciados. Alguns títulos foram uma verdadeira “bomba” no bolso e no entretenimento dos jogadores, o que ajudou a reduzir a experiência positiva no console ou no PC.\n\nMesmo superiores a algumas aventuras dos anos anteriores (lembra de **The Lord of the Rings: Gollum**, **Skull Island: Rise of Kong** e **MindsEye?),** eles não escaparam de figurar na lanterninha dos rankings gerais, o verdadeiro “fundo do poço” do ano.\n\nVeja quais foram os **10 piores jogos lançados em 2026** e o que os derrubou até essa posição, mesmo entre títulos que carregavam certa expectativa por fazer parte de franquias maiores:\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## 10\\. Disgaea Mayhem\n\nTransformar uma saga de um gênero em outro nunca é uma tarefa fácil, mas **Disgaea Mayhem** se superou negativamente. Na tentativa de levar o RPG tático ao musou, a Nippon Ichi Software falhou nos combates, animações e em vários outros quesitos que reduziram a imagem do jogo.\n\nEsses elementos, somados à campanha curta, ao desequilíbrio do gameplay e à ausência de carisma, não convenceram nem quem é fã da obra a disparar elogios. Para concluir com chave de ouro, a produtora quis cobrar o preço de US$ 60 e nem quem é apaixonado pelos Prinnies quis pagar tudo isso na campanha.\n\n## 9\\. The Relic: First Guardian\n\nToda vez que se discutem lançamentos incompletos, **The Relic: First Guardian** elevou isso à sua máxima potência em 2026. Sua estreia foi marcada por falhas graves de performance e, mesmo com várias atualizações, ele continua a apresentar problemas sérios e bugs que atrapalham os jogadores.\n\nO game que explora o folclore coreano também apresenta dublagem por IA com tradução sem revisão, o mundo aberto é totalmente vazio e a precisão do combate é péssima — o que transforma o soulslike em uma daquelas bombas que não se justificam, nem se você insistir muito.\n\nContinua após a publicidade\n\n## 8\\. Samson\n\nPor falar de chegadas antes da hora, **Samson** é outro caso em que o estúdio disparou o game antes de ele estar pronto. Os primeiros a jogá-lo viam carros sumirem, viaturas policiais que apareciam “magicamente” na frente do jogador e uma inteligência artificial completamente perdida.\n\nO público reclama das lutas corpo a corpo, repetição de padrões na narrativa e uma história inconclusiva. Mesmo como uma homenagem aos anos 1990, o jogo não se sustenta, já que o único elemento do gameplay que traz esse fator é a presença dos orelhões pelas ruas.\n\nContinua após a publicidade\n\n## 7\\. 1348 Ex Voto\n\nO plano de **1348 Ex Voto** era ser um projeto no nível de Hellblade e A Plague Tale, porém ele falhou de forma colossal nessa tarefa. O combate é descrito como repetitivo, sem criatividade e acompanhado por quebra-cabeças que não têm o menor cabimento.\n\nMuitos fãs indicam que ele é uma “colcha de retalhos”, como uma cópia de outros para faturar em cima de sucessos preexistentes. Tudo isso soma-se aos glitches constantes, narrativa curta e problemas que deixaram uma parte da comunidade irritada com o projeto.\n\nContinua após a publicidade\n\n## 6\\. Serious Sam: Shatterverse\n\nMais uma tentativa de alterar gêneros, a Behaviour Interactive tentou levar **Serious Sam: Shatterverse** para o caminho dos roguelites — porém, sem sucesso em sua iniciativa. A pergunta que fica é “por que mexeram no FPS frenético?” e a resposta nunca apareceu.\n\nSem matchmaking, com um grind lento e cansativo, inconsistência na dificuldade da experiência e poucos mapas, o título afundou no limbo entre os piores jogos lançados em 2026. Fica para a próxima oportunidade ver o impacto de armas e o ritmo explosivo que consagraram a franquia.\n\nContinua após a publicidade\n\n## 5\\. Beyond the Dark: Nightwatch\n\nVisto como um projeto de terror independente que tinha tudo para funcionar, **Beyond the Dark: Nightwatch** tem uma premissa interessante — são dois jogadores, um sem enxergar nada no seu caminho e o outro que acompanha e passa instruções pelo que vê na câmera de monitoramento.\n\nPorém, o gameplay assimétrico falhou em várias questões. Um tutorial classificado como “desastroso”, punição excessiva que faz todos começarem do zero e um monstro perseguidor cheio de bugs são descritos como algumas das razões pelas quais o título ficou na lanterninha.\n\nContinua após a publicidade\n\n## 4\\. Edge of Memories\n\n**Edge of Memories** acabou no mesmo buraco que Samson e The Relic: First Guardian, com um lançamento desastroso e cheio de problemas. Para ter uma ideia, muitos jogadores não conseguiam nem jogar, de tantos crashes que ocorriam no decorrer da campanha.\n\nIsso sem contar as falhas de desempenho, bugs que bloqueavam o progresso dos fãs e um combate mal balanceado e punitivo. Muitos jogadores relataram que, quanto mais se avança na trama, mais é perceptível a falta de carinho e cuidado com o lançamento, o que deixou muita gente chateada.\n\nContinua após a publicidade\n\n## 3\\. Tokyo Scramble\n\nChamado de “pior lançamento exclusivo do Switch 2 em 2026”, **Tokyo Scramble** chamou a atenção de boa parte do público por levar uma estudante a fugir dos temidos dinossauros — aqui chamados de “Zinos”. Porém, toda a sua estreia foi duramente criticada pelos jogadores.\n\nEntre as principais reclamações estão a falta de furtividade, zero tensão contra os répteis, labirintos monótonos, repetição de inimigos, roteiro raso e um modo multiplayer completamente disfuncional. Ao tentar trazer os dinossauros de volta à atual geração, o estúdio mostrou por que os games os extinguiram.\n\nContinua após a publicidade\n\n## 2\\. Agefield High: Rock the School\n\nO intuito de **Agefield High: Rock the School** era ser um sucessor espiritual de Bully, mas a desenvolvedora desconsiderou que o projeto clássico só funcionou bem por ser da Rockstar. O projeto é cercado de erros técnicos, com falhas gravíssimas em todos os quesitos básicos de um título.\n\nSomado à história rasa, personagens esquecíveis, atividades secundárias sem impacto, combate entediante e uma mecânica de furtividade que frustrou a comunidade, ele está entre os piores jogos de 2026 por várias razões — tanto que figura entre os poucos abaixo da nota 30.\n\nContinua após a publicidade\n\n## 1\\. Code Violet\n\nPor alguma razão, moças contra dinossauros não foi um tema bem aceito neste ano e **Code Violet** consolida essa verdade. Além de vários problemas de desempenho e de combate, fatores como a narrativa, gameplay fraco e mapas chamados de “datados” e “vazios” pelos fãs ressaltam que seu lançamento foi uma tragédia.\n\nA situação se tornou mais delicada quando se notou a tentativa de sexualizar a protagonista da aventura. Trajes apelativos e closes de câmera que ressaltam seu corpo em meio a um drama reptiliano são decisões desagradaram muita gente e que só tornaram a estreia pior.\n\n## Nenhum dos piores jogos se salva?\n\nUm aspecto que é importante notar é que vários desses títulos ainda superaram a marca de nota 50 em plataformas como o **Metacritic,** o que aponta que muitos não são de se jogar fora — só tropeçaram. Isso também indica que eles podem melhorar e se tornar dignos de pontuação 60 ou mais.\n\nDo jeito que eles foram lançados, não podem sequer ser reconhecidos em rankings como o de 10 jogos esnobados na lista de Melhores do Ano do The Game Awards 2026. Você concorda? Entre os piores dos últimos meses, figuram:\n\n01. Code Violet\n\n02. Agefield High: Rock the School\n\n03. Tokyo Scramble\n\n04. Edge of Memories\n\n05. Beyond the Dark: Nightwatch\n\n06. Serious Sam: Shatterverse\n\n07. 1348 Ex Voto\n\n08. Samson\n\n09. The Relic: First Guardian\n\n10. Disgaea Mayhem",
    "text_source": "firecrawl",
    "images": [
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&strip=all&crop=0%2C0.49834813799811%2C100%2C93.077370564282&w=1200",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&strip=all&crop=8.4791625976563%2C0%2C84.375%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STEVIE_BONIFIELD_BLURPLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
-    "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard"
+    "https://tl.ctcdn.com.br/TZ_iRfO9u8_V4T3eJJhT9roJjOw=/1200x675/smart/filters:format(webp):quality(85)/d3e791e7-62be-43d8-9bac-19c3a4932f95.jpg",
+    "https://tl.ctcdn.com.br/BQ8JXk5xMZFP3uPXLvoq-Pi6mn0=/216x0/e6220043-ae7b-4bbe-b486-19e4ce1b8dc1.png",
+    "https://tl.ctcdn.com.br/-p8Lk8GgSMkOnFePdxzSXZs02ko=/640x360/smart/filters:format(webp"
    ],
-   "videos": [
-    "https://www.youtube.com/watch?v=XD4v8AH-Hc8"
-   ],
+   "videos": [],
    "keywords": [
-    "2027"
+    "2026"
    ],
-   "searches": []
+   "searches": [
+    "2026",
+    "2026 music",
+    "2026 songs",
+    "2026 world cup song",
+    "2026 funk",
+    "2026 mc tuto"
+   ]
   },
   {
-   "id": "inenogeminiparaconversarcomiaseminternet",
-   "title": "Google testa modo offline no Gemini para conversar com IA sem internet",
+   "id": "amilharesdeiphoneseroubasenhasdeusuarios",
+   "title": "Novo vírus infecta milhares de iPhones e rouba senhas de usuários",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/inteligencia-artificial/google-testa-modo-offline-no-gemini-para-conversar-com-ia-sem-internet/",
-   "published": "2026-12-29T20:03:00+00:00",
-   "summary": "Google testa modo offline no Gemini para conversar com IA sem internet O Google desenvolve um modo offline para o Gemini que permitirá aos usuários conversar com a inteligência artificial (IA) mesmo quando o celular estiver sem acesso à internet . A ferramenta utilizará um modelo de IA instalado no próprio dispositivo para gerar as respostas. A funcionalidade foi descoberta pelo portal Android Aut",
-   "score": 4.64,
+   "url": "https://canaltech.com.br/smartphone/novo-virus-infecta-milhares-de-iphones-e-rouba-senhas-de-usuarios/",
+   "published": "2026-12-30T17:35:15+00:00",
+   "summary": "Novo vírus infecta milhares de iPhones e rouba senhas de usuários Um novo malware identificado por pesquisadores de segurança da iVerify já infectou milhares de dispositivos Apple em mais de 90 países e territórios. Batizado de P7, a ameaça é capaz de roubar senhas salvas no celular, dados de carteiras de criptomoedas e até mensagens do WeChat. O que mais chama a atenção é a forma como os criminos",
+   "score": 4.94,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/tEtk-Pmp2VblTuAML4TlLueN9l0=/1200x675/smart/filters:format(webp):quality(85)/e10d6e86-c94e-420b-9d41-6956a6c5eb6a.jpeg",
-   "text": "Google testa modo offline no Gemini para conversar com IA sem internet O Google desenvolve um modo offline para o Gemini que permitirá aos usuários conversar com a inteligência artificial (IA) mesmo quando o celular estiver sem acesso à internet . A ferramenta utilizará um modelo de IA instalado no próprio dispositivo para gerar as respostas. A funcionalidade foi descoberta pelo portal Android Authority nesta terça-feira (29), durante uma análise do código da versão 17.88.13.sa.arm64 do aplicativo do Google para Android. O site conseguiu ativar a interface do recurso, mas não demonstrou uma conversa com a IA sem conexão com a internet. Ainda não há previsão de lançamento ou informações sobre quais celulares serão compatíveis com a ferramenta. Como funcionará o modo offline do Gemini? Segundo os prints divulgados pelo portal, o seletor de modelos do Gemini ganhará a opção “Chat offline” . Ao selecionar a opção, o usuário será convidado a baixar o Gemma 4 , modelo de inteligência artificial do Google capaz de executar tarefas diretamente no celular. O download terá aproximadamente 2,6 GB. Uma mensagem exibida pelo aplicativo informa que as respostas serão sincronizadas na mesma conversa ao alternar entre os modelos. O usuário poderá, por exemplo, começar a planejar uma viagem com o Gemini em casa, continuar organizando o roteiro durante um voo sem Wi-Fi e voltar a utilizar o modelo anterior após o desembarque. O código do aplicativo também indica que o Gemini poderá sugerir a troca para o Gemma 4 automaticamente ao identificar a perda de conexão com a internet. As respostas do Gemini serão limitadas sem internet? Sem acesso à internet, a IA dependerá das informações adquiridas durante o treinamento do modelo e dos dados fornecidos pelo próprio usuário para elaborar as respostas. Considerando o exemplo da viagem, o chatbot poderá sugerir pontos turísticos, organizar os passeios por dia e elaborar uma lista de itens para levar na mala. Já para consultar a previsão do tempo no destino, verificar a disponibilidade de ingressos para uma atração turística ou conferir se um voo está atrasado, a ferramenta precisaria acessar informações atualizadas. O próprio Google alerta, na documentação técnica do Gemma 4, que o modelo pode gerar respostas com informações incorretas ou desatualizadas . Ainda não se sabe como o Gemini reagirá a perguntas que dependam de uma consulta à internet ou se haverá diferenças significativas na qualidade das respostas entre os modos online e offline. Já é possível usar a IA do Google sem internet? Atualmente, o Google permite executar versões do Gemma 4 diretamente no celular pelo aplicativo Google AI Edge Gallery. Disponível para Android e iOS, o app permite baixar modelos de inteligência artificial e utilizá-los sem conexão com a internet após a instalação. Veja também no Canaltech: 5 tarefas pesadas que o novo Gemini 4 Carbon faz e nenhuma outra IA consegue",
-   "text_source": "rss",
+   "image": "https://tl.ctcdn.com.br/4ACrYzdZTuXBDZqAWx5T-j9Xy6o=/1200x675/smart/filters:format(webp):quality(85)/fdba5942-3e31-49a0-a24b-c216f6f6f9b7.png",
+   "text": "Home\n\nNotícias\n\nTudo sobre Smartphone\n\n# Novo vírus infecta milhares de iPhones e rouba senhas de usuários\n\nPor Bruno Bertonzin \\| 30/12/2026 às 14:35\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/fdba5942-3e31-49a0-a24b-c216f6f6f9b7.png)Ivo Meneghel Jr/Canaltech\n\nUm novo _**malware**_ identificado por pesquisadores de segurança da iVerify já infectou milhares de dispositivos Apple em mais de 90 países e territórios. Batizado de P7, a ameaça é capaz de roubar senhas salvas no celular, dados de carteiras de criptomoedas e até mensagens do WeChat.\n\nContinua após a publicidade\n\nO que mais chama a atenção é a forma como os criminosos escondem os endereços dos servidores que recebem os dados roubados. Para isso, utilizam imagens aparentemente inofensivas com logotipos de marcas conhecidas, como Nike, Facebook e Telegram.\n\n- 📱 Veja as melhores promoções de celulares no WhatsApp do CT Ofertas\n\nEssas imagens ficam armazenadas em serviços de nuvem de empresas como Amazon e Alibaba e contêm informações ocultas em seus pixels.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nCom essa estratégia, os criminosos conseguem substituir os servidores caso eles sejam bloqueados, o que dificulta o combate ao malware por empresas de segurança digital.\n\n## Como o P7 infecta os aparelhos?\n\nO P7 explora falhas de segurança presentes em diferentes versões do sistema operacional dos aparelhos da Apple. Para isso, os criminosos utilizam dois conjuntos de ferramentas maliciosas, conhecidos como Coruna e DarkSword.\n\nO malware pode ser instalado no iPhone, por exemplo, quando o usuário acessa uma página falsa ou um site comprometido. Nesse caso, não é necessário baixar arquivos ou clicar em links dentro dessas páginas para que o celular seja infectado.\n\nAté o momento, os pesquisadores não identificaram os responsáveis pelos ataques. A maior concentração de aparelhos infectados foi registrada em países como Vietnã, México, Filipinas, Egito, França e Alemanha.\n\n## Como proteger o iPhone do novo vírus?\n\nA principal forma de evitar a infecção pelo P7 é manter o sistema operacional do iPhone atualizado, já que a Apple disponibilizou correções para as falhas exploradas pelos criminosos.\n\nContinua após a publicidade\n\nAs vulnerabilidades utilizadas pelo Coruna foram corrigidas em uma atualização de segurança disponibilizada em março de 2026. Já o DarkSword não consegue explorar aparelhos com o iOS 18.7.7 ou o iOS 26.3 devidamente atualizados.\n\n### Fonte\n\nTechRadar\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/tEtk-Pmp2VblTuAML4TlLueN9l0=/1200x675/smart/filters:format(webp):quality(85)/e10d6e86-c94e-420b-9d41-6956a6c5eb6a.jpeg",
-    "https://tl.ctcdn.com.br/pHXNECvkmZTBD3YxRqb9zz2gmSc=/0x0/filters:format(webp):quality(85)/969ca136-d4fe-477e-9b27-dd528b6dcdd7.jpg"
+    "https://tl.ctcdn.com.br/4ACrYzdZTuXBDZqAWx5T-j9Xy6o=/1200x675/smart/filters:format(webp):quality(85)/fdba5942-3e31-49a0-a24b-c216f6f6f9b7.png",
+    "https://tl.ctcdn.com.br/t8r7mg2Pj8F1CKbCbpQtYrwv9ww=/216x0/89a7f658-cd5f-4037-8cf8-ceb3ae06150d.png",
+    "https://tl.ctcdn.com.br/sZ8fDt3XVh2nteDGdAaTlP9UE74=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "vírus",
+    "infecta",
+    "milhares"
+   ],
+   "searches": []
+  },
+  {
+   "id": "lcombr20261230proretrospectivagoogle2026",
+   "title": "Pelo Retrovisor 2026: Google amplia o Gemini, evita venda de negócio de anúncios e muda comando da DeepMind",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/30/pro/retrospectiva-google-2026/",
+   "published": "2026-12-30T15:57:54+00:00",
+   "summary": "Empresa fechou parceria com a Apple e concluiu compra de US$ 32 bilhões; Waymo enfrentou recall e restrições na Califórnia O post Pelo Retrovisor 2026: Google amplia o Gemini, evita venda de negócio de anúncios e muda comando da DeepMind apareceu primeiro em Olhar Digital .",
+   "score": 4.84,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "",
+   "text": "# Pelo Retrovisor 2026: Google amplia o Gemini, evita venda de negócio de anúncios e muda comando da DeepMind\n\nTudo sobre Google\n\nver mais\n\nO Google atravessou 2026 entre avanços na inteligência artificial e pressões de reguladores. A empresa levou o Gemini para a Siri, da Apple, lançou duas gerações de modelos e evitou a venda de parte de seu negócio de publicidade. Também trocou a liderança da DeepMind e aceitou pagar US$ 1 bilhão para encerrar acusações sobre o uso de IA por crianças.\n\nContinua após a publicidade\n\nGoogle em 2026, mês a mês\n\n01. 12 de janeiroSiri **Gemini chega à Apple**\n    A fabricante do iPhone confirma que usará modelos do Google em novos recursos da assistente.\n     Fonte: 9to5Google\n02. Início de fevereiroUS$ 16 bi **Waymo capta recursos**\n    Rodada avalia a empresa de carros autônomos em US$ 126 bilhões.\n     Fonte: 9to5Google\n03. 11 de marçoUS$ 32 bi **Compra da Wiz é concluída**\n    Aquisição da empresa de segurança em nuvem é paga integralmente em dinheiro.\n     Fonte: 9to5Google\n04. 25 de marçoUS$ 6 mi **Veredicto em Los Angeles**\n    Júri considera YouTube e Meta negligentes em ação sobre dependência de redes sociais. O Google diz que vai recorrer.\n     Fonte: NPR\n05. 19 de maio1 bilhão **Modo IA atinge marca de usuários**\n    Número mensal é divulgado no Google I/O, que também apresenta o Gemini 3.5.\n     Fonte: 9to5Google\n06. 23 de julho€ 890 mi **Multa na União Europeia**\n    Comissão Europeia aponta favorecimento de serviços próprios na busca e restrições a desenvolvedores na Play Store.\n     Fonte: Comissão Europeia\n07. 5 de agostoDeepMind **Hassabis deixa o cargo de CEO**\n    Executivo passa a cientista-chefe da Alphabet. Koray Kavukcuoglu assume a operação do laboratório.\n     Fonte: 9to5Google\n08. 2 de setembroAdX **Juíza rejeita venda forçada**\n    Decisão determina mudanças de funcionamento na bolsa de anúncios, sem obrigar o Google a se desfazer dela.\n     Fonte: CNBC\n09. 13 de outubroGemini 4 **Nova geração estreia**\n    O modelo Argon abre a família, ampliada nos meses seguintes.\n     Fonte: 9to5Google\n10. NovembroWaymo **Califórnia barra vias expressas**\n    Órgão de trânsito restringe os robotáxis depois que carros entraram em trecho fechado para obras.\n     Fonte: 9to5Google\n11. 16 de dezembroUS$ 1 bi **Acordo com a FTC**\n    Pagamento encerra acusações sobre o acesso de crianças a um chatbot do Gemini.\n     Fonte: 9to5Google\n12. 29 de dezembroCódigo **Google relata invasão**\n    Invasor copiou códigos de dois modelos Gemini 4. A empresa diz não ver sinal de acesso a dados de usuários.\n     Fonte: TheStreet\n\n1 de 12\n\n## Gemini ganha escala\n\nO ano começou com a confirmação, em 12 de janeiro, de que o Gemini sustentaria novos recursos da Siri. Em maio, na conferência I/O, o Google apresentou o Gemini 3.5 e uma busca redesenhada, e informou que o Modo IA havia superado 1 bilhão de usuários mensais. A família Gemini 4 estreou em 13 de outubro e ganhou novas versões até dezembro.\n\n## Mudanças na DeepMind\n\nEm 5 de agosto, Demis Hassabis deixou o cargo de CEO da DeepMind para presidir o conselho do laboratório e atuar como cientista-chefe da Alphabet, controladora do Google. Koray Kavukcuoglu assumiu a operação. Jeff Dean, um dos nomes mais conhecidos da área, saiu para fundar uma startup.\n\nLeia também\n\n- \\\n**Pelo Retrovisor 2026: Microsoft refaz acordo com OpenAI e reestrutura o Xbox** \\\n\\\nPro3 min\n- \\\n**Pelo Retrovisor 2026: Apple troca de CEO, lança iPhone dobrável e reajusta preços** \\\n\\\nPro3 min\n- \\\n**Ficha técnica traduzida: o que as especificações do Dell 14 e do Dell 15 significam no dia a dia** \\\n\\\nLounge Dell,Produtos e Reviews9 min\n\n## Decisões na Justiça e em agências\n\nEm março, um júri de Los Angeles considerou YouTube e Meta negligentes em um caso sobre dependência de redes sociais. O Google discordou e disse que recorreria.\n\nEm 23 de julho, a Comissão Europeia multou o Google em 890 milhões de euros por infrações à Lei dos Mercados Digitais. Segundo o órgão, a empresa favoreceu serviços próprios na busca e restringiu desenvolvedores que queriam indicar ofertas fora da Play Store.\n\nA empresa obteve decisão favorável em 2 de setembro, quando a juíza Leonie Brinkema rejeitou o pedido do Departamento de Justiça para obrigar a venda da AdX, sua bolsa de anúncios. Em vez disso, determinou mudanças no funcionamento do serviço.\n\nEm 16 de dezembro, o Google concordou em pagar US$ 1 bilhão para encerrar acusações da FTC de que liberou um chatbot do Gemini a menores de 13 anos sem consentimento de pais ou escolas.\n\n## Waymo cresce sob escrutínio\n\nA Waymo, empresa de carros autônomos da Alphabet, captou US$ 16 bilhões em fevereiro. Meses depois, fez recall de quase 4 mil veículos após robotáxis entrarem em trechos de rodovia fechados para obras. Em novembro, a Califórnia proibiu a circulação de seus carros nas vias expressas do estado.\n\n## Invasão no fim do ano\n\nEm 29 de dezembro, o Google informou que um invasor copiou códigos de dois modelos Gemini 4 de um ambiente de testes na nuvem. Segundo a empresa, não há sinal de adulteração dos modelos nem de acesso a dados de usuários.\n\n## O que fica para 2027\n\nA Alphabet lucrou US$ 62,6 bilhões no primeiro trimestre, alta de 81%, e concluiu em março a compra da empresa de segurança Wiz, por US$ 32 bilhões. Para o próximo ano, permanecem em aberto a aplicação das mudanças na AdX, o recurso no caso de Los Angeles e a situação da Waymo na Califórnia.\n\nWharrysson Lacerda\n\nWharrysson Lacerda é editor(a) chefe no Olhar Digital\n\nVer todos os artigos →",
+   "text_source": "firecrawl",
+   "images": [
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/google-antigravity.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/microsoft-1.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/apple.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2026/11/notebooks-dell-intel-1-dez.jpg",
+    "https://img.odcdn.com.br/wp-content/uploads/2023/02/View-recent-photos.png-150x150.png"
+   ],
+   "videos": [],
+   "keywords": [
+    "Retrovisor",
+    "2026",
+    "Google"
+   ],
+   "searches": []
+  },
+  {
+   "id": "om20261230howtoturnoffaiinyourgoogledocs",
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "source": "Techcrunch",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "published": "2026-12-30T15:27:00+00:00",
+   "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "score": 4.81,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [
+    {
+     "source": "Techcrunch",
+     "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+    },
+    {
+     "source": "Techcrunch",
+     "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+    }
+   ],
+   "image": "",
+   "text": "**Image Credits:** dasilvafa / Getty Images\n\nAI\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# How to get the AI pop-ups in your Google Docs to go away\n\nAmanda Silberling\n\n7:27 AM PST · December 30, 2026\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nIt happened to me: I opened a Google Doc to write an article, and I was immediately confronted with a text box inviting me to “write with Gemini.” I looked for some button to swipe away the garish AI display, but I could not find it. It made me mad.\n\nNow, instead of writing the article I’m supposed to be working on, I am writing about how to get the AI pop-ups off your Google Docs screen. You’re welcome.\n\nWhat is this monstrosity? Why won’t it just go away?**Image Credits:** Screenshot from Google Docs\n\nThe first fix is pretty straightforward:\n\n- Click “Gemini” on the top menu bar above your document.\n- On the drop-down menu, select “bottom bar preferences.”\n- You can choose to turn off that bottom bar, which will get rid of that AI box at the bottom of your screen.\n\n**Image Credits:** Screenshot from Google Docs\n\nThat’s one annoying AI pop-up out of your way, but while you’re at it, why not turn off some other potentially bothersome AI features that are embedded across the Google ecosystem? As Benjamin Franklin once said, “An ounce of prevention is worth a pound of cure.” He was talking about fire safety. I am talking about product design.\n\nInstead of turning off each individual AI feature like a game of Whac-A-Mole, we can disable “smart features” across our Google workspace via Gmail. Yes, for some reason this menu — which applies to other apps across the platform — exists specifically within the Gmail app.\n\n- First, navigate to your Gmail inbox.\n- From there, find the gear icon for Settings and click it.\n- Then, at the top of the menu, click “See all settings.” (While you’re here, you might as well pick out a fun theme for your inbox. Would a little bit of whimsy kill you?)\n\n- After clicking “See all settings,” scroll about halfway down the page to find “Google Workspace smart features,” then click “Manage Workspace smart feature settings.”\n\n**Image Credits:** Screenshot from Gmail\n\n- Here, you’re presented with two options: one that lets you toggle off smart features in Google Workspace (like those annoying Gemini pop-ups in Google Docs), and one that applies to other smart features.\n- Some smart features can actually be useful, like when Gmail automatically makes calendar events based on flight confirmation emails that appear in your inbox. But if you don’t want those sorts of features, this where you can toggle off all other smart features.\n\nGoogle is always testing new features, so before the next time we update this article, you might encounter some other pesky AI features that you don’t need. If you want to get proactive about keeping your Google products (sort of) AI-free, or if the above fixes aren’t cutting it, you might want to try a browser extension.\n\nIn the Google Chrome web browser, you can download an extension called Bye Bye Gemini, which uses CSS to hide AI elements in products like Google Search, Gmail, YouTube, Drive, Docs, Sheets, Meet, Maps, and more. The app is free, but you can upgrade to the pro version to toggle specific features within these apps on and off.\n\n0 seconds of 31 minutes, 58 secondsVolume 0%\n\nPress shift question mark to access a list of keyboard shortcuts\n\n00:00\n\n31:58\n\n31:58\n\nThis video file cannot be played.(Error Code: 232011)\n\nTopics\n\nAI, evergreen, Google, google docs, google gemini\n\n_When you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence._\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nAmanda Silberling\n\nSenior Writer\n\nAmanda Silberling on TwitterAmanda Silberling on BlueskyAmanda Silberling on Linkedin\n\nAmanda Silberling is a senior writer at TechCrunch covering the intersection of technology and culture. She has also written for publications like Polygon, MTV, the Kenyon Review, NPR, and Business Insider. She is the co-host of Wow If True, a podcast about internet culture, with science fiction author Isabel J. Kim. Prior to joining TechCrunch, she worked as a grassroots organizer, museum educator, and film festival coordinator. She holds a B.A. in English from the University of Pennsylvania and served as a Princeton in Asia Fellow in Laos.\n\nYou can contact or verify outreach from Amanda by emailing amanda@techcrunch.com or via encrypted message at @amanda.100 on Signal.\n\nView Bio\n\n2027\n\n**San Francisco**\n\n**Get an Early Peek at the Next TechCrunch Disrupt**\n\nDisrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line.\n\n**Sign up for our waitlist**\n\n**Register Now**\n\n## Most Popular\n\n- ### Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture\n\n  - Connie Loizos\n\n- ### Elizabeth Holmes has a new legal team\n\n  - Anthony Ha\n\n- ### Google says it’s adding guardrails to prevent Gemini from weakening cryptography\n\n  - Anthony Ha\n\n- ### It’s a tough time for influencers\n\n  - Anthony Ha\n\n- ### Study finds AI chatbots abandon safe medical advice when users push back\n\n  - Anthony Ha\n\n- ### 2026 was the year AI pace-quitting became a thing\n\n  - Rebecca Bellan\n\n- ### Popular to-do app Things now works with ChatGPT and Claude\n\n  - Sarah Perez\n\nKeep reading\n\n**Image Credits:** Aisha Malik/TechCrunch /\n\nGadgets\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare\n\nAisha Malik\n\n7:43 AM PST · December 30, 2026\n\nGot some holiday cash burning a hole in your pocket? A smart ring is an investment, so choose one that suits your lifestyle and budget before you spend it. I spent several months testing two of 2026’s biggest releases: the Oura Ring 5 and the RingConn Gen 3.\n\nThere’s a lot to consider, from comfort and battery life to sleep tracking and health insights. Both rings have plenty to offer, but a few key differences could make one a better fit for you.\n\nSo, let’s get into it.\n\n## Comfort and aesthetics\n\nSmart rings are designed to be worn day and night, which makes comfort important when choosing one.\n\nWhile both the Oura Ring 5 and RingConn Gen 3 offer a comfortable and discreet fit, the Oura Ring 5 has a slight edge in comfort. Its inner surface is smooth and flush, with no protruding sensors, unlike the RingConn Gen 3. Most people might not notice the difference, but as someone who is particularly sensitive to these kinds of details, I found the Oura Ring 5 more comfortable to wear.\n\nRingConn Gen 3 (left) Oura Ring 5 (right)**Image Credits:** RingConn/Oura\n\nAnother area where Oura wins in my book is its lightweight feel and overall aesthetics. This could make it more appealing to those who want a smart ring that looks and feels more like traditional jewelry. When comparing the two side by side, the RingConn looks a little bulkier, largely because of its slightly squared-off design. The Oura, on the other hand, feels more refined thanks to its simple design that resembles a traditional band.\n\nRingConn offers a slightly wider range of sizes, from 6 to 15, compared to Oura’s 6 to 13. As for color options, both companies offer a similar selection, with finishes like gold, silver, black, and rose tones.\n\n0 seconds of 31 minutes, 58 secondsVolume 0%\n\nPress shift question mark to access a list of keyboard shortcuts\n\n00:00\n\n31:58\n\n31:58\n\nThis video file cannot be played.(Error Code: 232011)\n\n## Price\n\nThe clear winner when it comes to price is the RingConn Gen 3, which starts at $349 compared to $399 for the Oura Ring 5. Some finishes cost more, including Oura’s gold and rose options, at $499.\n\nNot only does the RingConn retail for $50 less than the Oura Ring 5, but it also doesn’t require a recurring subscription fee, unlike Oura. An Oura membership costs $6 per month, which adds more than $200 to the purchase price over three years.\n\nOura Ring 5 (left) RingConn Gen 3 (right)**Image Credits:** Aisha Malik/TechCrunch /\n\nThe RingConn also ships with a charging case, while Oura sells its charging case separately for $99. I really liked having the charging case with the RingConn because while it obviously made charging and traveling with the ring easier, it also gave me a designated place to store the ring when I wasn’t wearing it. I can’t say the same for the Oura, which I may or may not have misplaced once or twice.\n\n## Battery\n\nBattery life is another area where the RingConn Gen 3 has the edge, as it promises to last up to 14 days on a single charge with vibration alerts off (10 to 12 days with them on), compared with six to nine days for the Oura Ring 5. These numbers held up in my testing.\n\nThanks to the longer battery life, the RingConn doesn’t need to be charged nearly as often as the Oura, which is definitely a plus. As mentioned earlier, the RingConn comes with a charging case, which has enough power to provide more than 150 days of total use.\n\n**Image Credits:** RingConn /\n\nYou can get a full charge in about 90 minutes on the RingConn and 80 minutes on the Oura, so there’s not much of a difference there.\n\n## Sleep tracking\n\nBoth the Oura and RingConn track total sleep, sleep stages, sleep efficiency, wakefulness, blood oxygen levels, and overnight heart rate. However, Oura goes a little further with its sleep insights, offering more detail about things like recovery and what affects your sleep.\n\nThe Oura can show how your everyday habits and lifestyle choices affect your sleep. By logging things like caffeine, alcohol, exercise, and late-night meals, you can start to see patterns between your habits and sleep quality. I found this quite helpful in understanding my sleep a bit better.\n\n**Image Credits:** RingConn /\n\nThe Oura is the better choice if you want more in-depth sleep analysis and personalized insights to help improve your sleep. The RingConn, on the other hand, is still a solid option if you’re mainly looking for straightforward sleep tracking without all the extra insights.\n\n## Health metrics\n\nThe Oura Ring 5 and RingConn Gen 3 both track heart rate, resting heart rate, heart rate variability (HRV), blood oxygen levels, respiratory rate, skin temperature, activity, and stress. Oura goes a step further by offering a resilience score that gauges how well your body is recovering from stress and a look at your cardiovascular age.\n\nBoth rings also give you a daily score to help you gauge how ready you are for the day ahead. Both scores take factors like sleep, heart rate, and body temperature into account to give you an idea of how well your body has recovered.\n\nThey both track steps, calories burned, and workouts, but Oura gives you a little more detail about your activity with its live activity tracking feature. In addition to the basics, it tracks metrics such as pace and distance during activities like running and cycling. Plus, the Oura is better at detecting low-motion activities like Pilates.\n\n**Image Credits:** Oura /\n\nThe Oura can also provide insights into how your body reacts to GLP-1 medication and track weight and body changes in one place.\n\n## App experience\n\nThe app experiences for both the Oura Ring 5 and RingConn Gen 3 are fairly similar, but I prefer Oura’s because I found that it does a better job of presenting your health data in a polished and organized way.\n\nAlthough the RingConn app does a good job of giving you a lot of metrics at once alongside health graphs, I found it to be less intuitive than Oura’s app.\n\n**Image Credits:** RIngConn/Oura /\n\nI think Oura’s app is better suited to people who want an easy-to-digest overview of their health data and how different metrics relate to one another. RingConn’s app, on the other hand, is a better fit for those who prefer to look at measurements themselves, instead of having the app interpret the data and connect the dots for them.\n\n## Haptics\n\nOne feature that sets the RingConn Gen 3 apart from the Oura Ring 5 is the ring’s built-in vibration alerts. These can notify you when certain health readings are outside your usual range, when you’ve been sitting for too long, or when the battery is running low.\n\nWhile some people may appreciate having vibration alerts, I’m personally not a fan of them. For me, a smart ring should be a more passive way to track my health, not another device that constantly tries to get my attention like a smartphone.\n\nBut for people who want those active alerts, then the RingConn Gen 3 is for you.\n\n## Overall\n\nBoth the Oura Ring 5 and RingConn Gen 3 are worthy contenders for a spot on your finger. It all comes down to what you’re looking for in a smart ring and how much you’re willing to spend.\n\nOura Ring 5 (left) RingConn Gen 3 (right)**Image Credits:** Oura/RingConn /\n\nIf you’re looking for a more affordable smart ring with longer battery life, vibration alerts, and no recurring subscription fee, the RingConn Gen 3 is likely the better option.\n\nIf you want more in-depth health and sleep tracking, prefer a more jewelry-like design and barely-there feel, and don’t mind paying a subscription fee, the Oura Ring 5 is the better fit.\n\nTopics\n\nGadgets, Hardware, oura, ringconn\n\n_When you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence._\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\nAisha Malik\n\nConsumer News Reporter\n\nAisha Malik on TwitterAisha Malik on BlueskyAisha Malik on Linkedin\n\nAisha is a consumer news reporter at TechCrunch. Prior to joining the publication in 2021, she was a telecom reporter at MobileSyrup. Aisha holds an honours bachelor’s degree from University of Toronto and a master’s degree in journalism from Western University.\n\nYou can contact or verify outreach from Aisha by emailing aisha@techcrunch.com or via encrypted message at aisha\\_malik.01 on Signal.\n\nView Bio\n\n### Newsletters\n\nSee More\n\nSubscribe for the industry’s biggest tech news\n\nKeep reading\n\n**Image Credits:** Sandbar\n\nGadgets\n\nShare on FacebookShare on XShare on LinkedInShare on RedditShare over EmailCopy Share Link\n\n# Talk softly and carry a smart ring? Six dictation gadgets for the new year\n\nIvan Mehta\n\n11:41 AM PST · December 28, 2026\n\nDictation apps have multiplied since the second half of 2025 as more people talk to their AI assistants or reply to emails and messages by voice.\n\nSome of these users are also turning to dedicated dictation hardware that lets them speak softly and privately while using their laptops or phones. Their built-in microphones can also pick up quiet speech better than those in a phone or laptop.\n\nHere are six devices that handle dictation and more, and they come in several shapes and s",
+   "text_source": "firecrawl",
+   "images": [
+    "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800",
+    "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?w=1024",
+    "https://techcrunch.com/wp-content/uploads/2026/06/Screenshot-2026-06-17-at-5.54.32-PM.png?w=680",
+    "https://techcrunch.com/wp-content/uploads/2026/06/Screenshot-2026-06-17-at-6.02.07-PM.png?w=680",
+    "https://techcrunch.com/wp-content/uploads/2026/06/Screenshot-2026-06-17-at-6.32.09-PM.png?w=475",
+    "https://techcrunch.com/wp-content/uploads/2024/05/AS-headshot-2026-5-e1784563584242.jpg?w=150",
+    "https://techcrunch.com/wp-content/uploads/2026/12/oura-ringconn.jpg?w=1024",
+    "https://techcrunch.com/wp-content/uploads/2026/12/download.jpeg?w=680",
+    "https://techcrunch.com/wp-content/uploads/2026/12/download-2.jpeg?w=680",
+    "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-21-at-4.16.15-PM.png?w=680",
+    "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-21-at-4.18.57-PM.png?w=680",
+    "https://techcrunch.com/wp-content/uploads/2026/12/Oura_Ring_5_Live_Activity-1.webp?w=680"
+   ],
+   "videos": [],
+   "keywords": [
+    "AI",
+    "Google",
+    "Docs"
+   ],
+   "searches": [
+    "ai google docs",
+    "gemini ai google docs",
+    "claude ai google docs",
+    "google docs ai assistant",
+    "ai detector google docs",
+    "google docs ai video generator"
+   ]
+  },
+  {
+   "id": "googlegeminihydrogencarbonaicodetheftfbi",
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "published": "2026-12-30T14:28:47+00:00",
+   "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+   "score": 4.75,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "text": "# Google’s Gemini AI code breach is being investigated by the FBI\n\nHackers obtained copies of Gemini 4 Hydrogen and Carbon model codes, but the extent of what was stolen remains unclear.﻿\n\nHackers obtained copies of Gemini 4 Hydrogen and Carbon model codes, but the extent of what was stolen remains unclear.﻿\n\nbyJess Weatherbed\n\nDec 30, 2026, 9:28 AM EST\n\n7Comments (All New)\n\nImage: The Verge\n\n[](https://www.theverge.com/authors/jess-weatherbed)\n\nJess Weatherbedis a news writer focused on creative industries, computing, and internet culture. Jess started her career at TechRadar, covering news and hardware reviews.\n\nTrinity Player\n\nListen now\n\nListen to this article now\n\n3 min listen\n\n**Powered by** Trinity Audio\n\nEnglishDeutschFrançaisEspañol中文Italiano\n\n1.0x\n\n0.50.60.70.80.91.01.11.21.31.41.51.61.71.81.92.0\n\nThe FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing “a person familiar with the matter,” the _Financial Times_ reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed.\n\nIn the absence of detailed information on what was stolen, speculation has spread on X and Reddit that the hack could be as serious as the theft of Gemini model weights. Weights, the numerical parameters that determine how AI models achieve their outputs, would be highly valuable and create a major security risk far beyond Google in the hands of an attacker. Google didn’t respond to _The Verge_’s request for comment on exactly what was taken. The company described the attack as “material cybersecurity incidents” in its SEC filing.\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\nThe attack took place on December 24th and 25th, according to a blog post published by Google yesterday, with the company reporting “a cyber intrusion into a standalone cloud testing environment hosting Gemini models.” Google said that “copies of code” from its Gemini 4 Hydrogen and Gemini 4 Carbon models were obtained by the infiltrator by exploiting a vulnerability using Google employee credentials. The company says it’s working with law enforcement to identify the hacker.\n\n“Our security teams blocked the attacker’s access to the testing environment. There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data,” Google said in the attack disclosure. “We have seen no indication that the perpetrator accessed our other models — including our unreleased, next-generation offerings.”\n\nGemini 4 Hydrogen and Carbon were both released in November 2026. While Gemini Hydrogen is pitched as a workhorse AI model for Search and everyday tasks, Google says that Gemini Carbon provides its “strongest cybersecurity capabilities to date.”\n\n“More broadly, we have seen a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies,” Google said in the disclosure blog. “Countering fast-moving adversaries targeting leading AI companies requires collective defense. We’ll keep doing our part by sharing threat intelligence, coordinating with partners, restricting misuse, strengthening our defenses, and helping to raise the bar across the industry.”\n\n7 Comments\n\n**Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates.\n\n- Jess Weatherbed\n\n## Most Popular\n\nMost Popular\n\n1. Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work\n\n2. Claude’s office suite is a logical step toward workplace slopification\n\n3. Anthropic removes Claude feature that silently scanned your devices\n\n4. Wooting’s 100HE is its next full-size keyboard, coming in 2027\n\n5. PlayStation has been training AI on your personal data for months\n\nAdvertiser Content From\\\n\\\n\\\n\\\nThis is the title for the native ad\\\n\\",
+   "text_source": "firecrawl",
+   "images": [
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/author_profile_images/195820/JESSICA_WEATHERBED.0.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96",
+    "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
    ],
    "videos": [],
    "keywords": [
     "Gemini",
-    "IA"
+    "AI",
+    "FBI"
    ],
    "searches": []
   },
   {
-   "id": "tebookgamerde17maislevedomundocomrtx5060",
-   "title": "LG anuncia notebook gamer de 17\" mais leve do mundo com RTX 5060",
+   "id": "dodlsscomupscalingporiaegeracaodequadros",
+   "title": "Moore Threads lança MTAGR, rival chinês do DLSS com upscaling por IA e geração de quadros",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/notebook/lg-anuncia-notebook-gamer-de-17-mais-leve-do-mundo-com-rtx-5060/",
-   "published": "2026-12-29T18:32:00+00:00",
-   "summary": "LG anuncia notebook gamer de 17\" mais leve do mundo com RTX 5060 O mercado de notebooks tem recebido modelos incrivelmente leves já há alguns anos; o ASUS Zenbook A14 chegou pesando menos de 1 kg em 2025, por exemplo. Agora, até mesmo modelos com tela consideravelmente maiores, como 17 polegadas , também já se aproximam dessa marca, como o novo LG Gram Pro 17 , um modelo grande e com uma RTX 5060 ",
-   "score": 4.55,
+   "url": "https://canaltech.com.br/hardware/moore-threads-lanca-mtagr-rival-chines-do-dlss-com-upscaling-por-ia-e-geracao-de-quadros/",
+   "published": "2026-12-30T12:37:00+00:00",
+   "summary": "Moore Threads lança MTAGR, rival chinês do DLSS com upscaling por IA e geração de quadros O cenário de games depende muito da geração de quadros e do upscaling para rodar os jogos mais pesados com Ray/Path Tracing e resoluções altas, algo que ganhou força até nos consoles da atual geração. Além das tradicionais soluções das três grandes players, a China agora chega oferecendo essas tecnologias por",
+   "score": 4.63,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/uqv09Nr88DI9GYs_u2L30Lh4aBY=/1200x675/smart/filters:format(webp):quality(85)/0d6cda13-2127-403b-8a09-e5bb6e0c6207.jpg",
-   "text": "LG anuncia notebook gamer de 17\" mais leve do mundo com RTX 5060 O mercado de notebooks tem recebido modelos incrivelmente leves já há alguns anos; o ASUS Zenbook A14 chegou pesando menos de 1 kg em 2025, por exemplo. Agora, até mesmo modelos com tela consideravelmente maiores, como 17 polegadas , também já se aproximam dessa marca, como o novo LG Gram Pro 17 , um modelo grande e com uma RTX 5060 embarcada, pesando cerca de 1,5 kg . Mais especificamente com 1.570 gramas , uma redução de 169 gramas em relação aos 1.739 g da edição de 2026, o LG Gram Pro 17 será o grande destaque da fabricante na CES 2027. O segredo para combinar tela grande, GPU dedicada GeForce RTX 5060 e uma bateria de 90 Wh em um chassi tão leve é o uso do Aerominum refinado . Inspirado em materiais aeroespaciais, o composto entrega 56% mais resistência que o alumínio 5052 comum e aproximadamente 135% mais resistência a riscos em comparação com ligas de magnésio. Voltado tanto para criadores de conteúdo quanto para jogos, o modelo manteve o tamanho da tela de 17 polegadas, mas deu um salto na resolução: agora o painel sensível ao toque IPS entrega 2.880 x 1.800 pixels (WQXGA+) , superando os 2.560 x 1.600 da geração anterior. A tela conta ainda com acabamento antirreflexo, suporte a taxa de atualização variável (VRR) e 99% de cobertura da gama DCI-P3, enquanto o resfriamento fica por conta de um sistema com duas ventoinhas. Linha renovada com foco em IA local e segurança Além da versão com placa de vídeo dedicada, a LG levará à feira o LG Gram Pro 17 equipado apenas com processador Intel Core Ultra, o LG Gram Pro 16 (com opções de CPUs Intel ou AMD, tela OLED de 500 nits, 12,9 mm de espessura e cerca de 1.199 g) e o LG Gram Pro 14 , que pesa nada menos que 950 gramas mesmo trazendo painel OLED, bateria de 71 Wh e sistema de resfriamento duplo. A nova geração também traz um pacote mais amplo de inteligência artificial e segurança liderado pelo agente LG gram Claw, além do AI gram chat On-Device e do gram Note, que priorizam o processamento local no próprio notebook para economizar tokens e proteger a privacidade. Na parte de segurança física e digital, o Monitoring Mode envia alertas ao celular se o cabo de energia for desconectado ou o aparelho for movido; o Secure Lock permite bloquear ou apagar dados remotamente, e o obturador da webcam fecha automaticamente junto com a tampa. Além da LG, diferentes marcas têm revelado os seus produtos antes da CES 2027, entre elas a ASRock, que terá na feira várias placas-mãe Z990 , coolers, monitores e mais.",
-   "text_source": "rss",
+   "image": "https://tl.ctcdn.com.br/GlYFNyWv_ZeymIVaSxaJhIKg2BM=/1200x675/smart/filters:format(webp):quality(85)/3a91bb3d-d9af-49bf-be58-316259eb57b5.jpg",
+   "text": "Home\n\nNotícias\n\nTudo sobre Hardware\n\n# Moore Threads lança MTAGR, rival chinês do DLSS com upscaling por IA e geração de quadros\n\nPor Raphael Giannotti \\| 30/12/2026 às 09:37\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctup/ \"CTUP\")\n\n:quality(85)/3a91bb3d-d9af-49bf-be58-316259eb57b5.jpg)Moore Threads/Reprodução\n\nO cenário de games depende muito da geração de quadros e do upscaling para rodar os jogos mais pesados com Ray/Path Tracing e resoluções altas, algo que ganhou força até nos consoles da atual geração. Além das tradicionais soluções das três grandes players, **a China agora chega oferecendo essas tecnologias por IA, mas apenas para as placas de vídeo Moore Threads**.\n\nContinua após a publicidade\n\nBatizada de **MTAGR**, a tecnologia de renderização assistida por inteligência artificial foi detalhada pela fabricante chinesa durante sua conferência de desenvolvedores em Pequim, realizada em 29 de dezembro de 2026, junto ao anúncio da **placa de vídeo MTT S180**. Anunciada inicialmente em dezembro de 2025 como parte da arquitetura de GPUs Huagang, a solução MTAGR 1.0 agora combina **super-resolução por IA**, renderizando o jogo em resolução interna menor para reconstruí-lo na resolução final, com **geração de quadros intermediários** para elevar a taxa de quadros exibida.\n\n## Comparação com o DLSS 4.5\n\nO destaque da apresentação ficou por conta de uma comparação direta de qualidade de imagem contra o NVIDIA DLSS 4.5, exibindo um trecho de um corredor abandonado ampliado em 3x. Avaliada pela métrica PSNR, que mede matematicamente a proximidade entre a imagem reconstruída e a referência, **a tecnologia da Moore Threads atingiu 38,33 dB, contra 35,89 dB do DLSS no Preset K**.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nApesar do número favorável em uma cena estática, a própria métrica PSNR tem limitações para avaliar a qualidade percebida em movimento, estabilidade temporal e ghosting durante a jogatina. Além disso, o Preset K da NVIDIA utilizado na comparação continua sendo o modelo recomendado para modos padrão, mas não representa os modelos mais recentes de reconstrução da empresa, o que impede saber como o MTAGR se sai frente às versões mais avançadas do concorrente.\n\nSegundo a Moore Threads, SDK unificado com suporte à sua plataforma proprietária MUSA foi desenvolvido, além das APIs Direct3D 12 e Vulkan, **compatível tanto com Windows quanto com Linux**. A empresa também planeja disponibilizar plugins para as principais engines 3D e promete colaboração em código aberto com desenvolvedores, embora os detalhes sobre licenciamento e quais componentes terão o código liberado ainda não estejam claros.\n\nPor enquanto, não há uma lista de jogos compatíveis nem testes de desempenho detalhando ganhos reais em FPS, estabilidade de quadros ou impacto na latência de entrada. Também segue em aberto se o recurso terá retrocompatibilidade com placas anteriores da marca, como a MTT S80, que enfrentou dificuldades até mesmo contra gráficos integrados Radeon em diversos jogos.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/uqv09Nr88DI9GYs_u2L30Lh4aBY=/1200x675/smart/filters:format(webp):quality(85)/0d6cda13-2127-403b-8a09-e5bb6e0c6207.jpg",
-    "https://tl.ctcdn.com.br/zDq1drVTDUuhWMCptPdQS7jq3yU=/0x0/filters:format(webp):quality(85)/08efde92-5107-4591-92cf-e221731a8b16.jpg"
+    "https://tl.ctcdn.com.br/GlYFNyWv_ZeymIVaSxaJhIKg2BM=/1200x675/smart/filters:format(webp):quality(85)/3a91bb3d-d9af-49bf-be58-316259eb57b5.jpg",
+    "https://tl.ctcdn.com.br/BQ8JXk5xMZFP3uPXLvoq-Pi6mn0=/216x0/e6220043-ae7b-4bbe-b486-19e4ce1b8dc1.png",
+    "https://tl.ctcdn.com.br/rEmUMazocO2RheqINJrUuCLFxVk=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "17",
-    "RTX",
-    "5060"
+    "Threads",
+    "MTAGR",
+    "DLSS"
+   ],
+   "searches": []
+  },
+  {
+   "id": "glenonataleroubamcodigodemodelosdogemini",
+   "title": "Hackers invadem Google no Natal e roubam código de modelos do Gemini",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/inteligencia-artificial/hackers-invadem-google-no-natal-e-roubam-codigo-de-modelos-do-gemini/",
+   "published": "2026-12-30T12:26:00+00:00",
+   "summary": "Hackers invadem Google no Natal e roubam código de modelos do Gemini O Google confirmou nesta terça-feira (29) que sofreu um ataque hacker durante o Natal que resultou no roubo de códigos de dois modelos de inteligência artificial (IA) da família Gemini . A invasão ocorreu nos dias 24 e 25 de dezembro em um ambiente isolado de testes na nuvem. Segundo a empresa, o invasor explorou uma vulnerabilid",
+   "score": 4.62,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/DZHsZtYhJh25bI6TF3kHHFGYZwE=/1200x675/smart/filters:format(webp):quality(85)/7959b5fa-bef0-473c-a9b3-6662703746f4.jpg",
+   "text": "Hackers invadem Google no Natal e roubam código de modelos do Gemini O Google confirmou nesta terça-feira (29) que sofreu um ataque hacker durante o Natal que resultou no roubo de códigos de dois modelos de inteligência artificial (IA) da família Gemini . A invasão ocorreu nos dias 24 e 25 de dezembro em um ambiente isolado de testes na nuvem. Segundo a empresa, o invasor explorou uma vulnerabilidade envolvendo a credencial de um funcionário para obter cópias de códigos do Gemini 4 Hydrogen e do Gemini 4 Carbon. “Não há sinais de adulteração dos modelos, envolvimento de funcionários ou acesso não autorizado a dados de clientes, usuários ou de treinamento”, afirmou Heather Adkins, vice-presidente de Engenharia de Segurança do Google, em comunicado. A executiva também informou que não há indícios de que o responsável pelo ataque tenha acessado outros modelos da companhia, incluindo as próximas gerações de IAs que ainda não foram lançadas. O que o hacker roubou do Google? O Google não detalhou quais informações foram roubadas durante a invasão ou se o hacker conseguiu obter o código-fonte completo dos dois modelos de IA. Em entrevista ao jornal britânico The Guardian , Heidy Khlaaf, cientista-chefe do instituto de pesquisa AI Now, explicou que a falta de informações dificulta a avaliação dos riscos do ataque. Segundo a especialista, as cópias podem incluir os pesos dos modelos , parâmetros numéricos que influenciam a forma como a inteligência artificial processa informações e gera respostas. Outra possibilidade é que o invasor tenha obtido os códigos utilizados para treinar ou realizar ajustes nos modelos. Nesse segundo cenário, o hacker poderia ter tido acesso à propriedade intelectual do Google e descobrir como a empresa desenvolve e treina suas IAs mais avançadas, segundo Khlaaf. Google investiga ataque durante o Natal O Google informou que suas equipes de segurança bloquearam o acesso do invasor ao ambiente de testes e que os produtos e as operações da companhia continuam funcionando normalmente. “Estamos trabalhando com as autoridades policiais para investigar o incidente e identificar o invasor”, afirmou Adkins. A executiva também revelou que a companhia identificou diversas tentativas de roubar códigos e reproduzir o comportamento de modelos de inteligência artificial do Google e de outras empresas do setor. Para combater esses ataques, a companhia utiliza sistemas automatizados de detecção de ameaças e mecanismos que permitem aplicar restrições rapidamente às contas envolvidas. Veja também no Canaltech: 5 tarefas pesadas que o novo Gemini 4 Carbon faz e nenhuma outra IA consegue",
+   "text_source": "rss",
+   "images": [
+    "https://tl.ctcdn.com.br/DZHsZtYhJh25bI6TF3kHHFGYZwE=/1200x675/smart/filters:format(webp):quality(85)/7959b5fa-bef0-473c-a9b3-6662703746f4.jpg",
+    "https://tl.ctcdn.com.br/Kqxmh8lWCW2Pao3Whaq5dzDcnDQ=/0x0/filters:format(webp):quality(85)/4845c3b7-001f-4a19-80cf-a85800ba9047.webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Google",
+    "Natal",
+    "Gemini"
+   ],
+   "searches": []
+  },
+  {
+   "id": "decodigodedoismodelosdeiadogoogledizsite",
+   "title": "FBI investiga roubo de código de dois modelos de IA do Google, diz site",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/30/seguranca/fbi-investiga-roubo-de-codigo-de-dois-modelos-de-ia-do-google-diz-site/",
+   "published": "2026-12-30T17:06:45+00:00",
+   "summary": "O órgão estadunidense, por sua vez, não confirmou nem negou a existência de uma investigação O post FBI investiga roubo de código de dois modelos de IA do Google, diz site apareceu primeiro em Olhar Digital .",
+   "score": 4.31,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/gemini-1-1024x575.jpg",
+   "text": "O Departamento Federal de Investigação dos Estados Unidos ( FBI , na sigla em inglês) está investigando um ataque cibernético que resultou no roubo de código-fonte de dois modelos de inteligência artificial (IA) do Google. A informação foi divulgada pelo Financial Times nesta quarta-feira (30). A invasão atingiu versões dos modelos Gemini 4 Hydrogen e Gemini 4 Carbon durante o período de Natal. Segundo o Google , o responsável explorou uma vulnerabilidade envolvendo credenciais de um funcionário para acessar um ambiente isolado de testes na nuvem, onde os sistemas estavam hospedados. A empresa informou que está colaborando com as autoridades para investigar o episódio e identificar o invasor. O FBI, por sua vez, não confirmou nem negou a existência de uma investigação. Como aconteceu o ataque contra o Google? De acordo com um comunicado publicado pelo Google, a invasão ocorreu nos dias 24 e 25 de dezembro de 2026. O responsável conseguiu entrar em um ambiente independente de testes na nuvem que armazenava modelos Gemini; A vulnerabilidade explorada envolvia credenciais de um funcionário da companhia. Com o acesso, o invasor conseguiu copiar códigos de versões dos modelos Gemini 4 Hydrogen e Gemini 4 Carbon; As equipes de segurança do Google conseguiram bloquear o acesso indevido. A companhia afirmou que não encontrou sinais de envolvimento de funcionários, alterações nos modelos ou acesso não autorizado a dados de clientes, usuários ou treinamento; Também não foram identificadas evidências de que o invasor tenha alcançado outros modelos da empresa, incluindo versões de próxima geração que ainda não foram lançadas. Leia mais: Seis países registram ataques cibernéticos em sequência no Natal Hackers da Coreia do Norte usaram ChatGPT e Gemini em golpes com criptomoedas Apagões de 2026 mostram por que a internet é mais frágil do que parece Responsável conseguiu entrar em um ambiente independente de testes na nuvem que armazenava modelos Gemini – Imagem: FotoField/Shutterstock O que pode acontecer com os modelos Gemini? Ainda não está claro qual foi a extensão do material levado durante a invasão. Um dos principais pontos de atenção é a possibilidade de que o invasor também tenha obtido os chamados pesos dos modelos. Esses parâmetros numéricos são resultado do treinamento de um sistema de IA e ajudam a determinar como ele processa informações e produz respostas. Com acesso aos pesos, seria possível executar uma cópia do modelo fora da infraestrutura do Google. Isso também poderia permitir que terceiros operassem o sistema sem as mesmas restrições e mecanismos de segurança aplicados pela companhia. O Google, porém, não confirmou que esses dados tenham sido comprometidos. Até o momento, a empresa mencionou apenas o roubo de cópias do código dos modelos. Uma pessoa familiarizada com a investigação ouvida pelo Financial Times afirmou que reconstruir qualquer um dos sistemas apenas com o código roubado seria difícil. A preocupação maior está justamente na possibilidade de acesso aos pesos. Google diz que tentativas de roubo de IA estão aumentando O episódio ocorre em meio a uma série de tentativas de acessar, copiar ou reproduzir tecnologias de IA desenvolvidas pelo Google e por outras empresas do setor. A companhia afirmou que tem observado adversários cada vez mais rápidos e preparados para atacar organizações que desenvolvem modelos avançados de IA. Entre as ameaças está a destilação, técnica que permite treinar um modelo usando as respostas produzidas por outro sistema. Dependendo da abordagem, isso pode ajudar terceiros a reproduzir parte das capacidades de uma tecnologia sem precisar desenvolver tudo do zero. O Google afirmou que utiliza diferentes camadas de proteção para enfrentar essas tentativas, incluindo mecanismos automatizados de detecção e controles de segurança de contas. A controladora Alphabet também comunicou o incidente à SEC (Comissão de Valores Mobiliários dos Estados Unidos), classificando-o como um evento relevante de cibersegurança. Apesar do roubo, a empresa declarou que seus produtos e operações continuam funcionando normalmente. O post FBI investiga roubo de código de dois modelos de IA do Google, diz site apareceu primeiro em Olhar Digital .",
+   "text_source": "rss",
+   "images": [
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/gemini-1-1024x575.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "IA",
+    "Google"
+   ],
+   "searches": []
+  },
+  {
+   "id": "alcombr20261230proretrospectivaapple2026",
+   "title": "Pelo Retrovisor 2026: Apple troca de CEO, lança iPhone dobrável e reajusta preços",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/30/pro/retrospectiva-apple-2026/",
+   "published": "2026-12-30T15:49:06+00:00",
+   "summary": "John Ternus assumiu o lugar de Tim Cook em setembro; empresa teve receita recorde, mas alertou para o custo das memórias O post Pelo Retrovisor 2026: Apple troca de CEO, lança iPhone dobrável e reajusta preços apareceu primeiro em Olhar Digital .",
+   "score": 4.23,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "",
+   "text": "A Apple passou em 2026 pela primeira troca de comando em 15 anos. Tim Cook deixou o cargo de CEO em 1º de setembro e foi sucedido por John Ternus, até então responsável pela engenharia de hardware. Oito dias depois, o novo executivo apresentou o iPhone Duo, primeiro celular dobrável da marca. Apple em 2026, mês a mês 12 de janeiro Gemini Siri terá modelos do Google A Apple confirma o uso do Gemini nos novos recursos de inteligência artificial da assistente. Fonte: 9to5Google 26 de janeiro AirTag Segunda geração do rastreador Novo modelo mantém o desenho original e melhora a localização precisa. Fonte: Everything Apple Março Neo MacBook de entrada O MacBook Neo lidera uma leva de lançamentos que inclui o iPhone 17e e novos iPad Air e MacBook Air. Fonte: Everything Apple 20 de abril CEO Sucessão é anunciada John Ternus é escolhido para substituir Tim Cook a partir de setembro. Fonte: The Guardian Junho Preços Produtos ficam mais caros Reajuste ocorre após a empresa sinalizar dificuldades com o fornecimento de memórias e outros componentes. Fonte: CNBC 1º de setembro 15 anos Fim da gestão Tim Cook Ternus assume como CEO. Cook passa a presidente executivo do conselho. Fonte: Invezz 9 de setembro US$ 1.999 iPhone Duo é apresentado Primeiro dobrável da Apple é mostrado ao lado do iPhone 18 Pro e do Apple Watch Series 12. Fonte: CNBC Setembro iOS 27 Nova Siri é lançada Assistente passa a usar contexto pessoal e a reconhecer o que está na tela. Fonte: Everything Apple Outubro Touch MacBook Pro ganha tela sensível ao toque Versão redesenhada é anunciada com novos iMac e iPad mini. Fonte: Everything Apple 2 de novembro US$ 479 bi Ano fiscal recorde No primeiro balanço de Ternus, a Apple também alerta para o aumento no custo das memórias. Fonte: Apple/SEC Uma sucessão planejada A mudança foi anunciada em abril, com aprovação unânime do conselho. Cook permaneceu no cargo durante o verão do hemisfério norte e, na sequência, tornou-se presidente executivo do conselho. Siri com tecnologia do Google Em 12 de janeiro, a Apple confirmou que modelos Gemini, do Google, sustentariam os novos recursos da Siri. A assistente reformulada chegou em setembro, com o iOS 27, cerca de dois anos após a apresentação original. A versão passou a considerar o contexto pessoal do usuário e o conteúdo exibido na tela. Do MacBook Neo ao iPhone Duo O calendário de lançamentos começou com a segunda geração da AirTag, em janeiro, e ganhou volume em março, com o MacBook Neo, notebook de entrada, e o iPhone 17e. Em 9 de setembro, a empresa mostrou o iPhone Duo, com preço inicial de US$ 1.999 nos Estados Unidos, e a linha iPhone 18 Pro, US$ 100 mais cara do que a anterior. Em outubro, foi a vez de um MacBook Pro com tela sensível ao toque. Preços e memória A escassez global de memórias marcou a segunda metade do ano. A Apple elevou os preços de seus produtos em junho e fez novos reajustes em setembro. Em novembro, Ternus classificou a situação como “sem precedentes” e afirmou esperar custos ainda maiores no fim do ano. O que fica para 2027 O ano fiscal encerrado em setembro teve receita recorde de US$ 479 bilhões. No último trimestre do período, as vendas subiram 12%, para US$ 114,5 bilhões, e as do iPhone avançaram 17%. A projeção de margem bruta para o trimestre seguinte, entre 45% e 46%, ficou abaixo do esperado por analistas. A oferta limitada do iPhone Duo, com entregas já previstas para 2027, também segue em aberto. O post Pelo Retrovisor 2026: Apple troca de CEO, lança iPhone dobrável e reajusta preços apareceu primeiro em Olhar Digital .",
+   "text_source": "rss",
+   "images": [],
+   "videos": [],
+   "keywords": [
+    "Retrovisor",
+    "2026",
+    "Apple"
+   ],
+   "searches": []
+  },
+  {
+   "id": "lcombr20261230proretrospectivaamazon2026",
+   "title": "Pelo Retrovisor 2026: Amazon corta 16 mil vagas, investe na OpenAI e acelera na nuvem",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/30/pro/retrospectiva-amazon-2026/",
+   "published": "2026-12-30T15:44:56+00:00",
+   "summary": "Ano teve aporte de US$ 50 bilhões na criadora do ChatGPT, compra da Globalstar e o maior crescimento da AWS em quase cinco anos O post Pelo Retrovisor 2026: Amazon corta 16 mil vagas, investe na OpenAI e acelera na nuvem apareceu primeiro em Olhar Digital .",
+   "score": 4.23,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "",
+   "text": "A Amazon começou 2026 com uma demissão em massa e terminou com a maior margem operacional de sua história. Entre um ponto e outro, a companhia investiu US$ 50 bilhões na OpenAI, anunciou a compra da operadora de satélites Globalstar e elevou a US$ 220 bilhões a previsão de investimentos no ano. Amazon em 2026, mês a mês 28 de janeiro 16 mil Corte de cargos corporativos É a segunda demissão em massa em três meses. Com a rodada de outubro de 2025, o total chega a cerca de 30 mil vagas. Fonte: Revelio Labs 5 de fevereiro US$ 200 bi Previsão de investimento recorde Projeção para 2026 supera em mais de 50% os US$ 131 bilhões aplicados em 2025. Fonte: GPUsmith 27 de fevereiro US$ 50 bi Parceria com a OpenAI Acordo inclui investimento, infraestrutura de nuvem e uso de chips Trainium. Fonte: TenQ 14 de abril US$ 11,6 bi Acordo para comprar a Globalstar A operadora de satélites deve ser integrada ao Amazon Leo, com conclusão prevista para 2027. Fonte: CNBC 13 de maio Alexa Rufus sai de cena O assistente de compras é aposentado e dá lugar ao Alexa for Shopping. Fonte: Aiera 22 de julho AGI Demissões na área de IA Cortes atingem equipes de customização e pós-treinamento de modelos da divisão de inteligência artificial geral. Fonte: Tech Times 30 de julho US$ 220 bi Previsão de gastos aumenta Andy Jassy cita a alta no preço das memórias. A AWS cresce 37% no segundo trimestre. Fonte: CNBC 31 de agosto FTC Ação sobre preços de anúncios Agência e 22 estados acusam a Amazon de cobrar acréscimos não informados de anunciantes. A empresa contesta. Fonte: FTC 29 de outubro +39,3% AWS tem maior avanço em quase cinco anos Receita da nuvem soma US$ 46 bilhões no trimestre. A margem operacional do grupo, de 13,9%, é a maior já registrada. Fonte: Amazon 1º de dezembro Ergo Modelo aberto e novos cortes No dia em que a AWS apresenta o Ergo no re:Invent, a empresa demite em áreas como RH e Kindle. Fonte: CX Magazine Demissões do início ao fim do ano Em 28 de janeiro, a empresa confirmou o corte de 16 mil cargos corporativos. Somadas às 14 mil demissões de outubro de 2025, foram cerca de 30 mil vagas eliminadas em três meses, o equivalente a aproximadamente 10% da força de trabalho corporativa. A justificativa foi a redução de camadas de gestão e de burocracia. Houve novas rodadas menores. Em julho, os cortes atingiram a divisão de inteligência artificial geral, responsável pelos modelos Nova. Em 1º de dezembro, durante o re:Invent, evento anual da AWS, a companhia demitiu funcionários de áreas como recursos humanos e Kindle. Segundo a Reuters, foram menos de mil pessoas. Aliança com a OpenAI Em 27 de fevereiro, Amazon e OpenAI anunciaram uma parceria de vários anos, com investimento de até US$ 50 bilhões e compromisso de uso dos chips Trainium. O valor foi integralmente aportado até setembro. No mesmo período, a empresa colocou mais US$ 10 bilhões na Anthropic, concorrente da OpenAI da qual já era investidora. Satélites e assistente de compras Em abril, a Amazon fechou acordo para comprar a Globalstar, em negócio avaliado em cerca de US$ 11,6 bilhões. A operação deve reforçar o Amazon Leo, serviço de internet via satélite do grupo, e tem conclusão prevista para 2027. Em maio, o assistente Rufus foi substituído pelo Alexa for Shopping. Processo sobre preços de anúncios Em 31 de agosto, a FTC, agência de defesa da concorrência e do consumidor dos EUA, e 22 estados processaram a Amazon. A ação acusa a empresa de inflar, sem avisar os anunciantes, os preços cobrados em leilões de publicidade em sua loja. A Amazon contesta o processo. AWS acelera, e a conta sobe A AWS cresceu 39,3% no terceiro trimestre, para US$ 46 bilhões, o ritmo mais forte em quase cinco anos. A receita total da Amazon chegou a US$ 201,9 bilhões, alta de 12%. A previsão de investimentos, de US$ 200 bilhões em fevereiro, foi revista para US$ 220 bilhões em julho. O CEO Andy Jassy atribuiu o aumento ao encarecimento das memórias. O que fica para 2027 No re:Invent, a empresa apresentou o Ergo, seu primeiro modelo de IA de pesos abertos. Para 2027, prevê lançar o chip Trainium4 e começar a vender a linha Trainium para uso fora de seus próprios data centers. Em 29 de março, está previsto o início do julgamento de outra ação da FTC, aberta em 2023, que acusa a companhia de práticas anticompetitivas. O post Pelo Retrovisor 2026: Amazon corta 16 mil vagas, investe na OpenAI e acelera na nuvem apareceu primeiro em Olhar Digital .",
+   "text_source": "rss",
+   "images": [],
+   "videos": [],
+   "keywords": [
+    "Retrovisor",
+    "2026",
+    "Amazon"
    ],
    "searches": []
   }
