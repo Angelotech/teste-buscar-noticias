@@ -1,51 +1,51 @@
 {
- "generated_at": "2026-12-30T18:32:59.826955+00:00",
+ "generated_at": "2026-12-31T01:26:41.150180+00:00",
  "trends": [
   {
-   "term": "fogo",
-   "traffic": 500
-  },
-  {
-   "term": "elina svitolina",
+   "term": "suns x 76ers",
    "traffic": 200
   },
   {
-   "term": "alex telles",
+   "term": "jazz x knicks",
    "traffic": 200
   },
   {
-   "term": "lima duarte",
-   "traffic": 200
-  },
-  {
-   "term": "final fantasy tactics",
+   "term": "luana piovani",
    "traffic": 100
   },
   {
-   "term": "kim jong-un",
-   "traffic": 500
+   "term": "loteria da caixa",
+   "traffic": 200
   },
   {
-   "term": "santa catarina",
-   "traffic": 1000
-  },
-  {
-   "term": "binance",
+   "term": "toronto raptors",
    "traffic": 100
   },
   {
-   "term": "lucas moura",
-   "traffic": 500
+   "term": "terror",
+   "traffic": 200
   },
   {
-   "term": "forças armadas de cuba",
-   "traffic": 500
+   "term": "laura cardoso",
+   "traffic": 200
+  },
+  {
+   "term": "amuzu",
+   "traffic": 200
+  },
+  {
+   "term": "lotomania 3017",
+   "traffic": 2000
+  },
+  {
+   "term": "escudo das américas",
+   "traffic": 100
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 325,
-  "used_today": 7,
+  "used": 328,
+  "used_today": 10,
   "daily_allowance": 241
  },
  "sources": [
@@ -64,13 +64,13 @@
   {
    "name": "TecMundo",
    "feed": "https://rss.tecmundo.com.br/feed",
-   "count": 1,
-   "ok": true
+   "count": 0,
+   "ok": false
   },
   {
    "name": "The Verge",
    "feed": "https://www.theverge.com/rss/index.xml",
-   "count": 8,
+   "count": 7,
    "ok": true
   },
   {
@@ -88,7 +88,7 @@
   {
    "name": "Popsci",
    "feed": "https://www.popsci.com/feed/",
-   "count": 13,
+   "count": 15,
    "ok": true
   },
   {
@@ -106,7 +106,7 @@
   {
    "name": "Techcrunch",
    "feed": "https://techcrunch.com/feed/",
-   "count": 20,
+   "count": 15,
    "ok": true
   },
   {
@@ -155,24 +155,19 @@
    "url": "https://canaltech.com.br/seguranca/incidentes-ciberneticos-marcantes-2026/",
    "published": "2026-12-30T18:30:04+00:00",
    "summary": "7 incidentes cibernéticos que marcaram 2026 Hackers conseguiram roubar US$ 6,3 bilhões em criptomoedas, invadir sistemas do governo dos Estados Unidos e até descongelar alimentos em supermercados europeus em 2026. No Brasil, criminosos também tiveram acesso a dados pessoais de milhões de consumidores e provocaram a suspensão temporária do Pix em um dos maiores bancos do país. O ano também foi marc",
-   "score": 16.4,
+   "score": 9.97,
    "why": [
     "3 sites cobrindo",
-    "Em alta no Google: binance",
     "Tema de alto interesse"
    ],
    "also_in": [
     {
      "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/30/pro/retrospectiva-2026-big-techs/"
+     "url": "https://olhardigital.com.br/2026/12/30/seguranca/italia-registra-aumento-de-dez-vezes-em-incidentes-ciberneticos-contra-empresas/"
     },
     {
      "source": "Forbes",
      "url": "https://forbes.com.br/forbes-tech/2026/12/relembre-as-tendencias-de-inteligencia-artificial-que-marcaram-2026/"
-    },
-    {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/forbes-wsb/2026/12/10-acontecimentos-que-marcaram-o-bourbon-nos-eua-em-2026-e-o-que-esperar-de-2027/"
     }
    ],
    "image": "https://tl.ctcdn.com.br/gGPilgPlb-Wfx7RYF04HKSVnvgc=/1200x675/smart/filters:format(webp):quality(85)/53dee3d4-b2d5-4dfe-bfa7-5f05e7056eab.png",
@@ -189,11 +184,11 @@
    ],
    "searches": [
     "2026",
+    "2026 rewind",
     "2026 music",
     "2026 songs",
-    "2026 world cup song",
     "2026 funk",
-    "2026 mc tuto"
+    "2026 world cup song"
    ]
   },
   {
@@ -203,7 +198,7 @@
    "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
    "published": "2026-12-29T12:00:15+00:00",
    "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
-   "score": 10.09,
+   "score": 9.66,
    "why": [
     "4 sites cobrindo"
    ],
@@ -258,30 +253,63 @@
    "searches": []
   },
   {
-   "id": "naltechcombrgamespioresjogoslancados2026",
-   "title": "10 piores jogos lançados em 2026",
+   "id": "mbrgameslancamentosjogosnovosjaneiro2027",
+   "title": "Stranger Than Heaven, Until Dawn 2 e os lançamentos de jogos em janeiro de 2027",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/games/piores-jogos-lancados-2026/",
-   "published": "2026-12-30T17:00:04+00:00",
-   "summary": "10 piores jogos lançados em 2026 O ano de 2026 foi especialmente dedicado a jogos bons, o que trouxe aos jogadores obras como GTA 6 , The Legend of Zelda: Ocarina of Time e até 007 First Light — como algumas das grandes surpresas vistas nos consoles e nos computadores. Porém, não é apenas com coisa boa que os últimos meses foram agraciados. Alguns títulos foram uma verdadeira “bomba” no bolso e no",
-   "score": 7.3,
+   "url": "https://canaltech.com.br/games/lancamentos-jogos-novos-janeiro-2027/",
+   "published": "2026-12-30T20:00:00+00:00",
+   "summary": "Stranger Than Heaven, Until Dawn 2 e os lançamentos de jogos em janeiro de 2027 Se 2026 foi um ano intenso nos videogames, o ritmo dos jogos parece não diminuir em janeiro de 2027 . Após sucessos como o remake de The Legend of Zelda: Ocarina of Time e GTA 6 , o ano novo começará com aventuras que vão manter você preso aos consoles e PC. Um dos grandes destaques dessas primeiras semanas do mês é St",
+   "score": 9.51,
+   "why": [
+    "Em alta no Google: terror",
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/g8yMiE-fGVr2O6yj9UBkPbrDzHQ=/1200x675/smart/filters:format(webp):quality(85)/99bb0a97-701c-44f5-a0b7-4879d549011a.jpg",
+   "text": "Home\n\nArtigos\n\nTudo sobre Games\n\n# Stranger Than Heaven, Until Dawn 2 e os lançamentos de jogos em janeiro de 2027\n\nPor Diego Corumba • Editado por Jones Oliveira \\| 30/12/2026 às 17:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctup/ \"CTUP\")\n\n:quality(85)/99bb0a97-701c-44f5-a0b7-4879d549011a.jpg)Reprodução/Canaltech\n\nSe 2026 foi um ano intenso nos videogames, **o ritmo dos jogos parece não diminuir em janeiro de 2027**. Após sucessos como o remake de **The Legend of Zelda: Ocarina of Time** e **GTA 6**, o ano novo começará com aventuras que vão manter você preso aos consoles e PC.\n\nContinua após a publicidade\n\nUm dos grandes destaques dessas primeiras semanas do mês é **Stranger Than Heaven**, projeto produzido pelo mesmo estúdio de **Like a Dragon** e **Judgment** — com um estilo único de luta e uma trama que se passa em diversas eras do Japão, para mostrar o início do Clã Tojo.\n\nPorém, ele não é o único sucesso deste início de 2027. Os fãs poderão acompanhar as escolhas decisivas de **Until Dawn 2**, ver uma aventura inédita com Samus Aran em **Metroid Ravenous** e até receber o port de **Forza Horizon 6** no PS5. Na prática, diversão não faltará para ninguém.\n\nConfira **os principais lançamentos de jogos de janeiro** e, abaixo, o **calendário completo de estreias** das próximas semanas.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## 6\\. TankRat\n\nEm **TankRat,** você verá a sociedade em ruínas e a consciência do personagem principal dentro de um drone. Seu trabalho é resgatar e controlar tanques blindados para avançar por um cenário devastado e desvendar seus mistérios.\n\nEnquanto encontra destroços espalhados pela Dead Zone, o jogador também terá de criá-los — ao destruir máquinas ameaçadoras que tentam impedir o seu caminho. Você será capaz de superar esses maquinários desafiadores?\n\nCom gráficos de ponta, muita ação e exploração de um vasto mundo aberto, os jogadores terão no título uma verdadeira jornada para encontrar Highpoint: uma cidade celeste, há muito tempo “perdida” em histórias.\n\nTankRat é uma experiência single-player e chegará ao PS5 e PC no dia **15 de janeiro de 2027**. Produzido pela Kepler Interactive (a mesma de Clair Obscur: Expedition 33), o jogo também possui uma versão demo disponível no Steam.\n\n## 5\\. Until Dawn 2\n\nO game de terror e múltiplas escolhas está de volta ao PlayStation, 12 anos depois do seu antecessor. **Until Dawn 2** vai colocar os fãs em um grupo de caçadores de fantasmas que buscam o seu grande sucesso em uma ilha deserta.\n\nContinua após a publicidade\n\nO local, repleto de perigos e mistérios, vai levar cada um dos personagens ao limite para descobrir a verdade escondida ali. Afinal de contas, os rumores sobre demônios e fenômenos sobrenaturais são reais?\n\nSimilar ao primeiro game da franquia, será possível chegar ao fim da trama com todos os aliados vivos ou mortos. Suas decisões influenciarão todo o progresso e serão determinantes para aumentar ou reduzir suas chances de ver o final verdadeiro.\n\nUntil Dawn 2 é um lançamento exclusivo para o PlayStation 5 e chegará à plataforma no dia **28 de janeiro de 2027**. Sua página na PS Store também indica que há uma versão aprimorada para o PS5 Pro — caso você tenha o console mais potente da Sony em casa.\n\nContinua após a publicidade\n\n## 4\\. Forza Horizon 6\n\nJá disponível no XBOX e PC, **Forza Horizon 6** também está prestes a largar no PS5 no início de 2027. O jogo de corrida permite que você dispute os principais campeonatos do Japão, assim como participe de desafios e curta os cenários.\n\nÉ possível só passear enquanto ouve sua trilha sonora, encontra novos veículos e conquista mais pontos de performance. Do mesmo modo, dá para disputar uma corrida contra um robô gigante — ao maior estilo Gundam e Super Sentai.\n\nO jogo da Microsoft ganhou tanta força que, mesmo que pertença à plataforma rival, ele é um dos mais desejados no console da Sony. Ele tem o segundo maior número de pré-vendas registradas para o próximo ano.\n\nContinua após a publicidade\n\nForza Horizon 6 chegará ao PlayStation 5 no dia **26 de janeiro de 2027**, nas versões Standard, Deluxe e Premium. O XBOX não revelou se o título terá algum aprimoramento para o PS5 Pro ou se vai manter a experiência no mesmo nível em todas as plataformas.\n\n## 3\\. Metroid Ravenous\n\nEm **Metroid Ravenous**, os fãs poderão conferir uma aventura inédita de Samus Aran em um universo 2D. A caçadora de recompensas será levada a um planeta que a fará digerir uma verdade dura: ali, é matar ou ser morta pelos adversários.\n\nContinua após a publicidade\n\nComo reflexo dessa realidade insana, os jogadores verão instintos cada vez mais ferozes da protagonista — o que a colocará em um embate contra si mesma. Afinal de contas, o lado sombrio pode tomá-la por completo e colocar a própria galáxia em risco.\n\nComo todo bom e velho metroidvania, você terá de explorar o mapa, abrir rotas, enfrentar chefões e conquistar habilidades que farão Samus alcançar novas regiões. Ela terá dois objetivos: sobreviver e chegar à superfície.\n\nMetroid Ravenous será lançado com exclusividade para o Nintendo Switch 2 em **28 de janeiro de 2027**. É válido lembrar que a franquia, nesse gênero, continua a seguir o padrão de uma aventura single-player.\n\nContinua após a publicidade\n\n## 2\\. Ananta\n\nConhecido como o “GTA de anime”, **Ananta** é um RPG de mundo aberto que permite aos jogadores explorarem o seu vasto mapa e fazerem o que bem entenderem. O grande chamariz é a liberdade que será oferecida aos fãs que baixarem o título.\n\nVocê pode reunir os amigos e explorar as cidades, florestas e outros biomas, assim como pode abrir o caminho que desejar por meio da força bruta do seu personagem. Também dá para usar veículos e passear pelo local, do mesmo modo que interagir com vários minigames.\n\nA obra possui um alto nível de personalização e ainda dá abertura para os jogadores seguirem para onde quiserem e fazer o que der vontade. A comparação com Grand Theft Auto não é leviana, justamente por levar vários de seus elementos para o cenário animado.\n\nContinua após a publicidade\n\nProduzido pela NetEase, Ananta é diferente de Genshin Impact e Zenless Zone Zero e do seu modelo free-to-play. A aventura será paga, além de ter a presença de microtransações. O jogo chega no dia **15 de janeiro de 2027** ao PS5, PC e dispositivos iOS e Android.\n\n## 1\\. Stranger Than Heaven\n\nA Ryu Ga Gotoku Studio apresentará **Stranger Than Heaven** no início de 2027, com uma evolução clara nos elementos que tornaram Like a Dragon famosa no mundo inteiro. Agora, a aventura beat ‘em up terá mais elementos de luta do que nunca.\n\nContinua após a publicidade\n\nA jornada por gerações permitirá que os jogadores sigam Makoto Daito — um “estrangeiro” no Japão que deseja reconstruir sua vida. Porém, a realidade bate forte e ele vê a necessidade de entrar no mundo do crime pela sua própria sobrevivência.\n\nUm dos grandes destaques é que, para lutar, os jogadores terão botões dedicados que realizam ações diversas (a depender do movimento, da arma equipada e da fase da vida de Daito). Isso permite gerar combos, variedade de resultados e cenas intensas.\n\nStranger Than Heaven contará com astros como Snoop Dogg, Ado, Tori Kelly e outros como convidados no vasto elenco. O título chegará ao PS5, XBOX Series e PC no **dia 15 de janeiro de 2027**.\n\nContinua após a publicidade\n\n## Todos os lançamentos de jogos em janeiro\n\nApesar da lista dos grandes títulos no mês, eles não são os únicos em que você deve ficar de olho. 2027 já abre com Tropico 7, o independente Witchbrook, Warhammer 40.000: Dark Heresy e muitos outros que a mão vai coçar para jogar. Confira o calendário completo abaixo:\n\n### 7 de janeiro\n\n- Armatus (PS5, XBOX Series, Switch 2, PC)\n\n- BrokenLore: Ascend (PS5, XBOX Series, PC)\n\n- Everholm (PS5, XBOX Series, Switch)\n\n### 8 de janeiro\n\n- Ember & Blade (PC)\n\n### 11 de janeiro\n\n- Bad House (PC)\n\n- The Hambagu Shop (PS5, XBOX Series, Switch, PC)\n\n### 12 de janeiro\n\n- High Roller Penny (PC)\n\n- Maximum Thunderness (PC)\n\n- Paper Shredder (XBOX Series, PC)\n\n- To Kill a God (PC)\n\n### 13 de janeiro\n\n- Lucky Luke: The Lonesome Cowboy Collection (PS4, PS5, XBOX One, XBOX Series, Switch, Switch 2, PC)\n\n### 14 de janeiro\n\n- 13Z: The Zodiac Trials (PS5, Switch 2, PC)\n\n- Bounty Sisters (Switch)\n\n- **Danganronpa 2x2** (PS5, XBOX Series, Switch, Switch 2, PC)\n\n- Sturmjäger (PS5, XBOX Series, Switch, PC)\n\n- **Terranigma** (PS4, PS5, XBOX Series, Switch, Switch 2, PC)\n\n### 15 de janeiro\n\n- **Ananta** (PS5, PC, dispositivos iOS e Android)\n\n- **Stranger Than Heaven** (PS5, XBOX Series, PC)\n\n- **TankRat** (PS5, PC)\n\n### 18 de janeiro\n\n- Cook, Serve, Delicious! Re-Mustard! (PC)\n\n- Curse of the Crimson Stag (PS5, XBOX Series, Switch, Switch 2, PC)\n\n### 19 de janeiro\n\n- Constructor Simulator: Evolution (PC)\n\n- isekizima: Ruins and Tails Journey (PC)\n\n- Nitro Kid (PS5, XBOX Series, Switch)\n\n- Teach my Little Sister How to Drive (PC)\n\n- Titan Quest II (PS5, XBOX Series, PC)\n\n### 20 de janeiro\n\n- Cats in the Shell (PC)\n\n- Storyteller: Special Edition (PS5, XBOX Series, Switch 2)\n\n- Usual June (XBOX Series, PC)\n\n### 21 de janeiro\n\n- Arizona Sunshine (PS5, XBOX Series, Switch 2, PC)\n\n- Broken Sword: The Smoking Mirror - Reforged (PS5, XBOX One, XBOX Series, Switch, PC)\n\n- Crystals of Irm (PS4, PS5, XBOX One, XBOX Series, Switch, PC)\n\n- Demon Tides (PS5, Switch, Switch 2)\n\n- DevilConnection (Switch, dispositivos iOS e Android)\n\n- Dungeons & Dragons: Long Rest Tavern (PC)\n\n- Frostrail (PC)\n\n- Hark the Ghoul (PS5, XBOX Series, Switch, Switch 2, PC)\n\n- Janet DeMornay Is A Slumlord - and a witch (PS5, PC)\n\n- Lelu (XBOX Series, Switch 2, PC)\n\n- **Panzer Dragoon II Zwei: Remake**(PS4, PS5, XBOX One, XBOX Series, PC)\n\n- **RollerCoaster Tycoon Wonderworks** (PC)\n\n- Shadowstone (PC)\n\n- Starfinder: Afterlight (PC)\n\n- Talaka (PS4, PS5, XBOX One, XBOX Series, Switch, Switch 2, PC)\n\n- **Temtem: Swarm**(Switch)\n\n### 22 de janeiro\n\n- Lenin Street Geek Shop (PC)\n\n### 26 de janeiro\n\n- Bless You Again (PC)\n\n- Cleaner Company (PC)\n\n- Everything is Crab (PS5, XBOX Series, Switch, Switch 2)\n\n- **Forza Horizon 6** (PS5)\n\n- Villion: Code (PS4, PS5, Switch, Switch 2, PC)\n\n- Voivod: The Nuclear Warrior (PS5, XBOX Series, Switch, PC)\n\n### 27 de janeiro\n\n- Caladrius 2/Dark Element (PS5, Switch, PC)\n\n- Hollow Home (XBOX One, XBOX Series, PC)\n\n- Prison of Husks (PS5, PC)\n\n- Rockbeasts (PS5, PC)\n\n### 28 de janeiro\n\n- The 9th Dragon (PS5, XBOX Series, Switch, PC)\n\n- Come to my Party! (PC)\n\n- Earth Defense Force 6 (Switch 2)\n\n- Ever After Again: A Stories Adventure (PS5, XBOX Series, Switch 2, PC)\n\n- Fate/Extra Record (PS4, PS5, Switch, Switch 2, PC)\n\n- Gal Guardians: Servants of the Dark (Switch 2)\n\n- Mago: Hyperdelicious Edition (PS5, Switch)\n\n- **Metroid Ravenous** (Switch 2)\n\n- Mirth Island (PS4, PS5, XBOX Series, Switch, PC)\n\n- Seasons of Books and Keys (Switch, PC)\n\n- **Tropico 7** (PS5, XBOX Series, Switch 2, PC)\n\n- **Until Dawn 2** (PS5)\n\n- **Warhammer 40.000: Dark Heresy** (PS5, XBOX Series, PC)\n\n- **Witchbrook** (PS5, XBOX Series, Switch, Switch 2, PC)\n\n### 29 de janeiro\n\n- The Streamer’s Alt Account Labyrinth (PC)\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/g8yMiE-fGVr2O6yj9UBkPbrDzHQ=/1200x675/smart/filters:format(webp):quality(85)/99bb0a97-701c-44f5-a0b7-4879d549011a.jpg",
+    "https://tl.ctcdn.com.br/BQ8JXk5xMZFP3uPXLvoq-Pi6mn0=/216x0/e6220043-ae7b-4bbe-b486-19e4ce1b8dc1.png",
+    "https://tl.ctcdn.com.br/yzGmXxZ_V9h9AGJWR0v9d83mcFI=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Than",
+    "Heaven",
+    "Until"
+   ],
+   "searches": []
+  },
+  {
+   "id": "combrgamesmelhoresjogosindielancados2026",
+   "title": "8 melhores jogos indie lançados em 2026",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/games/melhores-jogos-indie-lancados-2026/",
+   "published": "2026-12-30T23:00:00+00:00",
+   "summary": "8 melhores jogos indie lançados em 2026 O segmento de jogos indie seguiu emplacando grandes títulos após um 2025 recheado de games independentes, que chegaram até a dominar a lista de candidatos a Jogo do Ano na edição passada do The Game Awards . Apesar de manter sua força com títulos fora da curva, 2026 também foi um ano abarrotado de lançamentos AAA, como GTA 6 e The Legend of Zelda: Ocarina of",
+   "score": 6.55,
    "why": [
     "2 sites cobrindo",
     "Tema de alto interesse"
    ],
    "also_in": [
     {
+     "source": "Canaltech",
+     "url": "https://canaltech.com.br/games/piores-jogos-lancados-2026/"
+    },
+    {
      "source": "Forbes",
      "url": "https://forbes.com.br/forbes-tech/2026/12/veja-os-10-celulares-ultrapremium-lancados-no-brasil-em-2026/"
     }
    ],
-   "image": "https://tl.ctcdn.com.br/TZ_iRfO9u8_V4T3eJJhT9roJjOw=/1200x675/smart/filters:format(webp):quality(85)/d3e791e7-62be-43d8-9bac-19c3a4932f95.jpg",
-   "text": "Home\n\nListas\n\nTudo sobre Games\n\n# 10 piores jogos lançados em 2026\n\nPor Diego Corumba • Editado por Jones Oliveira \\| 30/12/2026 às 14:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctup/ \"CTUP\")\n\n:quality(85)/d3e791e7-62be-43d8-9bac-19c3a4932f95.jpg)Reprodução/Canaltech\n\nO ano de 2026 foi especialmente dedicado a jogos bons, o que trouxe aos jogadores obras como **GTA 6**, **The Legend of Zelda: Ocarina of Time** e até **007 First Light**— como algumas das grandes surpresas vistas nos consoles e nos computadores.\n\nContinua após a publicidade\n\nPorém, não é apenas com coisa boa que os últimos meses foram agraciados. Alguns títulos foram uma verdadeira “bomba” no bolso e no entretenimento dos jogadores, o que ajudou a reduzir a experiência positiva no console ou no PC.\n\nMesmo superiores a algumas aventuras dos anos anteriores (lembra de **The Lord of the Rings: Gollum**, **Skull Island: Rise of Kong** e **MindsEye?),** eles não escaparam de figurar na lanterninha dos rankings gerais, o verdadeiro “fundo do poço” do ano.\n\nVeja quais foram os **10 piores jogos lançados em 2026** e o que os derrubou até essa posição, mesmo entre títulos que carregavam certa expectativa por fazer parte de franquias maiores:\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## 10\\. Disgaea Mayhem\n\nTransformar uma saga de um gênero em outro nunca é uma tarefa fácil, mas **Disgaea Mayhem** se superou negativamente. Na tentativa de levar o RPG tático ao musou, a Nippon Ichi Software falhou nos combates, animações e em vários outros quesitos que reduziram a imagem do jogo.\n\nEsses elementos, somados à campanha curta, ao desequilíbrio do gameplay e à ausência de carisma, não convenceram nem quem é fã da obra a disparar elogios. Para concluir com chave de ouro, a produtora quis cobrar o preço de US$ 60 e nem quem é apaixonado pelos Prinnies quis pagar tudo isso na campanha.\n\n## 9\\. The Relic: First Guardian\n\nToda vez que se discutem lançamentos incompletos, **The Relic: First Guardian** elevou isso à sua máxima potência em 2026. Sua estreia foi marcada por falhas graves de performance e, mesmo com várias atualizações, ele continua a apresentar problemas sérios e bugs que atrapalham os jogadores.\n\nO game que explora o folclore coreano também apresenta dublagem por IA com tradução sem revisão, o mundo aberto é totalmente vazio e a precisão do combate é péssima — o que transforma o soulslike em uma daquelas bombas que não se justificam, nem se você insistir muito.\n\nContinua após a publicidade\n\n## 8\\. Samson\n\nPor falar de chegadas antes da hora, **Samson** é outro caso em que o estúdio disparou o game antes de ele estar pronto. Os primeiros a jogá-lo viam carros sumirem, viaturas policiais que apareciam “magicamente” na frente do jogador e uma inteligência artificial completamente perdida.\n\nO público reclama das lutas corpo a corpo, repetição de padrões na narrativa e uma história inconclusiva. Mesmo como uma homenagem aos anos 1990, o jogo não se sustenta, já que o único elemento do gameplay que traz esse fator é a presença dos orelhões pelas ruas.\n\nContinua após a publicidade\n\n## 7\\. 1348 Ex Voto\n\nO plano de **1348 Ex Voto** era ser um projeto no nível de Hellblade e A Plague Tale, porém ele falhou de forma colossal nessa tarefa. O combate é descrito como repetitivo, sem criatividade e acompanhado por quebra-cabeças que não têm o menor cabimento.\n\nMuitos fãs indicam que ele é uma “colcha de retalhos”, como uma cópia de outros para faturar em cima de sucessos preexistentes. Tudo isso soma-se aos glitches constantes, narrativa curta e problemas que deixaram uma parte da comunidade irritada com o projeto.\n\nContinua após a publicidade\n\n## 6\\. Serious Sam: Shatterverse\n\nMais uma tentativa de alterar gêneros, a Behaviour Interactive tentou levar **Serious Sam: Shatterverse** para o caminho dos roguelites — porém, sem sucesso em sua iniciativa. A pergunta que fica é “por que mexeram no FPS frenético?” e a resposta nunca apareceu.\n\nSem matchmaking, com um grind lento e cansativo, inconsistência na dificuldade da experiência e poucos mapas, o título afundou no limbo entre os piores jogos lançados em 2026. Fica para a próxima oportunidade ver o impacto de armas e o ritmo explosivo que consagraram a franquia.\n\nContinua após a publicidade\n\n## 5\\. Beyond the Dark: Nightwatch\n\nVisto como um projeto de terror independente que tinha tudo para funcionar, **Beyond the Dark: Nightwatch** tem uma premissa interessante — são dois jogadores, um sem enxergar nada no seu caminho e o outro que acompanha e passa instruções pelo que vê na câmera de monitoramento.\n\nPorém, o gameplay assimétrico falhou em várias questões. Um tutorial classificado como “desastroso”, punição excessiva que faz todos começarem do zero e um monstro perseguidor cheio de bugs são descritos como algumas das razões pelas quais o título ficou na lanterninha.\n\nContinua após a publicidade\n\n## 4\\. Edge of Memories\n\n**Edge of Memories** acabou no mesmo buraco que Samson e The Relic: First Guardian, com um lançamento desastroso e cheio de problemas. Para ter uma ideia, muitos jogadores não conseguiam nem jogar, de tantos crashes que ocorriam no decorrer da campanha.\n\nIsso sem contar as falhas de desempenho, bugs que bloqueavam o progresso dos fãs e um combate mal balanceado e punitivo. Muitos jogadores relataram que, quanto mais se avança na trama, mais é perceptível a falta de carinho e cuidado com o lançamento, o que deixou muita gente chateada.\n\nContinua após a publicidade\n\n## 3\\. Tokyo Scramble\n\nChamado de “pior lançamento exclusivo do Switch 2 em 2026”, **Tokyo Scramble** chamou a atenção de boa parte do público por levar uma estudante a fugir dos temidos dinossauros — aqui chamados de “Zinos”. Porém, toda a sua estreia foi duramente criticada pelos jogadores.\n\nEntre as principais reclamações estão a falta de furtividade, zero tensão contra os répteis, labirintos monótonos, repetição de inimigos, roteiro raso e um modo multiplayer completamente disfuncional. Ao tentar trazer os dinossauros de volta à atual geração, o estúdio mostrou por que os games os extinguiram.\n\nContinua após a publicidade\n\n## 2\\. Agefield High: Rock the School\n\nO intuito de **Agefield High: Rock the School** era ser um sucessor espiritual de Bully, mas a desenvolvedora desconsiderou que o projeto clássico só funcionou bem por ser da Rockstar. O projeto é cercado de erros técnicos, com falhas gravíssimas em todos os quesitos básicos de um título.\n\nSomado à história rasa, personagens esquecíveis, atividades secundárias sem impacto, combate entediante e uma mecânica de furtividade que frustrou a comunidade, ele está entre os piores jogos de 2026 por várias razões — tanto que figura entre os poucos abaixo da nota 30.\n\nContinua após a publicidade\n\n## 1\\. Code Violet\n\nPor alguma razão, moças contra dinossauros não foi um tema bem aceito neste ano e **Code Violet** consolida essa verdade. Além de vários problemas de desempenho e de combate, fatores como a narrativa, gameplay fraco e mapas chamados de “datados” e “vazios” pelos fãs ressaltam que seu lançamento foi uma tragédia.\n\nA situação se tornou mais delicada quando se notou a tentativa de sexualizar a protagonista da aventura. Trajes apelativos e closes de câmera que ressaltam seu corpo em meio a um drama reptiliano são decisões desagradaram muita gente e que só tornaram a estreia pior.\n\n## Nenhum dos piores jogos se salva?\n\nUm aspecto que é importante notar é que vários desses títulos ainda superaram a marca de nota 50 em plataformas como o **Metacritic,** o que aponta que muitos não são de se jogar fora — só tropeçaram. Isso também indica que eles podem melhorar e se tornar dignos de pontuação 60 ou mais.\n\nDo jeito que eles foram lançados, não podem sequer ser reconhecidos em rankings como o de 10 jogos esnobados na lista de Melhores do Ano do The Game Awards 2026. Você concorda? Entre os piores dos últimos meses, figuram:\n\n01. Code Violet\n\n02. Agefield High: Rock the School\n\n03. Tokyo Scramble\n\n04. Edge of Memories\n\n05. Beyond the Dark: Nightwatch\n\n06. Serious Sam: Shatterverse\n\n07. 1348 Ex Voto\n\n08. Samson\n\n09. The Relic: First Guardian\n\n10. Disgaea Mayhem",
+   "image": "https://tl.ctcdn.com.br/XnZKqkBeOmVC4ApTsCfpSpgajuI=/1200x675/smart/filters:format(webp):quality(85)/0e06d3e1-bf0a-49b6-a5db-b9902d5339f3.png",
+   "text": "Home\n\nListas\n\nTudo sobre Games\n\n# 8 melhores jogos indie lançados em 2026\n\nPor Gabriel Cavalheiro • Editado por Jones Oliveira \\| 30/12/2026 às 20:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctup/ \"CTUP\")\n\n:quality(85)/0e06d3e1-bf0a-49b6-a5db-b9902d5339f3.png)Divulgação/Wych Elm Games, Yatch Club Games, The Undercoders\n\nO segmento de jogos indie seguiu emplacando grandes títulos após um 2025 recheado de games independentes, que chegaram até a **dominar a lista de candidatos a Jogo do Ano na edição passada do The Game Awards**.\n\nContinua após a publicidade\n\nApesar de manter sua força com títulos fora da curva, 2026 também foi um ano abarrotado de lançamentos AAA, como GTA 6 e The Legend of Zelda: Ocarina of Time Remake. Essa verdadeira chuva de games pode ter dificultado aos desenvolvedores indie navegar pela biblioteca dos jogadores.\n\nFelizmente, muitos jogos independentes conseguiram se destacar neste mar de monstros, seja por sua criatividade ou pela popularidade por trás dos estúdios já bem conhecidos por suas comunidades.\n\nO Canaltech listou os **8 melhores jogos indie de 2026**, títulos que trouxeram o melhor dos videogames no PC e consoles. A lista está em ordem aleatória.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nEstes são os 8 melhores jogos indie de 2026:\n\n1. Silver Pines;\n2. Big Walk;\n3. Slay the Spire 2;\n4. Mouse: P.I. For Hire;\n5. Cairn\n6. Mina the Hollower;\n7. Denshattack!!\n8. Mewgenics;\n\n## **8\\. Mewgenics**\n\n**O lendário criador de The Binding of Isaac**, Edmund McMillen, se juntou a Tyler Glaiel e retornou em 2026 com Mewgenics. O jogo é um RPG tático com o toque de humor ácido de McMillen (no nome do título já é possível notar isso), recheado de gatos e muita violência.\n\nMewgenics também inclui elementos de roguelite, o que coloca uma camada ainda maior de rejogabilidade. O estilo gráfico também lembra muito o de McMillen, **puxando algo um pouco mais cartunesco**. Se você estiver com estômago e não se importar com um humor para lá de duvidoso, Mewgenics é para você.\n\n## **7\\. Denshattack!!**\n\nTodos aplaudiram quando a **Tango Gameworks lançou o criativo Hi-Fi RUSH em 2023**. O jogo mistura hack and slash e ritmo com um gráfico cel shading espetacular, por isso não pude evitar compará-lo com Denshattack!!.\n\nContinua após a publicidade\n\nDesenvolvido pela Undercovers, o indie se destacou por ser uma espécie de endless runner que vemos nos celulares (Temple Run, Crash Bandicoot: On the Run!), mas em vez de apenas desviar de obstáculos e inimigos, **os jogadores precisam manobrar um trem como um skate em Tony Hawk**.\n\nÉ uma mistura bem doida e parece muito complicada, mas vai por mim, esse é um daqueles indies que você não vai querer deixar passar. **Denshattack!! pega facilmente a essência dos videogames**, que é ser divertido, e eleva isso à enésima potência com muita criatividade e boa curva de dificuldade.\n\n## **6\\. Mina the Hollower**\n\nContinua após a publicidade\n\nEm 2015, a Yacht Club Games quis emplacar um personagem tão icônico quanto Super Mario Bros., mas no estilo 8 bits. Eles fizeram isso com Shovel Knight, que **rapidamente se tornou referência dentro do universo indie**.\n\nMais de 10 anos depois, a empresa retorna com pá e muitos buracos para entregar o Melhor Indie do Ano, segundo o The Game Awards. **Mina the Hollower é uma espécie de tributo a The Legend of Zelda** em que controlamos uma escavadora engenhosa chamada Mina, que precisa restabelecer a energia na ilha de Tenebrosa.\n\nA minha expectativa inicial era que o jogo adotaria um pouco mais o estilo metroidvania. **Temos backtracking em Mina the Hollower**, mas seu foco está na boa e velha aventura, como nos jogos 2D protagonizados por Link.\n\nContinua após a publicidade\n\n## **5\\. Cairn**\n\nPode ser curiosidade para você, mas há vários jogos de escalada excelentes por aí. Eles vão desde walking simulators mais sucintos, como Jusant, até opções mais desafiadoras, como White Knuckle.\n\nA The Game Bakers, no entanto, quis desafiar todos os melhores jogos de escalada de todos os tempos com Cairn. O jogo nos coloca na pele da melhor escaladora do mundo, que busca subir o monte Cairn, ainda não conquistado por ninguém.\n\nContinua após a publicidade\n\nDiferente de outros títulos, Cairn leva a escalada a um nível bastante desafiador, graças à sua mecânica de controle de membros independentes, junto à escassez de recursos, gerenciamento de itens e funcionalidades que encontramos em jogos de sobrevivência.\n\n## **4\\. Mouse: P.I. for Hire**\n\n**Não há dúvidas de que DOOM fez escola quando chegou nos anos 90**. O mais impressionante, no entanto, é que o boomer shooter da id Software continua inspirando desenvolvedores do mundo todo. Não sei se os desenvolvedores de Mouse: P.I. for Hire beberam da água do clássico, mas que há semelhanças, disso não há dúvidas!\n\nContinua após a publicidade\n\nSempre que alguém tenta descrever um jogo citando outros dois semelhantes, a chance de dar errado é bem grande. No entanto, não tem como passar por esse jogo sem citar uma combinação entre DOOM e Cuphead.\n\n**Mouse: P.I. for Hire se destaca por seus gráficos no estilo de animação rubberhose dos anos 30**(semelhante a um certo rato de uma megacorporação dos Estados Unidos) e nos coloca em uma história noir com um arsenal de armas e ação em arena como nos clássicos da id Software.\n\n## **3\\. Slay the Spire 2**\n\nSlay the Spire virou referência obrigatória para qualquer desenvolvedor que queira fazer um jogo no estilo deck-building. **A sequência do título estreou em acesso antecipado em 2026** e já chegou chutando o pau da barraca.\n\nContinua após a publicidade\n\nSlay the Spire 2 conseguiu o maior pico de jogadores simultâneos no Steam, aproximando-se do **marco deixado por Hollow Knight: Silksong**. Foram mais de 570 mil jogadores registrados no dia do lançamento, em 2 de março, o que não é pouca coisa.\n\nA sequência inclui melhorias expressivas em relação ao primeiro jogo e adições muito bem-vindas, como o modo cooperativo para até 4 jogadores, algo que não era possível no primeiro game.\n\n## **2\\. Big Walk**\n\nContinua após a publicidade\n\nConfundido com um friendslop genérico, Big Walk passou por seis longos anos de desenvolvimento pela House House, logo após a estreia de Untitled Goose Game. **O título multiplayer usa e abusa de trabalho em equipe** e comunicação para progredir em puzzles.\n\nPara isso, Big Walk coloca o chat de voz por proximidade como prioridade, combinado com bonecos coloridos em contraste com cenários realistas num jogo que explora bastante o gênero walking simulator também. Toda essa salada gera alguns momentos engraçados e divertidos.\n\n## **1\\. Silver Pines**\n\nContinua após a publicidade\n\nQuem diria que horror, sobrevivência e metroidvania resultariam em um jogo indie tão promissor? Surpresa ou não, Silver Pines chegou no último trimestre do ano com **gráficos 2.5D fantásticos e atmosfera digna de Silent Hill**.\n\nSilver Pines é uma síntese do que os jogos indie são capazes de fazer: apostar em misturas que podem dar muito certo ou muito errado. No jogo, entramos na pele do detetive particular Red Walker, contratado para localizar um músico desaparecido em uma pequena cidade.\n\nSe você gosta de jgoos metroidvania, o Canaltech fez uma lista com 7 metroidvania parecidos com Hollow Knight que você precisa jogar.",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/TZ_iRfO9u8_V4T3eJJhT9roJjOw=/1200x675/smart/filters:format(webp):quality(85)/d3e791e7-62be-43d8-9bac-19c3a4932f95.jpg",
+    "https://tl.ctcdn.com.br/XnZKqkBeOmVC4ApTsCfpSpgajuI=/1200x675/smart/filters:format(webp):quality(85)/0e06d3e1-bf0a-49b6-a5db-b9902d5339f3.png",
     "https://tl.ctcdn.com.br/BQ8JXk5xMZFP3uPXLvoq-Pi6mn0=/216x0/e6220043-ae7b-4bbe-b486-19e4ce1b8dc1.png",
-    "https://tl.ctcdn.com.br/-p8Lk8GgSMkOnFePdxzSXZs02ko=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/SymauGPLzfg3hEgGfNa2KOas54A=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
@@ -289,12 +317,40 @@
    ],
    "searches": [
     "2026",
+    "2026 rewind",
     "2026 music",
     "2026 songs",
-    "2026 world cup song",
     "2026 funk",
-    "2026 mc tuto"
+    "2026 world cup song"
    ]
+  },
+  {
+   "id": "onor800emagicv7vazamcomnovoformatodetela",
+   "title": "Honor 800 e Magic V7 vazam com novo formato de tela",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/smartphone/honor-800-e-magic-v7-vazam-com-novo-formato-de-tela/",
+   "published": "2026-12-30T19:20:52+00:00",
+   "summary": "Honor 800 e Magic V7 vazam com novo formato de tela A Honor deve apostar em um novo formato de tela para seus próximos smartphones em 2027. Vazamentos revelaram que tanto o Honor 800 quanto o dobrável Honor Magic V7 terão um design mais largo que o de seus antecessores, além de melhorias nas especificações. Honor Magic V7 terá bateria maior e três câmeras O Honor Magic V7 deve ser mais baixo e lar",
+   "score": 4.62,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/ROTcFhUSj7l3mCOnY6VN4V7EHoE=/1200x675/smart/filters:format(webp):quality(85)/e5dc5c43-0387-4a14-aad1-7403e9431d9a.jpg",
+   "text": "Home\n\nNotícias\n\nTudo sobre Smartphone\n\n# Honor 800 e Magic V7 vazam com novo formato de tela\n\nPor Bruno Bertonzin \\| 30/12/2026 às 16:20\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/e5dc5c43-0387-4a14-aad1-7403e9431d9a.jpg)Ivo Meneghel Jr./ Canaltech\n\nA Honor deve apostar em um novo formato de tela para seus próximos smartphones em 2027. Vazamentos revelaram que tanto o **Honor 800** quanto o dobrável **Honor Magic V7** terão um design mais largo que o de seus antecessores, além de melhorias nas especificações.\n\nContinua após a publicidade\n\n## Honor Magic V7 terá bateria maior e três câmeras\n\nO Honor Magic V7 deve ser mais baixo e largo que o Magic V6, mas terá uma proporção de tela menos abrangente que a de concorrentes como o iPhone Duo e o Samsung Galaxy Z Fold 8.\n\n- 📱 Veja as melhores promoções de celulares no WhatsApp do CT Ofertas\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nUm dos principais diferenciais do próximo dobrável da Honor será a presença de três câmeras traseiras. Os modelos da Apple e da Samsung, por exemplo, contam apenas com sensores principal e ultrawide, enquanto Xiaomi e Huawei já apostam em câmeras periscópicas em seus dobráveis com esse formato.\n\nOutro destaque do Honor Magic V7 será a bateria de silício-carbono de nova geração, com capacidade de 7.000 mAh. Isso equivale a cerca de 50% a mais que a capacidade das baterias dos dobráveis da Apple e da Samsung.\n\nO aparelho também deve contar com tecnologias de fotografia desenvolvidas pela ARRI, assim como o Honor Magic 9 Pro Max.\n\nA expectativa é que o Honor Magic V7 seja apresentado durante a MWC 2027, que acontece entre 1º e 4 de março. Já o lançamento global está previsto para junho ou julho.\n\n## Honor 800 terá especificações de celular premium\n\nApesar de fazer parte da linha de celulares intermediários da Honor, a série Honor 800 deve chegar com especificações mais próximas às de modelos topo de linha.\n\nAlém do novo formato, com proporções semelhantes às da tela externa do Magic V7, os celulares devem contar com uma bateria de 8.000 mAh, chipset da série Snapdragon 8 Elite e um display secundário na traseira, assim como o Honor 700.\n\nContinua após a publicidade\n\nHá, ainda, a expectativa de um conjunto triplo de câmeras traseiras de 200 MP, mas essa configuração provavelmente será exclusiva do Honor 800 Pro.\n\nAinda não há uma previsão para o lançamento global da série Honor 800. No entanto, a expectativa é que os aparelhos cheguem a outros mercados além da China, assim como aconteceu com as gerações 200, 400 e 600.\n\n### Fonte\n\n9to5Google\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/ROTcFhUSj7l3mCOnY6VN4V7EHoE=/1200x675/smart/filters:format(webp):quality(85)/e5dc5c43-0387-4a14-aad1-7403e9431d9a.jpg",
+    "https://tl.ctcdn.com.br/t8r7mg2Pj8F1CKbCbpQtYrwv9ww=/216x0/89a7f658-cd5f-4037-8cf8-ceb3ae06150d.png",
+    "https://tl.ctcdn.com.br/9YetRsAmxReai0YnQmMS32tQnmQ=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "800",
+    "Magic",
+    "V7"
+   ],
+   "searches": []
   },
   {
    "id": "amilharesdeiphoneseroubasenhasdeusuarios",
@@ -303,7 +359,7 @@
    "url": "https://canaltech.com.br/smartphone/novo-virus-infecta-milhares-de-iphones-e-rouba-senhas-de-usuarios/",
    "published": "2026-12-30T17:35:15+00:00",
    "summary": "Novo vírus infecta milhares de iPhones e rouba senhas de usuários Um novo malware identificado por pesquisadores de segurança da iVerify já infectou milhares de dispositivos Apple em mais de 90 países e territórios. Batizado de P7, a ameaça é capaz de roubar senhas salvas no celular, dados de carteiras de criptomoedas e até mensagens do WeChat. O que mais chama a atenção é a forma como os criminos",
-   "score": 4.94,
+   "score": 4.51,
    "why": [
     "Tema de alto interesse"
    ],
@@ -325,43 +381,13 @@
    "searches": []
   },
   {
-   "id": "lcombr20261230proretrospectivagoogle2026",
-   "title": "Pelo Retrovisor 2026: Google amplia o Gemini, evita venda de negócio de anúncios e muda comando da DeepMind",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/30/pro/retrospectiva-google-2026/",
-   "published": "2026-12-30T15:57:54+00:00",
-   "summary": "Empresa fechou parceria com a Apple e concluiu compra de US$ 32 bilhões; Waymo enfrentou recall e restrições na Califórnia O post Pelo Retrovisor 2026: Google amplia o Gemini, evita venda de negócio de anúncios e muda comando da DeepMind apareceu primeiro em Olhar Digital .",
-   "score": 4.84,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "",
-   "text": "# Pelo Retrovisor 2026: Google amplia o Gemini, evita venda de negócio de anúncios e muda comando da DeepMind\n\nTudo sobre Google\n\nver mais\n\nO Google atravessou 2026 entre avanços na inteligência artificial e pressões de reguladores. A empresa levou o Gemini para a Siri, da Apple, lançou duas gerações de modelos e evitou a venda de parte de seu negócio de publicidade. Também trocou a liderança da DeepMind e aceitou pagar US$ 1 bilhão para encerrar acusações sobre o uso de IA por crianças.\n\nContinua após a publicidade\n\nGoogle em 2026, mês a mês\n\n01. 12 de janeiroSiri **Gemini chega à Apple**\n    A fabricante do iPhone confirma que usará modelos do Google em novos recursos da assistente.\n     Fonte: 9to5Google\n02. Início de fevereiroUS$ 16 bi **Waymo capta recursos**\n    Rodada avalia a empresa de carros autônomos em US$ 126 bilhões.\n     Fonte: 9to5Google\n03. 11 de marçoUS$ 32 bi **Compra da Wiz é concluída**\n    Aquisição da empresa de segurança em nuvem é paga integralmente em dinheiro.\n     Fonte: 9to5Google\n04. 25 de marçoUS$ 6 mi **Veredicto em Los Angeles**\n    Júri considera YouTube e Meta negligentes em ação sobre dependência de redes sociais. O Google diz que vai recorrer.\n     Fonte: NPR\n05. 19 de maio1 bilhão **Modo IA atinge marca de usuários**\n    Número mensal é divulgado no Google I/O, que também apresenta o Gemini 3.5.\n     Fonte: 9to5Google\n06. 23 de julho€ 890 mi **Multa na União Europeia**\n    Comissão Europeia aponta favorecimento de serviços próprios na busca e restrições a desenvolvedores na Play Store.\n     Fonte: Comissão Europeia\n07. 5 de agostoDeepMind **Hassabis deixa o cargo de CEO**\n    Executivo passa a cientista-chefe da Alphabet. Koray Kavukcuoglu assume a operação do laboratório.\n     Fonte: 9to5Google\n08. 2 de setembroAdX **Juíza rejeita venda forçada**\n    Decisão determina mudanças de funcionamento na bolsa de anúncios, sem obrigar o Google a se desfazer dela.\n     Fonte: CNBC\n09. 13 de outubroGemini 4 **Nova geração estreia**\n    O modelo Argon abre a família, ampliada nos meses seguintes.\n     Fonte: 9to5Google\n10. NovembroWaymo **Califórnia barra vias expressas**\n    Órgão de trânsito restringe os robotáxis depois que carros entraram em trecho fechado para obras.\n     Fonte: 9to5Google\n11. 16 de dezembroUS$ 1 bi **Acordo com a FTC**\n    Pagamento encerra acusações sobre o acesso de crianças a um chatbot do Gemini.\n     Fonte: 9to5Google\n12. 29 de dezembroCódigo **Google relata invasão**\n    Invasor copiou códigos de dois modelos Gemini 4. A empresa diz não ver sinal de acesso a dados de usuários.\n     Fonte: TheStreet\n\n1 de 12\n\n## Gemini ganha escala\n\nO ano começou com a confirmação, em 12 de janeiro, de que o Gemini sustentaria novos recursos da Siri. Em maio, na conferência I/O, o Google apresentou o Gemini 3.5 e uma busca redesenhada, e informou que o Modo IA havia superado 1 bilhão de usuários mensais. A família Gemini 4 estreou em 13 de outubro e ganhou novas versões até dezembro.\n\n## Mudanças na DeepMind\n\nEm 5 de agosto, Demis Hassabis deixou o cargo de CEO da DeepMind para presidir o conselho do laboratório e atuar como cientista-chefe da Alphabet, controladora do Google. Koray Kavukcuoglu assumiu a operação. Jeff Dean, um dos nomes mais conhecidos da área, saiu para fundar uma startup.\n\nLeia também\n\n- \\\n**Pelo Retrovisor 2026: Microsoft refaz acordo com OpenAI e reestrutura o Xbox** \\\n\\\nPro3 min\n- \\\n**Pelo Retrovisor 2026: Apple troca de CEO, lança iPhone dobrável e reajusta preços** \\\n\\\nPro3 min\n- \\\n**Ficha técnica traduzida: o que as especificações do Dell 14 e do Dell 15 significam no dia a dia** \\\n\\\nLounge Dell,Produtos e Reviews9 min\n\n## Decisões na Justiça e em agências\n\nEm março, um júri de Los Angeles considerou YouTube e Meta negligentes em um caso sobre dependência de redes sociais. O Google discordou e disse que recorreria.\n\nEm 23 de julho, a Comissão Europeia multou o Google em 890 milhões de euros por infrações à Lei dos Mercados Digitais. Segundo o órgão, a empresa favoreceu serviços próprios na busca e restringiu desenvolvedores que queriam indicar ofertas fora da Play Store.\n\nA empresa obteve decisão favorável em 2 de setembro, quando a juíza Leonie Brinkema rejeitou o pedido do Departamento de Justiça para obrigar a venda da AdX, sua bolsa de anúncios. Em vez disso, determinou mudanças no funcionamento do serviço.\n\nEm 16 de dezembro, o Google concordou em pagar US$ 1 bilhão para encerrar acusações da FTC de que liberou um chatbot do Gemini a menores de 13 anos sem consentimento de pais ou escolas.\n\n## Waymo cresce sob escrutínio\n\nA Waymo, empresa de carros autônomos da Alphabet, captou US$ 16 bilhões em fevereiro. Meses depois, fez recall de quase 4 mil veículos após robotáxis entrarem em trechos de rodovia fechados para obras. Em novembro, a Califórnia proibiu a circulação de seus carros nas vias expressas do estado.\n\n## Invasão no fim do ano\n\nEm 29 de dezembro, o Google informou que um invasor copiou códigos de dois modelos Gemini 4 de um ambiente de testes na nuvem. Segundo a empresa, não há sinal de adulteração dos modelos nem de acesso a dados de usuários.\n\n## O que fica para 2027\n\nA Alphabet lucrou US$ 62,6 bilhões no primeiro trimestre, alta de 81%, e concluiu em março a compra da empresa de segurança Wiz, por US$ 32 bilhões. Para o próximo ano, permanecem em aberto a aplicação das mudanças na AdX, o recurso no caso de Los Angeles e a situação da Waymo na Califórnia.\n\nWharrysson Lacerda\n\nWharrysson Lacerda é editor(a) chefe no Olhar Digital\n\nVer todos os artigos →",
-   "text_source": "firecrawl",
-   "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/google-antigravity.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/microsoft-1.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/apple.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2026/11/notebooks-dell-intel-1-dez.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2023/02/View-recent-photos.png-150x150.png"
-   ],
-   "videos": [],
-   "keywords": [
-    "Retrovisor",
-    "2026",
-    "Google"
-   ],
-   "searches": []
-  },
-  {
    "id": "om20261230howtoturnoffaiinyourgoogledocs",
    "title": "How to get the AI pop-ups in your Google Docs to go away",
    "source": "Techcrunch",
    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
    "published": "2026-12-30T15:27:00+00:00",
    "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-   "score": 4.81,
+   "score": 4.38,
    "why": [
     "Tema de alto interesse"
    ],
@@ -369,10 +395,6 @@
     {
      "source": "Techcrunch",
      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
-    },
-    {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
     }
    ],
    "image": "",
@@ -398,14 +420,7 @@
     "Google",
     "Docs"
    ],
-   "searches": [
-    "ai google docs",
-    "gemini ai google docs",
-    "claude ai google docs",
-    "google docs ai assistant",
-    "ai detector google docs",
-    "google docs ai video generator"
-   ]
+   "searches": []
   },
   {
    "id": "googlegeminihydrogencarbonaicodetheftfbi",
@@ -414,7 +429,7 @@
    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
    "published": "2026-12-30T14:28:47+00:00",
    "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
-   "score": 4.75,
+   "score": 4.31,
    "why": [
     "Tema de alto interesse"
    ],
@@ -444,7 +459,7 @@
    "url": "https://canaltech.com.br/hardware/moore-threads-lanca-mtagr-rival-chines-do-dlss-com-upscaling-por-ia-e-geracao-de-quadros/",
    "published": "2026-12-30T12:37:00+00:00",
    "summary": "Moore Threads lança MTAGR, rival chinês do DLSS com upscaling por IA e geração de quadros O cenário de games depende muito da geração de quadros e do upscaling para rodar os jogos mais pesados com Ray/Path Tracing e resoluções altas, algo que ganhou força até nos consoles da atual geração. Além das tradicionais soluções das três grandes players, a China agora chega oferecendo essas tecnologias por",
-   "score": 4.63,
+   "score": 4.2,
    "why": [
     "Tema de alto interesse"
    ],
@@ -466,102 +481,87 @@
    "searches": []
   },
   {
-   "id": "glenonataleroubamcodigodemodelosdogemini",
-   "title": "Hackers invadem Google no Natal e roubam código de modelos do Gemini",
+   "id": "sodysseyparaces2027comtelaoleddeate720hz",
+   "title": "Samsung revela seis monitores Odyssey para CES 2027 com tela OLED de até 720 Hz",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/inteligencia-artificial/hackers-invadem-google-no-natal-e-roubam-codigo-de-modelos-do-gemini/",
-   "published": "2026-12-30T12:26:00+00:00",
-   "summary": "Hackers invadem Google no Natal e roubam código de modelos do Gemini O Google confirmou nesta terça-feira (29) que sofreu um ataque hacker durante o Natal que resultou no roubo de códigos de dois modelos de inteligência artificial (IA) da família Gemini . A invasão ocorreu nos dias 24 e 25 de dezembro em um ambiente isolado de testes na nuvem. Segundo a empresa, o invasor explorou uma vulnerabilid",
-   "score": 4.62,
+   "url": "https://canaltech.com.br/hardware/samsung-revela-seis-monitores-odyssey-para-ces-2027-com-tela-oled-de-ate-720-hz/",
+   "published": "2026-12-30T21:33:00+00:00",
+   "summary": "Samsung revela seis monitores Odyssey para CES 2027 com tela OLED de até 720 Hz Diferentes fabricantes já estão antecipando os produtos que apresentarão na CES 2027 a partir da próxima terça-feira (5). A Samsung, entre as diferentes novidades, terá os monitores gamers da linha Odyssey , mas com grande foco em painéis OLED e variedade de modelos da linha G9 com diferentes tamanhos de tela . Ao todo",
+   "score": 4.16,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/DZHsZtYhJh25bI6TF3kHHFGYZwE=/1200x675/smart/filters:format(webp):quality(85)/7959b5fa-bef0-473c-a9b3-6662703746f4.jpg",
-   "text": "Hackers invadem Google no Natal e roubam código de modelos do Gemini O Google confirmou nesta terça-feira (29) que sofreu um ataque hacker durante o Natal que resultou no roubo de códigos de dois modelos de inteligência artificial (IA) da família Gemini . A invasão ocorreu nos dias 24 e 25 de dezembro em um ambiente isolado de testes na nuvem. Segundo a empresa, o invasor explorou uma vulnerabilidade envolvendo a credencial de um funcionário para obter cópias de códigos do Gemini 4 Hydrogen e do Gemini 4 Carbon. “Não há sinais de adulteração dos modelos, envolvimento de funcionários ou acesso não autorizado a dados de clientes, usuários ou de treinamento”, afirmou Heather Adkins, vice-presidente de Engenharia de Segurança do Google, em comunicado. A executiva também informou que não há indícios de que o responsável pelo ataque tenha acessado outros modelos da companhia, incluindo as próximas gerações de IAs que ainda não foram lançadas. O que o hacker roubou do Google? O Google não detalhou quais informações foram roubadas durante a invasão ou se o hacker conseguiu obter o código-fonte completo dos dois modelos de IA. Em entrevista ao jornal britânico The Guardian , Heidy Khlaaf, cientista-chefe do instituto de pesquisa AI Now, explicou que a falta de informações dificulta a avaliação dos riscos do ataque. Segundo a especialista, as cópias podem incluir os pesos dos modelos , parâmetros numéricos que influenciam a forma como a inteligência artificial processa informações e gera respostas. Outra possibilidade é que o invasor tenha obtido os códigos utilizados para treinar ou realizar ajustes nos modelos. Nesse segundo cenário, o hacker poderia ter tido acesso à propriedade intelectual do Google e descobrir como a empresa desenvolve e treina suas IAs mais avançadas, segundo Khlaaf. Google investiga ataque durante o Natal O Google informou que suas equipes de segurança bloquearam o acesso do invasor ao ambiente de testes e que os produtos e as operações da companhia continuam funcionando normalmente. “Estamos trabalhando com as autoridades policiais para investigar o incidente e identificar o invasor”, afirmou Adkins. A executiva também revelou que a companhia identificou diversas tentativas de roubar códigos e reproduzir o comportamento de modelos de inteligência artificial do Google e de outras empresas do setor. Para combater esses ataques, a companhia utiliza sistemas automatizados de detecção de ameaças e mecanismos que permitem aplicar restrições rapidamente às contas envolvidas. Veja também no Canaltech: 5 tarefas pesadas que o novo Gemini 4 Carbon faz e nenhuma outra IA consegue",
+   "image": "https://tl.ctcdn.com.br/4-bXs6oJtaAQnDDh6Z2M-o6_fRA=/1200x675/smart/filters:format(webp):quality(85)/d495a927-ccde-419e-9abb-e0b3290ccc9c.jpeg",
+   "text": "Samsung revela seis monitores Odyssey para CES 2027 com tela OLED de até 720 Hz Diferentes fabricantes já estão antecipando os produtos que apresentarão na CES 2027 a partir da próxima terça-feira (5). A Samsung, entre as diferentes novidades, terá os monitores gamers da linha Odyssey , mas com grande foco em painéis OLED e variedade de modelos da linha G9 com diferentes tamanhos de tela . Ao todo, a empresa confirmou seis modelos principais que serão exibidos na feira, incluindo opções ultrawide e telas com modos de taxa de atualização variáveis. O gigante Odyssey Neo G9 de 57 polegadas mantém a proporção 32:9 e a resolução Dual UHD (7.680 × 2.160) a 240 Hz, mas agora traz o recurso Dual Mode para alternar para Dual FHD (3.840 × 1.080) a até 360 Hz. Ele também estreia a tecnologia Odyssey Clear Motion Pro , que controla a luz de fundo para reduzir o desfoque de movimento sem comprometer o brilho. Já na família OLED, a Samsung aposta em dois modelos Odyssey OLED G9 de 45 polegadas , ambos com curvatura 1000R desenvolvidos em parceria com a Razer, o primeiro com resolução 5K2K (5.120 × 2.160) e o segundo em 3.440 × 1.440, cujas taxas de atualização serão reveladas durante a CES. Fechando o trio ultrawide, o Odyssey OLED G9 de 49 polegadas se destaca como o primeiro monitor de 49\" a unir resolução Dual QHD (5.120 × 1.440) a 360 Hz , utilizando um painel QD-OLED de quinta geração com 20% mais brilho e modo Dual que alcança impressionantes 720 Hz em Dual HD (2.560 × 720) . Modelos de 32 e 42 polegadas e mais opções Para quem prefere telas menores, o Odyssey OLED G8 de 32 polegadas também usa o painel QD-OLED de quinta geração com estrutura de subpixels RGB para melhorar a nitidez de textos. Seu grande diferencial é o modo Triple Mode, permitindo escolher entre 4K a 360 Hz, QHD a 520 Hz ou Full HD a 680 Hz . Já o Odyssey OLED G7 de 42\" é o primeiro monitor gamer OLED curvo (1000R) de 42 polegadas em proporção 16:9 , combinando resolução 4K, 165 Hz, tempo de resposta de 0,03 ms e alto-falantes integrados com tecnologia SOUND BY JBL. Todos os seis modelos contam com certificação AMD FreeSync Premium Pro, enquanto os cinco modelos OLED adicionam suporte ao NVIDIA G-SYNC Compatible. Além disso, a Samsung confirmou que seu portfólio de 2027 terá ainda cinco modelos de 27 polegadas das linhas Odyssey OLED G6 e G5, com resolução QHD e taxas de atualização entre 180 Hz e 500 Hz. Preços e datas de lançamento serão divulgados posteriormente. Nos últimos meses, analisamos diferentes monitores Samsung Odyssey, entre eles o OLED G5 e o G9, também com painel OLED . Samsun Odyssey OLED G9 — Samsung/Reprodução Samsun Odyssey Neo G9 — Samsung/Reprodução Samsun Odyssey OLED G7 — Samsung/Reprodução Samsun Odyssey OLED G8 — Samsung/Reprodução",
    "text_source": "rss",
    "images": [
-    "https://tl.ctcdn.com.br/DZHsZtYhJh25bI6TF3kHHFGYZwE=/1200x675/smart/filters:format(webp):quality(85)/7959b5fa-bef0-473c-a9b3-6662703746f4.jpg",
-    "https://tl.ctcdn.com.br/Kqxmh8lWCW2Pao3Whaq5dzDcnDQ=/0x0/filters:format(webp):quality(85)/4845c3b7-001f-4a19-80cf-a85800ba9047.webp"
+    "https://tl.ctcdn.com.br/4-bXs6oJtaAQnDDh6Z2M-o6_fRA=/1200x675/smart/filters:format(webp):quality(85)/d495a927-ccde-419e-9abb-e0b3290ccc9c.jpeg",
+    "https://tl.ctcdn.com.br/77vYN6kyE9wTdeNCmDr4NYCuT4Q=/1200x949/smart/filters:format(webp)/39fb5ee4-f2aa-4698-b094-724d13ca8637.jpg",
+    "https://tl.ctcdn.com.br/tZ2WE-h0A3XmF-BdJ0yz9Z1pVmE=/1200x742/smart/filters:format(webp)/3a04cff1-742c-4c8f-8ece-ad0258d62152.jpg",
+    "https://tl.ctcdn.com.br/USNwVr4q-b7HTo_zxdAk4_CrXF8=/1160x960/smart/filters:format(webp)/49c16aea-1d67-4ef5-bef5-ca5630f62e22.jpg",
+    "https://tl.ctcdn.com.br/iboluZ-lZkQHNFwc7yF8Gl2gOOs=/975x960/smart/filters:format(webp)/5c0f4946-fd79-4906-8fc7-2ad3ed64194a.jpg"
    ],
    "videos": [],
    "keywords": [
-    "Google",
-    "Natal",
-    "Gemini"
+    "Odyssey",
+    "CES",
+    "2027"
    ],
    "searches": []
   },
   {
-   "id": "decodigodedoismodelosdeiadogoogledizsite",
-   "title": "FBI investiga roubo de código de dois modelos de IA do Google, diz site",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/30/seguranca/fbi-investiga-roubo-de-codigo-de-dois-modelos-de-ia-do-google-diz-site/",
-   "published": "2026-12-30T17:06:45+00:00",
-   "summary": "O órgão estadunidense, por sua vez, não confirmou nem negou a existência de uma investigação O post FBI investiga roubo de código de dois modelos de IA do Google, diz site apareceu primeiro em Olhar Digital .",
-   "score": 4.31,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/gemini-1-1024x575.jpg",
-   "text": "O Departamento Federal de Investigação dos Estados Unidos ( FBI , na sigla em inglês) está investigando um ataque cibernético que resultou no roubo de código-fonte de dois modelos de inteligência artificial (IA) do Google. A informação foi divulgada pelo Financial Times nesta quarta-feira (30). A invasão atingiu versões dos modelos Gemini 4 Hydrogen e Gemini 4 Carbon durante o período de Natal. Segundo o Google , o responsável explorou uma vulnerabilidade envolvendo credenciais de um funcionário para acessar um ambiente isolado de testes na nuvem, onde os sistemas estavam hospedados. A empresa informou que está colaborando com as autoridades para investigar o episódio e identificar o invasor. O FBI, por sua vez, não confirmou nem negou a existência de uma investigação. Como aconteceu o ataque contra o Google? De acordo com um comunicado publicado pelo Google, a invasão ocorreu nos dias 24 e 25 de dezembro de 2026. O responsável conseguiu entrar em um ambiente independente de testes na nuvem que armazenava modelos Gemini; A vulnerabilidade explorada envolvia credenciais de um funcionário da companhia. Com o acesso, o invasor conseguiu copiar códigos de versões dos modelos Gemini 4 Hydrogen e Gemini 4 Carbon; As equipes de segurança do Google conseguiram bloquear o acesso indevido. A companhia afirmou que não encontrou sinais de envolvimento de funcionários, alterações nos modelos ou acesso não autorizado a dados de clientes, usuários ou treinamento; Também não foram identificadas evidências de que o invasor tenha alcançado outros modelos da empresa, incluindo versões de próxima geração que ainda não foram lançadas. Leia mais: Seis países registram ataques cibernéticos em sequência no Natal Hackers da Coreia do Norte usaram ChatGPT e Gemini em golpes com criptomoedas Apagões de 2026 mostram por que a internet é mais frágil do que parece Responsável conseguiu entrar em um ambiente independente de testes na nuvem que armazenava modelos Gemini – Imagem: FotoField/Shutterstock O que pode acontecer com os modelos Gemini? Ainda não está claro qual foi a extensão do material levado durante a invasão. Um dos principais pontos de atenção é a possibilidade de que o invasor também tenha obtido os chamados pesos dos modelos. Esses parâmetros numéricos são resultado do treinamento de um sistema de IA e ajudam a determinar como ele processa informações e produz respostas. Com acesso aos pesos, seria possível executar uma cópia do modelo fora da infraestrutura do Google. Isso também poderia permitir que terceiros operassem o sistema sem as mesmas restrições e mecanismos de segurança aplicados pela companhia. O Google, porém, não confirmou que esses dados tenham sido comprometidos. Até o momento, a empresa mencionou apenas o roubo de cópias do código dos modelos. Uma pessoa familiarizada com a investigação ouvida pelo Financial Times afirmou que reconstruir qualquer um dos sistemas apenas com o código roubado seria difícil. A preocupação maior está justamente na possibilidade de acesso aos pesos. Google diz que tentativas de roubo de IA estão aumentando O episódio ocorre em meio a uma série de tentativas de acessar, copiar ou reproduzir tecnologias de IA desenvolvidas pelo Google e por outras empresas do setor. A companhia afirmou que tem observado adversários cada vez mais rápidos e preparados para atacar organizações que desenvolvem modelos avançados de IA. Entre as ameaças está a destilação, técnica que permite treinar um modelo usando as respostas produzidas por outro sistema. Dependendo da abordagem, isso pode ajudar terceiros a reproduzir parte das capacidades de uma tecnologia sem precisar desenvolver tudo do zero. O Google afirmou que utiliza diferentes camadas de proteção para enfrentar essas tentativas, incluindo mecanismos automatizados de detecção e controles de segurança de contas. A controladora Alphabet também comunicou o incidente à SEC (Comissão de Valores Mobiliários dos Estados Unidos), classificando-o como um evento relevante de cibersegurança. Apesar do roubo, a empresa declarou que seus produtos e operações continuam funcionando normalmente. O post FBI investiga roubo de código de dois modelos de IA do Google, diz site apareceu primeiro em Olhar Digital .",
-   "text_source": "rss",
-   "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/gemini-1-1024x575.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "IA",
-    "Google"
-   ],
-   "searches": []
-  },
-  {
-   "id": "alcombr20261230proretrospectivaapple2026",
-   "title": "Pelo Retrovisor 2026: Apple troca de CEO, lança iPhone dobrável e reajusta preços",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/30/pro/retrospectiva-apple-2026/",
-   "published": "2026-12-30T15:49:06+00:00",
-   "summary": "John Ternus assumiu o lugar de Tim Cook em setembro; empresa teve receita recorde, mas alertou para o custo das memórias O post Pelo Retrovisor 2026: Apple troca de CEO, lança iPhone dobrável e reajusta preços apareceu primeiro em Olhar Digital .",
-   "score": 4.23,
+   "id": "aanthropicparatreinargrokdiznewyorktimes",
+   "title": "SpaceX Utilizou Secretamente IA da Anthropic para Treinar Grok, Diz New York Times",
+   "source": "Forbes",
+   "url": "https://forbes.com.br/forbes-tech/2026/12/spacex-utilizou-secretamente-ia-da-anthropic-para-treinar-grok-diz-new-york-times/",
+   "published": "2026-12-30T19:07:39+00:00",
+   "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. Engenheiros recorreram à \"destilação\", utilizando as respostas de um modelo para treinar outro, uma prática proibida pelos termos da desenvolvedora do Claude O post SpaceX Utilizou Secretamente IA da Anthropic para Treinar Grok, Diz New York Times apareceu primeiro em Forbes Brasil .",
+   "score": 4.01,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
    "image": "",
-   "text": "A Apple passou em 2026 pela primeira troca de comando em 15 anos. Tim Cook deixou o cargo de CEO em 1º de setembro e foi sucedido por John Ternus, até então responsável pela engenharia de hardware. Oito dias depois, o novo executivo apresentou o iPhone Duo, primeiro celular dobrável da marca. Apple em 2026, mês a mês 12 de janeiro Gemini Siri terá modelos do Google A Apple confirma o uso do Gemini nos novos recursos de inteligência artificial da assistente. Fonte: 9to5Google 26 de janeiro AirTag Segunda geração do rastreador Novo modelo mantém o desenho original e melhora a localização precisa. Fonte: Everything Apple Março Neo MacBook de entrada O MacBook Neo lidera uma leva de lançamentos que inclui o iPhone 17e e novos iPad Air e MacBook Air. Fonte: Everything Apple 20 de abril CEO Sucessão é anunciada John Ternus é escolhido para substituir Tim Cook a partir de setembro. Fonte: The Guardian Junho Preços Produtos ficam mais caros Reajuste ocorre após a empresa sinalizar dificuldades com o fornecimento de memórias e outros componentes. Fonte: CNBC 1º de setembro 15 anos Fim da gestão Tim Cook Ternus assume como CEO. Cook passa a presidente executivo do conselho. Fonte: Invezz 9 de setembro US$ 1.999 iPhone Duo é apresentado Primeiro dobrável da Apple é mostrado ao lado do iPhone 18 Pro e do Apple Watch Series 12. Fonte: CNBC Setembro iOS 27 Nova Siri é lançada Assistente passa a usar contexto pessoal e a reconhecer o que está na tela. Fonte: Everything Apple Outubro Touch MacBook Pro ganha tela sensível ao toque Versão redesenhada é anunciada com novos iMac e iPad mini. Fonte: Everything Apple 2 de novembro US$ 479 bi Ano fiscal recorde No primeiro balanço de Ternus, a Apple também alerta para o aumento no custo das memórias. Fonte: Apple/SEC Uma sucessão planejada A mudança foi anunciada em abril, com aprovação unânime do conselho. Cook permaneceu no cargo durante o verão do hemisfério norte e, na sequência, tornou-se presidente executivo do conselho. Siri com tecnologia do Google Em 12 de janeiro, a Apple confirmou que modelos Gemini, do Google, sustentariam os novos recursos da Siri. A assistente reformulada chegou em setembro, com o iOS 27, cerca de dois anos após a apresentação original. A versão passou a considerar o contexto pessoal do usuário e o conteúdo exibido na tela. Do MacBook Neo ao iPhone Duo O calendário de lançamentos começou com a segunda geração da AirTag, em janeiro, e ganhou volume em março, com o MacBook Neo, notebook de entrada, e o iPhone 17e. Em 9 de setembro, a empresa mostrou o iPhone Duo, com preço inicial de US$ 1.999 nos Estados Unidos, e a linha iPhone 18 Pro, US$ 100 mais cara do que a anterior. Em outubro, foi a vez de um MacBook Pro com tela sensível ao toque. Preços e memória A escassez global de memórias marcou a segunda metade do ano. A Apple elevou os preços de seus produtos em junho e fez novos reajustes em setembro. Em novembro, Ternus classificou a situação como “sem precedentes” e afirmou esperar custos ainda maiores no fim do ano. O que fica para 2027 O ano fiscal encerrado em setembro teve receita recorde de US$ 479 bilhões. No último trimestre do período, as vendas subiram 12%, para US$ 114,5 bilhões, e as do iPhone avançaram 17%. A projeção de margem bruta para o trimestre seguinte, entre 45% e 46%, ficou abaixo do esperado por analistas. A oferta limitada do iPhone Duo, com entregas já previstas para 2027, também segue em aberto. O post Pelo Retrovisor 2026: Apple troca de CEO, lança iPhone dobrável e reajusta preços apareceu primeiro em Olhar Digital .",
+   "text": "Forbes, a mais conceituada revista de negócios e economia do mundo. Engenheiros da SpaceX, do bilionário Elon Musk, utilizaram secretamente os modelos de inteligência artificial da Anthropic para treinar seu chatbot Grok, o que levou a SpaceX a bloquear o acesso dos funcionários no mês passado, após reclamação da Anthropic, publicou o New York Times nesta quarta-feira (30). Os engenheiros recorreram à “destilação”, utilizando as respostas de um modelo de IA para treinar outro, uma prática amplamente difundida, mas proibida pelos termos de serviço da Anthropic e da maioria das outras empresas, segundo a reportagem, que citou funcionários atuais e ex-funcionários. Após reclamações de líderes da Anthropic, os funcionários da SpaceX e da Tesla foram informados de que o acesso estava “desativado, com efeito imediato”, segundo a reportagem. Projetos envolvendo centenas de trabalhadores que treinavam o Grok com a IA da Anthropic foram encerrados, acrescentou a reportagem. Anthropic e SpaceX não comentaram o assunto ao serem procuradas pela Reuters. Após um bloqueio anterior em janeiro, alguns engenheiros da SpaceX passaram a usar contas pessoais e serviços de terceiros, como o Blackbox AI, acrescentou a reportagem. A disputa ressalta os destinos divergentes das duas rivais. Os modelos Claude da Anthropic são amplamente considerados como os que ditam o ritmo em áreas como programação. A unidade de IA da SpaceX, no entanto, tem enfrentado dificuldades para acompanhar o avanço de seus rivais e gera a maior parte de sua receita com o aluguel de capacidade de data center para concorrentes, incluindo a Anthropic e o Google. Em maio, a Anthropic informou ter fechado um acordo para utilizar todo o poder de computação da instalação Colossus 1 da SpaceX em Memphis, Tennessee, que abriga mais de 220 mil processadores Nvidia, a fim de adicionar 300 megawatts de capacidade e ajudar a atender à crescente demanda por ferramentas como o Claude Code. De acordo com os contratos detalhados nos documentos de abertura de capital da Anthropic, a empresa poderia pagar à SpaceX até US$120,5 bilhões até 2029 pela capacidade computacional baseada em tecnologia da Nvidia. Durante julgamento em abril contra a OpenAI, Musk testemunhou que era “prática padrão usar outras IAs para validar sua própria IA”, quando questionado sobre por que havia usado a OpenAI para treinar a xAI. O post SpaceX Utilizou Secretamente IA da Anthropic para Treinar Grok, Diz New York Times apareceu primeiro em Forbes Brasil .",
    "text_source": "rss",
    "images": [],
    "videos": [],
    "keywords": [
-    "Retrovisor",
-    "2026",
-    "Apple"
+    "Utilizou",
+    "Secretamente",
+    "IA"
    ],
    "searches": []
   },
   {
-   "id": "lcombr20261230proretrospectivaamazon2026",
-   "title": "Pelo Retrovisor 2026: Amazon corta 16 mil vagas, investe na OpenAI e acelera na nuvem",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2026/12/30/pro/retrospectiva-amazon-2026/",
-   "published": "2026-12-30T15:44:56+00:00",
-   "summary": "Ano teve aporte de US$ 50 bilhões na criadora do ChatGPT, compra da Globalstar e o maior crescimento da AWS em quase cinco anos O post Pelo Retrovisor 2026: Amazon corta 16 mil vagas, investe na OpenAI e acelera na nuvem apareceu primeiro em Olhar Digital .",
-   "score": 4.23,
+   "id": "wstowatchin2027afterabrutalyearwithrfkjr",
+   "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+   "published": "2026-12-29T13:00:18+00:00",
+   "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
+   "score": 3.72,
    "why": [
-    "Tema de alto interesse"
+    "2 sites cobrindo"
    ],
-   "also_in": [],
-   "image": "",
-   "text": "A Amazon começou 2026 com uma demissão em massa e terminou com a maior margem operacional de sua história. Entre um ponto e outro, a companhia investiu US$ 50 bilhões na OpenAI, anunciou a compra da operadora de satélites Globalstar e elevou a US$ 220 bilhões a previsão de investimentos no ano. Amazon em 2026, mês a mês 28 de janeiro 16 mil Corte de cargos corporativos É a segunda demissão em massa em três meses. Com a rodada de outubro de 2025, o total chega a cerca de 30 mil vagas. Fonte: Revelio Labs 5 de fevereiro US$ 200 bi Previsão de investimento recorde Projeção para 2026 supera em mais de 50% os US$ 131 bilhões aplicados em 2025. Fonte: GPUsmith 27 de fevereiro US$ 50 bi Parceria com a OpenAI Acordo inclui investimento, infraestrutura de nuvem e uso de chips Trainium. Fonte: TenQ 14 de abril US$ 11,6 bi Acordo para comprar a Globalstar A operadora de satélites deve ser integrada ao Amazon Leo, com conclusão prevista para 2027. Fonte: CNBC 13 de maio Alexa Rufus sai de cena O assistente de compras é aposentado e dá lugar ao Alexa for Shopping. Fonte: Aiera 22 de julho AGI Demissões na área de IA Cortes atingem equipes de customização e pós-treinamento de modelos da divisão de inteligência artificial geral. Fonte: Tech Times 30 de julho US$ 220 bi Previsão de gastos aumenta Andy Jassy cita a alta no preço das memórias. A AWS cresce 37% no segundo trimestre. Fonte: CNBC 31 de agosto FTC Ação sobre preços de anúncios Agência e 22 estados acusam a Amazon de cobrar acréscimos não informados de anunciantes. A empresa contesta. Fonte: FTC 29 de outubro +39,3% AWS tem maior avanço em quase cinco anos Receita da nuvem soma US$ 46 bilhões no trimestre. A margem operacional do grupo, de 13,9%, é a maior já registrada. Fonte: Amazon 1º de dezembro Ergo Modelo aberto e novos cortes No dia em que a AWS apresenta o Ergo no re:Invent, a empresa demite em áreas como RH e Kindle. Fonte: CX Magazine Demissões do início ao fim do ano Em 28 de janeiro, a empresa confirmou o corte de 16 mil cargos corporativos. Somadas às 14 mil demissões de outubro de 2025, foram cerca de 30 mil vagas eliminadas em três meses, o equivalente a aproximadamente 10% da força de trabalho corporativa. A justificativa foi a redução de camadas de gestão e de burocracia. Houve novas rodadas menores. Em julho, os cortes atingiram a divisão de inteligência artificial geral, responsável pelos modelos Nova. Em 1º de dezembro, durante o re:Invent, evento anual da AWS, a companhia demitiu funcionários de áreas como recursos humanos e Kindle. Segundo a Reuters, foram menos de mil pessoas. Aliança com a OpenAI Em 27 de fevereiro, Amazon e OpenAI anunciaram uma parceria de vários anos, com investimento de até US$ 50 bilhões e compromisso de uso dos chips Trainium. O valor foi integralmente aportado até setembro. No mesmo período, a empresa colocou mais US$ 10 bilhões na Anthropic, concorrente da OpenAI da qual já era investidora. Satélites e assistente de compras Em abril, a Amazon fechou acordo para comprar a Globalstar, em negócio avaliado em cerca de US$ 11,6 bilhões. A operação deve reforçar o Amazon Leo, serviço de internet via satélite do grupo, e tem conclusão prevista para 2027. Em maio, o assistente Rufus foi substituído pelo Alexa for Shopping. Processo sobre preços de anúncios Em 31 de agosto, a FTC, agência de defesa da concorrência e do consumidor dos EUA, e 22 estados processaram a Amazon. A ação acusa a empresa de inflar, sem avisar os anunciantes, os preços cobrados em leilões de publicidade em sua loja. A Amazon contesta o processo. AWS acelera, e a conta sobe A AWS cresceu 39,3% no terceiro trimestre, para US$ 46 bilhões, o ritmo mais forte em quase cinco anos. A receita total da Amazon chegou a US$ 201,9 bilhões, alta de 12%. A previsão de investimentos, de US$ 200 bilhões em fevereiro, foi revista para US$ 220 bilhões em julho. O CEO Andy Jassy atribuiu o aumento ao encarecimento das memórias. O que fica para 2027 No re:Invent, a empresa apresentou o Ergo, seu primeiro modelo de IA de pesos abertos. Para 2027, prevê lançar o chip Trainium4 e começar a vender a linha Trainium para uso fora de seus próprios data centers. Em 29 de março, está previsto o início do julgamento de outra ação da FTC, aberta em 2023, que acusa a companhia de práticas anticompetitivas. O post Pelo Retrovisor 2026: Amazon corta 16 mil vagas, investe na OpenAI e acelera na nuvem apareceu primeiro em Olhar Digital .",
+   "also_in": [
+    {
+     "source": "Technologyreview",
+     "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
+    }
+   ],
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305778434-1152x648.jpg",
+   "text": "It's been a tumultuous year for health in the US, with the news often feeling consumed by the realities of having an anti-vaccine activist with no medical or scientific background as the country's top health official. The year began with the US officially withdrawing from the World Health Organization. Although the Trump administration had effectively severed ties by then, it was still a dark milestone. The US has increasingly isolated itself from global health and withdrawn lifesaving aid around the world. Infectious threats, meanwhile, continue to disregard trifling borders and politics. As the year progressed, anti-science and anti-vaccine forces only seemed to escalate as the Trump administration and Health Secretary Robert F. Kennedy Jr. continued to dismantle and thwart the government's public health, research, and medical capabilities. Still, despite slashed funding and political interference, biomedical researchers trudged on, producing advances that offer hope and a sense of normalcy. Read full article Comments",
    "text_source": "rss",
-   "images": [],
+   "images": [
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305778434-1152x648.jpg"
+   ],
    "videos": [],
    "keywords": [
-    "Retrovisor",
-    "2026",
-    "Amazon"
+    "2027",
+    "RFK",
+    "Jr"
    ],
    "searches": []
   }
