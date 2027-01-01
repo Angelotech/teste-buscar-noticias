@@ -1,8 +1,8 @@
 {
- "month": "2026-12",
- "used": 339,
- "day": "2026-12-31",
- "used_today": 11,
- "daily_allowance": 472,
+ "month": "2027-01",
+ "used": 6,
+ "day": "2027-01-01",
+ "used_today": 6,
+ "daily_allowance": 25,
  "month_limit": 800
 }
