@@ -1,51 +1,51 @@
 {
- "generated_at": "2026-12-31T16:54:04.989293+00:00",
+ "generated_at": "2027-01-01T01:45:09.892126+00:00",
  "trends": [
   {
-   "term": "rafaella justus",
+   "term": "simaria",
    "traffic": 200
   },
   {
-   "term": "fogo",
-   "traffic": 5000
-  },
-  {
-   "term": "beats",
+   "term": "raça negra",
    "traffic": 100
   },
   {
-   "term": "al-ittihad x al taawon",
+   "term": "suns x knicks",
+   "traffic": 200
+  },
+  {
+   "term": "tony ramos",
    "traffic": 2000
   },
   {
-   "term": "spfc",
-   "traffic": 500
+   "term": "ira",
+   "traffic": 2000
   },
   {
-   "term": "carro voador",
-   "traffic": 200
+   "term": "chatgpt",
+   "traffic": 10000
   },
   {
-   "term": "previsão do tempo maringa",
-   "traffic": 200
-  },
-  {
-   "term": "samuel lino",
+   "term": "courtois",
    "traffic": 100
   },
   {
-   "term": "dulcineia novaes",
+   "term": "quem",
    "traffic": 100
   },
   {
-   "term": "golden state warriors x houston rockets",
+   "term": "mariana ximenes",
    "traffic": 500
+  },
+  {
+   "term": "bengals x ravens",
+   "traffic": 1000
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 335,
-  "used_today": 7,
+  "used": 339,
+  "used_today": 11,
   "daily_allowance": 472
  },
  "sources": [
@@ -70,13 +70,13 @@
   {
    "name": "The Verge",
    "feed": "https://www.theverge.com/rss/index.xml",
-   "count": 5,
+   "count": 7,
    "ok": true
   },
   {
    "name": "Ars Technica",
    "feed": "https://feeds.arstechnica.com/arstechnica/index",
-   "count": 8,
+   "count": 6,
    "ok": true
   },
   {
@@ -88,7 +88,7 @@
   {
    "name": "Popsci",
    "feed": "https://www.popsci.com/feed/",
-   "count": 16,
+   "count": 15,
    "ok": true
   },
   {
@@ -136,7 +136,7 @@
   {
    "name": "Spaceflightnow",
    "feed": "https://spaceflightnow.com/feed/",
-   "count": 3,
+   "count": 0,
    "ok": true
   },
   {
@@ -149,60 +149,63 @@
  "manual": [],
  "stories": [
   {
-   "id": "mgearcoolestoutdoortechinnovationsof2026",
-   "title": "The 5 coolest outdoor tech innovations of 2026",
-   "source": "Popsci",
-   "url": "https://www.popsci.com/gear/coolest-outdoor-tech-innovations-of-2026/",
-   "published": "2026-12-30T22:05:00+00:00",
-   "summary": "Go outside, but take these things with you. The post The 5 coolest outdoor tech innovations of 2026 appeared first on Popular Science .",
-   "score": 7.82,
+   "id": "ltechcombrgamesmelhoresjogoslancados2026",
+   "title": "10 melhores jogos lançados em 2026",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/games/melhores-jogos-lancados-2026/",
+   "published": "2026-12-31T22:57:00+00:00",
+   "summary": "10 melhores jogos lançados em 2026 O ano de 2026 foi repleto de bons jogos , que elevaram a barra do mercado e até consolidaram a atual geração — algo que demorou longos anos, mas que finalmente aconteceu. Agora que há uma infinidade de experiências intensas, para onde correr? O fim de ano chegou e possivelmente você jogou um ou dois dos maiores lançamentos desse período. Contudo, com mais tempo l",
+   "score": 13.83,
    "why": [
-    "3 sites cobrindo"
+    "2 sites cobrindo",
+    "Em alta no Google: quem",
+    "Tema de alto interesse"
    ],
    "also_in": [
     {
-     "source": "Popsci",
-     "url": "https://www.popsci.com/gear/5-wellness-game-changers-of-2026/"
+     "source": "Canaltech",
+     "url": "https://canaltech.com.br/games/jogos-floparam-forte-2026/"
     },
     {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/"
+     "source": "Canaltech",
+     "url": "https://canaltech.com.br/apps/10-novidades-que-chegaram-ao-instagram-em-2026/"
     },
     {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+     "source": "Canaltech",
+     "url": "https://canaltech.com.br/entretenimento/netflix-melhores-filmes-originais-de-2026/"
     },
     {
-     "source": "Technologyreview",
-     "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/"
+     "source": "Canaltech",
+     "url": "https://canaltech.com.br/games/melhores-jogos-indie-lancados-2026/"
+    },
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/forbes-life/2026/12/retrospectiva-os-melhores-filmes-de-2026-segundo-a-forbes-brasil/"
+    },
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/geral/2026/12/os-11-melhores-whiskies-do-mundo-em-2026-segundo-competicoes-internacionais/"
     }
    ],
-   "image": "https://www.popsci.com/wp-content/uploads/2026/12/povec_option_2.jpg?quality=85",
-   "text": "Gear Fitness Gear\n\n# The 5 coolest outdoor tech innovations of 2026\n\nGo outside, but take these things with you.\n\nBy Berne Broudy\n\nPublished\nDec 30, 2026 5:05 PM EST\n\nAdd Popular Science (opens in a new tab)\n\n Povec’s C1 sunglasses are the first sunglasses to change tint instantly.\n Image: PAUL LEWIS, Povec\n\nWe may earn revenue from the products available on this page and participate in affiliate programs. Learn more ›\n\nGet the Goods by Popular Science newsletter 🛒\n\nProduct news, gadget reviews, and must-have deals.\n\nBy clicking the button to sign up, you confirm you are 16+ and agree to our Terms of Use and Privacy Policy.\n\nEmail\n\nEmail\\*\n\nTime spent being active outdoors—whether playing organized sports, recreating in the woods, or enjoying nature—combats many of the most pernicious epidemics of our time: obesity, loneliness, screen addiction, and more. This year’s biggest innovations in sports and outdoors take the stress out of any outdoor activity, from nature bathing to extreme sports, and many of them let you do your sport better or more easily. Our top prize winner helps any outdoorsperson who finds a tick know exactly what to do next. Sunglasses that respond instantly to changes in brightness make it easier to see. A universal tent makes camp setup simple and more accessible for more people. New insulation cuts down on microplastics, while keeping people comfortable in cold temperatures with less weight and bulk. A therapeutic device lowers core temperature during activity, so any athlete can perform better for longer.\n\n_(Editor’s Note: This is a section from Popular Science’s 39th annual Best of What’s New awards. Be sure to read the full list of the 60 greatest innovations of 2026.)_\n\n## Grand Award Winner, Sports & Outdoors\n\n### Tick Crusher by LymeAlert: An at-home, lab-accurate test for Lyme disease in ticks\n\n[](https://lymealert.com/at-home-tick-test-kit/)\n\nLearn More\n\nPesky ticks have become a leading public health crisis in the past decade among people who spend time outdoors. That’s because of the myriad diseases they carry, most notably Lyme. There’s nothing scarier than finding an embedded tick after a hike or a day of yard work. LymeAlert’s Tick Crusher lets anyone who finds a tick on themselves or their pet instantly determine if it carries Lyme. It’s faster than sending the tick off for testing, which can take a week or more, or taking preventative antibiotics. Developed at Massachusetts Institute of Technology (MIT), this at-home test is simple and as effective as sending the tick to a lab: Insert the tick into the crushing device, add the solution, and twist. Then insert the test strip into the cap, and wait 30 minutes to see whether one or two bars appear. This is the only at-home test that detects _Borrelia burgdorferi_, the pathogen that causes Lyme disease, without requiring a blood test. Use LymeAlert’s app to connect with a telehealth service (additional fee may apply), research Lyme hot spots, and more. For now, the Tick Crusher tests only for Lyme. LymeAlert plans to add other tick-borne disease detection soon.\n\n### C1 Sunglasses by Povec: Swipe these sunglasses to instantly change their tint using electrochromic film\n\n[](https://www.povecoptics.com/products/povec-c1-sunglasses?srsltid=AY6E961S1Ul-UuwaM7J_4fOo9QcsHIx7IVlUbFDNsIoHZlEzoLqAC5Ir)\n\nLearn More\n\nPhotochromic sunglasses are great. They change tint when the wearer moves from sun to shade and back again. But there is a lag, and if the light changes quickly, the sunglasses can’t keep up. Povec’s C1 sunglasses are the first sunglasses to change tint instantly. Unlike photochromic sunglasses, they don’t change automatically; instead, you swipe your finger along the sunglasses’ temple to make the lenses brighter or darker when you need them. The C1 uses an electrochromic film that switches between 9 percent and 37 percent light transmission in under a second. It uses the same tech found in some airplane windows, making it available to consumers for the first time. The shield-style glasses have polycarbonate lenses, a TR90 Grilamid plastic frame for durability, grippy rubber earpiece ends, interchangeable rubber nosepieces to fine-tune fit, and a USB-C port for charging. The integrated rechargeable battery lasts up to 28 days with four hours of average daily use. They’re water-resistant but not submersible, and come in four frame-and-lens color combinations.\n\n### Universal Wawona 3 by The North Face: A tent designed to make camping accessible for people with disabilities\n\n[](https://thenorthface.pxf.io/c/10098/1910350/18736?sharedid=popsci.com&subId1=TRACKING_CODE&u=https%3A%2F%2Fwww.thenorthface.com%2Fen-us%2Fp%2Fshop-all-829783%2Funiversal-wawona-3-tent-NF0A8GJM)\n\nLearn More\n\nA camping tent may seem universal. But camping gear, including tents, doesn’t always account for potential campers’ physical limitations. The North Face recognized that and redesigned the best-selling Wawona tent to make it more accessible to everyone. A simplified setup, including three equal-length poles, highly visible pole sleeves, easy-catch pole mounts, and a built-in rain fly, makes this tent easy to set up in the dark, which is also great for campers with limited or low vision. Streamlined access, including oversized zipper-pull loops, makes the closures easier to use, even if you’re a person with limb loss or have limited hand or arm strength. The larger entryway and lower entry threshold make it easier to maneuver in low light and more accessible for campers who use mobility devices. And when you’re ready to go home, the oversized storage bag makes packing up quick and easy. The redesign makes the Wawona the top choice for campers with disabilities, and it makes this tent better for everyone, from older campers to kids.\n\n### Alpha by Polartec: A light, compressible, thermoregulating fleece that doesn’t shed\n\n[](https://www.polartec.com/fabrics/insulation/alpha)\n\nLearn More\n\nKeeping high-performance athletes warm and dry when they’re moving and sweaty and when they’re at rest is a tough task. Polartec originally developed its breathable insulation fabric, Alpha, in 2012 to solve this conundrum. Alpha was warm, light, and hydrophobic, but it was also fragile; it had to be encased in fabric, and it snagged easily. Now Polartec has released the next generation of Alpha. It’s still the warmest, lightest synthetic insulation you can wear, but it retains heat without shedding microplastics. Polartec Alpha is durable, highly breathable, and ultra-quick-drying. It’s also 100 percent recycled polyester fleece. The fabric is highly insulating, using moisture-repelling fibers for maximum warmth with minimal bulk. The patent-pending construction is engineered for fabric structural integrity and the open architecture fundamental to Polartec Alpha performance. The result: less snagging and shedding, but the same exceptional airflow and compressibility as the original. This means highly compressible, easily packable garments that are light and help wearers thermoregulate better. This engineering advancement also expands how designers can use Polartec Alpha. Eleven brands are launching products with the next generation of Polartec Alpha, including Patagonia’s Re-Tool Air Snap-T Pullover ($159) and Ornot’s Alpha Wool Pullover ($198), which blends it with merino.\n\n### CryoTherm Palm by Therabody: A cordless, ice- and water-free electronic cooling tool that speeds athlete recovery\n\n[](https://theragun.xibx.net/c/10098/3277210/10041?sharedid=popsci.com&subId1=TRACKING_CODE&u=https%3A%2F%2Fwww.therabody.com%2Fproducts%2Fcryotherm-palm%3Fsrsltid%3DAY6E9635m8MZAbN2-yl5ha8c6DF5510Kr12yEQ8jF0D3NhyOyO_Thc5o)\n\nLearn More\n\nAs an athlete’s core temperature rises, their speed, power, and decision-making ability tank. Only recently have researchers realized that cooling an athlete’s palms between sets, reps, or quarters lowers core temperature to reduce fatigue, which can translate to notable mid-effort recovery. But it’s nuanced. Cool too quickly, and blood vessels narrow, reducing the benefits of palm cooling. Therabody developed an ice- and water-free cordless electronic tool for palm cooling: the CryoTherm Palm. It uses a proprietary version of TEC technology, which most commonly refers to a Thermoelectric Cooler, to meet the exact size and temperature specifications needed for effectiveness at a wide range of temperatures. The two-sided, ergonomic, dumbbell-shaped portable device fits comfortably in your palms. It’s cool, but not too cool, and you can flip it to hot for contrast therapy on the palms or anywhere on the body. Scientific studies with CryoTherm Palm increased athletes’ top speed by 2.45 percent during repeated all-out efforts and showed that college soccer players’ final set reps went up by 58 percent after cooling. It’s not just for pros, but for anyone who wants to keep their output high.\n\n### Best of What’s New 2026\n\nThe 60 greatest innovations of the year.\n\nSee it",
+   "image": "https://tl.ctcdn.com.br/zeHz9Ms3MuknA8eIsyyRSpzCREE=/1200x675/smart/filters:format(webp):quality(85)/03db0e18-dfe5-4dc3-b052-d8808c9270a0.jpg",
+   "text": "Home\n\nListas\n\nTudo sobre Games\n\n# 10 melhores jogos lançados em 2026\n\nPor Diego Corumba • Editado por Jones Oliveira \\| 31/12/2026 às 19:57\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctup/ \"CTUP\")\n\n:quality(85)/03db0e18-dfe5-4dc3-b052-d8808c9270a0.jpg)Reprodução/Canaltech\n\n**O ano de 2026 foi repleto de bons jogos**, que elevaram a barra do mercado e até consolidaram a atual geração — algo que demorou longos anos, mas que finalmente aconteceu. Agora que há uma infinidade de experiências intensas, para onde correr?\n\nContinua após a publicidade\n\nO fim de ano chegou e possivelmente você jogou um ou dois dos maiores lançamentos desse período. Contudo, com mais tempo livre pelo período de festas e, talvez, recesso, é possível explorar outros com mais calma e aproveitar a sua imersão.\n\nSeja visto pelo **Metacritic, OpenCritic** ou até aqueles que tiveram um apelo maior no coração da comunidade, **alguns títulos se mostraram experiências “fora do comum” nos últimos meses**. Você saberia dizer quais delas valem a pena e quais não?\n\nPara te ajudar a escolher o seu game que será visitado antes do ano encerrar, nós do **Canaltech** listamos os **10 melhores jogos lançados em 2026**. Será que o seu favorito está no ranking? Confira:\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## 10\\. Castlevania: Belmont’s Curse\n\nSe você busca um novo metroidvania para aproveitar após Hollow Knight: Silksong, por que não dar uma chance a um dos games que deu origem ao gênero? **Castlevania: Belmont's Curse** retoma a franquia mais de 10 anos depois do último lançamento e traz uma baita experiência aos fãs.\n\nNo papel de Rose Belmont, os jogadores podem encarar o castelo do Drácula mais uma vez — com gráficos estilizados, chefões pesos-pesados, muitos quebra-cabeças e horas de exploração pelo mapa. A aventura está disponível no PS5, XBOX Series, Switch e PC.\n\n## 9\\. Pokémon Pokopia\n\nUm dos grandes lançamentos do Switch 2 em 2026, **Pokémon Pokopia** coloca os maiores monstros de bolso em um cozy game interativo. Ao lado de Ditto e centenas de aliados, você precisa reerguer um mundo pós-apocalíptico e atrair o máximo de companheiros para povoar as cidades novamente.\n\nEle conta com um amplo sistema de personalização, montagem de blocos e as criaturas mais carismáticas que a franquia já trouxe. Além disso, já fez milhares de fãs perderem centenas de horas em seu mundo e “só falta você” para entrar nessa. Não se engane pelo design, já que a experiência exigirá todo o seu raciocínio para progredir.\n\nContinua após a publicidade\n\n## 8\\. Pragmata\n\n**Pragmata** chegou neste ano como uma propriedade intelectual inédita no mundo dos games, com o peso da Capcom por trás para entregar uma história comovente entre “pai e filha”. Ou quase isso. Na trama, você acompanha Hugh e uma IA, Diana, em busca de um jeito para chegar à Terra.\n\nPreso em uma estação lunar, você precisa misturar ação e estratégia para enfrentar uma poderosa horda de inimigos e descobrir as reais razões por ter sido preso naquele lugar. Enquanto precisa de uma mente afiada para progredir, o jogo também trará emoções fortes e muito carisma no PS5, XBOX Series, Switch 2 e PC.\n\nContinua após a publicidade\n\n## 7\\. Forza Horizon 6\n\nVocê sabe aquele momento em que você corre de carro pelo mapa, ouve uma música boa e só quer passar horas nisso? **Forza Horizon 6** oferece justamente essa experiência no XBOX Series e PC, com a primeira visita da franquia ao Japão e a presença de centenas de carros na sua garagem.\n\nClaro, também é possível disputar corridas insanas (inclusive, uma contra um robô gigante), buscar veículos perdidos pelo mapa e vencer uma das competições mais intensas já feitas pela Playground Games. Com gráficos de ponta e lotado de novidades, esse é um daqueles títulos imperdíveis.\n\nContinua após a publicidade\n\n## 6\\. 007 First Light\n\nJames Bond passou mais de uma década longe dos videogames, mas com **007 First Light** o retorno foi em grande estilo. O espião mais carismático do mundo aqui encontra a sua história de origem, com todo o caminho para se tornar marcante e ganhar o seu emblemático número.\n\nA aventura global leva os jogadores a locais paradisíacos, inóspitos e cheios de armadilhas para identificar quem deseja deter todo o poder tecnológico sobre o mundo. Com muita ação, reviravoltas intensas e vilões icônicos, o game se destaca bastante e está disponível no PS5, XBOX Series e PC.\n\nContinua após a publicidade\n\n## 5\\. Resident Evil Requiem\n\nO survival horror que marcou o início de 2026, **Resident Evil Requiem** apresenta a personagem Grace Ashcroft — uma agente do FBI novata —, que acaba no meio de uma grande conspiração. Ao seu lado, Leon S. Kennedy está de volta para ajudar a entender como isso impacta todo o mundo do jogo.\n\nPorém, a jornada leva os dois de volta a Raccoon City, 30 anos depois dos eventos vistos nos títulos originais. Algo ainda se esconde na cidade e cabe aos dois desvendar o mistério antes que isso se torne uma ameaça sem precedentes à humanidade. A Capcom produziu a trama para o PS5, XBOX Series, Switch 2 e PC.\n\nContinua após a publicidade\n\n## 4\\. Phantom Blade Zero\n\n**Phantom Blade Zero** é um título chinês, lançado pela independente S-Game, com o objetivo de revolucionar os embates nos jogos de ação. Com gráficos belíssimos, lutas intensas e uma trilha sonora de arrasar, o game tomou todo o planeta de assalto em seu lançamento.\n\nCom uma variedade ampla de armas, cenários, chefes e uma imersão visual única em 2026, não há nada que afaste os fãs de uma aventura dessa magnitude. Na prática, ele traz tudo que o público esperava de Black Myth: Wukong em 2024 e mais um pouco.\n\nContinua após a publicidade\n\n## 3\\. CONTROL Resonant\n\nCriado pela Remedy Entertainment, **CONTROL Resonant** é a sequência direta do jogo de 2019 — no qual conhecemos uma agência que tenta controlar todos os objetos paranormais do universo de Alan Wake, Quantum Break e outros do estúdio. Contudo, agora a aventura te levará para o “mundo real” no PS5, XBOX Series e PC.\n\nEm Nova York, Dylan terá de percorrer as ruas distorcidas, hordas de monstros e a presença de Resonantes. Assim como se comprometeu a vencê-los, à força, ele também tem uma importante missão no meio de todo o caos das ruas: encontrar a sua irmã e protagonista do primeiro título, Jesse.\n\nContinua após a publicidade\n\n## 2\\. The Legend of Zelda: Ocarina of Time\n\nA Nintendo trouxe de volta **The Legend of Zelda: Ocarina of Time**, quase 30 anos depois do lançamento original, para revitalizar a experiência clássica no Switch 2. A grande questão é que a companhia conseguiu melhorar ainda mais o que já era chamado de “melhor jogo de todos os tempos”, de uma forma única.\n\nNa jornada de Link, o mundo está prestes a cair na escuridão e o Herói do Tempo precisa viajar para o futuro — 7 anos adiante — para derrotar Ganondorf. Nessa transição entre linhas temporais, ele descobre o destino de seus maiores aliados, assim como forma o seu próprio ao lado da fada Navi.\n\nContinua após a publicidade\n\n## 1\\. GTA 6\n\nSe você ainda não jogou **GTA 6**, o que tem feito no seu PS5 e XBOX Series? Um dos maiores lançamentos dessa década, o título da Rockstar inova uma fórmula que já estava à frente do seu próprio tempo e traz uma experiência extremamente imersiva em Vice City.\n\nNa trama, Lucia está prestes a sair da cadeia para recompor sua vida ao lado de Jason. Contudo, a vida de crime não os deixa em paz e eles precisam dar um jeito de entender como funcionará a nova dinâmica de “casal de bandidos” quando esse tipo de ação não se encaixa mais entre os dois.\n\n## Os melhores jogos para todos\n\nAinda que tenhamos visto experiências em várias plataformas, algumas devem se expandir nos próximos anos. 007 First Light, por exemplo, chegará também ao Switch 2 em 2027. Forza Horizon 6 abrirá o próximo ano no PlayStation 5.\n\nPor falar nisso, além da aventura de James Bond, veja outros 10 jogos que podiam ter chegado ao Nintendo Switch 2 em 2026. Será que, além daqueles que já estão na plataforma, os melhores desses últimos meses também chegarão ao console híbrido da Big N? Relembre os 10 melhores jogos de 2026 listados acima:\n\n01. GTA 6\n\n02. The Legend of Zelda: Ocarina of Time\n\n03. CONTROL Resonant\n\n04. Phantom Blade Zero\n\n05. Resident Evil Requiem\n\n06. 007 First Light\n\n07. Forza Horizon 6\n\n08. Pragmata\n\n09. Pokémon Pokopia\n\n10. Castlevania: Belmont’s Curse",
    "text_source": "firecrawl",
    "images": [
-    "https://www.popsci.com/wp-content/uploads/2026/12/povec_option_2.jpg?quality=85&w=1200",
-    "https://www.popsci.com/wp-content/uploads/2026/12/povec_option_2.jpg?quality=85",
-    "https://forms.popsci.com/s3awjbnctc/vendors/789d625c-8994-463f-95bc-b47f406b4f8a/uploads/8d1bd704-54fa-407f-b46e-4b72afd7901c/popsci_sqaure.jpeg",
-    "https://www.popsci.com/wp-content/uploads/2026/12/SPORTS-OUTDOORS_01_lyme.png?quality=85&w=768",
-    "https://www.popsci.com/wp-content/uploads/2026/12/SPORTS-OUTDOORS_02_povec_c1.png?quality=85&w=768",
-    "https://www.popsci.com/wp-content/uploads/2026/12/SPORTS-OUTDOORS_03_northface.png?quality=85&w=768",
-    "https://www.popsci.com/wp-content/uploads/2026/12/SPORTS-OUTDOORS_04_polartec-1.png?quality=85&w=768",
-    "https://www.popsci.com/wp-content/uploads/2026/12/SPORTS-OUTDOORS_05_cryotherm.png?quality=85&w=768",
-    "https://www.popsci.com/wp-content/uploads/2026/12/best-of-whats-new-popular-science-2026.png?quality=85&w=300"
+    "https://tl.ctcdn.com.br/zeHz9Ms3MuknA8eIsyyRSpzCREE=/1200x675/smart/filters:format(webp):quality(85)/03db0e18-dfe5-4dc3-b052-d8808c9270a0.jpg",
+    "https://tl.ctcdn.com.br/BQ8JXk5xMZFP3uPXLvoq-Pi6mn0=/216x0/e6220043-ae7b-4bbe-b486-19e4ce1b8dc1.png",
+    "https://tl.ctcdn.com.br/xNqfUS_Y0XttHv9AahNslBS7On0=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "5",
     "2026"
    ],
    "searches": [
-    "5 2026",
-    "5 2026 model",
-    "battlefield 5 2026",
-    "maroon 5 2026",
-    "playstation 5 2026",
-    "2026 5 series"
+    "2026",
+    "2026 music mashup",
+    "2026 in 7 minutes",
+    "20262027",
+    "2026 countdown",
+    "2026 rewind"
    ]
   },
   {
@@ -212,20 +215,13 @@
    "url": "https://olhardigital.com.br/2026/12/31/reviews/smartwatches-em-promocao-veja-as-melhores-opcoes-para-comprar-agora/",
    "published": "2026-12-31T15:40:00+00:00",
    "summary": "Se você está pensando em adquirir um smartwatch, este é um bom momento para pesquisar. Reunimos três opções que estão em destaque na Amazon, com modelos para diferentes perfis — de quem quer praticidade no dia a dia a quem busca um relógio esportivo mais completo. Confira abaixo. Samsung Galaxy Fit3 — Rosé A versão […] O post Smartwatches em promoção: veja as melhores opções para comprar agora apa",
-   "score": 6.62,
+   "score": 12.07,
    "why": [
     "2 sites cobrindo",
+    "Em alta no Google: quem",
     "Tema de alto interesse"
    ],
    "also_in": [
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/31/reviews/sua-musica-em-qualquer-lugar-as-melhores-caixas-de-som-bluetooth-em-promocao/"
-    },
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/31/reviews/hora-de-renovar-o-som-selecionamos-otimos-fones-bluetooth-em-promocao-na-amazon-4/"
-    },
     {
      "source": "Forbes",
      "url": "https://forbes.com.br/forbes-life/2026/12/as-melhores-ilhas-e-praias-para-visitar-em-2027/"
@@ -249,184 +245,39 @@
    "searches": []
   },
   {
-   "id": "entonetflixmelhoresfilmesoriginaisde2026",
-   "title": "7 melhores filmes originais da Netflix lançados em 2026",
+   "id": "emiteriodosapps7servicosencerradosem2026",
+   "title": "Cemitério dos apps: 7 serviços encerrados em 2026",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/entretenimento/netflix-melhores-filmes-originais-de-2026/",
-   "published": "2026-12-31T13:00:00+00:00",
-   "summary": "7 melhores filmes originais da Netflix lançados em 2026 Se tem uma coisa que não faltou em 2026 foi opção de play em ótimos filmes na Netflix. Ao longo do ano, a gigante do streaming entregou de tudo um pouco para fazer a alegria dos assinantes, acertando em cheio na diversidade de produções excelentes que marcaram os 12 meses do ano na plataforma. Entre os destaques estão títulos que emocionaram ",
-   "score": 5.76,
+   "url": "https://canaltech.com.br/apps/cemiterio-dos-apps-7-servicos-encerrados-em-2026/",
+   "published": "2026-12-31T22:00:00+00:00",
+   "summary": "Cemitério dos apps: 7 serviços encerrados em 2026 O fim de 2026 também marca o encerramento de aplicativos e plataformas digitais populares. Algumas ferramentas foram substituídas por opções mais novas, enquanto outras não conseguiram manter o ritmo de inovações. O “cemitério” de apps deste ano tem o Google Assistente, que perdeu lugar para o Gemini, e até um rival antigo do Google. A seguir, o Ca",
+   "score": 11.77,
    "why": [
-    "2 sites cobrindo"
+    "Em alta no Google: chatgpt",
+    "Tema de alto interesse"
    ],
-   "also_in": [
-    {
-     "source": "Canaltech",
-     "url": "https://canaltech.com.br/games/melhores-jogos-indie-lancados-2026/"
-    },
-    {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/forbes-life/2026/12/retrospectiva-os-melhores-filmes-de-2026-segundo-a-forbes-brasil/"
-    },
-    {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/geral/2026/12/os-11-melhores-whiskies-do-mundo-em-2026-segundo-competicoes-internacionais/"
-    }
-   ],
-   "image": "https://tl.ctcdn.com.br/wRzNfj1ctFjF8ECHjCEfJSUl658=/1200x675/smart/filters:format(webp):quality(85)/41f850ce-0546-449a-9e18-d237faf273a4.png",
-   "text": "Home\n\nListas\n\nTudo sobre Entretenimento\n\n# 7 melhores filmes originais da Netflix lançados em 2026\n\nPor Jaqueline Sousa • Editado por Jones Oliveira \\| 31/12/2026 às 10:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/41f850ce-0546-449a-9e18-d237faf273a4.png)Divulgação/Netflix\n\nSe tem uma coisa que não faltou em 2026 foi opção de play em **ótimos filmes** na Netflix. Ao longo do ano, a gigante do streaming entregou de tudo um pouco para fazer a alegria dos assinantes, acertando em cheio na diversidade de produções excelentes que marcaram os 12 meses do ano na plataforma.\n\nContinua após a publicidade\n\nEntre os destaques estão títulos que emocionaram com um drama intimista internacionalmente aclamado, comédias românticas para rir e se apaixonar, e até suspenses cheios de reviravoltas. Foi um ano recheado de novidades no serviço, com algumas apostas que se sobressaíram em relação a outros originais que ficaram esquecidos no catálogo.\n\n## Melhores filmes originais da Netflix em 2026\n\nCom tantos filmes lançados ao longo dos meses, fica difícil separar o joio do trigo para encontrar apenas o melhor que a Netflix entregou neste ano. Pensando nisso, o **Canaltech** fez uma retrospectiva para você atualizar a sua lista de próximos assistidos com os **7 melhores filmes originais da Netflix que foram lançados em 2026**.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n### 1\\. Amor Possível\n\nEscolhido pela Coreia do Sul para representar o país na disputa por uma vaga no Oscar 2027, **Amor Possível** é um drama do diretor Lee Chang-dong que explora relações complexas entre dois casais de mundos opostos. O longa foi aclamado internacionalmente pela crítica em festivais de cinema por sua direção sensível e as atuações poderosas.\n\nEm Amor Possível, o encontro inesperado entre dois casais, um sofrendo as consequências de uma greve de metalúrgicos e outro vivendo uma vida rica e bem-sucedida, resulta na revelação de desejos reprimidos e tensões não ditas que afetam ambos os casamentos.\n\n### 2\\. Em Ondas\n\nUm ótimo filme que pode ter passado despercebido por você no streaming ao longo de 2026 é a animação **Em Ondas**. Produção franco-belga de Phuong Mai Nguyen, o longa chamou a atenção da crítica internacional pela fotografia imersiva e o tom intimista, que constroem uma narrativa emocionante sobre perdas e recomeços.\n\nSituado na cidade de Los Angeles, Em Ondas conta a história de AJ, um jovem skatista e artista que se apaixona pela surfista Kristen. Até que a relação deles passa pelo enfrentamento de uma doença grave, com AJ preservando a memória dos dois por meio da arte.\n\nContinua após a publicidade\n\n### 3\\. De Férias com Você\n\nSe você curte comédias românticas descompromissadas, um grande acerto da Netflix em 2026 foi o filme **De Férias com Você**. Inspirado no livro de Emily Henry, o longa se destacou entre o público com uma adaptação que resgata o charme de romcoms antigas e ainda conta com uma ótima química entre os protagonistas.\n\nDirigido por Brett Haley, De Férias com Você acompanha Poppy (Emily Bader) e Alex (Tom Blyth), dois melhores amigos com personalidades opostas que possuem uma tradição de passar as férias de verão juntos. Mas quando um afastamento de dois anos coloca tudo à prova, os dois começam a lidar com a ideia de que, na verdade, foram feitos um para o outro.\n\nContinua após a publicidade\n\n### 4\\. Protegendo Estrelas\n\nMais um lançamento de 2026 na Netflix que entrou no hall de melhores originais da plataforma neste ano foi **Protegendo Estrelas**. Estrelado por Leighton Meester e Jared Padalecki, o longa é inspirado no livro de Katherine Center e conquistou o público com um romance improvável durante a época natalina.\n\nNa trama, Hannah (Meester) é uma guarda-costas durona que é contratada para proteger o astro de filmes de ação Jack Stapleton (Padalecki), que anda enfrentando ameaças de um stalker. Para não preocupar a família dele durante as festividades de fim de ano, os dois fingem que estão em um relacionamento, uma mentira que logo começa a ganhar um fundo de verdade à medida que eles se aproximam mais.\n\nContinua após a publicidade\n\n### 5\\. Dinheiro Suspeito\n\nTambém há um suspense lançado pela Netflix em 2026 que virou um baita sucesso de audiência na plataforma: o filme **Dinheiro Suspeito**. Estrelado por Matt Damon e Ben Affleck, o longa foi elogiado por apostar em um ritmo eletrizante e pela tensão crescente da narrativa.\n\nEm Dinheiro Suspeito, o tenente Dane Dumars (Damon) e o sargento J.D. Byrne (Affleck) lideram uma operação num esconderijo ligado ao tráfico depois da morte de uma ex-capitã e denúncias de corrupção no departamento. Mas o que eles encontram no local inicia um jogo de paranoia voltado para descobrir quem quer desviar uma quantia extravagante de dinheiro e, principalmente, quem está vazando informações sigilosas.\n\nContinua após a publicidade\n\n### 6\\. Criaturas Extraordinariamente Brilhantes\n\nDirigido por Olivia Newman, o filme **Criaturas Extraordinariamente Brilhantes** também merece estar no ranking de melhores filmes originais lançados pela Netflix em 2026. O longa se destacou pela atuação carismática de Sally Field e por trazer um equilíbrio entre ternura e mistério.\n\nNa produção, acompanhamos a jornada de Tova (Field), uma viúva que trabalha no turno da noite em um aquário. Um tanto quanto solitária, ela cria um vínculo inesperado com Marcellus, um polvo gigante do Pacífico que a ajuda a desvendar um mistério relacionado ao passado de sua família.\n\nContinua após a publicidade\n\n### 7\\. Ray Gunn\n\nDirigido por Brad Bird, **Ray Gunn** é uma animação que chegou ao catálogo da Netflix em dezembro para conquistar o coração de quem gosta de ficção científica. Misturando um clima de mistério e aventura, a produção foi aclamada pela crítica e pelo público, impressionando pelo visual e o elenco de vozes de peso, como Sam Rockwell e Scarlett Johansson.\n\nSituado em uma versão futurista de 1939, Ray Gunn conta a história de um detetive particular que é o último investigador 100% humano da cidade Metropia, onde acaba se envolvendo em um caso complexo de assassinato, alienígenas e conspirações.\n\nContinua após a publicidade\n\n## Ano agitado para a Netflix\n\nCom inúmeros lançamentos de sucesso ao longo do ano, a Netflix continuou sua missão de entregar aos assinantes produções originais variadas, preenchendo seu catálogo com filmes e séries para diferentes gostos e idades.\n\nNo clima de retrospectiva, aproveite também para conhecer as melhores séries de suspense na Netflix para maratonar em 2026.",
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/l9j6qln8Cw1PAJciHF1Pp5IFq5E=/1200x675/smart/filters:format(webp):quality(85)/1cfc609d-8d25-442d-8235-ff2110fb8dfb.png",
+   "text": "Home\n\nListas\n\nTudo sobre Apps\n\n# Cemitério dos apps: 7 serviços encerrados em 2026\n\nPor André Lourenti Magalhães • Editado por Jones Oliveira \\| 31/12/2026 às 19:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/1cfc609d-8d25-442d-8235-ff2110fb8dfb.png)Imagem gerada por IA/ChatGPT\n\nO fim de 2026 também marca o **encerramento de aplicativos e plataformas digitais** populares. Algumas ferramentas foram substituídas por opções mais novas, enquanto outras não conseguiram manter o ritmo de inovações.\n\nContinua após a publicidade\n\nO “cemitério” de apps deste ano tem o Google Assistente, que perdeu lugar para o Gemini, e até um rival antigo do Google. A seguir, o **Canaltech** relembra alguns serviços desativados em 2026.\n\n## 7 apps e serviços que deixaram de existir em 2026\n\nA lista tem:\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n1. Google Assistente\n\n2. ChatGPT Atlas\n\n3. Samsung Messages\n\n4. TV Time\n\n5. Ask.com\n\n6. Arc Browser\n\n7. Relatório de Dark Web do Google\n\n### 1\\. Google Assistente\n\nO popular **Google Assistente** foi encerrado oficialmente neste ano e trocado pelo Gemini. A migração aconteceu de forma gradual nos últimos anos, mas a Big Tech confirmou o fim do serviço em 2026 e removeu as opções para usar a versão antiga do “Ok, Google”.\n\n### 2\\. ChatGPT Atlas\n\nO **ChatGPT Atlas** surgiu como um navegador inteligente com agentes de IA integrados. No entanto, a ferramenta foi desativada pela OpenAI com menos de um ano de existência e substituída pela plataforma ChatGPT Work.\n\n### 3\\. Samsung Messages\n\nContinua após a publicidade\n\nO **Samsung Messages** foi encerrado oficialmente apenas nos Estados Unidos, mas não pode mais ser baixado no Brasil pela Play Store. Além disso, ao abrir o app, a própria fabricante recomenda migrar para o Google Mensagens.\n\n### 4\\. TV Time\n\nAplicativo usado para monitorar episódios de séries assistidos, o **TV Time** deixou de existir em 2026. Em nota, a empresa desenvolvedora alegou custo alto de manutenção e baixa demanda para usar um app pago.\n\nContinua após a publicidade\n\n### 5\\. Ask.com\n\nO buscador **Ask.com** (inicialmente chamado de Ask Jeeves) foi lançado em 1996 e funcionou como um rival do Google nos primórdios da rede mundial de computadores — o buscador de Mountain View chegou ao mercado somente em 1998. O serviço foi descontinuado em 2026 devido à baixa adesão de usuários.\n\n### 6\\. Arc Browser\n\nContinua após a publicidade\n\nO **Arc** surgiu no mercado de navegadores como uma aposta para revolucionar o segmento com maior personalização visual. No entanto, a desenvolvedora The Browser Company abandonou o projeto para focar no Dia, aplicativo centrado em IA.\n\n### 7\\. Relatório de Dark Web do Google\n\nContinua após a publicidade\n\nO Google desativou um relatório sobre possíveis vazamentos de dados sensíveis na dark web em janeiro deste ano. A empresa justificou a mudança para desenvolver soluções com orientações mais claras aos usuários.\n\nRelembre as principais novidades que chegaram ao WhatsApp em 2026.",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/wRzNfj1ctFjF8ECHjCEfJSUl658=/1200x675/smart/filters:format(webp):quality(85)/41f850ce-0546-449a-9e18-d237faf273a4.png",
+    "https://tl.ctcdn.com.br/l9j6qln8Cw1PAJciHF1Pp5IFq5E=/1200x675/smart/filters:format(webp):quality(85)/1cfc609d-8d25-442d-8235-ff2110fb8dfb.png",
     "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
-    "https://tl.ctcdn.com.br/LH9H6xEbI4Z43Dw2AfW1wSBuVgY=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/MiyhmQpk448nSjzYTf_wW_OIC2k=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "Netflix",
+    "7",
     "2026"
    ],
    "searches": [
-    "netflix 2026",
-    "netflix 2026 filmes",
-    "netflix 2026 trailer",
-    "netflix 2026 series",
-    "netflix 2026 movies",
-    "netflix 2026 vale a pena"
+    "7 2026",
+    "7 2026 news",
+    "bmw x7 2026",
+    "2026 7 de setembro",
+    "windows 7 2026",
+    "tracer 7 2026"
    ]
-  },
-  {
-   "id": "wwpopscicomsciencestonehengeweddings2027",
-   "title": "Stonehenge opens for weddings in 2027",
-   "source": "Popsci",
-   "url": "https://www.popsci.com/science/stonehenge-weddings-2027/",
-   "published": "2026-12-31T10:00:00+00:00",
-   "summary": "Bookings start January 1, and spots are limited. The post Stonehenge opens for weddings in 2027 appeared first on Popular Science .",
-   "score": 5.57,
-   "why": [
-    "2 sites cobrindo"
-   ],
-   "also_in": [
-    {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/"
-    }
-   ],
-   "image": "https://www.popsci.com/wp-content/uploads/2026/12/stonehenge-weddings.png?quality=85",
-   "text": "# Stonehenge opens for weddings in 2027\n\nFor 2027, ceremonies will be on May 22, July 3, August 4, and September 11.\n_Image: © Rosie Hardy/English Heritage_\n\nAttention newly engaged couples! You can now get married in one of the world’s most iconic ancient landmarks— Stonehenge.\n\nEnglish Heritage, the charity that looks after the 5,000-year-old monument, has received a license to host civil ceremonies there. Bookings open on January 1, 2027 (tomorrow!), and it remains to be seen who the first lucky couple to ever get legally married within Stonehenge’s stone circle will be.\n\n“Earlier this year our team saw a proposal take place in front of the stones, so perhaps they will be the first to get in touch!” Georgia Butters, Head of Stonehenge at English Heritage, said in the announcement. “We are especially excited to see the first ever marriage certificate with ‘Stonehenge’ marked as the location.”\n\nInterested couples should register their interest in advance by emailing the English Heritage Venue Hire Team. In 2027, only four dates will be open for wedding reservations: May 22, July 3, August 14, and September 11. The ceremonies will occur after opening hours, and couples along with a maximum of 30 guests will have private access to the stone circle. The reservation costs £12,495 (about $16,307) plus tax.\n\nThis development is essentially a very creative fundraising effort, as the money will help care for Stonehenge itself.\n\n“Stonehenge and its untold mysteries have always held a romantic fascination in the minds of the public and its evocative setting, under wide-open skies in the ethereal presence of the giant, ancient stones, must make it one of the most unique wedding venues in the world,” said Butters. “We’re truly thrilled to be able to open Stonehenge in this way for couples who love Stonehenge (almost) as much as each other.”\n\nWhat’s more, it seems like the package deal comes with wedding planners. English Heritage’s venue hire team, whose members have experience in organizing festivities at heritage sites, will be available to help couples prepare for their special day at one of humanity’s most enduring landmarks.\n\n### Best of What’s New 2026\n\nThe 60 greatest innovations of the year.\n\nSee it",
-   "text_source": "firecrawl",
-   "images": [
-    "https://www.popsci.com/wp-content/uploads/2026/12/stonehenge-weddings.png?quality=85",
-    "https://www.popsci.com/wp-content/uploads/2026/12/stonehenge-weddings.png?quality=85&w=1200",
-    "https://www.popsci.com/wp-content/uploads/2026/12/stonehenge-weddings.png?quality=85&w=2000",
-    "https://www.popsci.com/wp-content/uploads/2026/12/best-of-whats-new-popular-science-2026.png?quality=85&w=300"
-   ],
-   "videos": [],
-   "keywords": [
-    "2027"
-   ],
-   "searches": [
-    "2027",
-    "2027 memes",
-    "2027 gp da zl",
-    "2027 funk",
-    "2027 honda odyssey",
-    "2027 kia telluride"
-   ]
-  },
-  {
-   "id": "mbrgameslancamentosjogosnovosjaneiro2027",
-   "title": "Stranger Than Heaven, Until Dawn 2 e os lançamentos de jogos em janeiro de 2027",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/games/lancamentos-jogos-novos-janeiro-2027/",
-   "published": "2026-12-30T20:00:00+00:00",
-   "summary": "Stranger Than Heaven, Until Dawn 2 e os lançamentos de jogos em janeiro de 2027 Se 2026 foi um ano intenso nos videogames, o ritmo dos jogos parece não diminuir em janeiro de 2027 . Após sucessos como o remake de The Legend of Zelda: Ocarina of Time e GTA 6 , o ano novo começará com aventuras que vão manter você preso aos consoles e PC. Um dos grandes destaques dessas primeiras semanas do mês é St",
-   "score": 5.39,
-   "why": [
-    "2 sites cobrindo",
-    "Tema de alto interesse"
-   ],
-   "also_in": [
-    {
-     "source": "Olhar Digital",
-     "url": "https://olhardigital.com.br/2026/12/31/games-e-consoles/jogos-mais-aguardados-2027-calendario-lancamentos/"
-    }
-   ],
-   "image": "https://tl.ctcdn.com.br/g8yMiE-fGVr2O6yj9UBkPbrDzHQ=/1200x675/smart/filters:format(webp):quality(85)/99bb0a97-701c-44f5-a0b7-4879d549011a.jpg",
-   "text": "Home\n\nArtigos\n\nTudo sobre Games\n\n# Stranger Than Heaven, Until Dawn 2 e os lançamentos de jogos em janeiro de 2027\n\nPor Diego Corumba • Editado por Jones Oliveira \\| 30/12/2026 às 17:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ctup/ \"CTUP\")\n\n:quality(85)/99bb0a97-701c-44f5-a0b7-4879d549011a.jpg)Reprodução/Canaltech\n\nSe 2026 foi um ano intenso nos videogames, **o ritmo dos jogos parece não diminuir em janeiro de 2027**. Após sucessos como o remake de **The Legend of Zelda: Ocarina of Time** e **GTA 6**, o ano novo começará com aventuras que vão manter você preso aos consoles e PC.\n\nContinua após a publicidade\n\nUm dos grandes destaques dessas primeiras semanas do mês é **Stranger Than Heaven**, projeto produzido pelo mesmo estúdio de **Like a Dragon** e **Judgment** — com um estilo único de luta e uma trama que se passa em diversas eras do Japão, para mostrar o início do Clã Tojo.\n\nPorém, ele não é o único sucesso deste início de 2027. Os fãs poderão acompanhar as escolhas decisivas de **Until Dawn 2**, ver uma aventura inédita com Samus Aran em **Metroid Ravenous** e até receber o port de **Forza Horizon 6** no PS5. Na prática, diversão não faltará para ninguém.\n\nConfira **os principais lançamentos de jogos de janeiro** e, abaixo, o **calendário completo de estreias** das próximas semanas.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## 6\\. TankRat\n\nEm **TankRat,** você verá a sociedade em ruínas e a consciência do personagem principal dentro de um drone. Seu trabalho é resgatar e controlar tanques blindados para avançar por um cenário devastado e desvendar seus mistérios.\n\nEnquanto encontra destroços espalhados pela Dead Zone, o jogador também terá de criá-los — ao destruir máquinas ameaçadoras que tentam impedir o seu caminho. Você será capaz de superar esses maquinários desafiadores?\n\nCom gráficos de ponta, muita ação e exploração de um vasto mundo aberto, os jogadores terão no título uma verdadeira jornada para encontrar Highpoint: uma cidade celeste, há muito tempo “perdida” em histórias.\n\nTankRat é uma experiência single-player e chegará ao PS5 e PC no dia **15 de janeiro de 2027**. Produzido pela Kepler Interactive (a mesma de Clair Obscur: Expedition 33), o jogo também possui uma versão demo disponível no Steam.\n\n## 5\\. Until Dawn 2\n\nO game de terror e múltiplas escolhas está de volta ao PlayStation, 12 anos depois do seu antecessor. **Until Dawn 2** vai colocar os fãs em um grupo de caçadores de fantasmas que buscam o seu grande sucesso em uma ilha deserta.\n\nContinua após a publicidade\n\nO local, repleto de perigos e mistérios, vai levar cada um dos personagens ao limite para descobrir a verdade escondida ali. Afinal de contas, os rumores sobre demônios e fenômenos sobrenaturais são reais?\n\nSimilar ao primeiro game da franquia, será possível chegar ao fim da trama com todos os aliados vivos ou mortos. Suas decisões influenciarão todo o progresso e serão determinantes para aumentar ou reduzir suas chances de ver o final verdadeiro.\n\nUntil Dawn 2 é um lançamento exclusivo para o PlayStation 5 e chegará à plataforma no dia **28 de janeiro de 2027**. Sua página na PS Store também indica que há uma versão aprimorada para o PS5 Pro — caso você tenha o console mais potente da Sony em casa.\n\nContinua após a publicidade\n\n## 4\\. Forza Horizon 6\n\nJá disponível no XBOX e PC, **Forza Horizon 6** também está prestes a largar no PS5 no início de 2027. O jogo de corrida permite que você dispute os principais campeonatos do Japão, assim como participe de desafios e curta os cenários.\n\nÉ possível só passear enquanto ouve sua trilha sonora, encontra novos veículos e conquista mais pontos de performance. Do mesmo modo, dá para disputar uma corrida contra um robô gigante — ao maior estilo Gundam e Super Sentai.\n\nO jogo da Microsoft ganhou tanta força que, mesmo que pertença à plataforma rival, ele é um dos mais desejados no console da Sony. Ele tem o segundo maior número de pré-vendas registradas para o próximo ano.\n\nContinua após a publicidade\n\nForza Horizon 6 chegará ao PlayStation 5 no dia **26 de janeiro de 2027**, nas versões Standard, Deluxe e Premium. O XBOX não revelou se o título terá algum aprimoramento para o PS5 Pro ou se vai manter a experiência no mesmo nível em todas as plataformas.\n\n## 3\\. Metroid Ravenous\n\nEm **Metroid Ravenous**, os fãs poderão conferir uma aventura inédita de Samus Aran em um universo 2D. A caçadora de recompensas será levada a um planeta que a fará digerir uma verdade dura: ali, é matar ou ser morta pelos adversários.\n\nContinua após a publicidade\n\nComo reflexo dessa realidade insana, os jogadores verão instintos cada vez mais ferozes da protagonista — o que a colocará em um embate contra si mesma. Afinal de contas, o lado sombrio pode tomá-la por completo e colocar a própria galáxia em risco.\n\nComo todo bom e velho metroidvania, você terá de explorar o mapa, abrir rotas, enfrentar chefões e conquistar habilidades que farão Samus alcançar novas regiões. Ela terá dois objetivos: sobreviver e chegar à superfície.\n\nMetroid Ravenous será lançado com exclusividade para o Nintendo Switch 2 em **28 de janeiro de 2027**. É válido lembrar que a franquia, nesse gênero, continua a seguir o padrão de uma aventura single-player.\n\nContinua após a publicidade\n\n## 2\\. Ananta\n\nConhecido como o “GTA de anime”, **Ananta** é um RPG de mundo aberto que permite aos jogadores explorarem o seu vasto mapa e fazerem o que bem entenderem. O grande chamariz é a liberdade que será oferecida aos fãs que baixarem o título.\n\nVocê pode reunir os amigos e explorar as cidades, florestas e outros biomas, assim como pode abrir o caminho que desejar por meio da força bruta do seu personagem. Também dá para usar veículos e passear pelo local, do mesmo modo que interagir com vários minigames.\n\nA obra possui um alto nível de personalização e ainda dá abertura para os jogadores seguirem para onde quiserem e fazer o que der vontade. A comparação com Grand Theft Auto não é leviana, justamente por levar vários de seus elementos para o cenário animado.\n\nContinua após a publicidade\n\nProduzido pela NetEase, Ananta é diferente de Genshin Impact e Zenless Zone Zero e do seu modelo free-to-play. A aventura será paga, além de ter a presença de microtransações. O jogo chega no dia **15 de janeiro de 2027** ao PS5, PC e dispositivos iOS e Android.\n\n## 1\\. Stranger Than Heaven\n\nA Ryu Ga Gotoku Studio apresentará **Stranger Than Heaven** no início de 2027, com uma evolução clara nos elementos que tornaram Like a Dragon famosa no mundo inteiro. Agora, a aventura beat ‘em up terá mais elementos de luta do que nunca.\n\nContinua após a publicidade\n\nA jornada por gerações permitirá que os jogadores sigam Makoto Daito — um “estrangeiro” no Japão que deseja reconstruir sua vida. Porém, a realidade bate forte e ele vê a necessidade de entrar no mundo do crime pela sua própria sobrevivência.\n\nUm dos grandes destaques é que, para lutar, os jogadores terão botões dedicados que realizam ações diversas (a depender do movimento, da arma equipada e da fase da vida de Daito). Isso permite gerar combos, variedade de resultados e cenas intensas.\n\nStranger Than Heaven contará com astros como Snoop Dogg, Ado, Tori Kelly e outros como convidados no vasto elenco. O título chegará ao PS5, XBOX Series e PC no **dia 15 de janeiro de 2027**.\n\nContinua após a publicidade\n\n## Todos os lançamentos de jogos em janeiro\n\nApesar da lista dos grandes títulos no mês, eles não são os únicos em que você deve ficar de olho. 2027 já abre com Tropico 7, o independente Witchbrook, Warhammer 40.000: Dark Heresy e muitos outros que a mão vai coçar para jogar. Confira o calendário completo abaixo:\n\n### 7 de janeiro\n\n- Armatus (PS5, XBOX Series, Switch 2, PC)\n\n- BrokenLore: Ascend (PS5, XBOX Series, PC)\n\n- Everholm (PS5, XBOX Series, Switch)\n\n### 8 de janeiro\n\n- Ember & Blade (PC)\n\n### 11 de janeiro\n\n- Bad House (PC)\n\n- The Hambagu Shop (PS5, XBOX Series, Switch, PC)\n\n### 12 de janeiro\n\n- High Roller Penny (PC)\n\n- Maximum Thunderness (PC)\n\n- Paper Shredder (XBOX Series, PC)\n\n- To Kill a God (PC)\n\n### 13 de janeiro\n\n- Lucky Luke: The Lonesome Cowboy Collection (PS4, PS5, XBOX One, XBOX Series, Switch, Switch 2, PC)\n\n### 14 de janeiro\n\n- 13Z: The Zodiac Trials (PS5, Switch 2, PC)\n\n- Bounty Sisters (Switch)\n\n- **Danganronpa 2x2** (PS5, XBOX Series, Switch, Switch 2, PC)\n\n- Sturmjäger (PS5, XBOX Series, Switch, PC)\n\n- **Terranigma** (PS4, PS5, XBOX Series, Switch, Switch 2, PC)\n\n### 15 de janeiro\n\n- **Ananta** (PS5, PC, dispositivos iOS e Android)\n\n- **Stranger Than Heaven** (PS5, XBOX Series, PC)\n\n- **TankRat** (PS5, PC)\n\n### 18 de janeiro\n\n- Cook, Serve, Delicious! Re-Mustard! (PC)\n\n- Curse of the Crimson Stag (PS5, XBOX Series, Switch, Switch 2, PC)\n\n### 19 de janeiro\n\n- Constructor Simulator: Evolution (PC)\n\n- isekizima: Ruins and Tails Journey (PC)\n\n- Nitro Kid (PS5, XBOX Series, Switch)\n\n- Teach my Little Sister How to Drive (PC)\n\n- Titan Quest II (PS5, XBOX Series, PC)\n\n### 20 de janeiro\n\n- Cats in the Shell (PC)\n\n- Storyteller: Special Edition (PS5, XBOX Series, Switch 2)\n\n- Usual June (XBOX Series, PC)\n\n### 21 de janeiro\n\n- Arizona Sunshine (PS5, XBOX Series, Switch 2, PC)\n\n- Broken Sword: The Smoking Mirror - Reforged (PS5, XBOX One, XBOX Series, Switch, PC)\n\n- Crystals of Irm (PS4, PS5, XBOX One, XBOX Series, Switch, PC)\n\n- Demon Tides (PS5, Switch, Switch 2)\n\n- DevilConnection (Switch, dispositivos iOS e Android)\n\n- Dungeons & Dragons: Long Rest Tavern (PC)\n\n- Frostrail (PC)\n\n- Hark the Ghoul (PS5, XBOX Series, Switch, Switch 2, PC)\n\n- Janet DeMornay Is A Slumlord - and a witch (PS5, PC)\n\n- Lelu (XBOX Series, Switch 2, PC)\n\n- **Panzer Dragoon II Zwei: Remake**(PS4, PS5, XBOX One, XBOX Series, PC)\n\n- **RollerCoaster Tycoon Wonderworks** (PC)\n\n- Shadowstone (PC)\n\n- Starfinder: Afterlight (PC)\n\n- Talaka (PS4, PS5, XBOX One, XBOX Series, Switch, Switch 2, PC)\n\n- **Temtem: Swarm**(Switch)\n\n### 22 de janeiro\n\n- Lenin Street Geek Shop (PC)\n\n### 26 de janeiro\n\n- Bless You Again (PC)\n\n- Cleaner Company (PC)\n\n- Everything is Crab (PS5, XBOX Series, Switch, Switch 2)\n\n- **Forza Horizon 6** (PS5)\n\n- Villion: Code (PS4, PS5, Switch, Switch 2, PC)\n\n- Voivod: The Nuclear Warrior (PS5, XBOX Series, Switch, PC)\n\n### 27 de janeiro\n\n- Caladrius 2/Dark Element (PS5, Switch, PC)\n\n- Hollow Home (XBOX One, XBOX Series, PC)\n\n- Prison of Husks (PS5, PC)\n\n- Rockbeasts (PS5, PC)\n\n### 28 de janeiro\n\n- The 9th Dragon (PS5, XBOX Series, Switch, PC)\n\n- Come to my Party! (PC)\n\n- Earth Defense Force 6 (Switch 2)\n\n- Ever After Again: A Stories Adventure (PS5, XBOX Series, Switch 2, PC)\n\n- Fate/Extra Record (PS4, PS5, Switch, Switch 2, PC)\n\n- Gal Guardians: Servants of the Dark (Switch 2)\n\n- Mago: Hyperdelicious Edition (PS5, Switch)\n\n- **Metroid Ravenous** (Switch 2)\n\n- Mirth Island (PS4, PS5, XBOX Series, Switch, PC)\n\n- Seasons of Books and Keys (Switch, PC)\n\n- **Tropico 7** (PS5, XBOX Series, Switch 2, PC)\n\n- **Until Dawn 2** (PS5)\n\n- **Warhammer 40.000: Dark Heresy** (PS5, XBOX Series, PC)\n\n- **Witchbrook** (PS5, XBOX Series, Switch, Switch 2, PC)\n\n### 29 de janeiro\n\n- The Streamer’s Alt Account Labyrinth (PC)\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/g8yMiE-fGVr2O6yj9UBkPbrDzHQ=/1200x675/smart/filters:format(webp):quality(85)/99bb0a97-701c-44f5-a0b7-4879d549011a.jpg",
-    "https://tl.ctcdn.com.br/BQ8JXk5xMZFP3uPXLvoq-Pi6mn0=/216x0/e6220043-ae7b-4bbe-b486-19e4ce1b8dc1.png",
-    "https://tl.ctcdn.com.br/yzGmXxZ_V9h9AGJWR0v9d83mcFI=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "Than",
-    "Heaven",
-    "Until"
-   ],
-   "searches": []
-  },
-  {
-   "id": "honeiphone16equantovalepagardepoisem2027",
-   "title": "iPhone 16e: quanto vale pagar depois em 2027?",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/smartphone/iphone-16e-quanto-vale-pagar-depois-em-2027/",
-   "published": "2026-12-31T16:00:04+00:00",
-   "summary": "iPhone 16e: quanto vale pagar depois em 2027? O iPhone 16e de 128 GB foi um dos destaques entre os celulares da Apple na Black Friday de 2026. O aparelho chegou a R$ 2.856 no Pix , mas depois da temporada de descontos, o preço subiu. Hoje, ainda é possível encontrar ofertas abaixo dos R$ 3.300. Na reta final de dezembro, o modelo aparece por cerca de R$ 3.199 no Pix . A diferença em relação ao men",
-   "score": 4.94,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/FSzJ6Mx2HYqb_TRBNYN7b54DJbY=/1200x675/smart/filters:format(webp):quality(85)/68198357-7c86-408a-8a34-ccc6f46ec03c.jpg",
-   "text": "Home\n\nArtigos\n\nTudo sobre Smartphone\n\n# iPhone 16e: quanto vale pagar depois em 2027?\n\nPor Renato Moura Jr. \\| 31/12/2026 às 13:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/68198357-7c86-408a-8a34-ccc6f46ec03c.jpg)Ivo Meneghel Jr./ Canaltech\n\nO **iPhone 16e de 128 GB** foi um dos destaques entre os celulares da Apple na Black Friday de 2026. O aparelho chegou a **R$ 2.856 no Pix**, mas depois da temporada de descontos, o preço subiu. Hoje, ainda é possível encontrar ofertas abaixo dos R$ 3.300.\n\nContinua após a publicidade\n\nNa reta final de dezembro, o modelo aparece por cerca de **R$ 3.199 no Pix**. A diferença em relação ao menor preço da Black Friday é de R$ 343, aproximadamente 12%. A questão é se o valor atual ainda compensa ou se vale investir um pouco mais em outro iPhone em 2027.\n\n- 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas\n\n## **Quanto custou o iPhone 16e de 128 GB na Black Friday?**\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nO menor preço encontrado durante a Black Friday foi de **R$ 2.856 no Pix**, em uma oferta do Mercado Livre publicada em 27 de novembro. Na mesma semana, ele apareceu no Magalu por R$ 2.899 no Pix, com cupom e frete grátis.\n\nA diferença entre as duas ofertas foi pequena, mas ambas colocaram o aparelho abaixo dos R$ 3 mil. Em dezembro, o preço voltou a subir: além dos R$ 3.199 encontrados no Magalu, o modelo apareceu por R$ 3.035 na Amazon no início do mês.\n\nIsso ajuda a estabelecer uma referência para o fim do ano:\n\n- **Até R$ 2.900:** excelente preço, próximo do menor valor da Black Friday.\n\n- **Entre R$ 2.900 e R$ 3.100:** boa compra para quem procura um iPhone novo e mais recente.\n\n- **Entre R$ 3.100 e R$ 3.300:** preço razoável, mas vale comparar com outros modelos.\n\n- **Acima de R$ 3.300:** melhor avaliar alternativas antes de fechar negócio.\n\nContinua após a publicidade\n\n## **O que o iPhone 16e oferece?**\n\nO modelo tem tela OLED de 6,1 polegadas, chip **A18**, 128 GB de armazenamento e câmera principal de 48 MP. Também é compatível com o Apple Intelligence, conjunto de recursos de inteligência artificial da marca.\n\nO desempenho é um dos pontos fortes: o processador permite executar aplicativos exigentes e jogos atuais, além de oferecer uma boa margem para quem pretende **permanecer com o aparelho por vários anos**.\n\nContinua após a publicidade\n\nAs concessões aparecem principalmente nas **câmeras e na tela**. O iPhone 16e tem apenas uma câmera traseira, sem lente ultrawide, e painel com taxa de atualização de 60 Hz. Para quem prioriza fotografia versátil ou uma experiência visual mais fluida, modelos superiores podem justificar o investimento adicional.\n\n## **Quais iPhones concorrem com o 16e em preço?**\n\nO principal concorrente é o **iPhone 15 de 128 GB**, que apareceu por aproximadamente R$ 3.499 na Amazon. A diferença em relação ao preço de R$ 3.199 do 16e é de cerca de R$ 300.\n\nO iPhone 15 oferece câmera ultrawide e Dynamic Island, mas utiliza o chip A16 Bionic e não é compatível com o Apple Intelligence. Portanto, o modelo mais antigo pode ser interessante para quem valoriza a versatilidade das câmeras, mas perde em desempenho e recursos de IA.\n\nContinua após a publicidade\n\nJá o **iPhone 16 de 128 GB** aparece em uma faixa mais alta, perto de R$ 4.699. Por esse valor, o comprador leva um conjunto mais completo, com câmera ultrawide, Dynamic Island e recursos adicionais em relação ao 16e. Contudo, a diferença de preço passa de R$ 1.500.\n\n| **Modelo** | **Preço de referência** | **Principal vantagem** |\n| --- | --- | --- |\n| iPhone 16e (128 GB) | R$ 3.199 | Chip A18 e Apple Intelligence |\n| iPhone 15 (128 GB) | R$ 3.498,99 | Câmera ultrawide e Dynamic Island |\n| iPhone 16 (128 GB) | R$ 4.699 | Conjunto mais completo de câmeras e recursos |\n\n## **Veredito**\n\nContinua após a publicidade\n\nO **iPhone 16e de 128 GB vale a pena por até R$ 2.900**. Nessa faixa, ele representa uma porta de entrada interessante para o ecossistema da Apple, com chip recente e compatibilidade com inteligência artificial.\n\nPor R$ 3.199, a compra ainda faz sentido para quem prioriza desempenho, mas a diferença para o iPhone 15 já merece atenção. Quem prefere câmeras mais versáteis pode considerar o modelo anterior, enquanto o iPhone 16 só passa a ser uma alternativa mais interessante se aparecer com um desconto expressivo.\n\nDepois da Black Friday, eu tentaria encontrar o iPhone 16e por até R$ 3.000. Se a oferta atual estiver na casa dos R$ 3.200, ainda é uma compra razoável, mas não tão vantajosa quanto a promoção de novembro.\n\n- Veja o preço do iPhone 16e no Magalu\n- Veja o preço do iPhone 16e no Mercado Livre\n- Veja o preço do iPhone 16e na Amazon\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/FSzJ6Mx2HYqb_TRBNYN7b54DJbY=/1200x675/smart/filters:format(webp):quality(85)/68198357-7c86-408a-8a34-ccc6f46ec03c.jpg",
-    "https://tl.ctcdn.com.br/t8r7mg2Pj8F1CKbCbpQtYrwv9ww=/216x0/89a7f658-cd5f-4037-8cf8-ceb3ae06150d.png",
-    "https://tl.ctcdn.com.br/qZuhNYcBIbGZXxw1ANtgRmc49M4=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "2027"
-   ],
-   "searches": [
-    "2027",
-    "2027 memes",
-    "2027 gp da zl",
-    "2027 funk",
-    "2027 honda odyssey",
-    "2027 kia telluride"
-   ]
-  },
-  {
-   "id": "nteligenciaartificialmotivosparausarmuse",
-   "title": "7 motivos para usar o agente de IA Muse",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/inteligencia-artificial/motivos-para-usar-muse/",
-   "published": "2026-12-31T14:00:05+00:00",
-   "summary": "7 motivos para usar o agente de IA Muse Imagine ter um assistente que responde às suas perguntas, organiza sua agenda, resolve tarefas pela internet, cuida dos e-mails e até cria pequenos aplicativos para facilitar sua rotina. Essa é a proposta do Muse , agente de inteligência artificial desenvolvido pela Meta para assumir atividades do dia a dia e trabalhar de forma autônoma. Diferentemente dos c",
-   "score": 4.82,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/HqxsNTOCEZSYTZbkQJhd3NiB6RQ=/1200x675/smart/filters:format(webp):quality(85)/1a06d835-5d0d-4637-a37d-4bd1cf76a68c.png",
-   "text": "Home\n\nListas\n\nTudo sobre Inteligência Artificial\n\n# 7 motivos para usar o agente de IA Muse\n\nPor Viviane França • Editado por Jones Oliveira \\| 31/12/2026 às 11:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/1a06d835-5d0d-4637-a37d-4bd1cf76a68c.png)Divulgação/Meta\n\nImagine ter um assistente que responde às suas perguntas, organiza sua agenda, resolve tarefas pela internet, cuida dos e-mails e até cria pequenos aplicativos para facilitar sua rotina. Essa é a proposta do **Muse**, agente de inteligência artificial desenvolvido pela Meta para assumir atividades do dia a dia e trabalhar de forma autônoma.\n\nContinua após a publicidade\n\nDiferentemente dos chatbots tradicionais, que dependem de comandos para responder ou gerar conteúdo, o Muse consegue **transformar pedidos em tarefas com várias etapas**. Ele navega na internet, interage com serviços e continua trabalhando em segundo plano, mesmo depois que você fecha o aplicativo.\n\nPara isso, a ferramenta utiliza o **modelo Muse Spark** e uma máquina virtual isolada na nuvem, chamada Muse Secure VM, que conta com navegador próprio. A comunicação pode ser feita por mensagens de texto ou voz, inclusive pelo WhatsApp, sem precisar aprender comandos complicados ou saber programar.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## 7 motivos para utilizar o Muse\n\nConfira sete motivos para usar a IA Muse da Meta:\n\n1. É gratuito\n\n2. Transforma objetivos pessoais em planos de ação\n\n3. Criação de espaços e ferramentas\n\n4. Automação de tarefas da caixa de entrada\n\n5. Sugestões proativas da inteligência artificial\n\n6. Integrações com serviços\n\n7. Acompanhamento e aprovação das ações realizadas pelo agente\n\n### 1\\. É gratuito\n\nUm dos atrativos do Muse é o **acesso gratuito aos recursos** da plataforma. Assim, você pode experimentar as funções de automação e criação de ferramentas sem precisar contratar uma assinatura logo de cara.\n\nOs **limites de uso também são generosos**, o que abre espaço para testar diferentes tarefas, configurar automações frequentes e desenvolver vários aplicativos personalizados. Dá até para criar uma rotina de recebimento de notícias e atualizações, com as informações chegando até você automaticamente, dispensando a consulta individual a cada site.\n\n### 2\\. Transforma objetivos pessoais em planos de ação\n\nSabe aquela meta que parece difícil de organizar porque envolve várias pequenas tarefas? O Muse pode ajudar a **dividir o objetivo em etapas** e colocar o plano em andamento.\n\nContinua após a publicidade\n\nSe a ideia é acompanhar a alimentação, por exemplo, você pode enviar fotos das refeições para o agente. Ele analisa os pratos, estima porções e nutrientes e ajuda a acompanhar o consumo calórico ao longo do dia.\n\nA mesma lógica vale para projetos pessoais e outras metas de longo prazo: é só explicar o que pretende alcançar para que o agente organize as próximas etapas e trabalhe nelas.\n\n### 3\\. Criação de espaços e ferramentas\n\nContinua após a publicidade\n\nJá pensou em ter um aplicativo próprio para organizar as despesas de casa ou dividir a conta de um passeio com os amigos? Com o recurso Espaços, você pode pedir ao Muse que **desenvolva pequenas ferramentas** para resolver problemas específicos.\n\nA criação segue a proposta do **vibe coding**. Assim, em vez de escrever códigos, você descreve o que precisa e deixa a inteligência artificial desenvolver a solução. Entre as possibilidades estão sistemas de divisão de despesas, organizadores e geradores automáticos de mensagens.\n\n### 4\\. Automação de tarefas da caixa de entrada\n\nSe a caixa de entrada vive acumulando mensagens ou você perde tempo organizando compromissos, o **Muse pode assumir parte desse trabalho**. Com sua autorização para acessar serviços, como e-mail e calendário, o agente consegue consultar informações e executar tarefas administrativas.\n\nContinua após a publicidade\n\nVocê pode pedir, por exemplo, um resumo dos compromissos do dia, solicitar o cancelamento de uma reunião ou delegar a organização das mensagens recebidas. O agente também consegue preparar e enviar e-mails em seu nome.\n\nOutra vantagem é que as tarefas não precisam terminar quando você fecha o aplicativo. O Muse continua trabalhando em segundo plano e pode **avisar quando houver alguma atualização importante**.\n\n### 5\\. Sugestões proativas da inteligência artificial\n\nContinua após a publicidade\n\nNem toda ajuda precisa começar com um pedido específico. O Muse também consegue aproveitar informações e preferências compartilhadas anteriormente para **sugerir ações relacionadas à sua rotina**.\n\nImagine que você salvou um vídeo de receita no Instagram. O agente pode **transformar o conteúdo em uma lista de compras** para facilitar a preparação do prato. Se você vai receber convidados para jantar, também pode sugerir um cardápio considerando restrições alimentares que já foram mencionadas.\n\nO mesmo vale para atividades físicas. Caso a sua rotina mude, o Muse pode ajudar a ajustar o planejamento dos treinos.\n\n### 6\\. Integrações com serviços\n\nContinua após a publicidade\n\nVocê não precisa abrir o aplicativo do Muse toda vez que quiser solicitar alguma coisa. O agente funciona pelo **WhatsApp**, com suporte a mensagens de texto e áudio em português, e oferece integração com serviços que fazem parte da rotina, como **Instagram, Facebook, Messenger, Threads e Spotify**.\n\nA conexão com o **Google Workspace** também permite acessar ferramentas, como Gmail e Google Agenda. Com isso, o Muse consegue ajudar a organizar compromissos, consultar mensagens e acompanhar tarefas relacionadas à sua rotina.\n\nO agente também se conecta ao **Link**, serviço de pagamentos da Stripe. Nas compras, utiliza cartões virtuais de uso único para proteger os dados bancários reais. O sistema ainda oferece proteções relacionadas à perda e danos em compras.\n\nContinua após a publicidade\n\n### 7\\. Acompanhamento e aprovação das ações realizadas pelo agente\n\nPara delegar tarefas a uma inteligência artificial, é necessário confiar nela, principalmente quando tem acesso a serviços pessoais e pode realizar operações em seu nome. Para reforçar a segurança, o Muse conta com o **Sentinel**, um agente que monitora as interações com a internet.\n\nO sistema solicita sua **aprovação antes de executar ações sensíveis**, como enviar e-mails ou realizar compras. A plataforma também mantém um histórico das tarefas executadas e das ações planejadas, facilitando o acompanhamento do trabalho do agente.\n\nSe você gostou do conteúdo, talvez também se interesse por conferir “ Magalu, Shopee, Natura e mais: quais serviços já estão integrados ao Meta Muse?”.",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/HqxsNTOCEZSYTZbkQJhd3NiB6RQ=/1200x675/smart/filters:format(webp):quality(85)/1a06d835-5d0d-4637-a37d-4bd1cf76a68c.png",
-    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
-    "https://tl.ctcdn.com.br/NZV52-kgNtQnijvh9FU9WQYY22Q=/640x360/smart/filters:format(webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "IA",
-    "Muse"
-   ],
-   "searches": []
   },
   {
    "id": "radordeimagensdebomdiadewhatsappcomomuse",
@@ -435,8 +286,9 @@
    "url": "https://canaltech.com.br/apps/como-fazer-um-gerador-de-imagens-de-bom-dia-de-whatsapp-com-o-muse/",
    "published": "2026-12-31T11:00:05+00:00",
    "summary": "Como fazer um gerador de imagens de \"bom dia\" de WhatsApp com o Muse O Canaltech usou o Muse, agente pessoal de inteligência artificial (IA) da Meta, para criar um daqueles cartões de “bom dia” que circulam nos grupos de família do WhatsApp. Sobre a foto de um campo de girassóis, o “BOM DIA” em letras amarelas aparece ao lado de um coração vermelho. Abaixo da saudação, o cartão traz os versos “Tud",
-   "score": 4.63,
+   "score": 10.08,
    "why": [
+    "Em alta no Google: quem",
     "Tema de alto interesse"
    ],
    "also_in": [],
@@ -454,67 +306,14 @@
     "WhatsApp",
     "Muse"
    ],
-   "searches": []
-  },
-  {
-   "id": "cnologiasparacarrosquemarcaramoanode2026",
-   "title": "5 tecnologias para carros que marcaram o ano de 2026",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/carros/5-tecnologias-para-carros-que-marcaram-o-ano-de-2026/",
-   "published": "2026-12-31T15:01:00+00:00",
-   "summary": "5 tecnologias para carros que marcaram o ano de 2026 A indústria automotiva chegou a 2026 mostrando que inovação não significa apenas colocar um motor elétrico no lugar do propulsor a combustão. As montadoras estão trabalhando em diferentes caminhos para tornar os carros mais eficientes, conectados, seguros e fáceis de dirigir . Algumas dessas tecnologias começaram a ganhar espaço no Brasil justam",
-   "score": 4.28,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [
-    {
-     "source": "Canaltech",
-     "url": "https://canaltech.com.br/seguranca/incidentes-ciberneticos-marcantes-2026/"
-    }
-   ],
-   "image": "https://tl.ctcdn.com.br/Hz8LDA71ElyIweRtO0QQHM9yGN8=/1200x675/smart/filters:format(webp):quality(85)/6c2dd40a-6780-43f1-ba51-47323f1a96d3.jpeg",
-   "text": "5 tecnologias para carros que marcaram o ano de 2026 A indústria automotiva chegou a 2026 mostrando que inovação não significa apenas colocar um motor elétrico no lugar do propulsor a combustão. As montadoras estão trabalhando em diferentes caminhos para tornar os carros mais eficientes, conectados, seguros e fáceis de dirigir . Algumas dessas tecnologias começaram a ganhar espaço no Brasil justamente neste ano. É o caso do sistema híbrido-leve de 48V da Stellantis e da tecnologia REEV da Leapmotor , que permite dirigir usando propulsão elétrica enquanto um motor a combustão funciona como gerador. Ao mesmo tempo, outras novidades atacam áreas diferentes do automóvel, como a interação com o motorista, a assistência à condução e a velocidade de recarga. São soluções que ajudam a mostrar como o carro de 2026 está ficando cada vez mais tecnológico . 5. Híbrido-leve de 48V Uma das tecnologias que ganharam espaço no Brasil em 2026 foi o sistema MHEV 48V , adotado pela Stellantis dentro do programa Bio-Hybrid. A solução utiliza uma máquina elétrica multifuncional que substitui o alternador e o motor de partida convencionais. Ela pode fornecer torque adicional ao motor a combustão e também gerar energia para a bateria de íon-lítio de 48V. A proposta é oferecer eletrificação sem a complexidade de um híbrido convencional. O sistema é administrado eletronicamente para alternar os modos de funcionamento e buscar ganhos de eficiência e economia. A Stellantis confirmou que seis veículos equipados com a tecnologia Bio-Hybrid seriam lançados ou atualizados no Brasil em 2026. 4. REEV: elétrico na tração e combustível no gerador Outra tecnologia que ganhou espaço no mercado brasileiro foi a REEV (Range Extended Electric Vehicle) . O sistema chegou ao país com o Leapmotor C10 Ultra-Híbrido e tem uma característica diferente dos híbridos tradicionais: o motor elétrico é responsável pela tração, enquanto o motor a combustão funciona como gerador de energia. Na prática, o motorista tem uma experiência de condução semelhante à de um elétrico , mas não depende exclusivamente de uma tomada para continuar rodando. Em setembro, a Leapmotor ampliou a oferta da tecnologia com o B10 Ultra-Híbrido, que também utiliza um motor a combustão dedicado à geração de energia. 3. BMW Panoramic iDrive A BMW marcou 2026 também pela evolução da interface entre motorista e veículo. O novo BMW Panoramic iDrive , que estreou no iX3 da Neue Klasse, transforma a maneira como informações e comandos são apresentados no interior do carro. O sistema combina exibição de informações e operação do veículo em uma nova experiência digital. A montadora afirma que o Panoramic iDrive será introduzido em todos os novos modelos da família Neue Klasse . O sistema é acompanhado pelo novo BMW Operating System X, plataforma de software que amplia as possibilidades de personalização e integração de funções digitais. 2. Ford BlueCruise Os sistemas de assistência à condução também avançaram em 2026. Um dos exemplos é o Ford BlueCruise , tecnologia que permite dirigir sem manter as mãos no volante em determinados trechos de rodovias compatíveis, enquanto câmeras monitoram a atenção do motorista. A Ford ampliou a disponibilidade do recurso na Europa para modelos como Puma, Puma Gen-E, Kuga e Ranger PHEV a partir da primavera de 2026. A empresa informou que mais de 1 milhão de veículos equipados com BlueCruise já haviam acumulado mais de 888 milhões de quilômetros em condução sem as mãos. 1. Carregamento de até 400 kW A velocidade de recarga também deu um salto em 2026. O novo BMW iX3, primeiro modelo da Neue Klasse, utiliza a sexta geração do sistema BMW eDrive, com arquitetura de 800 volts e potência máxima de carregamento de 400 kW . Segundo a BMW, essa capacidade permite adicionar até 372 km de autonomia em apenas 10 minutos em uma estação rápida compatível. A tecnologia também está associada ao carregamento bidirecional, que permite utilizar a bateria do veículo como fonte de energia em determinadas aplicações. Curtiu as inovações tecnológicas do segmento automotivo em 2026 e está ansioso para saber o que vem por aí em 2027? Enquanto isso, que tal entender melhor como funciona o \"posto autônomo\" da BYD no deserto?",
-   "text_source": "rss",
-   "images": [
-    "https://tl.ctcdn.com.br/Hz8LDA71ElyIweRtO0QQHM9yGN8=/1200x675/smart/filters:format(webp):quality(85)/6c2dd40a-6780-43f1-ba51-47323f1a96d3.jpeg",
-    "https://tl.ctcdn.com.br/PyqE_9P7IgxWfKi06bmJgfpbShI=/0x0/filters:format(webp):quality(85)/0ffc6957-d4d2-4f97-bd9e-145dbf89b595.jpeg",
-    "https://tl.ctcdn.com.br/Al05xV22_WyLHiU4XnQrdT_t2ys=/0x0/filters:format(webp):quality(85)/4147bd6b-de55-4d09-9106-3d69c7d7d44c.jpeg",
-    "https://tl.ctcdn.com.br/aF2pGhntsvPM7RxwIXlgeeid7EA=/0x0/filters:format(webp):quality(85)/12ae7237-8a5f-4ad8-945a-7e5de0cfb2ff.jpeg",
-    "https://tl.ctcdn.com.br/5Sgg_85SGtz-tgo8I-QgFr8kAd0=/0x0/filters:format(webp):quality(85)/ff7337d7-17a8-40ff-b510-386952cc41e8.jpeg"
-   ],
-   "videos": [],
-   "keywords": [
-    "2026"
-   ],
-   "searches": []
-  },
-  {
-   "id": "ecaanovagpuchinesarivaldasgeforceeradeon",
-   "title": "MTT S180 com 96 GB de VRAM: conheça a nova GPU chinesa rival das GeForce e Radeon",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/hardware/mtt-s180-com-96-gb-de-vram-conheca-a-nova-gpu-chinesa-rival-das-geforce-e-radeon/",
-   "published": "2026-12-31T02:06:00+00:00",
-   "summary": "MTT S180 com 96 GB de VRAM: conheça a nova GPU chinesa rival das GeForce e Radeon A China tem trabalhado em seus próprios chips de PC nos últimos anos para depender cada vez menos do que as empresas americanas produzem. Nessa semana, a Moore Threads apresentou sua nova placa de vídeo para games e IA, a MTT S180 , equipada com nada menos do que 96 GB de memória de vídeo, três vezes mais do que a po",
-   "score": 4.08,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/TisVhduN6zxZhSX_3kTIDSxp1ak=/1200x675/smart/filters:format(webp):quality(85)/f2f1800d-779c-42bf-8e11-ebeec3342529.jpg",
-   "text": "MTT S180 com 96 GB de VRAM: conheça a nova GPU chinesa rival das GeForce e Radeon A China tem trabalhado em seus próprios chips de PC nos últimos anos para depender cada vez menos do que as empresas americanas produzem. Nessa semana, a Moore Threads apresentou sua nova placa de vídeo para games e IA, a MTT S180 , equipada com nada menos do que 96 GB de memória de vídeo, três vezes mais do que a poderosa RTX 5090 . Revelada durante a conferência MUSA Developer Conference 2026 em Pequim, a novidade utiliza a GPU Lushan, baseada na arquitetura Huagang, com um design de chip duplo (dual-die) voltado tanto para jogos AAA quanto para inferência de inteligência artificial local e cargas profissionais . Os 96 GB de VRAM são distribuídos em 16 chips com uma interface ampla de 768-bits , entregando 920 GB/s de largura de banda, um valor próximo ao da GeForce RTX 5080, mas com seis vezes mais capacidade de memória (embora o tipo exato de memória não tenha sido confirmado). No papel, a fabricante promete números ambiciosos: 57,6 TFLOPS de desempenho em renderização (FP32) e 920 TFLOPS em computação densa para IA (FP4) , se posicionando teoricamente na faixa da RTX 5080 e da RTX Pro 5000. A placa traz suporte a DirectX 12 Ultimate, DXR 1.1, Vulkan 1.4 e núcleos dedicados para acelerar Ray Tracing, Path Tracing e simulações físicas. Em termos de construção, o modelo de referência aposta em três ventoinhas, câmara de vapor, conector de energia 12V-2x6 e quatro saídas de vídeo (três DisplayPort e uma HDMI). A empresa também exibiu uma edição especial de colecionador chamada \"Ex Oriente Lux\", com acabamento branco e detalhes dourados inspirados na arte de Dunhuang. Desempenho real no 3DMark ainda fica longe da RTX 5080 Apesar das especificações teóricas impressionantes, o primeiro teste prático divulgado mostra uma realidade mais modesta. Um vídeo publicado na plataforma Bilibili exibiu a MTT S180 rodando o benchmark 3DMark Speed Way, focado em Ray Tracing com DirectX 12 Ultimate em 1440p, onde a placa atingiu 3.461 pontos. Na prática, essa pontuação coloca a GPU chinesa no nível de placas intermediárias, muito próxima da GeForce RTX 5060 e da Radeon RX 9060 XT de 16 GB , ficando cerca de 5% acima da RTX 4060 Ti de 8 GB. Quando comparada à RTX 5080 , alvo teórico citado pela fabricante, a MTT S180 entrega apenas cerca de 37% do desempenho da placa da NVIDIA. Ainda assim, o resultado representa um avanço relevante para a própria Moore Threads, já que sua placa anterior, a MTT S80, sequer possuía suporte nativo a Ray Tracing por hardware. No evento, a empresa chinesa revelou também seu próprio upscaling e gerador de quadros por IA .",
-   "text_source": "rss",
-   "images": [
-    "https://tl.ctcdn.com.br/TisVhduN6zxZhSX_3kTIDSxp1ak=/1200x675/smart/filters:format(webp):quality(85)/f2f1800d-779c-42bf-8e11-ebeec3342529.jpg",
-    "https://tl.ctcdn.com.br/IqaHJOUHLsow6OdpX0EAjOGlIYQ=/0x0/filters:format(webp):quality(85)/205daff5-e046-48ad-bc98-7c41a3f64db6.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "S180",
-    "96",
-    "GB"
-   ],
-   "searches": []
+   "searches": [
+    "whatsapp muse",
+    "whatsapp muse ai",
+    "whatsapp muse como tirar",
+    "whatsapp muse para que serve",
+    "whatsapp muse iphone",
+    "whatsapp muse remover tamil"
+   ]
   },
   {
    "id": "paravocenaoatualizarosistemadasuasmarttv",
@@ -523,8 +322,9 @@
    "url": "https://canaltech.com.br/tv/5-motivos-para-voce-nao-atualizar-o-sistema-da-sua-smart-tv/",
    "published": "2026-12-31T09:00:00+00:00",
    "summary": "5 motivos para você NÃO atualizar o sistema da sua smart TV Aceitar de imediato o aviso para atualizar o sistema da smart TV parece o caminho mais prático quando a notificação surge na tela de repente na tela. No entanto, polêmicas recentes sobre coleta invasiva de dados, excesso de anúncios e ajustes ocultos de imagem mostram que há motivos reais para ter cautela com esses alertas . Fabricantes c",
-   "score": 3.91,
+   "score": 9.36,
    "why": [
+    "Em alta no Google: quem",
     "Tema de alto interesse"
    ],
    "also_in": [],
@@ -544,33 +344,228 @@
     "NÃO",
     "TV"
    ],
-   "searches": []
+   "searches": [
+    "não tv",
+    "tv nao conecta wifi",
+    "tv nao aparece imagem",
+    "tv nao liga",
+    "tv nao pega sinal da antena",
+    "tv nao liga led piscando"
+   ]
   },
   {
-   "id": "onor800emagicv7vazamcomnovoformatodetela",
-   "title": "Honor 800 e Magic V7 vazam com novo formato de tela",
+   "id": "rfryermondialquantovalepagardepoisem2027",
+   "title": "Air fryer Mondial: quanto vale pagar depois em 2027?",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/smartphone/honor-800-e-magic-v7-vazam-com-novo-formato-de-tela/",
-   "published": "2026-12-30T19:20:52+00:00",
-   "summary": "Honor 800 e Magic V7 vazam com novo formato de tela A Honor deve apostar em um novo formato de tela para seus próximos smartphones em 2027. Vazamentos revelaram que tanto o Honor 800 quanto o dobrável Honor Magic V7 terão um design mais largo que o de seus antecessores, além de melhorias nas especificações. Honor Magic V7 terá bateria maior e três câmeras O Honor Magic V7 deve ser mais baixo e lar",
-   "score": 3.65,
+   "url": "https://canaltech.com.br/eletro/air-fryer-mondial-quanto-vale-pagar-depois-em-2027/",
+   "published": "2027-01-01T01:00:02+00:00",
+   "summary": "Air fryer Mondial: quanto vale pagar depois em 2027? Quem procura uma fritadeira elétrica de entrada para a rotina da cozinha costuma muitas vezes encontra na Mondial AFN-40-BI uma alternativa interessante. Mas, após o fim dos descontos do período da Black Friday, fica a dúvida sobre quanto vale a pena desembolsar pelo equipamento sem pagar caro demais diante do que ele oferece . No site oficial d",
+   "score": 8.96,
    "why": [
-    "Tema de alto interesse"
+    "Em alta no Google: quem"
    ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/ROTcFhUSj7l3mCOnY6VN4V7EHoE=/1200x675/smart/filters:format(webp):quality(85)/e5dc5c43-0387-4a14-aad1-7403e9431d9a.jpg",
-   "text": "Home\n\nNotícias\n\nTudo sobre Smartphone\n\n# Honor 800 e Magic V7 vazam com novo formato de tela\n\nPor Bruno Bertonzin \\| 30/12/2026 às 16:20\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-mobile/ \"CT Mobile\")\n\n:quality(85)/e5dc5c43-0387-4a14-aad1-7403e9431d9a.jpg)Ivo Meneghel Jr./ Canaltech\n\nA Honor deve apostar em um novo formato de tela para seus próximos smartphones em 2027. Vazamentos revelaram que tanto o **Honor 800** quanto o dobrável **Honor Magic V7** terão um design mais largo que o de seus antecessores, além de melhorias nas especificações.\n\nContinua após a publicidade\n\n## Honor Magic V7 terá bateria maior e três câmeras\n\nO Honor Magic V7 deve ser mais baixo e largo que o Magic V6, mas terá uma proporção de tela menos abrangente que a de concorrentes como o iPhone Duo e o Samsung Galaxy Z Fold 8.\n\n- 📱 Veja as melhores promoções de celulares no WhatsApp do CT Ofertas\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nUm dos principais diferenciais do próximo dobrável da Honor será a presença de três câmeras traseiras. Os modelos da Apple e da Samsung, por exemplo, contam apenas com sensores principal e ultrawide, enquanto Xiaomi e Huawei já apostam em câmeras periscópicas em seus dobráveis com esse formato.\n\nOutro destaque do Honor Magic V7 será a bateria de silício-carbono de nova geração, com capacidade de 7.000 mAh. Isso equivale a cerca de 50% a mais que a capacidade das baterias dos dobráveis da Apple e da Samsung.\n\nO aparelho também deve contar com tecnologias de fotografia desenvolvidas pela ARRI, assim como o Honor Magic 9 Pro Max.\n\nA expectativa é que o Honor Magic V7 seja apresentado durante a MWC 2027, que acontece entre 1º e 4 de março. Já o lançamento global está previsto para junho ou julho.\n\n## Honor 800 terá especificações de celular premium\n\nApesar de fazer parte da linha de celulares intermediários da Honor, a série Honor 800 deve chegar com especificações mais próximas às de modelos topo de linha.\n\nAlém do novo formato, com proporções semelhantes às da tela externa do Magic V7, os celulares devem contar com uma bateria de 8.000 mAh, chipset da série Snapdragon 8 Elite e um display secundário na traseira, assim como o Honor 700.\n\nContinua após a publicidade\n\nHá, ainda, a expectativa de um conjunto triplo de câmeras traseiras de 200 MP, mas essa configuração provavelmente será exclusiva do Honor 800 Pro.\n\nAinda não há uma previsão para o lançamento global da série Honor 800. No entanto, a expectativa é que os aparelhos cheguem a outros mercados além da China, assim como aconteceu com as gerações 200, 400 e 600.\n\n### Fonte\n\n9to5Google\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
+   "also_in": [
+    {
+     "source": "Canaltech",
+     "url": "https://canaltech.com.br/smartphone/iphone-16e-quanto-vale-pagar-depois-em-2027/"
+    }
+   ],
+   "image": "https://tl.ctcdn.com.br/IdFuB7kBLwBDeLurBYBxJrWxruQ=/1200x675/smart/filters:format(webp):quality(85)/769499da-cd6b-4e13-a117-73f1817b0608.jpeg",
+   "text": "Home\n\nArtigos\n\nTudo sobre Eletro\n\n# Air fryer Mondial: quanto vale pagar depois em 2027?\n\nPor João Melo • Editado por Léo Müller \\| 31/12/2026 às 22:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-eletro/ \"CT Eletro\")\n[](https://www.philco.com.br/ \"Ir para o site de PHILCO\")\n\n:quality(85)/769499da-cd6b-4e13-a117-73f1817b0608.jpeg)Imagem gerada por IA/Gemini\n\nQuem procura uma fritadeira elétrica de entrada para a rotina da cozinha costuma muitas vezes encontra na **Mondial AFN-40-BI** uma alternativa interessante. Mas, após o fim dos descontos do período da Black Friday, fica a dúvida sobre quanto vale a pena desembolsar pelo equipamento **sem pagar caro demais diante do que ele oferece**.\n\nContinua após a publicidade\n\nNo site oficial da fabricante, o eletroportátil de 4 litros aparece por aproximadamente **R$ 480 à vista ou R$ 530 parcelado**. Já no varejo online, os valores praticados já operam em um patamar bem menor desde as promoções de novembro de 2026.\n\n- **📱 Acompanhe as promoções de airfryers no WhatsApp do CT Ofertas**\n\nNa prática, **entender o histórico recente de preços** ajuda a identificar se as lojas ainda entregam boas possibilidades de compra para esse modelo de fritadeira elétrica. Também vale colocar o equipamento lado a lado com rivais equivalentes da Britânia e da Oster antes de fechar o pedido.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n## O que a Air Fryer Mondial AFN-40-BI tem de bom?\n\nA Mondial AFN-40-BI aposta em um cesto quadrado com capacidade de 4 litros para **atender casais ou famílias pequenas**. Segundo a fabricante, esse formato oferece uma área plana ampla para acomodar porções como 16 tulipas de frango sem empilhar a comida.\n\nPara dar conta de carnes, legumes, petiscos e massas, o modelo trabalha com **1.500 W de potência e circulação de ar quente**. O painel traz acabamento em aço inox e dois seletores mecânicos, com **ajuste de temperatura até 200 °C e timer de 60 minutos**.\n\nContinua após a publicidade\n\nAo fim do tempo programado, a fritadeira emite um aviso sonoro e desliga automaticamente para reduzir o risco de queimar a receita. Já a manutenção diária é facilitada pelo cesto e pela cuba removíveis com **antiaderente Duraflon**, que podem ser higienizados na lava-louças.\n\nNa hora da instalação, vale observar que o aparelho pesa cerca de 4,59 kg e **não é bivolt**. A versão de 127 V exige tomada de 20 amperes, com pinos mais grossos, enquanto a variante de 220 V utiliza o padrão comum de 10 amperes.\n\n## Quanto vale a pena pagar na Mondial AFN-40-BI?\n\nContinua após a publicidade\n\nDurante a semana da Black Friday, em novembro de 2026, a Mondial AFN-40-BI chegou a aparecer por valores como **R$ 196 e R$ 201 no Pix.**\n\nPassado o período mais agressivo de descontos, o preço estabilizou na faixa de **R$ 250 no Pix** nas principais lojas online. Para quem prefere parcelar no cartão de crédito, o valor costuma subir para cerca de **R$ 270**.\n\nEsse patamar atual é aceitável caso você precise substituir um eletrodoméstico com urgência. Se não houver pressa, o cenário mais vantajoso é aguardar cupons e liquidações que derrubem novamente a fritadeira para a casa dos R$ 200.\n\n- Compre a Air Fryer Mondial AFN-40-BI no Magalu\n\n- Compre a Air Fryer Mondial AFN-40-BI no Mercado Livre\n\n- Compre a Air Fryer Mondial AFN-40-BI na Amazon\n\nContinua após a publicidade\n\n## Mondial AFN-40-BI, Britânia BFR46PI ou Oster OFRT520: qual compensa mais?\n\nA **Britânia BFR46PI** é uma das concorrentes mais diretas da Mondial para quem prioriza volume na mesma faixa de orçamento. Ela mantém os 1.500 W de potência e o timer mecânico de 60 minutos, mas entrega **cuba de 4,6 litros com cesto removível de 3,5 litros**.\n\nNo e-commerce, o modelo da Britânia costuma variar entre **R$ 237 e R$ 250 no Pix**, subindo para cerca de **R$ 275 parcelado**. Na prática, ela disputa espaço centavo a centavo com a AFN-40-BI, perdendo apenas a vantagem da base quadrada plana da rival.\n\n- Compre a Air Fryer Britânia BFR46PI no Magalu\n\n- Compre a Air Fryer Britânia BFR46PI no Mercado Livre\n\n- Compre a Air Fryer Britânia BFR46PI na Amazon\n\nContinua após a publicidade\n\nJá a **Oster Compact Inox OFRT520** também traz capacidade nominal de 4,6 litros, 1.500 W e controles analógicos de até 200 °C. Seu diferencial está na estrutura retangular enxuta, com 25 cm de largura, e no uso de uma **grelha interna removível** em vez do cesto duplo tradicional.\n\nEssa solução libera espaço útil dentro da gaveta, embora o preço da Oster oscile mais, indo de cerca de **R$ 260** em ofertas online até **R$ 350 fora de promoção**. A tabela a seguir resume as especificações e os valores praticados no varejo em relação aos três modelos de fritadeira:\n\n| **Característica** | **Mondial Family AFN-40-BI** | **Britânia BFR46PI** | **Oster Compact OFRT520** |\n| --- | --- | --- | --- |\n| Capacidade | 4 litros (cesto quadrado) | 4,6 litros na cuba (3,5 L no cesto) | 4,6 litros (com grelha interna) |\n| Potência | 1.500 W | 1.500 W | 1.500 W |\n| Controles | Analógicos (até 200 °C e 60 min) | Analógicos (80 °C a 200 °C e 60 min) | Analógicos (80 °C a 200 °C e 60 min) |\n| Preço médio no Pix | Cerca de R$ 250 | R$ 237 a R$ 250 | R$ 260 a R$ 350 |\n| Preço-alvo em oferta | Cerca de R$ 200 | Até R$ 220 | Até R$ 250 |\n\n- Compre a Air Fryer Oster Compact Inox OFRT520 no Magalu\n\n- Compre a Air Fryer Oster Compact Inox OFRT520 no Mercado Livre\n\n- Compre a Air Fryer Oster Compact Inox OFRT520 na Amazon\n\nContinua após a publicidade\n\n## Vale a pena comprar a Air Fryer Mondial agora ou esperar?\n\nA Mondial AFN-40-BI continua sendo uma escolha equilibrada para quem busca preparo rápido, limpeza simples e boa distribuição dos alimentos no cesto quadrado. Pagar até R$ 250 no Pix atende bem quem precisa do equipamento de imediato, mas mirar ofertas na casa dos R$ 200 **garante uma economia real para quem pode esperar**.\n\nCaso a Mondial esteja acima desse teto na voltagem desejada, a Britânia BFR46PI resolve a compra pelo mesmo valor atual. Já a Oster OFRT520 passa a fazer mais sentido para cozinhas com bancada estreita, especialmente quando encosta na faixa dos R$ 250 a R$ 260 em promoção.\n\nContinua após a publicidade\n\nCom a sua air fryer em mãos, pode surgir a dúvida de se o antiaderente descascado faz mal à saúde, e o Canaltech te traz essa resposta.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.\n\nE-mail\n\nConfirmo que li, aceito e concordo com os **Termos de Uso e Política de Privacidade do Canaltech.**",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/ROTcFhUSj7l3mCOnY6VN4V7EHoE=/1200x675/smart/filters:format(webp):quality(85)/e5dc5c43-0387-4a14-aad1-7403e9431d9a.jpg",
-    "https://tl.ctcdn.com.br/t8r7mg2Pj8F1CKbCbpQtYrwv9ww=/216x0/89a7f658-cd5f-4037-8cf8-ceb3ae06150d.png",
-    "https://tl.ctcdn.com.br/9YetRsAmxReai0YnQmMS32tQnmQ=/640x360/smart/filters:format(webp"
+    "https://tl.ctcdn.com.br/IdFuB7kBLwBDeLurBYBxJrWxruQ=/1200x675/smart/filters:format(webp):quality(85)/769499da-cd6b-4e13-a117-73f1817b0608.jpeg",
+    "https://tl.ctcdn.com.br/K9w4yGPBiW8UFMmfSNlR_lnkj2M=/216x0/eccdefa9-3fa3-4ad5-9d61-d97c3d1f2abc.png",
+    "https://tl.ctcdn.com.br/1wAagPhv6vw6FekvK0WPiD86Dv4=/216x0/a272719e-f6c5-45b2-ae84-64aa70a78c3b.png",
+    "https://tl.ctcdn.com.br/9wDjmH2SF8iS9mzOqoBpcC-s3M8=/640x360/smart/filters:format(webp"
    ],
    "videos": [],
    "keywords": [
-    "800",
-    "Magic",
-    "V7"
+    "Mondial",
+    "2027"
+   ],
+   "searches": [
+    "mondial 2027",
+    "prediction mondial 2027",
+    "mondial fiba 2027",
+    "nouvel ordre mondial 2027",
+    "eicma 2027 mondial"
+   ]
+  },
+  {
+   "id": "tofilmesquesepassamnoanonovoparaassistir",
+   "title": "7 filmes que se passam no Ano Novo para entrar no clima da virada",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/entretenimento/filmes-que-se-passam-no-ano-novo-para-assistir/",
+   "published": "2026-12-31T21:03:00+00:00",
+   "summary": "7 filmes que se passam no Ano Novo para entrar no clima da virada Mais um ano chegando ao fim, o que significa que mais uma vez somos inundados pela sensação de recomeço, reflexão e, claro, expectativa para que o próximo ano seja melhor do que aquele que ficou para trás. No cinema, a noite de 31 de dezembro já foi palco para os mais variados tipos de histórias, sejam romances com declarações marca",
+   "score": 8.71,
+   "why": [
+    "Em alta no Google: quem"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/WFnCKBResgOOoLdFHSePrA9ukS0=/1200x675/smart/filters:format(webp):quality(85)/8eebd984-ddc6-4d7f-8f66-5d9a42dcb25d.png",
+   "text": "Home\n\nListas\n\nTudo sobre Entretenimento\n\n# 7 filmes que se passam no Ano Novo para entrar no clima da virada\n\nPor Jaqueline Sousa • Editado por Jones Oliveira \\| 31/12/2026 às 18:03\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/8eebd984-ddc6-4d7f-8f66-5d9a42dcb25d.png)Divulgação/Warner Bros. Pictures/Columbia Pictures/ Universal Pictures\n\nMais um ano chegando ao fim, o que significa que mais uma vez somos inundados pela sensação de recomeço, reflexão e, claro, expectativa para que o próximo ano seja melhor do que aquele que ficou para trás. No cinema, a **noite de 31 de dezembro** já foi palco para os mais variados tipos de histórias, sejam romances com declarações marcantes, reviravoltas dramáticas e até situações extremas de sobrevivência.\n\nContinua após a publicidade\n\nDos clássicos românticos que aquecem o coração na contagem regressiva aos dramas psicológicos e filmes de catástrofe que subvertem o clima festivo, a sétima arte sabe como usar a virada do ano para criar alguns dos momentos mais memoráveis das telonas.\n\nSão produções que capturam diferentes facetas dessa data que respira mudança, seja para quem busca inspiração para as resoluções do próximo ciclo ou para quem apenas quer aproveitar o feriado com uma boa história para entrar no clima das celebrações.\n\n## Melhores filmes que se passam no Ano Novo para maratonar\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\nPara quem gosta de planejar maratonas temáticas para se preparar para a virada de ano, a boa notícia é que o cinema está recheado de histórias que se passam nesse período de festas e recomeços.\n\nPensando nisso, o **Canaltech** preparou uma lista com **7 ótimos filmes que se passam no Ano Novo** para você começar a sentir o espírito do Réveillon. Veja a seguir.\n\n### 1\\. Harry e Sally: Feitos Um para o Outro (1989)\n\nConsiderado um dos maiores clássicos da comédia romântica, **Harry e Sally: Feitos Um para o Outro** é a escolha perfeita para o Ano Novo, especialmente se você gosta do gênero. Dirigido por Rob Reiner e estrelado por Billy Crystal e Meg Ryan, o filme conta com uma das declarações de amor mais icônicas da história do cinema, que acontece exatamente durante uma festa de Réveillon.\n\nTipo de filme que parece te abraçar, o longa acompanha Harry (Crystal) e Sally (Ryan), dois jovens que se conhecem durante uma viagem de carro e debatem se homens e mulheres podem ser apenas amigos sem que o sexo atrapalhe a relação. Ao longo de doze anos, os caminhos da dupla se cruzam em diferentes momentos de suas vidas, enquanto eles vão construindo uma amizade profunda que evolui para um romance.\n\nOnde assistir Harry e Sally: MGM+ (canal no Prime Video).\n\n### 2\\. Trama Fantasma (2017)\n\nContinua após a publicidade\n\nDirigido por Paul Thomas Anderson, **Trama Fantasma** entrega uma abordagem fora do óbvio quando pensamos em filmes que se passam durante as festividades de fim de ano. Estrelado por Daniel Day-Lewis e Vicky Krieps, o longa explora as dinâmicas de poder dentro de uma relação, usando a ambientação do Ano Novo para expor o desgaste e a obsessão no relacionamento dos protagonistas.\n\nSituado na Londres dos anos 1950, o filme acompanha Reynolds Woodcock (Day-Lewis), um renomado e meticuloso estilista da alta-costura que gosta de controlar cada detalhe de sua rotina e de suas criações. Tudo muda quando ele conhece Alma (Vicky Krieps), uma jovem obstinada que rapidamente se torna sua musa e amante, mas cuja personalidade forte desafia a vida cuidadosamente planejada do artista.\n\nOnde assistir Trama Fantasma: Telecine.\n\nContinua após a publicidade\n\n### 3\\. O Diário de Bridget Jones (2001)\n\nQueridinho dos entusiastas de comédia romântica, **O Diário de Bridget Jones** marcou a carreira de Renée Zellweger e também é uma ótima pedida para assistir na virada. Apostando no espírito de renovação do fim de ano com bom humor, o longa usa as festas de Ano Novo para impulsionar a jornada da protagonista, trazendo vários momentos absurdos e, claro, aquele clima de romance.\n\nNo filme, conhecemos Bridget Jones (Zellweger), uma mulher solteira na casa dos 30 anos que decide assumir o controle da própria vida após passar mais um Réveillon sozinha. Para isso, ela começa a escrever um diário registrando suas metas, que a levam para o meio de um triângulo amoroso caótico entre seu chefe sedutor e um advogado reservado.\n\nOnde assistir O Diário de Bridget Jones: Netflix e Globoplay.\n\nContinua após a publicidade\n\n### 4\\. Noite de Ano Novo (2011)\n\nPara quem busca um filme leve e festivo para entrar no clima do feriado, **Noite de Ano Novo** vai te deixar com aquela sensação de fim de ano em que tudo parece ser possível. Com direção de Garry Marshall, a produção reúne um elenco recheado de estrelas, como Robert De Niro, Hilary Swank e Michelle Pfeiffer, e capta toda a energia contagiante do Réveillon na Times Square, em Nova York.\n\nSituado a poucas horas da famosa queda da bola que marca a contagem regressiva para o próximo ano no ponto turístico, Noite de Ano Novo segue diversas histórias de solteiros, casais e estranhos que se entrelaçam na noite de 31 de dezembro. Entre reencontros inesperados, promessas de perdão, novos romances e a tentativa de realizar os últimos desejos, os personagens enfrentam desafios pessoais antes dos fogos de artifício.\n\nContinua após a publicidade\n\nOnde assistir Noite de Ano Novo: Netflix.\n\n### 5\\. Se Meu Apartamento Falasse (1960)\n\nSe você gosta de clássicos, uma ótima pedida para entrar no clima de Ano Novo é o filme **Se Meu Apartamento Falasse**, uma das maiores obras-primas do diretor Billy Wilder. Estrelado por Jack Lemmon e Shirley MacLaine, o filme se passa durante o período festivo, misturando comédia e drama com muita sensibilidade.\n\nContinua após a publicidade\n\nFalando sobre coragem e segundas chances, Se Meu Apartamento Falasse segue a jornada de C.C. \"Bud\" Baxter (Lemmon), um funcionário solitário de uma grande seguradora que tenta subir na carreira emprestando a chave de seu apartamento para que seus chefes tenham encontros extraconjugais. Mas o plano começa a desmoronar quando ele descobre que o seu diretor está usando o local para se encontrar com Fran Kubelik (MacLaine), a ascensorista do prédio por quem Bud é secretamente apaixonado.\n\nOnde assistir Se Meu Apartamento Falasse: Prime Video.\n\n### 6\\. O Amor Não Tira Férias (2006)\n\nContinua após a publicidade\n\n**O Amor Não Tira Férias** é o sinônimo de filme confortável para fechar o ano com muito otimismo, dar boas gargalhadas e ainda aproveitar o clima arrebatador de um bom romance. Dirigido por Nancy Meyers, o filme tem Cameron Diaz, Kate Winslet, Jude Law e Jack Black no elenco, e, embora tenha o Natal como ponto de partida, é a pedida ideal para o Réveillon por falar sobre recomeços.\n\nAmbientada durante o período de celebrações de fim de ano, O Amor Não Tira Férias acompanha a britânica Iris (Winslet) e a norte-americana Amanda (Diaz), que vivem momentos parecidos de frustração amorosa mesmo em continentes distintos. Desesperadas por uma mudança de rotina nas festas de fim de ano, elas se conhecem pela internet e decidem trocar de casa por duas semanas, uma aventura que acaba levando ambas a redescobrir o romance e a própria autoconfiança.\n\nOnde assistir O Amor Não Tira Férias: Netflix, Prime Video e Telecine.\n\nContinua após a publicidade\n\n### 7\\. O Destino de Poseidon (1972)\n\nPara quem prefere trocar o romance pela adrenalina na noite da virada, o filme **O Destino de Poseidon** é a pedida ideal. Dirigido por Ronald Neame e estrelado por Gene Hackman, o longa transforma a celebração de Ano Novo em um cenário de tensão e sobrevivência, mostrando como a união e a resiliência humana se sobressaem quando a festa se transforma em uma experiência mortal.\n\nNa trama, entramos a bordo de um luxuoso transatlântico que navega pelo oceano Atlântico durante um baile de Réveillon. Mas o brinde da meia-noite é interrompido quando um maremoto atinge a embarcação, virando-a de cabeça para baixo. A partir disso, um pequeno grupo de sobreviventes escala o interior do navio para tentar escapar antes que ele afunde.\n\nOnde assistir O Destino de Poseidon: O filme não está disponível para streaming no Brasil no momento.\n\nContinua após a publicidade\n\n## Entre recomeços e clima de otimismo\n\nIndo muito além dos fogos de artifício e das taças de espumante, o cinema consegue captar a energia do Réveillon de diversas maneiras, celebrando novos começos e até mesmo testando os limites dos personagens.\n\nSeja qual for o seu clima para a noite da virada, aproveite também para preparar a pipoca e relembrar 5 filmes lançados em 2026 que já são obras-primas.",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/WFnCKBResgOOoLdFHSePrA9ukS0=/1200x675/smart/filters:format(webp):quality(85)/8eebd984-ddc6-4d7f-8f66-5d9a42dcb25d.png",
+    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
+    "https://tl.ctcdn.com.br/CKeJiTdcXxjyNDdyeCVfqJa1Z04=/640x360/smart/filters:format(webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Ano",
+    "Novo"
+   ],
+   "searches": []
+  },
+  {
+   "id": "sodysseyparaces2027comtelaoleddeate720hz",
+   "title": "Samsung revela seis monitores Odyssey para CES 2027 com tela OLED de até 720 Hz",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/hardware/samsung-revela-seis-monitores-odyssey-para-ces-2027-com-tela-oled-de-ate-720-hz/",
+   "published": "2026-12-30T21:33:00+00:00",
+   "summary": "Samsung revela seis monitores Odyssey para CES 2027 com tela OLED de até 720 Hz Diferentes fabricantes já estão antecipando os produtos que apresentarão na CES 2027 a partir da próxima terça-feira (5). A Samsung, entre as diferentes novidades, terá os monitores gamers da linha Odyssey , mas com grande foco em painéis OLED e variedade de modelos da linha G9 com diferentes tamanhos de tela . Ao todo",
+   "score": 8.64,
+   "why": [
+    "Em alta no Google: quem",
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/4-bXs6oJtaAQnDDh6Z2M-o6_fRA=/1200x675/smart/filters:format(webp):quality(85)/d495a927-ccde-419e-9abb-e0b3290ccc9c.jpeg",
+   "text": "Samsung revela seis monitores Odyssey para CES 2027 com tela OLED de até 720 Hz Diferentes fabricantes já estão antecipando os produtos que apresentarão na CES 2027 a partir da próxima terça-feira (5). A Samsung, entre as diferentes novidades, terá os monitores gamers da linha Odyssey , mas com grande foco em painéis OLED e variedade de modelos da linha G9 com diferentes tamanhos de tela . Ao todo, a empresa confirmou seis modelos principais que serão exibidos na feira, incluindo opções ultrawide e telas com modos de taxa de atualização variáveis. O gigante Odyssey Neo G9 de 57 polegadas mantém a proporção 32:9 e a resolução Dual UHD (7.680 × 2.160) a 240 Hz, mas agora traz o recurso Dual Mode para alternar para Dual FHD (3.840 × 1.080) a até 360 Hz. Ele também estreia a tecnologia Odyssey Clear Motion Pro , que controla a luz de fundo para reduzir o desfoque de movimento sem comprometer o brilho. Já na família OLED, a Samsung aposta em dois modelos Odyssey OLED G9 de 45 polegadas , ambos com curvatura 1000R desenvolvidos em parceria com a Razer, o primeiro com resolução 5K2K (5.120 × 2.160) e o segundo em 3.440 × 1.440, cujas taxas de atualização serão reveladas durante a CES. Fechando o trio ultrawide, o Odyssey OLED G9 de 49 polegadas se destaca como o primeiro monitor de 49\" a unir resolução Dual QHD (5.120 × 1.440) a 360 Hz , utilizando um painel QD-OLED de quinta geração com 20% mais brilho e modo Dual que alcança impressionantes 720 Hz em Dual HD (2.560 × 720) . Modelos de 32 e 42 polegadas e mais opções Para quem prefere telas menores, o Odyssey OLED G8 de 32 polegadas também usa o painel QD-OLED de quinta geração com estrutura de subpixels RGB para melhorar a nitidez de textos. Seu grande diferencial é o modo Triple Mode, permitindo escolher entre 4K a 360 Hz, QHD a 520 Hz ou Full HD a 680 Hz . Já o Odyssey OLED G7 de 42\" é o primeiro monitor gamer OLED curvo (1000R) de 42 polegadas em proporção 16:9 , combinando resolução 4K, 165 Hz, tempo de resposta de 0,03 ms e alto-falantes integrados com tecnologia SOUND BY JBL. Todos os seis modelos contam com certificação AMD FreeSync Premium Pro, enquanto os cinco modelos OLED adicionam suporte ao NVIDIA G-SYNC Compatible. Além disso, a Samsung confirmou que seu portfólio de 2027 terá ainda cinco modelos de 27 polegadas das linhas Odyssey OLED G6 e G5, com resolução QHD e taxas de atualização entre 180 Hz e 500 Hz. Preços e datas de lançamento serão divulgados posteriormente. Nos últimos meses, analisamos diferentes monitores Samsung Odyssey, entre eles o OLED G5 e o G9, também com painel OLED . Samsun Odyssey OLED G9 — Samsung/Reprodução Samsun Odyssey Neo G9 — Samsung/Reprodução Samsun Odyssey OLED G7 — Samsung/Reprodução Samsun Odyssey OLED G8 — Samsung/Reprodução",
+   "text_source": "rss",
+   "images": [
+    "https://tl.ctcdn.com.br/4-bXs6oJtaAQnDDh6Z2M-o6_fRA=/1200x675/smart/filters:format(webp):quality(85)/d495a927-ccde-419e-9abb-e0b3290ccc9c.jpeg",
+    "https://tl.ctcdn.com.br/77vYN6kyE9wTdeNCmDr4NYCuT4Q=/1200x949/smart/filters:format(webp)/39fb5ee4-f2aa-4698-b094-724d13ca8637.jpg",
+    "https://tl.ctcdn.com.br/tZ2WE-h0A3XmF-BdJ0yz9Z1pVmE=/1200x742/smart/filters:format(webp)/3a04cff1-742c-4c8f-8ece-ad0258d62152.jpg",
+    "https://tl.ctcdn.com.br/USNwVr4q-b7HTo_zxdAk4_CrXF8=/1160x960/smart/filters:format(webp)/49c16aea-1d67-4ef5-bef5-ca5630f62e22.jpg",
+    "https://tl.ctcdn.com.br/iboluZ-lZkQHNFwc7yF8Gl2gOOs=/975x960/smart/filters:format(webp)/5c0f4946-fd79-4906-8fc7-2ad3ed64194a.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "Odyssey",
+    "CES",
+    "2027"
+   ],
+   "searches": []
+  },
+  {
+   "id": "mesjogosbrasileirosmaisesperadospara2027",
+   "title": "9 jogos brasileiros para ficar de olho em 2027",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/games/jogos-brasileiros-mais-esperados-para-2027/",
+   "published": "2026-12-31T17:00:00+00:00",
+   "summary": "9 jogos brasileiros para ficar de olho em 2027 Após um ano repleto de jogos produzidos no Brasil, com 9 Kings saindo do Acesso Antecipado, o retorno do pioneiro Outlive e a estreia de A Investigação Póstuma , a indústria de games brasileira segue a todo vapor para 2027. Esse crescimento acontece em um momento em que o Brasil tem se destacado como uma \"grande fábrica\" de jogos AAA, em meio a demiss",
+   "score": 8.46,
+   "why": [
+    "Em alta no Google: quem"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/5LcUCowJMtI0hHpNeb-5rw8bmNY=/1200x675/smart/filters:format(webp):quality(85)/816215c2-c6e9-473d-88df-9ce2a6eedf01.png",
+   "text": "9 jogos brasileiros para ficar de olho em 2027 Após um ano repleto de jogos produzidos no Brasil, com 9 Kings saindo do Acesso Antecipado, o retorno do pioneiro Outlive e a estreia de A Investigação Póstuma , a indústria de games brasileira segue a todo vapor para 2027. Esse crescimento acontece em um momento em que o Brasil tem se destacado como uma \"grande fábrica\" de jogos AAA, em meio a demissões globais . O Marco Legal dos Games em vigor também promete acelerar o mercado, que segue aquecido e com dezenas de jogos em produção. Uma porção desses jogos possui data de lançamento para o próximo ano, o que justifica uma lista com 9 jogos brasileiros para ficar de olho em 2027 . Veja abaixo os 9 jogos brasileiros para ficar de olho em 2027: Neverway Sky Dust 171 Black Sailors: Bay Of All Saints Obscurium Changer Seven Arida 2: Rise of the Brave Alia Domus Amara 9. Amara Amantes de jogos cozy e café terão um 2027 movimentado em Amara, primeiro jogo do estúdio capixaba Pixel Pon d, formalizado em junho deste ano. O título nos coloca à frente de uma cafeteria aconchegante e bem popular entre clientes felinos falantes. Em Amara, precisamos preparar bebidas à base de café utilizando técnicas reais de baristas . Conforme a cafeteria vai crescendo, os jogadores podem adquirir receitas, ingredientes, equipamentos e expansões para o estabelecimento. O jogo também conta com uma camada de gerenciamento, na qual é necessário manejar o estoque sem deixar que falte café para o próximo turno. Amara chega em algum momento de 2027 para PC . 8. Alia Domus Alia Domus é um RPG de sobrevivência em pixel art desenvolvido diretamente em Belo Horizonte, no coração de Minas Gerais. No jogo, passamos por diversas eras tecnológicas enquanto tentamos estabelecer um novo lar para a humanidade numa Terra devastada pela guerra. Exploração, cultivo e combate são alguns dos elementos que será possível experimentar quando Alia Domus chegar ao Steam em fevereiro de 2027 . Para quem já está acostumado e gosta de jogos semelhantes a Stardew Valley , é bem possível que o jogo mineiro seja uma boa opção. 7. Arida 2: Rise of the Brave Após o primeiro jogo atingir um marco de 250 mil cópias comercializadas , a baiana Aoca Game Lab retorna ao sertão do século XIX com Arida 2: Rise of the Brave. Acompanharemos uma garota de 13 anos que parte numa jornada solo contra a seca em direção ao povoado de Canudos. Árida 2 reúne mecânicas de jogos de aventura e sobrevivência, com uma ênfase bem grande em exploração e narrativa. A jornada também conta com figuras históricas do sertão brasileiro. O jogo faz parte de uma trilogia dedicada ao povo de Canudos e chega em algum momento de 2027 para PC via Steam . 6. Changer Seven O tokusatsu foi muito importante para a popularização da cultura japonesa no Brasil nos anos 80 e 9 0 e deve retornar como videogame em 2027. Changer Seven apresenta um elenco de adolescentes superpoderosos que precisam vencer hordas de inimigos em um sistema de batalha tag-team. O jogo nos coloca num puro suco de hack and slash , com muita ação, habilidades características e combos por diversos locais inspirados na cultura brasileira. Changer Seven está em produção pela Gixer Entertainment, desenvolvedora de São Paulo e chega ao Steam em 2027 . 5. Obscurium Em 2021, Daniel Mullins contribuiu para o gênero de roguelite deck-building com o divertido e excêntrico Inscryption. Em 2027, será a vez de Obscurium dominar esse subgênero . O jogo tem claras referências ao título de Mullins, mas troca toda a roupagem pelo folclore brasileiro. A Pisadeira, o Capelobo e o Caboclo d'Água são algumas das figuras que iremos encontrar. Obscurium apresenta uma arte em xilogravura feita totalmente à mão e diversas referências brasileiras nas cartas . 4. Black Sailors: Bay Of All Saints Com mais de 10 mil wishlists no Steam , Black Sailors: Bay Of All Saints é um jogo de estratégia tática por turnos de combate naval ambientado no Brasil colonial do século XVIII. A premissa é bastante simples: pessoas escravizadas tomam um navio e iniciam uma guerra contra os colonizadores e seus navios negreiros . Black Sailors: Bay Of All Saints também dá bastante destaque à tripulação, que conta com um elenco vasto representado por belíssimas artes. O jogo de estratégia chega em 2027 ao PC via Steam e XBOX . 3. 171 Há anos ouvimos falar sobre o 'GTA brasileiro' , 171, que chegará oficialmente em sua versão 1.0 em 2027, depois de 17 anos da sua concepção original inspirada em mods de San Andreas. O jogo chegaria neste ano, mas a desenvolvedora Betagames Group precisou adiar o jogo após o falecimento de Diogo Moraes, fundador do estúdio, e para ter mais tempo de polimento. O jogo de mundo aberto é inspirado na cidade de Sumaré, interior de São Paulo, e nos coloca na pele de Nicolau Souza, que se envolve no mundo do crime após problemas familiares. 171 já contou com mais de 20 atualizações desde que foi disponibilizado no Steam e conta com análises muito positivas na plataforma da Valve. 2. Sky Dust Numa São Paulo cyberpunk do futuro, Sky Dust traz um mundo no estilo de pixel art 2.5D onde os jogadores assumem o papel de um mercenário de aluguel que aceita qualquer trabalho sujo que pague bem. O jogo está em produção pela Orbit Studio, também da capital paulista. Sky Dust promete entregar um combate frenético, com esquivas, parry e combos, todos usados em cenários inspirados em lugares famosos da cidade, como a rede de metrô, o Minhocão e até a prefeitura de São Paulo. O título tem janela de lançamento agendada para 2027 para PC e Nintendo Switch 2 . 1. Neverway Neverway é uma das grandes promessas dos jogos brasileiros para 2027. O game está em produção pelo trio de brasileiros Pedro Medeiros, conhecido por seu trabalho de pixel art em Celeste, Isadora Sophia e Heidy Motta , apesar do estúdio que os representa, Coldblood, ser sediado no Canadá. Neverway é um RPG com elementos de simulação em que os jogadores experimentarão uma espécie de Stardew Valley com temática de horror e um foco maior em combate . Atividades como plantio, pesca, artesanato e interação com outros personagens também serão rotina da protagonista Fiona, enquanto ela tenta pagar uma dívida com um deus morto. Neverway chega ao PC e Nintendo Switch em algum momento de 2027 . Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo",
+   "text_source": "rss",
+   "images": [
+    "https://tl.ctcdn.com.br/5LcUCowJMtI0hHpNeb-5rw8bmNY=/1200x675/smart/filters:format(webp):quality(85)/816215c2-c6e9-473d-88df-9ce2a6eedf01.png",
+    "https://tl.ctcdn.com.br/uKUcoCuqJZOSp69wENjqhNCbi-E=/0x0/filters:format(webp):quality(85)/ef3d5ade-a822-4e82-88ad-999a50e58ebc.jpg",
+    "https://i.ytimg.com/vi/Y0CNV6wh8Ug/hqdefault.jpg",
+    "https://i.ytimg.com/vi/GCyfXy_IS34/hqdefault.jpg",
+    "https://i.ytimg.com/vi/6YuKQQlzmTc/hqdefault.jpg",
+    "https://i.ytimg.com/vi/APZMkjL1eA0/hqdefault.jpg",
+    "https://i.ytimg.com/vi/yQy9iKkYMVs/hqdefault.jpg",
+    "https://i.ytimg.com/vi/T8dVaoD9rUg/hqdefault.jpg",
+    "https://i.ytimg.com/vi/KNlGr2Wrqqk/hqdefault.jpg",
+    "https://i.ytimg.com/vi/XK4gmtXNjNg/hqdefault.jpg"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=Y0CNV6wh8Ug",
+    "https://www.youtube.com/watch?v=GCyfXy_IS34",
+    "https://www.youtube.com/watch?v=6YuKQQlzmTc",
+    "https://www.youtube.com/watch?v=APZMkjL1eA0",
+    "https://www.youtube.com/watch?v=yQy9iKkYMVs",
+    "https://www.youtube.com/watch?v=T8dVaoD9rUg"
+   ],
+   "keywords": [
+    "2027"
+   ],
+   "searches": []
+  },
+  {
+   "id": "iscomofuncionafilavirtualcompraringresso",
+   "title": "O que acontece quando você entra numa fila virtual para comprar ingresso?",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/internet-e-redes-sociais/como-funciona-fila-virtual-comprar-ingresso/",
+   "published": "2026-12-30T21:30:00+00:00",
+   "summary": "O que acontece quando você entra numa fila virtual para comprar ingresso? Comprar ingresso para shows e grandes eventos concorridos no Brasil pode exigir muita paciência — e um pouco de sorte. Vendas com altas demandas normalmente incluem uma fila virtual para disputar um bilhete com milhares de pessoas. Uma das principais ticketeiras do país, a Eventim já registrou um pico de 800 mil pessoas simu",
+   "score": 7.94,
+   "why": [
+    "Em alta no Google: quem",
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/w7PR8mgVDwPPrfVbFQEyUOydPww=/1200x675/smart/filters:format(webp):quality(85)/5d4fcc62-bf38-4329-b4cc-e6e62eff6aa3.png",
+   "text": "O que acontece quando você entra numa fila virtual para comprar ingresso? Comprar ingresso para shows e grandes eventos concorridos no Brasil pode exigir muita paciência — e um pouco de sorte. Vendas com altas demandas normalmente incluem uma fila virtual para disputar um bilhete com milhares de pessoas. Uma das principais ticketeiras do país, a Eventim já registrou um pico de 800 mil pessoas simultâneas numa única fila virtual para a venda do show do grupo RBD, em 2023. Além de organizar a demanda, há um desafio de estrutura para manter o site no ar e permitir que os clientes concluam as compras. O Canaltech conversou com o Diretor Comercial da Eventim Brasil, João Paulo Kitsis, e a Gerente de Marketing da Eventim Brasil, Luiza Miyamoto, para entender quais são os principais desafios para garantir vendas estáveis em grandes eventos. Por dentro de uma fila virtual A fila virtual é um processo aleatório para controlar a demanda em vendas para eventos muito concorridos. De acordo com João Paulo Kitsis, o método é um a estratégia de segurança para respaldar a empresa e o consumidor : caso muitas pessoas entrassem na página de venda ao mesmo tempo, diversos sistemas poderiam cair. “A fila é uma grande proteção para todo mundo para que a pessoa entre e tenha um fluxo um pouco mais tranquilo de poder comprar. Se 800 mil pessoas fossem colocadas para acessar a fila de um evento no mesmo segundo, ia ser um processo muito pior, muito mais complicado. São centenas de milhares de refresh, são centenas de milhares de pessoas tentando. O problema não é a quantidade, o problema é que é uma janela muito curta de tempo, são pouquíssimos segundos ou minutos em que isso acontece”. Após passar pela espera, o cliente tem uma janela curta para conferir os bilhetes disponíveis e concluir a compra. De qualquer forma, chegar à tela de compra nem sempre é uma garantia de ter o bilhete. “É um funil. O que pode acontecer é que todas as pessoas que estavam na fila antes tenham acesso a esse ingresso com antecedência, você chegar à etapa de seleção e não conseguir comprar esse ingresso”, alerta Luiza Miyamoto. Tem como furar a fila? Uma fila física tem um segredo simples: chegar o quanto antes e garantir a melhor posição possível. É mais difícil prever uma chance de sucesso no ambiente virtual , sem limitações físicas e com concorrência nacional (ou até internacional). O Diretor Comercial da Eventim reforça que o processo é aleatório e não existem “segredos” para melhorar a posição, como alguns posts nas redes sociais sugerem. A melhor solução é seguir algumas boas práticas de compras online: “estar conectado numa boa internet, estar logado no site, garantir que você está com o cartão, que tem limite”, comenta. Frustrações podem acontecer Os representantes da Eventim afirmam que acompanham toda a movimentação nas redes sociais durante as aberturas de vendas, principalmente a frustração de quem esperou e não conseguiu um ingresso. João Paulo Kitsis entende que isso é um problema global e as empresas do setor precisam de soluções para lidar com esse cliente em potencial que não conseguiu o que queria. “É um grande desafio porque realmente você tem 50 mil ingressos para 500 mil pessoas. Você tem 450 mil pessoas ou possíveis pessoas frustradas em relação à compra do ingresso. Então, é um grande desafio poder lidar com o comprador. Estamos sempre discutindo como melhorar a experiência, fortalecer segurança, experiência do usuário, fluxo”. O maior ponto de atenção, segundo o executivo, é tomar cuidado no processo de pós-venda . Golpistas podem se aproveitar da situação para oferecer ingressos falsos, incluindo para shows que não foram confirmados. “Muito cuidado a partir do momento que você compra fora da plataforma oficial, porque tem muita gente mal-intencionada. Esse é talvez um dos grandes pontos de evolução do setor junto com o poder público para combater isso”. Leia também: Como evitar golpes na hora de comprar ingressos para shows",
+   "text_source": "rss",
+   "images": [
+    "https://tl.ctcdn.com.br/w7PR8mgVDwPPrfVbFQEyUOydPww=/1200x675/smart/filters:format(webp):quality(85)/5d4fcc62-bf38-4329-b4cc-e6e62eff6aa3.png",
+    "https://tl.ctcdn.com.br/9-mZ3WjNokGT004g0lW_DK5_R2U=/0x0/filters:format(webp):quality(85)/bbc89a44-848a-4b16-9d92-1b02bd3f1cc6.jpg",
+    "https://tl.ctcdn.com.br/f3XoM2PMhEBqMBYOtNwR9Xfloxs=/0x0/filters:format(webp):quality(85)/88788b20-e740-485f-bb19-cc4f14a64dd3.png"
+   ],
+   "videos": [],
+   "keywords": [
+    "O",
+    "acontece",
+    "você"
+   ],
+   "searches": []
+  },
+  {
+   "id": "rasdosfilmesfavoritosaooscarvejaoranking",
+   "title": "Quem São os Bilionários por trás dos Filmes Favoritos Ao Oscar? Veja o Ranking",
+   "source": "Forbes",
+   "url": "https://forbes.com.br/forbes-money/2026/12/quem-sao-os-bilionarios-por-tras-dos-filmes-favoritos-ao-oscar-veja-o-ranking/",
+   "published": "2026-12-31T08:00:00+00:00",
+   "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. Jeff Bezos, Brian Roberts e outros bilionários financiam filmes na corrida pelo Oscar. Conheça os maiores investidores de Hollywood e suas indicações O post Quem São os Bilionários por trás dos Filmes Favoritos Ao Oscar? Veja o Ranking apareceu primeiro em Forbes Brasil .",
+   "score": 7.89,
+   "why": [
+    "Em alta no Google: quem"
+   ],
+   "also_in": [],
+   "image": "",
+   "text": "Forbes, a mais conceituada revista de negócios e economia do mundo. A temporada de premiações é uma das poucas competições em que alguém com patrimônio de US$ 369,6 bilhões (R$ 1,848 trilhão) pode ficar atrás de alguém que possui US$ 1,5 bilhão (R$ 7,5 bilhões). Até agora, neste ano, Jeff Bezos está atrás de Brian Roberts, e ambos aparecem abaixo dos três bilionários que têm participação na A24. Essa é a outra disputa que acontece no tapete vermelho: aquela travada entre os muito ricos que financiam os filmes concorrentes aos prêmios. Pelo prazer de desfilar pelos tapetes vermelhos, apertar as mãos de estrelas de cinema e, claro, financiar as artes, eles investiram dinheiro em praticamente todas as frentes da temporada de premiações. Alguns financiam projetos de forma independente. Outros disputam produções em leilões durante festivais de cinema. Um deles é dono de uma premiação. Outro comprou dois dos estúdios mais antigos de Hollywood e agora trabalha para integrá-los. Mas o caminho até o Oscar é longo e repleto de premiações que antecedem a cerimônia principal. Diversos grupos de críticos e sindicatos de profissionais da indústria cinematográfica entregam troféus praticamente todos os fins de semana entre agora e 14 de março. Para percorrer essa trajetória com sucesso, é necessário organizar uma campanha que dura meses e pode custar mais de US$ 10 milhões (R$ 50 milhões) às grandes distribuidoras, chegando a US$ 25 milhões (R$ 125 milhões) para alguns dos principais concorrentes, segundo estimativas da Forbes. Em tese, toda essa dedicação e investimento deveriam se pagar ao impulsionar o desempenho comercial dos filmes e ampliar o prestígio dos cineastas envolvidos. A Forbes acompanha, porém, a outra disputa: aquela pelos direitos de se gabar entre os bilionários que financiam essas produções. Veja como alguns dos homens mais ricos do mundo e as empresas associadas a eles se saíram até agora nas dez premiações mais importantes do setor, listadas em ordem cronológica: Film Independent Spirit Awards, Critics Choice Awards, Globo de Ouro, Actor Awards, Directors Guild Awards, Producers Guild Awards, American Cinema Editors Awards, BAFTA, Writers Guild Awards e Oscar. 1. Josh Kushner, Len Blavatnik e Todd Boehly 47 indicações You Can See Everything, The Invite, The Debut, Club Kid Kushner (patrimônio de US$ 16,7 bilhões, ou R$ 83,5 bilhões) é o mais recente bilionário a investir na A24, estúdio independente que se tornou um dos queridinhos da indústria cinematográfica. Em dezembro, sua empresa de capital de risco, Thrive Capital, liderou uma rodada de captação de US$ 400 milhões (R$ 2 bilhões), que avaliou o estúdio em US$ 5 bilhões (R$ 25 bilhões). Boehly (patrimônio de US$ 9,2 bilhões, ou R$ 46 bilhões) forneceu o capital inicial para a empresa em 2012, quando trabalhava na Guggenheim Partners. Já Blavatnik (patrimônio de US$ 34,8 bilhões, ou R$ 174 bilhões) entrou no quadro de acionistas em 2023, por meio de sua empresa Access Entertainment. Embora a A24 tenha declarado a ambição de produzir mais sucessos comerciais de bilheteria nos próximos anos, o estúdio continua sendo uma potência recorrente na temporada de premiações, tanto com projetos que produz ( You Can See Everything ) quanto com aqueles que adquire ( The Invite , Club Kid e The Debut ). Boehly tem mais de uma maneira de aparecer nesta lista. Ele possui participação financeira no estúdio independente MRC, responsável pela distribuição de The Only Living Pickpocket In New York neste ano, filme que conquistou outras três indicações, não contabilizadas aqui. Além disso, ele é coproprietário do Globo de Ouro, por meio de uma joint venture com a Penske Media. Isso significa que uma das premiações responsáveis por distribuir os troféus e conceder essas indicações pertence, em parte, a um homem que também está na disputa por eles. 2. Brian Roberts 41 indicações The Odyssey, Obsession, Disclosure Day Em junho, Roberts (patrimônio de US$ 1,5 bilhão, ou R$ 7,5 bilhões) anunciou planos de separar a NBCUniversal, incluindo seu estúdio cinematográfico, dos principais negócios de telecomunicações da Comcast. Muitos analistas acreditam que a medida pode tornar a empresa um alvo de aquisição. Se essa avaliação estiver correta, a lista de filmes lançados neste ano pode estar elevando o preço da companhia. A NBCUniversal se tornou a primeira distribuidora a ultrapassar US$ 5 bilhões (R$ 25 bilhões) em receita de bilheteria neste ano e lidera mais uma possível varredura na temporada de premiações para o diretor Christopher Nolan, com The Odyssey . 3. Jeff Bezos 29 indicações Project Hail Mary, I Play Rocky, Your Mother, Your Mother, Your Mother Em Hollywood, muitos se perguntam até que ponto Bezos (patrimônio de US$ 369,6 bilhões, ou R$ 1,848 trilhão) exerce influência direta sobre o estúdio Amazon MGM. Ele afirmou estar “profundamente envolvido” na escolha do elenco do próximo filme de James Bond, e muitos atribuem a ele duas das grandes decisões tomadas pelo estúdio neste ano. Em janeiro, a Amazon MGM desembolsou US$ 75 milhões (R$ 375 milhões) para adquirir e promover o documentário sobre Melania Trump. Em junho, poucos meses depois de a Amazon fechar uma parceria de US$ 50 bilhões (R$ 250 bilhões) com a OpenAI, a empresa decidiu não lançar Artificial , cinebiografia sobre Sam Altman, CEO e cofundador da companhia de inteligência artificial. Bezos já declarou publicamente seu desejo de conquistar Oscars e se tornou presença frequente na tradicional festa da Vanity Fair realizada anualmente após a cerimônia da Academia. 4. Reed Hastings 29 indicações La Bola Negra, Possible Love, The Further Mid-Adventures of Cliff Booth O cofundador da Netflix, Reed Hastings (patrimônio de US$ 4 bilhões, ou R$ 20 bilhões), agora possui menos de 1% da empresa que criou em 1997. Ele deixou o cargo de co-CEO em 2023 e saiu do conselho de administração da companhia em junho. Sob sua liderança, a Netflix revolucionou a indústria do entretenimento e, posteriormente, passou a ocupar uma posição central nesse mercado. O que a empresa ainda não conseguiu, porém, foi conquistar o Oscar de Melhor Filme. As disputas nos festivais deste ano não ajudaram a alcançar esse objetivo. A plataforma saiu de mãos vazias nas negociações para adquirir alguns dos filmes mais cobiçados dos eventos, como The Invite , Obsession , Club Kid e Josephine . Parte do problema foi a incapacidade de garantir a distribuição dos títulos nas salas de cinema. 5. Dan Friedkin 23 indicações All of a Sudden, Artificial, Fjord, Paper Tiger Fjord se tornou o sétimo vencedor consecutivo da Palma de Ouro no Festival de Cannes distribuído pela Neon. A empresa construiu um negócio sólido ao distribuir, nos Estados Unidos, filmes internacionais com ambições de conquistar prêmios. Friedkin (patrimônio de US$ 13 bilhões, ou R$ 65 bilhões), que investe sua fortuna construída no setor de concessionárias de automóveis por meio de uma holding chamada The Friedkin Group, adquiriu participação majoritária na Neon em 2018 e permaneceu em seu conselho de administração, embora tenha reduzido sua participação em 2026. A Neon adquiriu Fjord e Paper Tiger em Cannes e All of a Sudden em Berlim. Depois, comprou Artificial por um valor irrisório, após a Amazon desistir do filme em junho. 6. Pierre Omidyar 21 indicações The Debut, Club Kid, Wicker O fundador do eBay (patrimônio de US$ 13,4 bilhões, ou R$ 67 bilhões) criou a First Look Media em 2013 e começou a financiar projetos de cinema e televisão por meio de sua divisão Topic Studios em 2017. A Topic financiou integralmente o filme anterior de Jesse Eisenberg, A Real Pain , que lhe rendeu uma indicação ao Oscar de Melhor Roteiro Original e garantiu a Kieran Culkin a estatueta de Melhor Ator Coadjuvante na cerimônia de 2025. O projeto também abriu caminho para o filme seguinte de Eisenberg, The Debut . A Topic também foi a principal financiadora de Club Kid , produção que desencadeou uma intensa disputa entre compradores durante o Festival de Cannes e acabou sendo vendida à A24 por US$ 17 milhões (R$ 85 milhões). 7. Larry e David Ellison, Gerry Cardinale 20 indicações Digger, Dune Part Three, Ray Gunn A compra de dois dos estúdios mais antigos de Hollywood ainda não foi suficiente para colocar os proprietários da Oracle à frente do fundador do eBay nesta disputa. A Skydance herdou calendários de lançamentos cinematográficos enfraquecidos da Paramount e da Warner Bros. Os dois estúdios ocupam, respectivamente, a sexta e a sétima posições entre as grandes empresas do setor em receita de bilheteria neste ano e não possuem nenhum grande concorrente aos principais prêmios. Ao que tudo indica, os Ellison (patrimônio de US$ 138 bilhões, ou R$ 690 bilhões) e a RedBird Capital, comandada por Cardinale (patrimônio de US$ 1,8 bilhão, ou R$ 9 bilhões), estão mais concentrados em resolver o primeiro problema antes de enfrentar o segundo. Nas últimas semanas, eles fecharam acordos de produção com nomes que costumam atrair o público às salas de cinema, como James Cameron e Leonardo DiCaprio. Até mesmo o esforço discreto para conseguir uma indicação a Tom Cruise por Digger pode ser interpretado como uma estratégia para manter o astro satisfeito antes de sua participação em projetos mais comerciais do estúdio, como Days of Thunder 2 e Top Gun 3 . 8. Megan Ellison 16 indicações The Invite Megan Ellison construiu uma reputação de apoiadora de cineastas autorais desde que fundou a Annapurna Pictures, em 2011. Ao longo desse período, acumulou indicações a prêmios e dívidas em proporções semelhantes. Em 2019, seu pai, Larry Ellison, precisou intervir com um acordo para renegociar as dívidas e evitar que a empresa entrasse em falência. Neste ano, os resultados foram melhores. Ela conduziu as negociações por The Invite em meio a uma disputa acirrada entre compradores no Festival de Sundance, em fevereiro. Também respeitou a exigência considerada “inegociável” pela diretora Olivia Wilde: garantir a distribuição do filme nas salas de cinema. O título foi vendido à A24 por US$ 12 milhões (R$ 60 milhões), segundo estimativas, o que abriu caminho para um desempenho respeitável nas bilheterias durante o verão e uma campanha na temporada de premiações. 9. Peter Czernin 12 indicações Wild Horse Nine Czernin acumula dois títulos: 11º Barão Howard de Walden e produtor de Wild Horse Nine . O primeiro o coloca na linha de sucessão para herdar parte da fortuna imobiliária de sua família, estimada em US$ 4 bilhões (R$ 20 bilhões). A maior parte desse patrimônio está concentrada na propriedade de 100 acres no centro de Londres. O segundo título vem de sua produtora, a Blueprint Pictures, que há muito tempo apoia o roteirista e diretor Martin McDonagh. A empresa também financiou How To Make A Killing , estrelado por Glen Powell, neste ano. 10. Thomas Tull 12 indicações Dune Part Three Embora seu crédito como produtor executivo no último filme da franquia Duna seja, em grande medida, protocolar, Tull (patrimônio de US$ 5,6 bilhões, ou R$ 28 bilhões) garantiu remunerações e participação nos lucros da franquia quando vendeu a Legendary Entertainment, em 2016. Atualmente, ele direciona seus investimentos para a iniciativa da Colossal Biosciences, que busca trazer de volta à vida, após a extinção, um mamute-lanoso digno de Arrakis, o planeta fictício da saga Duna . 11. Teddy Schwarzman e Tim Headington 8 indicações Wicker, The Rivals Of Amziah King Schwarzman, filho de Stephen Schwarzman, cofundador da Blackstone (patrimônio de US$ 39,8 bilhões, ou R$ 199 bilhões), assumiu, no último ano, o ambicioso projeto de construir sua própria operação de distribuição cinematográfica, com resultados mistos. Seu maior sucesso até agora é Wicker , filme que arrecadou US$ 42 milhões (R$ 210 milhões) nas bilheterias e foi cofinanciado pela Key Line Entertainment e por seu fundador, Headington (patrimônio de US$ 1,4 bilhão, ou R$ 7 bilhões). 12. Dan Snyder 6 indicações Josephine Snyder (patrimônio de US$ 5,3 bilhões, ou R$ 26,5 bilhões) teria dado ao genro, Mark Rapaport, o capital inicial para criar a produtora Kinematics como presente de casamento. A empresa afirma que Snyder não participa diretamente das decisões. No entanto, o diretor Ali Abbasi, responsável pelo filme The Apprentice , contou à revista The Hollywood Reporter , em 2024, que a Kinematics abandonou seu longa-metragem depois que Snyder, um apoiador fiel de Trump, assistiu a uma primeira versão do filme e desaprovou a representação negativa do ex-presidente. O filme da produtora que concorre a prêmios neste ano aborda um tema menos político, mas não menos delicado: uma jovem que testemunha uma agressão sexual. 13. James Dolan 6 indicações Mouse Além de sua participação mais conhecida na propriedade do Madison Square Garden e do time de basquete New York Knicks, Dolan (patrimônio de US$ 7 bilhões, ou R$ 35 bilhões) é dono da AMC Networks, controladora da Independent Film Company, responsável pela distribuição da história de amadurecimento Mouse , lançada no início deste ano. Sua mulher, Kristin Dolan, ocupa o cargo de CEO da AMC Networks desde 2023. 14. Travis Knight 6 indicações Wildwood Filho do fundador da Nike, Phil Knight (patrimônio de US$ 24,5 bilhões, ou R$ 122,5 bilhões), Travis Knight comanda a Laika Studios, uma das principais empresas de animação em stop-motion do mundo. O estúdio é responsável por três filmes anteriormente indicados ao Oscar de Melhor Animação e pelo sucesso de bilheteria de 2009 Coraline , que arrecadou quase US$ 190 milhões (R$ 950 milhões) em todo o mundo. Seu lançamento mais recente, Wildwood , levou 16 anos para ser concluído e aparece como favorito para conquistar o principal prêmio de animação neste ano. 15. Steven Spielberg 2 indicações Disclosure Day Depois de ajudar a conduzir Hamnet pela temporada de premiações no ano passado, na condição de produtor, Spielberg (patrimônio de US$ 7,9 bilhões, ou R$ 39,5 bilhões) apostou alto em um projeto próprio em 2026: um grande filme de ficção científica que arrecadou US$ 248 milhões (R$ 1,24 bilhão) nas bilheterias e colocou sua estrela, Emily Blunt, no centro das atenções da temporada de premiações. A trajetória de Hamnet terminou com oito indicações ao Oscar e uma vitória. Atualmente, a Amblin Entertainment mantém uma parceria com a Universal para produzir filmes individualmente, em vez dos antigos acordos de financiamento de um conjunto de lançamentos. O próprio Spielberg, por sua vez, ganha muito mais dinheiro prestando consultoria para os parques temáticos da Universal do que produzindo filmes. *Reportagem publicada originalmente em Forbes.com O post Quem São os Bilionários por trás dos Filmes Favoritos Ao Oscar? Veja o Ranking apareceu primeiro em Forbes Brasil .",
+   "text_source": "rss",
+   "images": [],
+   "videos": [],
+   "keywords": [
+    "São",
+    "Bilionários",
+    "Filmes"
+   ],
+   "searches": []
+  },
+  {
+   "id": "calorfazmalvejaoscuidadoscomsuoreumidade",
+   "title": "Fone de ouvido no calor faz mal? Veja os cuidados com suor e umidade",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/fone-de-ouvido/fone-de-ouvido-no-calor-faz-mal-veja-os-cuidados-com-suor-e-umidade/",
+   "published": "2026-12-30T20:00:09+00:00",
+   "summary": "Fone de ouvido no calor faz mal? Veja os cuidados com suor e umidade Usar fones de ouvido em dias muito quentes não faz mal por si só, mas o acúmulo de suor e umidade pode favorecer o desenvolvimento de infecções e irritações na pele. Além disso, é preciso ter alguns cuidados com os próprios acessórios, mesmo que eles tenham certificação de resistência à água. Esses cuidados devem ser ainda maiore",
+   "score": 7.84,
+   "why": [
+    "Em alta no Google: quem",
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/x8nwJj0chwd31VRmsPSPQTIt9WY=/1200x675/smart/filters:format(webp):quality(85)/78a3d768-d9ac-439e-b421-c37d975c17a7.png",
+   "text": "Fone de ouvido no calor faz mal? Veja os cuidados com suor e umidade Usar fones de ouvido em dias muito quentes não faz mal por si só, mas o acúmulo de suor e umidade pode favorecer o desenvolvimento de infecções e irritações na pele. Além disso, é preciso ter alguns cuidados com os próprios acessórios, mesmo que eles tenham certificação de resistência à água. Esses cuidados devem ser ainda maiores para quem tem o hábito de usar fones durante atividades físicas, como corridas ao ar livre ou treinos na academia. 📱 Veja as melhores promoções de celulares no WhatsApp do CT Ofertas Quais são os riscos de usar fones de ouvido no calor? Os fones intra-auriculares, principalmente aqueles com ponteiras de silicone, vedam parcialmente o canal auditivo. Isso ajuda a isolar os ruídos externos, mas também dificulta a ventilação dos ouvidos e favorece a retenção de umidade. Segundo a Academia Americana de Otorrinolaringologia, ambientes quentes e úmidos favorecem a proliferação de fungos e bactérias. O uso prolongado dos acessórios nessas condições pode contribuir para o desenvolvimento de otite externa, uma inflamação do canal auditivo. Outro problema é a irritação na pele. O contato prolongado com o suor, resíduos de protetor solar e a pressão excessiva dos fones sobre a orelha podem provocar desconforto. Isso também vale para os headphones, que cobrem toda a orelha e podem acumular bastante suor nas almofadas durante os dias mais quentes. Uma alternativa são os fones de ouvido com design aberto, como aqueles em formato de brinco ou com ganchos. Eles não obstruem o canal auditivo, mas também precisam ser higienizados com frequência. Fones resistentes à água podem estragar com o suor? Boa parte dos fones de ouvido Bluetooth disponíveis no mercado já conta com algum nível de resistência à água. A certificação IPX4, por exemplo, indica proteção contra respingos, enquanto a IPX7 contempla a imersão temporária em condições específicas. Mesmo assim, isso não significa que os acessórios sejam impermeáveis ou que possam ficar constantemente expostos ao suor e à umidade. A Apple, por exemplo, alerta que a resistência à água e ao suor dos AirPods pode diminuir com o desgaste natural dos acessórios. A fabricante também não recomenda o uso dos fones durante banhos ou em saunas. Outro detalhe que merece atenção é o estojo de carregamento. Nem sempre ele tem o mesmo nível de proteção dos fones, e guardá-los ainda molhados pode expor os contatos de recarga à umidade. Como cuidar dos fones de ouvido após exercícios? O ideal é limpar os fones com um pano macio e seco após cada treino ou sempre que houver muito suor. Nos modelos intra-auriculares, também é importante remover as ponteiras de silicone periodicamente para higienizá-las. Antes de usar álcool ou qualquer outro produto de limpeza, consulte as recomendações da fabricante. Algumas substâncias podem danificar o acabamento dos acessórios ou comprometer suas vedações. Também é importante deixar os fones secarem completamente antes de guardá-los no estojo ou colocá-los para carregar. Evite usar secadores de cabelo ou outras fontes de calor para acelerar esse processo. Além dos cuidados com os acessórios, vale fazer algumas pausas durante o uso prolongado para permitir a ventilação dos ouvidos, secar o excesso de suor na região externa das orelhas e evitar o compartilhamento dos fones. Caso haja dor, coceira persistente, vermelhidão ou secreção nos ouvidos, suspenda o uso dos acessórios e procure um otorrinolaringologista.",
+   "text_source": "rss",
+   "images": [
+    "https://tl.ctcdn.com.br/x8nwJj0chwd31VRmsPSPQTIt9WY=/1200x675/smart/filters:format(webp):quality(85)/78a3d768-d9ac-439e-b421-c37d975c17a7.png",
+    "https://tl.ctcdn.com.br/-P9EGra93DHPp7rME3O4RX4Zmlc=/0x0/filters:format(webp):quality(85)/e8146c25-4dc0-4807-a739-9b66e6506545.png"
+   ],
+   "videos": [],
+   "keywords": [
+    "Veja"
    ],
    "searches": []
   }
