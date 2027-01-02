@@ -1,51 +1,51 @@
 {
- "generated_at": "2027-01-01T17:00:25.865281+00:00",
+ "generated_at": "2027-01-02T01:46:37.867639+00:00",
  "trends": [
   {
-   "term": "ollie watkins",
+   "term": "chadwick boseman",
    "traffic": 200
   },
   {
-   "term": "guaratuba",
+   "term": "wakanda forever",
    "traffic": 200
   },
   {
-   "term": "burnley",
-   "traffic": 100
+   "term": "pantera negra",
+   "traffic": 1000
   },
   {
-   "term": "campeonato mineiro",
-   "traffic": 100
-  },
-  {
-   "term": "previsão do tempo porto seguro",
-   "traffic": 100
-  },
-  {
-   "term": "arthur sales causa da morte",
+   "term": "thays ferreira",
    "traffic": 200
   },
   {
-   "term": "saudi pro league",
+   "term": "palmas",
    "traffic": 100
   },
   {
-   "term": "sylvester stallone",
-   "traffic": 100
+   "term": "pietro antonelli",
+   "traffic": 200
   },
   {
-   "term": "gabriel martinelli",
+   "term": "cuba ataques",
+   "traffic": 200
+  },
+  {
+   "term": "rockets x mavericks",
+   "traffic": 1000
+  },
+  {
+   "term": "eclipse solar",
+   "traffic": 200
+  },
+  {
+   "term": "marco aurélio",
    "traffic": 500
-  },
-  {
-   "term": "posse de lula",
-   "traffic": 100
   }
  ],
  "usage": {
   "month_limit": 800,
-  "used": 6,
-  "used_today": 6,
+  "used": 13,
+  "used_today": 13,
   "daily_allowance": 25
  },
  "sources": [
@@ -65,12 +65,12 @@
    "name": "TecMundo",
    "feed": "https://rss.tecmundo.com.br/feed",
    "count": 0,
-   "ok": true
+   "ok": false
   },
   {
    "name": "The Verge",
    "feed": "https://www.theverge.com/rss/index.xml",
-   "count": 7,
+   "count": 6,
    "ok": true
   },
   {
@@ -88,7 +88,7 @@
   {
    "name": "Popsci",
    "feed": "https://www.popsci.com/feed/",
-   "count": 14,
+   "count": 12,
    "ok": true
   },
   {
@@ -149,17 +149,93 @@
  "manual": [],
  "stories": [
   {
-   "id": "os10carrosqueseraolancadosnobrasilem2027",
-   "title": "10 carros que serão lançados no Brasil em 2027",
+   "id": "rdwaregeforcertx3050aindavaleapenaem2027",
+   "title": "Ainda vale a pena comprar uma GeForce RTX 3050 em 2027?",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/carros/10-carros-que-serao-lancados-no-brasil-em-2027/",
-   "published": "2027-01-01T15:01:00+00:00",
-   "summary": "10 carros que serão lançados no Brasil em 2027 O ano de 2027 promete ser movimentado para o mercado automotivo brasileiro. As fabricantes já começaram a antecipar seus próximos passos , com lançamentos que vão de picapes inéditas , prontas para derrubar as líderes do setor, a luxuosos SUVs eletrificados e, claro, muitas novidades vindas da China . Entre as novidades estão nomes conhecidos, como Ha",
-   "score": 5.88,
+   "url": "https://canaltech.com.br/hardware/geforce-rtx-3050-ainda-vale-a-pena-em-2027/",
+   "published": "2027-01-01T23:00:04+00:00",
+   "summary": "Ainda vale a pena comprar uma GeForce RTX 3050 em 2027? O segmento de entrada de placas de vídeo costuma ser o mais popular por ser o mais barato. Abaixo das GPUs mainstream, elas entregam o mínimo aceitável para games em 1080p . Na atual geração, temos a RTX 5050 e a RX 9050, mas gerações antigas ainda persistem e uma das placas que representam essa persistência é a RTX 3050 . A pergunta que fica",
+   "score": 10.23,
    "why": [
-    "2 sites cobrindo"
+    "3 sites cobrindo",
+    "Tema de alto interesse"
    ],
    "also_in": [
+    {
+     "source": "Canaltech",
+     "url": "https://canaltech.com.br/smartphone/galaxy-s25-ou-galaxy-s26-qual-comprar-em-2027/"
+    },
+    {
+     "source": "Olhar Digital",
+     "url": "https://olhardigital.com.br/2027/01/01/cinema-e-streaming/o-que-voce-quer-assistir-em-2027/"
+    },
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/geral/2027/01/apos-ano-dificil-bitcoin-pode-seguir-em-baixa-em-2027-dizem-analistas/"
+    },
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/forbes-tech/2027/01/eclipses-superluas-e-chuvas-de-meteoros-saiba-o-que-observar-no-ceu-em-2027/"
+    },
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/forbes-money/forbes-real-estate/2027/01/mercado-imobiliario-punta-del-este/"
+    },
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/forbes-agro/2027/01/10-boas-noticias-que-o-agro-brasileiro-gostaria-de-ouvir-ainda-em-2027/"
+    },
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/carreira/2027/01/futuro-do-trabalho-6-tendencias-que-vao-transformar-o-mercado-em-2027/"
+    },
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/forbes-esg/2027/01/7-fenomenos-e-tendencias-climaticas-para-acompanhar-em-2027/"
+    },
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/forbes-money/2026/12/companhias-aereas-terao-ate-r-3-bilhoes-em-credito-em-2027-veja-as-regras/"
+    }
+   ],
+   "image": "https://tl.ctcdn.com.br/oJsUm3Wwt1ZzF14ADztgyJm8eKo=/1200x675/smart/filters:format(webp):quality(85)/38cfa1f0-0369-4a53-8cf3-1536a69666ac.jpg",
+   "text": "# Ainda vale a pena comprar uma GeForce RTX 3050 em 2027?\n\nPor Raphael Giannotti • Editado por Jones Oliveira \\| 01/01/2027 às 20:00\n\nMSI/Reprodução\n\nO segmento de entrada de placas de vídeo costuma ser o mais popular por ser o mais barato. Abaixo das GPUs mainstream, elas entregam o mínimo aceitável para **games em 1080p**. Na atual geração, temos a RTX 5050 e a RX 9050, mas gerações antigas ainda persistem e uma das placas que representam essa persistência é a **RTX 3050**. A pergunta que fica é: **ela dá conta de 2027?**\n\nContinua após a publicidade\n\nLançada em janeiro de 2022 em uma versão de **8 GB**, a GPU ganhou uma variante com **6 GB** dois anos depois e é esse modelo que predomina no varejo hoje, embora seja possível encontrar a versão com mais VRAM no mercado de usados.\n\nE já adianto: não basta olhar só para o nome \"RTX 3050\" na caixa. Entre as duas versões existe uma diferença real de hardware que muda completamente o que esperar na hora de rodar os jogos, especialmente mirando 2027.\n\n## Diferenças entre RTX 3050 de 6 GB vs. 8 GB\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nContinua após a publicidade\n\nMuita gente acaba comprando o modelo mais novo achando que perdeu apenas 2 GB de VRAM, mas a verdade é que a NVIDIA cortou bem mais coisas na variante de 6 GB. Além da memória menor, a interface caiu de **128 bits para 96 bits**, o que derruba a largura de banda **de 224 GB/s para 168 GB/s**.\n\nO chip em si também é mais modesto: **são 2.304 núcleos CUDA contra 2.560 no modelo original**, além de um clock boost bem mais baixo (1.470 MHz contra 1.777 MHz). Em contrapartida, **o consumo despenca de 130 W para apenas 70 W**, dispensando cabo da fonte. Na prática, isso transforma a versão de 6 GB naquela placa perfeita para ressuscitar PCs de escritório ou gabinetes compactos, mas entrega cerca de **15% a 20% menos desempenho** que a irmã mais velha de 8 GB.\n\n## Ela dá conta dos jogos em 2027?\n\nDepende muito do que você joga. Se o foco for jogos competitivos leves, Counter-Strike 2, Valorant, Fortnite, League of Legends, ou títulos mais antigos, qualquer uma das duas versões ainda segura muito bem os 60 FPS ou mais em 1080p.\n\nO problema aparece nos lançamentos modernos e mais pesados. Diversos vídeos nos mostram que o modelo de 6 GB roda jogos AAA recentes, como 007 First Light, Ace Combat 8, Assassin's Creed Black Flag Resynced, Control Resonant, entre vários outros, em **Full HD, com preset gráfico entre médio e alto, com DLSS em qualidade entregando performance na casa dos 40 FPS.**\n\nEm 2027, 6 GB de VRAM podem sentir o impacto dos jogos ainda mais pesados. Mesmo com o DLSS ajudando a dar fôlego extra, a RTX 3050 ainda é da arquitetura Ampere, ou seja, ela não tem suporte nativo à geração de quadros das séries mais novas. E sobre Ray Tracing: até dá para ligar, já que os núcleos dedicados estão lá, mas na prática o peso derruba tanto a taxa de FPS que dificilmente compensa.\n\nContinua após a publicidade\n\n## O preço no Brasil hoje ainda faz sentido?\n\nÉ aqui que a conta fica complicada. No varejo nacional atual, a RTX 3050 de 6 GB costuma aparecer **entre R$  1.400 e R1.400 e R$ 1.800**, enquanto a RTX 3050 de 8 GB (quando encontrada nova) passa facilmente da casa dos R$ 2.000.\n\nEnquanto isso, a RX 9050, consideravelmente melhor, pode ser encontrada perto desse valor. Por isso, é preciso ficar bem esperto com os preços praticados no momento em que você tem interesse em adquirir a placa de vídeo. Com a atual crise de hardware, não dá para confiar no valor que você vê hoje e que o leva a se preparar para uma compra no mês seguinte, já que é possível que o preço não seja mais o mesmo.\n\nContinua após a publicidade\n\n## Vale a pena comprar em 2027?\n\nDe forma bem direta: **para a maioria das pessoas, não**. A RTX 3050 de 6 GB só faz sentido em um cenário muito específico: quando você precisa de uma placa de baixíssimo consumo, que não exige trocar a fonte e cabe em gabinetes compactos, e mesmo assim, apenas se encontrar abaixo de R$ 1.500 em promoção.\n\nJá para quem está montando um PC gamer do zero para aguentar 2027 sem passar raiva em lançamentos, pagar caro numa GPU de 2022/2024 é um mau negócio. Vale mais juntar um pouco mais para mirar na RTX 5050 ou na RX 9050 ou pesquisar com calma uma RTX 3050 de 8 GB usada por um preço realmente justo; caso contrário, você vai acabar trocando de placa muito antes do esperado.\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/oJsUm3Wwt1ZzF14ADztgyJm8eKo=/1200x675/smart/filters:format(webp):quality(85)/38cfa1f0-0369-4a53-8cf3-1536a69666ac.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "GeForce",
+    "RTX",
+    "3050"
+   ],
+   "searches": [
+    "geforce rtx 3050 ryzen 7 4700",
+    "geforce rtx 3050",
+    "geforce rtx 3050 6gb",
+    "geforce rtx 3050 8gb",
+    "geforce rtx 3050 ventus 2x 6g oc",
+    "geforce rtx 3050 lp 6g oc"
+   ]
+  },
+  {
+   "id": "ps8appseservicosquecompletam10anosem2027",
+   "title": "8 apps e serviços que completam 10 anos em 2027",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/apps/8-apps-e-servicos-que-completam-10-anos-em-2027/",
+   "published": "2027-01-01T22:00:00+00:00",
+   "summary": "8 apps e serviços que completam 10 anos em 2027 A internet era muito diferente em 2017, mas alguns serviços e aplicativos lançados no ano continuam relevantes. Plataformas como Google Meet e CNH Digital são alguns exemplos que completam a marca de 10 anos de existência em 2027 . A web daquela época já era dominada por redes sociais, principalmente Facebook e Instagram, e aos poucos os sistemas ope",
+   "score": 10.16,
+   "why": [
+    "3 sites cobrindo",
+    "Tema de alto interesse"
+   ],
+   "also_in": [
+    {
+     "source": "Canaltech",
+     "url": "https://canaltech.com.br/carros/10-carros-que-serao-lancados-no-brasil-em-2027/"
+    },
     {
      "source": "Canaltech",
      "url": "https://canaltech.com.br/entretenimento/filmes-mais-esperados-para-2027/"
@@ -167,6 +243,10 @@
     {
      "source": "Canaltech",
      "url": "https://canaltech.com.br/games/melhores-jogos-lancados-2026/"
+    },
+    {
+     "source": "Canaltech",
+     "url": "https://canaltech.com.br/apps/cemiterio-dos-apps-7-servicos-encerrados-em-2026/"
     },
     {
      "source": "Canaltech",
@@ -181,36 +261,146 @@
      "url": "https://canaltech.com.br/apps/10-novidades-que-chegaram-ao-instagram-em-2026/"
     },
     {
-     "source": "Canaltech",
-     "url": "https://canaltech.com.br/entretenimento/netflix-melhores-filmes-originais-de-2026/"
+     "source": "Olhar Digital",
+     "url": "https://olhardigital.com.br/2027/01/01/pro/byd-fecha-2026-como-a-quarta-marca-que-mais-vende-carros-no-brasil/"
     },
     {
      "source": "Forbes",
-     "url": "https://forbes.com.br/forbes-tech/2027/01/eclipses-superluas-e-chuvas-de-meteoros-saiba-o-que-observar-no-ceu-em-2027/"
-    },
-    {
-     "source": "Forbes",
-     "url": "https://forbes.com.br/forbes-agro/2027/01/10-boas-noticias-que-o-agro-brasileiro-gostaria-de-ouvir-ainda-em-2027/"
+     "url": "https://forbes.com.br/forbes-life/forbes-sport/2027/01/byd-encerra-2026-como-quarta-maior-montadora-do-brasil-quase-dobrando-participacao-de-mercado/"
     }
    ],
-   "image": "https://tl.ctcdn.com.br/_hLbAONLIEBFggQQnBMKYxewAhM=/1200x675/smart/filters:format(webp):quality(85)/5286abfb-b651-4548-8a8c-5883f6805e23.jpeg",
-   "text": "# 10 carros que serão lançados no Brasil em 2027\n\nPor Paulo Amaral \\| 01/01/2027 às 12:01\n\nImagem gerada por IA/Grok, Gemini\n\nO **ano de 2027** promete ser movimentado para o **mercado automotivo** brasileiro. As fabricantes já começaram a antecipar seus **próximos passos**, com **lançamentos** que vão de **picapes inéditas**, prontas para derrubar as líderes do setor, a **luxuosos SUVs eletrificados** e, claro, muitas **novidades vindas da China**.\n\nContinua após a publicidade\n\nEntre as novidades estão nomes conhecidos, como **Haval** **H6**, que terá sua linha renovada, com a chegada de um novo integrante, **e Renault Arkana**, além de estreias de marcas que querem ampliar sua participação no Brasil. A ofensiva também inclui **carros elétricos mais acessíveis** e SUVs familiares com propostas bastante diferentes.\n\nAlguns modelos **já têm previsão de chegada definida**, enquanto outros devem estrear em algum momento de 2027, sem mês confirmado. Confira **10 carros que devem ser lançados em 2027 por aqui.**\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nContinua após a publicidade\n\n## Quais novidades devem movimentar o mercado brasileiro em 2027?\n\nA **eletrificação** será um dos principais temas do próximo ano, com novas opções híbridas, híbridas plug-in e totalmente elétricas. **BYD, Leapmotor, Renault e GWM** estão entre as marcas que apostam nesse caminho, enquanto **Volkswagen e Toyota também preparam** produtos inéditos importantes.\n\nAs **picapes e os SUVs terão espaço de destaque**. Vale lembrar que **nem todas as datas são oficiais**: em alguns casos, o ano foi confirmado pelas fabricantes, mas o período de lançamento vem de informações publicadas pela imprensa especializada.\n\n### 10 carros previstos para chegar ao Brasil em 2027\n\n01. **Volkswagen Tukan:** primeiro semestre de 2027. Picape desenvolvida e produzida no Brasil, com opções de cabine simples e dupla\n02. **Leapmotor B03 (A05):** primeiro trimestre de 2027. Hatch elétrico compacto que pretende disputar espaço com BYD Dolphin e Geely EX2\n03. **Leapmotor A10:** primeiro trimestre de 2027. SUV elétrico compacto que deve enfrentar modelos como Volkswagen T-Cross e BYD Yuan Pro\n04. **BYD Dolphin G:** início de 2027. Variante híbrida plug-in flex do hatch, com produção prevista na fábrica de Camaçari (BA)\n05. **GWM Haval H6L:** primeiro trimestre de 2027. SUV maior e mais sofisticado, inicialmente importado e posteriormente produzido em Iracemápolis (SP)\n06. **Leapmotor C16:** ao longo de 2027. SUV de seis lugares que terá opções elétricas e com extensor de autonomia\n07. **Renault Arkana:** segundo semestre de 2027. Nova geração do SUV cupê, que será produzida no Paraná com tecnologia híbrida plug-in flex\n08. **Toyota Corolla Deck:** segundo semestre de 2027. Picape intermediária derivada do Corolla Cross, com produção prevista em Sorocaba (SP)\n09. **Ford Bronco Basecamp:** quarto trimestre de 2027. SUV de grande porte com tecnologia de extensor de autonomia e proposta voltada também ao uso fora de estrada\n10. **Jetour T0:** ao longo de 2027. SUV com opções elétrica e híbrida plug-in, que ficará abaixo dos irmãos T1 e T2 na linha brasileira.\n\nAgora que mostramos **10 carros que provavelmente serão lançados por aqui** em 2027, que tal conferir também uma listinha com **quais carros podem ficar mais caros ou mais barato por causa do imposto seletivo?**",
+   "image": "https://tl.ctcdn.com.br/4FyeCcD9DMr57NvCOu3rGYM2Fxw=/1200x675/smart/filters:format(webp):quality(85)/c7d01655-6c4b-4506-9bb5-18e3b6bc9559.jpg",
+   "text": "# 8 apps e serviços que completam 10 anos em 2027\n\nPor André Lourenti Magalhães • Editado por Jones Oliveira \\| 01/01/2027 às 19:00\n\nImagem gerada por IA/ChatGPT\n\nA internet era muito diferente em 2017, mas alguns serviços e aplicativos lançados no ano continuam relevantes. Plataformas como Google Meet e CNH Digital são alguns exemplos que completam a marca de **10 anos de existência em 2027**.\n\nContinua após a publicidade\n\nA web daquela época já era dominada por redes sociais, principalmente Facebook e Instagram, e aos poucos os sistemas operacionais de celulares traziam soluções mais amplas. O ano também foi marcado por novas soluções de produtividade e comunicação corporativa.\n\nA seguir, o **Canaltech** relembra alguns serviços digitais que vão completar uma década neste ano.\n\n## 8 aplicativos e produtos digitais lançados em 2017\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nContinua após a publicidade\n\nA lista tem:\n\n1. Microsoft Teams\n\n2. TikTok\n\n3. Google Chat e Google Meet\n\n4. CNH Digital\n\n5. e-Título\n\n6. Arquivos (Apple)\n\n7. Google Play Protect\n\n8. Android Pay (atual Google Pay) no Brasil\n\n### 1\\. Microsoft Teams\n\nO **Microsoft Teams** faz parte da rotina corporativa e chegou ao mercado em março de 2017. A plataforma ajudou a ampliar o ecossistema da Microsoft com grupos empresariais, chamadas em áudio e vídeo e espaço para armazenar documentos.\n\n### 2\\. TikTok\n\nÉ difícil imaginar uma vida sem **TikTok**, mas a versão global do app foi lançada apenas em 2017 — e mudou o cenário das redes sociais com vídeos curtos. A plataforma chegou um ano antes na China, mas a distribuição internacional completa 10 anos neste ano.\n\nContinua após a publicidade\n\n### 3\\. Google Chat e Google Meet\n\nO Google substituiu o Hangouts pelas plataformas **Chat** e **Meet**, que passaram por algumas confusões com o nome ao longo dos anos. O Meet se tornou uma das principais plataformas de videoconferência do mundo, impulsionado pelo uso durante a pandemia de covid-19.\n\n### 4\\. CNH Digital\n\nA primeira versão digital da **Carteira Nacional de Habilitação** completa o 10º aniversário neste ano. A plataforma veio acompanhada de uma nova exigência por QR Code nos documentos físicos e se tornou uma alternativa para ter o documento rapidamente nos celulares.\n\nContinua após a publicidade\n\n### 5\\. e-Título\n\nOutro documento que ganhou versão digital foi o título de eleitor com a chegada do **e-Título**. O aplicativo concentra informações importantes para o período eleitoral, como local de votação e espaço para regularizar a situação de cada indivíduo.\n\nContinua após a publicidade\n\n### 6\\. Arquivos (Apple)\n\nA Apple lançou o iOS 11 em 2017 com um novo aplicativo chamado **Arquivos**. Com uma experiência similar à dos PCs, o app trouxe um caminho fácil para os documentos salvos no aparelho e na nuvem do iCloud.\n\nContinua após a publicidade\n\n### 7\\. Google Play Protect\n\nO **Google Play Protect** é uma espécie de antivírus nativo para o Android: o serviço identifica possíveis ameaças em aplicativos baixados até por fora da Play Store e ajuda a conter malwares no sistema operacional.\n\n### 8\\. Android Pay (atual Google Pay) no Brasil\n\nO serviço Android Pay desembarcou no Brasil em 2017 para facilitar pagamentos por aproximação pelo celular. Posteriormente, a plataforma virou **Google Pay** e hoje é administrada pela **Carteira do Google.**\n\nContinua após a publicidade\n\nQuer aumentar a nostalgia? Relembre como era conversar pela internet antes do WhatsApp.",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/_hLbAONLIEBFggQQnBMKYxewAhM=/1200x675/smart/filters:format(webp):quality(85)/5286abfb-b651-4548-8a8c-5883f6805e23.jpeg"
+    "https://tl.ctcdn.com.br/4FyeCcD9DMr57NvCOu3rGYM2Fxw=/1200x675/smart/filters:format(webp):quality(85)/c7d01655-6c4b-4506-9bb5-18e3b6bc9559.jpg"
    ],
    "videos": [],
    "keywords": [
-    "Brasil",
+    "10",
     "2027"
    ],
    "searches": [
-    "brasil 2027",
-    "brasil 2027 musica",
-    "brasil 2027 economia",
-    "brasil 2027 copa",
-    "brasil 2027 vidente",
-    "brasil 2027 meme"
+    "10 2027",
+    "10 2027 date sheet",
+    "toque 10 2027 atualizado",
+    "mt 10 2027",
+    "ben 10 2027",
+    "s10 2027"
+   ]
+  },
+  {
+   "id": "sachipsparachinaearriscamtensaocomercial",
+   "title": "EUA aprovam novas restrições a chips para China e arriscam tensão comercial",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2027/01/01/pro/eua-aprovam-novas-restricoes-a-chips-para-china-e-arriscam-tensao-comercial/",
+   "published": "2027-01-01T19:33:55+00:00",
+   "summary": "Decisão pode provocar novas tensões comerciais entre Washington e Pequim, que já ameaçou adotar medidas de retaliação O post EUA aprovam novas restrições a chips para China e arriscam tensão comercial apareceu primeiro em Olhar Digital .",
+   "score": 5.61,
+   "why": [
+    "2 sites cobrindo"
+   ],
+   "also_in": [
+    {
+     "source": "Forbes",
+     "url": "https://forbes.com.br/forbes-money/2027/01/restricoes-dos-eua-a-exportacao-de-chips-para-china-devem-se-tornar-lei-trump-diz-que-nao-vetara/"
+    }
+   ],
+   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/nvidia_fachada-1-1024x682.jpg",
+   "text": "# EUA aprovam novas restrições a chips para China e arriscam tensão comercial\n\nDecisão pode provocar novas tensões comerciais entre Washington e Pequim, que já ameaçou adotar medidas de retaliação\n\nRodrigo Mozelli 01/01/2027 16:33\n\nDisputa entre EUA e China por chips continua - Imagem: William Potter/Shutterstock\n\nTudo sobre China\n\nTudo sobre Estados Unidos\n\nUma nova legislação dos Estados Unidos deve ampliar as restrições ao acesso da China a semicondutores avançados e equipamentos utilizados na fabricação de chips. A medida, aprovada por unanimidade pelo Congresso estadunidense em dezembro de 2026, entrou na etapa final para se tornar lei em 1º de janeiro de 2027, sem a assinatura do presidente Donald Trump. A decisão pode provocar novas tensões comerciais entre Washington e Pequim, que já ameaçou adotar medidas de retaliação.\n\nO texto estabelece mecanismos mais rigorosos para controlar a exportação de componentes utilizados no desenvolvimento de inteligência artificial (IA). Entre as principais medidas estão a obrigação de rastrear chips avançados para evitar contrabando e o endurecimento das restrições à exportação de equipamentos de fabricação de semicondutores por empresas de países aliados dos Estados Unidos.\n\nA legislação também amplia a participação do Congresso estadunidense nas decisões relacionadas à flexibilização das regras de exportação. Com isso, futuras administrações terão menos liberdade para aliviar unilateralmente determinadas restrições comerciais.\n\nTrump havia manifestado resistência ao projeto, argumentando que a iniciativa poderia prejudicar as relações com a China e reduzir a dependência chinesa da tecnologia estadunidense. Em dezembro, o presidente chegou a afirmar que assinaria a proposta, mas mudou de posição e declarou que permitiria sua transformação em lei sem aprovação presidencial.\n\nPela legislação estadunidense, um projeto aprovado pelo Congresso pode entrar em vigor sem a assinatura do presidente caso ele não o sancione nem o vete dentro do prazo constitucional, desde que as condições para a devolução do texto ao Legislativo sejam atendidas.\n\n## Nvidia e outras empresas podem ser afetadas\n\n- As novas regras podem atingir diferentes participantes da indústria de semicondutores, incluindo Nvidia, AMD, Broadcom e ASML;\n- Uma das principais mudanças envolve o rastreamento de chips avançados de IA. Fabricantes terão de acompanhar a localização de determinados processadores e comunicar às autoridades quando houver suspeita de que componentes tenham chegado a compradores proibidos;\n- A exigência busca combater uma prática que preocupa Washington: a compra legal de chips por intermediários em outros países, seguida pelo desvio dos equipamentos para a China;\n- A medida também pressiona aliados estadunidenses a endurecer controles sobre a exportação de máquinas utilizadas na fabricação de semicondutores. Países, como Holanda e Japão, abrigam empresas importantes desse mercado, incluindo a ASML e a Tokyo Electron;\n- Esses equipamentos são fundamentais para produzir chips avançados. Por isso, as restrições não se limitam à venda de processadores: também podem dificultar a manutenção de máquinas já instaladas em fábricas chinesas e o acesso a suporte técnico estrangeiro;\n- Segundo análise da _Reuters_ sobre registros corporativos, fabricantes chinesas ainda dependem significativamente de equipamentos e conhecimentos técnicos desenvolvidos no exterior. A interrupção desses serviços poderia prejudicar a produção, interromper operações industriais e atrasar planos de expansão.\n\nNvidia é uma das empresas afetadas – Imagem: Jack Hong/Shutterstock\n\n**Leia mais:**\n\n- China propõe lei para controlar riscos extremos da IA\n- Papa Leão XIV pede limites para IA e proibição de armas autônomas\n- IA deixou engenharia de software em grande parte inútil, diz desenvolvedor da Microsoft\n\n## China ameaça retaliar contra os Estados Unidos\n\nPequim condenou a legislação e afirmou que ela prejudicará as relações comerciais entre os dois países. O governo chinês também sinalizou a possibilidade de adotar medidas de retaliação.\n\nUma das alternativas consideradas seria ampliar as restrições à exportação de terras raras, materiais fundamentais para a fabricação de equipamentos eletrônicos, veículos elétricos e tecnologias de defesa.\n\nA possibilidade preocupa Washington porque os Estados Unidos ainda dependem de fornecedores chineses para parte desses materiais. Uma nova rodada de restrições poderia afetar cadeias de produção em diferentes países.\n\nO cenário também ameaça uma trégua comercial entre as duas maiores economias do mundo. Em dezembro, os governos concordaram em estender por seis meses um acordo que reduziu parte das tensões tarifárias. Entretanto, os controles sobre exportações de semicondutores não estão incluídos nessa negociação.\n\nA China também ameaçou responder a outra legislação estadunidense que restringe a entrada de veículos chineses no mercado dos Estados Unidos até pelo menos 2042.\n\n## Disputa tecnológica continua no centro das relações entre os países\n\nAs restrições fazem parte de uma disputa mais ampla pelo domínio da indústria de semicondutores e pelo desenvolvimento de IA.\n\nOs Estados Unidos procuram limitar o acesso chinês às tecnologias mais avançadas, especialmente aquelas utilizadas para treinar modelos de IA e desenvolver aplicações militares. A estratégia também busca dificultar que fabricantes chinesas reproduzam internamente tecnologias desenvolvidas por empresas estadunidenses e seus parceiros.\n\nPara Pequim, entretanto, as medidas representam uma tentativa de conter o desenvolvimento de sua indústria tecnológica. O governo chinês vem investindo no fortalecimento de fabricantes nacionais e na redução da dependência de fornecedores estrangeiros.\n\nA nova legislação pode tornar esse processo ainda mais difícil, especialmente se as restrições também atingirem a manutenção e a atualização de equipamentos que já operam em fábricas chinesas.\n\nCom a entrada em vigor das novas regras, Washington e Pequim terão de administrar mais um ponto de atrito em uma relação comercial que já enfrenta disputas sobre tarifas, terras raras, veículos elétricos e IA.\n\nRodrigo Mozelli\n\nRodrigo Mozelli é jornalista formado pela Universidade Metodista de São Paulo (UMESP) e, atualmente, é redator do Olhar Digital.",
+   "text_source": "firecrawl",
+   "images": [
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/nvidia_fachada-1-1024x682.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/Destaque-Chips-EUA-China-scaled.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "China"
+   ],
+   "searches": [
+    "china",
+    "chinatown",
+    "china veia",
+    "chinatown new york",
+    "china song",
+    "china anuel"
+   ]
+  },
+  {
+   "id": "ttpswwwpopscicomscienceuspscryptidstamps",
+   "title": "Postal service releasing cryptid stamp series in 2027",
+   "source": "Popsci",
+   "url": "https://www.popsci.com/science/usps-cryptid-stamps/",
+   "published": "2027-01-01T19:00:00+00:00",
+   "summary": "The collection pays tribute to Sasquatch, the Mothman, and even the lesser-known Squonk. The post Postal service releasing cryptid stamp series in 2027 appeared first on Popular Science .",
+   "score": 5.58,
+   "why": [
+    "2 sites cobrindo"
+   ],
+   "also_in": [
+    {
+     "source": "Popsci",
+     "url": "https://www.popsci.com/science/stonehenge-weddings-2027/"
+    },
+    {
+     "source": "Techcrunch",
+     "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
+    }
+   ],
+   "image": "https://www.popsci.com/wp-content/uploads/2026/12/USPS-Cryptid-Stamps.png?quality=85",
+   "text": "# Postal service releasing cryptid stamp series in 2027\n\nThe collection pays tribute to Sasquatch, the Mothman, and even the lesser-known Squonk.\n\nBy Andrew Paul\n\nPublished\nJan 1, 2027 2:00 PM EST\n\nAdd Popular Science (opens in a new tab)More information Adding us as a Preferred Source in Google by using this link indicates that you would like to see more of our content in Google News results.\n\nThe cryptid illustrations were designed by tattoo artist, Nat Power. **Credit: USPS**\n\nGet the Popular Science daily newsletter💡\n\nBreakthroughs, discoveries, and DIY tips sent six days a week.\n\nBy clicking the button to sign up, you confirm you are 16+ and agree to our Terms of Use and Privacy Policy.\n\nCryptozoology may not be an established hard science, per se. But it’s hard to fault someone dedicated to searching northern Pennsylvania for the bashful “ Squonk,” a piggish creature whose appearance is so unpleasant that it constantly cries about its misfortune. At least, that’s how the cryptid was originally described in a book from 1910 called _Fearsome Creatures of the Lumberwoods_.\n\nSquonk is just one of the many legendary entities rumored to reside across the United States. In 2027, the U.S. Postal Service (USPS) is finally giving it and four other mysterious figures their due with a new series of forever stamps. Aside from dear old Squonk, the USPS _Mythical Creatures_ collection will also celebrate the Jackalope, Sasquatch, Mothman, and Champ.\n\n“A hazy line divides folklore, regional tales passed through generations, and cryptozoology, the study and pursuit of unverified species,” the USPS explained in its recent announcement. “Though elusive, each one reveals aspects of the lore and landscape of its local origins.”\n\nSome cryptids are older than others. Sightings of Sasquatch and Champ (the aquatic, Loch Ness-like cryptid allegedly living in Lake Champlain along the New York–Vermont border) date back centuries. In contrast, West Virginia’s Mothman was first seen in 1966 and is currently experiencing a surge in pop culture adoration.\n\nThe final stamp subject is the only critter confirmed as an outright hoax, but that doesn’t make it less adorable. The original Jackalope from the 1930s was a taxidermy project of two brothers who jokingly mounted antler horns on top of a rabbit. The siblings eventually admitted to their prank after their creation remained on display for years at a local inn near Douglas, Wyoming, but the Jackalope remains a cultural staple.\n\nEach pane of 20 stamps features colorful illustrations of the beasts designed by Nat Power, a tattoo artist based in Austin, Texas. Like the cryptids themselves, the series’ exact release date remains ambiguous beyond sometime in 2027. Until the USPS provides more details on _Mythical Creatures_, fans will need to remain vigilant.\n\n### Best of What’s New 2026\n\nThe 60 greatest innovations of the year.",
+   "text_source": "firecrawl",
+   "images": [
+    "https://www.popsci.com/wp-content/uploads/2026/12/USPS-Cryptid-Stamps.png?quality=85",
+    "https://www.popsci.com/wp-content/uploads/2026/12/USPS-Cryptid-Stamps.png?quality=85&w=1200"
+   ],
+   "videos": [],
+   "keywords": [
+    "2027"
+   ],
+   "searches": [
+    "2027",
+    "2027 new year around the world",
+    "2027 times square",
+    "2027 fireworks",
+    "2027 brasil",
+    "2027 live"
+   ]
+  },
+  {
+   "id": "mofazerumacalculadoradechurrascocomomuse",
+   "title": "Como fazer uma calculadora de churrasco com o Muse",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/apps/como-fazer-uma-calculadora-de-churrasco-com-o-muse/",
+   "published": "2027-01-01T18:00:05+00:00",
+   "summary": "Como fazer uma calculadora de churrasco com o Muse O Canaltech usou o Muse, agente pessoal de inteligência artificial (IA) da Meta, para criar uma calculadora de churrasco que indica quanta carne comprar de acordo com o número de convidados e a duração do evento. Além das carnes, a lista de compras inclui bebidas, acompanhamentos e até carvão, sal grosso e gelo. Dá para copiar tudo de uma vez e co",
+   "score": 4.51,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [
+    {
+     "source": "Canaltech",
+     "url": "https://canaltech.com.br/inteligencia-artificial/o-que-muse-pode-fazer-whatsapp/"
+    }
+   ],
+   "image": "https://tl.ctcdn.com.br/5_TtTfAnmSJ5NoR9VFnYGuE7Ikg=/1200x675/smart/filters:format(webp):quality(85)/efef2ef8-a4d7-447a-ba18-159eaff93873.webp",
+   "text": "# Como fazer uma calculadora de churrasco com o Muse\n\nPor Marcelo Fischer • Editado por Jones Oliveira \\| 01/01/2027 às 15:00\n\nGerada por IA\n\nO **Canaltech** usou o Muse, agente pessoal de inteligência artificial (IA) da Meta, para criar uma **calculadora de churrasco** que indica quanta carne comprar de acordo com o número de convidados e a duração do evento.\n\nContinua após a publicidade\n\nAlém das carnes, a **lista de compras** inclui bebidas, acompanhamentos e até carvão, sal grosso e gelo. Dá para copiar tudo de uma vez e colar no grupo do WhatsApp.\n\n## Como funciona a Calculadora de Churrasco do Muse?\n\nA calculadora é um **Espaço**, uma espécie de aplicativo que você pode criar no Muse sem saber programar.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nContinua após a publicidade\n\nNa versão que criamos, cada criança conta como meio adulto. A quantidade de carne por pessoa varia conforme o tipo de churrasco escolhido.\n\n|     |     |     |\n| --- | --- | --- |\n| **Tipo de churrasco** | **Duração** | **Carne por adulto** |\n| Leve | Almoço de cerca de duas horas | 300 g |\n| Clássico | Uma tarde inteira | 450 g |\n| Dia e noite | Do almoço até a noite | 700 g |\n\nEm nossos testes, simulamos um churrasco clássico para **oito adultos**. Com apenas duas opções de carne, a calculadora sugeriu 2,6 kg de carne bovina e 1 kg de linguiça.\n\nQuando incluímos a panceta, a ferramenta refez a divisão e sugeriu 2,1 kg de carne bovina, 800 g de linguiça e 600 g de panceta.\n\nO total caiu de 3,6 kg para **3,5 kg** porque a calculadora arredonda o peso de cada tipo de carne para o múltiplo de 100 g mais próximo.\n\nPara acompanhar, escolhemos pão de alho e pão francês. A sugestão foi de dez unidades de cada. No caso do vinagrete, a calculadora indica quantos tomates e cebolas comprar.\n\nNa aba “Bebidas”, informamos que seis dos oito convidados beberiam cerveja e quatro, refrigerante. Ao aumentarmos a estimativa de cinco para sete latinhas por pessoa, a quantidade de cerveja passou de **30 para 42 latas**.\n\nContinua após a publicidade\n\n## Como criar uma calculadora de churrasco no Muse?\n\nNo Brasil, o Muse está disponível em português pelo navegador e nos aplicativos para Android e iPhone (iOS).\n\nPessoas com 18 anos ou mais podem usar o agente gratuitamente. A Meta também oferece planos de assinatura.\n\nVeja como criar o Espaço pelo celular.\n\nContinua após a publicidade\n\n1. Abra o aplicativo do Muse;\n\n2. No primeiro acesso, configure seu agente pessoal;\n\n3. Copie o prompt abaixo e cole em uma conversa com a IA;\n\n4. Envie a mensagem e aguarde a criação do Espaço;\n\n5. Abra a “Calculadora de Churrasco”.\n\n**Prompt para criar a Calculadora de Churrasco no Muse:**\n\n“Crie um espaço chamado ‘Calculadora de Churrasco’, bem simples e pensado para o celular, para eu saber quanto comprar para um churrasco sem sobrar demais — nem faltar. Visual acolhedor de churrasco (ilustração de churrasqueira no topo), em português brasileiro, com a frase ‘Quanto comprar pra não sobrar demais — nem faltar’.\n\n**Pessoas e tipo de churrasco:**\n\nContinua após a publicidade\n\n- Contadores de adultos (1 a 200) e crianças (0 a 200), com o aviso de que criança conta metade na conta (pessoas equivalentes = adultos + crianças ÷ 2).\n\n- Três tipos de churrasco, cada um com uma descrição curta e as quantidades por pessoa equivalente:\n\n**Leve** — ‘almoço rápido, umas 2h’: 300 g de carne, 3 latinhas de cerveja por pessoa, acompanhamentos ×0,8, refrigerante 600 ml, suco 300 ml, água 500 ml, gelo 0,4 kg, carvão ×0,8.\n\n**Clássico** — ‘tarde inteira de churrasco’: 450 g de carne, 5 latinhas, acompanhamentos ×1, refrigerante 800 ml, suco 400 ml, água 700 ml, gelo 0,6 kg, carvão ×1.\n\n**Dia e noite** — ‘começa no almoço, vai até a noite’: 700 g de carne, 8 latinhas, acompanhamentos ×1,4, refrigerante 1.200 ml, suco 600 ml, água 1.000 ml, gelo 1 kg, carvão ×1,6.\n\nContinua após a publicidade\n\n**Duas abas: ‘🥩 Comida’ e ‘🍺 Bebidas’.**\n\n**Na aba Comida:**\n\n- **Carnes** em botões liga/desliga (pelo menos uma marcada): carne bovina (‘picanha, contrafilé, alcatra…’), linguiça (‘toscana ou apimentada’), frango (‘coxinha da asa, sobrecoxa…’), costelinha suína, panceta (‘pururuca, com a pele crocante’) e coraçãozinho. O total de carne (equivalentes × gramas do tipo) é dividido entre as carnes marcadas proporcionalmente, com a bovina levando a maior parte (pesos relativos: bovina 50, linguiça 20, frango 20, costelinha 15, panceta 15, coraçãozinho 10), arredondando cada uma para 100 g. Mostrar o total e a quantidade de cada carne. Padrão inicial: bovina, linguiça e frango.\n\n- **Acompanhamentos** em botões liga/desliga, calculados por pessoa equivalente × multiplicador do tipo, unidades arredondadas para cima: pão de alho (1,2 unidade/pessoa), pão francês (1,2 unidade/pessoa), farofa (50 g/pessoa), vinagrete contado em compra — tomates e cebolas, na proporção de 2 tomates e 1 cebola para cada 5 pessoas, nunca a quantidade pronta —, arroz (60 g cru/pessoa), queijo coalho (1 espeto/pessoa) e mandioca cozida (100 g/pessoa). Não incluir maionese. Padrão inicial: pão de alho, farofa e vinagrete. Se nenhum acompanhamento estiver marcado, mostrar uma frase bem-humorada (‘Nenhum acompanhamento marcado — só carne mesmo. Respeito.’).\n\n- **Seção ‘Não esquece’**: carvão = equivalentes × 0,35 kg × multiplicador de carvão do tipo (mínimo 2 kg), mostrando quantos sacos de 5 kg comprar (necessidade arredondada pra cima em sacos inteiros, mínimo 1 saco). Sal grosso em pacotes de 1 kg (1 pacote para cada 25 pessoas equivalentes, mínimo 1).\n\n**Na aba Bebidas:**\n\nContinua após a publicidade\n\n- Contadores de quantos bebem cerveja, refrigerante, suco e água.\n\n- Para a cerveja, um controle **‘Latinhas por pessoa’**: o padrão vem do tipo de churrasco (3 no leve, 5 no clássico, 8 no dia e noite), mas a pessoa pode ajustar para quanto quiser. Ao ajustar, mostrar o aviso de que mudou e um botão ‘Voltar ao padrão’.\n\n- **Seção ‘Pra comprar’**: cerveja em latinhas (com a dica de quantos fardos de 12), refrigerante em garrafas de 2 L, suco em caixas de 1 L, água em garrafas de 1,5 L — contando só quem bebe cada um e escondendo as bebidas que ninguém consome — e gelo em sacos de 5 kg, sempre exibido.\n\n**Lista e transparência:**\n\n- Botão **‘Copiar lista completa’** visível nas duas abas, com o texto ‘Comida + bebidas, pronta pra colar no WhatsApp’. A lista copiada traz o tipo de churrasco e o número de pessoas, as carnes com quantidades e total, os acompanhamentos, carvão e sal, e as bebidas com o gelo — tudo formatado para colar no WhatsApp. Ao copiar, o botão vira ‘Lista copiada ✓’ por alguns segundos.\n\n- Seção recolhível **‘Como calculamos’** explicando as contas em linguagem simples: gramas de carne por tipo, criança contando metade, porções dos acompanhamentos, padrão de latinhas e o aviso de que são estimativas — se a turma come muito ou pouco, é só subir ou descer um tipo de churrasco.\n\n- O cálculo fica **salvo automaticamente** (pessoas, tipo, carnes, acompanhamentos, bebedores e latinhas por pessoa) e é restaurado ao reabrir o espaço. Na primeira abertura: 10 adultos, 0 crianças, Clássico.\n\n**Princípio geral:** simplicidade. Poucas perguntas, resposta direta, tudo recalculando na hora a cada toque.”\n\nContinua após a publicidade\n\n## Como usar a Calculadora de Churrasco?\n\n1. Em “Quem vem?”, informe o número de adultos e crianças;\n\n2. Escolha o tipo de churrasco;\n\n3. Na aba “Comida”, selecione as carnes e os acompanhamentos;\n\n4. Em “Bebidas”, indique quantas pessoas vão beber cerveja, refrigerante, suco e água;\n\n5. Se quiser, ajuste a quantidade de cerveja em “Latinhas por pessoa”;\n\n6. Toque em **“Copiar lista completa”;**\n\n7. Cole a lista em uma conversa do WhatsApp ou no bloco de notas do celular.\n\nA seção “Como calculamos” explica como a ferramenta chegou às quantidades da lista. Se a turma costuma comer mais pão de alho, por exemplo, você pode pedir ao Muse pelo chat que aumente a porção para duas unidades por pessoa.\n\n**Veja também no Canaltech:** 5 apps para gerenciamento de rotina que você pode criar com o Muse",
+   "text_source": "firecrawl",
+   "images": [
+    "https://tl.ctcdn.com.br/5_TtTfAnmSJ5NoR9VFnYGuE7Ikg=/1200x675/smart/filters:format(webp):quality(85)/efef2ef8-a4d7-447a-ba18-159eaff93873.webp"
+   ],
+   "videos": [],
+   "keywords": [
+    "Muse"
+   ],
+   "searches": [
+    "muse",
+    "muse ai",
+    "musetti",
+    "muse meta",
+    "muse hysteria",
+    "muse whatsapp"
    ]
   },
   {
@@ -220,7 +410,7 @@
    "url": "https://canaltech.com.br/apps/muse-da-meta-pode-roubar-seus-dados-como-se-proteger/",
    "published": "2027-01-01T11:00:00+00:00",
    "summary": "Muse da Meta pode roubar seus dados? Veja como se proteger O Muse, agente pessoal de inteligência artificial (IA) da Meta, pode acessar seus e-mails, consultar sua agenda de compromissos e até memorizar seus hábitos e preferências pessoais. A quantidade de informações à disposição da ferramenta, no entanto, acendeu um alerta sobre a privacidade dos usuários. Em 11 de dezembro, o Instituto de Defes",
-   "score": 4.62,
+   "score": 4.08,
    "why": [
     "Tema de alto interesse"
    ],
@@ -239,298 +429,176 @@
    "searches": []
   },
   {
-   "id": "onegalaxys25ougalaxys26qualcomprarem2027",
-   "title": "Galaxy S25 ou Galaxy S26: qual comprar em 2027?",
+   "id": "osquaiscarrosabydvailancarnobrasilem2027",
+   "title": "Quais carros a BYD vai lançar no Brasil em 2027?",
    "source": "Canaltech",
-   "url": "https://canaltech.com.br/smartphone/galaxy-s25-ou-galaxy-s26-qual-comprar-em-2027/",
-   "published": "2027-01-01T16:00:00+00:00",
-   "summary": "Galaxy S25 ou Galaxy S26: qual comprar em 2027? Trocar de smartphone topo de linha na virada para 2027 pode trazer um dilema comum no bolso de quem acompanha os celulares da Samsung: vale economizar levando o Galaxy S25 , ou o melhor caminho é investir modelo mais recente, o Galaxy S26 ? A dúvida faz sentido porque a base da experiência nos modelos padrão de 256 GB é bastante parecida no dia a dia",
-   "score": 4.34,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://tl.ctcdn.com.br/akRWNnK8jCAd_PHDY_VyziAIqvc=/1200x675/smart/filters:format(webp):quality(85)/816b30af-a7bc-4c88-8bd5-cab7caa6d714.jpeg",
-   "text": "# Galaxy S25 ou Galaxy S26: qual comprar em 2027?\n\nPor João Melo • Editado por Léo Müller \\| 01/01/2027 às 13:00\n\nImagem gerada por IA/Gemini\n\nTrocar de smartphone topo de linha na virada para 2027 pode trazer um dilema comum no bolso de quem acompanha os celulares da Samsung: vale economizar levando o **Galaxy S25**, ou o melhor caminho é investir modelo mais recente, o **Galaxy S26**?\n\nContinua após a publicidade\n\nA dúvida faz sentido porque a base da experiência nos modelos padrão de 256 GB é bastante parecida no dia a dia. Ambos entregam formato compacto, **12 GB de memória RAM** para manter aplicativos abertos com folga e o mesmo conjunto traseiro de câmeras com sensores de **50 MP, 12 MP e 10 MP**.\n\n- 📱 Veja as melhores promoções de celulares no WhatsApp do CT Ofertas\n\nMas, por trás dessas semelhanças, o dispositivo lançado em 2026 traz avanços pontuais em **refrigeração, velocidade de recarga e gravação de vídeos.** No entanto, nem todo consumidor sente o impacto real dessas evoluções em uma rotina básica de mensagens, redes sociais e fotografias casuais.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nContinua após a publicidade\n\nPara definir a compra mais vantajosa, também é preciso colocar os preços atuais na balança e **observar o calendário de lançamentos da marca para o começo do ano**. A seguir, o **Canaltech** te mostra como cada aparelho se comporta na prática e quando a diferença de preço realmente se paga.\n\n## **O que muda no uso diário entre o Galaxy S25 e o S26?**\n\nNa navegação cotidiana, tanto o processador Snapdragon 8 Elite do Galaxy S25 quanto o Exynos 2600 de 2 nanômetros do S26 sobram em potência para redes sociais e aplicativos comuns. A vantagem da geração de 2026 aparece sob uso **intenso em jogos pesados**, já que sua câmara de vapor redesenhada promete **dissipar o calor com 20% mais eficiência** para manter o desempenho estável.\n\nContinua após a publicidade\n\nA qualidade da tela também empata no painel Dynamic AMOLED 2X com resolução Full HD+, **taxa de 120 H** z e pico de brilho de 2.600 nits para leitura sob o sol, mudando apenas o tamanho de **6,2 para 6,3 polegadas no modelo mais novo**.\n\nNa bateria, o salto de **4.000 mAh para 4.300 mAh** altera pouco a autonomia diária, mas o S26 leva vantagem prática na tomada com recarga de 60 W com fio e 25 W sem fio, contra 45 W e 15 W do antecessor.\n\nJá no campo da fotografia, os sensores traseiros de 50 MP, 12 MP e 10 MP (zoom óptico de 3x) e a câmera frontal de 12 MP entregam resultados muito próximos nos dois aparelhos. O diferencial do S26 fica para quem grava vídeos em movimento, trazendo captura em **8K a 30 quadros por segundo** com codificador APV e estabilização \"Superestável\" com bloqueio horizontal.\n\n- Compre o Galaxy S26 no Magalu\n- Compre o Galaxy S26 no Mercado Livre\n- Compre o Galaxy S26 na Amazon\n\nContinua após a publicidade\n\n## **Preços atuais e o efeito Galaxy S27 no início de 2027**\n\nNo varejo atual e considerando as versões de 256 GB, o Galaxy S25 custa cerca de **R$ 3.500 no Pix e R$ 3.880 parcelado**, enquanto o Galaxy S26 deixou os R$ 7.499 do lançamento para girar em torno de **R$ 4.100 à vista e R$ 4.500 a prazo**. Essa diferença próxima de R$ 600 deixa a disputa acirrada, mas o histórico recente mostra que há margem para economizar mais em promoções.\n\nNa Black Friday de 2026, por exemplo, o Galaxy S25 de 256 GB chegou a atingir **R$ 2.999 em ofertas pontuais no Pix com cupom**. No mesmo período promocional, o Galaxy S26 de mesma capacidade bateu **R$ 3.609** sob condições semelhantes de pagamento à vista com cupom.\n\nContinua após a publicidade\n\nVale também lançar luz sobre um outro fator importante diante da comparação de preços entre esses dois modelos: a estreia da linha Galaxy S27 no início de 2027, prevista para fevereiro. A expectativa é de que o lançamento reflita em **quedas de preço no S26 para patamares próximos aos da Black Friday**, enquanto os estoques do S25 devem diminuir gradualmente nas grandes lojas.\n\nPara facilitar a comparação do que muda na ficha técnica e no bolso, a tabela abaixo resume as especificações e os valores médios das versões de 256 GB:\n\n|     |     |     |\n| --- | --- | --- |\n| **Característica** | **Galaxy S25 (256 GB)** | **Galaxy S26 (256 GB)** |\n| **Tela** | 6,2\" Dynamic AMOLED 2X, Full HD+, 120 Hz | 6,3\" Dynamic AMOLED 2X, Full HD+, 120 Hz |\n| **Processador** | Snapdragon 8 Elite for Galaxy | Exynos 2600 (2 nm) |\n| **Memória RAM** | 12 GB | 12 GB |\n| **Câmeras traseiras** | 50 MP + 12 MP + 10 MP (zoom óptico 3x) | 50 MP + 12 MP + 10 MP (zoom óptico 3x) |\n| **Câmera frontal** | 12 MP | 12 MP |\n| **Bateria e recarga** | 4.000 mAh (45 W com fio / 15 W sem fio) | 4.300 mAh (60 W com fio / 25 W sem fio) |\n| **Preço médio atual (Pix)** | Cerca de R$ 3.500 | Cerca de R$ 4.100 |\n| **Preço médio atual (parcelado)** | Cerca de R$ 3.880 | Cerca de R$ 4.500 |\n| **Menor preço recente (Black Friday)** | R$ 2.999 (Pix + cupom) | R$ 3.609 (Pix + cupom) |\n\n## **Galaxy S25 ou Galaxy S26: qual vale mais o seu dinheiro em 2027?**\n\nContinua após a publicidade\n\nSe a prioridade for apenas economizar sem abrir mão de uma experiência topo de linha, o Galaxy S25 continua sendo uma boa escolha para entrar em 2027. Ele entrega praticamente a mesma qualidade fotográfica, tela brilhante de 120 Hz e alto desempenho, **permitindo economizar cerca de R$ 600** que podem cobrir acessórios ou aliviar o orçamento.\n\nPor outro lado, a diferença atual de R$ 600 está em um patamar competitivo para quem realmente aproveita os avanços do modelo mais novo. Por esse valor adicional, o consumidor garante um aparelho mais recente, com recarga mais veloz e um **ciclo maior de vida útil.**\n\nAssim, pagar a mais pelo Galaxy S26 faz sentido principalmente para quem joga títulos pesados por horas ou grava muitos vídeos em movimento. Caso contrário, o S25 **resolve a rotina com a mesma competência custando menos**, e aguardar o anúncio do Galaxy S27 em fevereiro pode render descontos melhores nos dois modelos.\n\nVocê também pode estar em dúvida sobre qual tipo de celular comprar. Neste caso, vale conferir se a melhor opção é um aparelho básico, intermediário ou top de linha.",
-   "text_source": "firecrawl",
-   "images": [
-    "https://tl.ctcdn.com.br/akRWNnK8jCAd_PHDY_VyziAIqvc=/1200x675/smart/filters:format(webp):quality(85)/816b30af-a7bc-4c88-8bd5-cab7caa6d714.jpeg"
-   ],
-   "videos": [],
-   "keywords": [
-    "S25",
-    "Galaxy",
-    "S26"
-   ],
-   "searches": [
-    "galaxy s25 vs s26",
-    "galaxy s25 vs s26 ultra",
-    "galaxy s25 vs s26 fe",
-    "galaxy s25 vs s26 camera",
-    "galaxy s25 vs s26 battery test",
-    "galaxy s25 e s26"
-   ]
-  },
-  {
-   "id": "toselecionamosasmelhorespedidasdomomento",
-   "title": "Smartwatch bom e barato? Selecionamos as melhores pedidas do momento",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2027/01/01/reviews/smartwatch-bom-e-barato-selecionamos-as-melhores-pedidas-do-momento/",
-   "published": "2027-01-01T15:40:00+00:00",
-   "summary": "Se você está de olho em um smartwatch novo, este é um bom momento para pesquisar. Reunimos três opções em promoção na Amazon que valem a atenção — de modelos compactos e estilosos da Samsung a alternativas esportivas com boa autonomia de bateria. Confira cada um e escolha o que mais combina com o seu […] O post Smartwatch bom e barato? Selecionamos as melhores pedidas do momento apareceu primeiro ",
-   "score": 4.32,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://m.media-amazon.com/images/I/31+UUSyz9uL._SL500_.jpg",
-   "text": "# Smartwatch bom e barato? Selecionamos as melhores pedidas do momento\n\nRedação Olhar Digital\n·\n\nAtualizado em 01/01/2027\n\nCompartilhe: Prefira o OD no Google\n\nSe você está de olho em um smartwatch novo, este é um bom momento para pesquisar. Reunimos três opções em promoção na Amazon que valem a atenção — de modelos compactos e estilosos da Samsung a alternativas esportivas com boa autonomia de bateria. Confira cada um e escolha o que mais combina com o seu estilo.\n\n### Samsung Galaxy Fit3 — Grafite\n\nO Galaxy Fit3 chegou com visual renovado e tela de 1,6 polegadas em um corpo surpreendentemente leve. O modelo grafite traz design discreto e sofisticado, ideal para quem busca um wearable funcional no dia a dia sem abrir mão do estilo. Conta com resistência à água e carregamento rápido, além de bateria de longa duração para acompanhar a rotina sem precisar carregar toda hora.\n\nVer na Amazon →\n\n### Samsung Galaxy Fit3 — Rosé\n\nA versão rosé do Galaxy Fit3 mantém todas as qualidades do modelo grafite, mas aposta em um visual mais delicado e moderno. A tela de 1,6 polegadas oferece boa legibilidade, enquanto o design leve garante conforto o dia todo. A resistência à água e o carregamento rápido completam um pacote equilibrado para quem quer praticidade sem mão pesada no pulso.\n\nVer na Amazon →\n\n### Smartwatch Esportivo — Tela 1,91″, 100+ Modos Esportivos e Chamadas Bluetooth\n\nPara quem treina com frequência, este smartwatch esportivo entrega uma tela TFT de 1,91 polegadas com resolução 320×385, mais de 100 modos esportivos e bateria de 300 mAh. Suporta chamadas via Bluetooth, é compatível com iOS e Android, e conta com certificação IP68 — ou seja, não tem medo de suor nem de chuva. Uma opção acessível para monitorar atividades físicas com praticidade.\n\nVer na Amazon →\n\nOfertas assim costumam durar pouco ou ter estoque limitado. Se algum dos modelos chamou sua atenção, vale conferir o link agora e garantir o seu antes que o preço mude ou o produto saia de estoque.\n\n_Aviso: este artigo contém um ou mais links gerados a partir de um programa de afiliados. O valor não muda para você e o Olhar Digital poderá receber uma comissão. Nenhuma empresa participou da escolha para os links e não existiu aprovação prévia deste conteúdo, que segue independente como sempre foi._",
-   "text_source": "firecrawl",
-   "images": [
-    "https://m.media-amazon.com/images/I/31+UUSyz9uL._SL500_.jpg",
-    "https://img.odcdn.com.br/wp-content/uploads/2027/01/hero-smartwatch.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "Selecionamos"
-   ],
-   "searches": []
-  },
-  {
-   "id": "enciaartificialoquemusepodefazerwhatsapp",
-   "title": "O que o Muse pode fazer pelo WhatsApp?",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/inteligencia-artificial/o-que-muse-pode-fazer-whatsapp/",
-   "published": "2027-01-01T14:00:00+00:00",
-   "summary": "O que o Muse pode fazer pelo WhatsApp? Já imaginou ter um assistente de inteligência artificial na sua lista de contatos, pronto para ajudar a organizar a agenda, encontrar ofertas ou lembrar você de compromissos? Esse é o papel do Muse, o agente pessoal de IA da Meta , que também funciona pelo WhatsApp. Desenvolvido com o modelo Muse Spark, o assistente foi criado para ir além das respostas a per",
-   "score": 4.21,
+   "url": "https://canaltech.com.br/carros/quais-carros-a-byd-vai-lancar-no-brasil-em-2027/",
+   "published": "2027-01-01T20:01:00+00:00",
+   "summary": "Quais carros a BYD vai lançar no Brasil em 2027? A BYD prepara uma expansão importante de sua linha brasileira em 2027. A fabricante chinesa quer ampliar a presença em segmentos de grande volume e aproveitar a estrutura de Camaçari (BA) para produzir novos modelos com tecnologia híbrida plug-in flex . Entre as novidades já confirmadas estão o Dolphin GT e a picape Mako . Os dois foram desenvolvido",
+   "score": 4.04,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [
     {
      "source": "Canaltech",
-     "url": "https://canaltech.com.br/apps/como-fazer-um-gerador-de-imagens-de-bom-dia-de-whatsapp-com-o-muse/"
+     "url": "https://canaltech.com.br/carros/ano-novo-direcao-nova-7-resolucoes-para-cumprir-no-transito-em-2027/"
     }
    ],
-   "image": "https://tl.ctcdn.com.br/iq-_B66ePtYNTkNgD7m74LqU-5o=/1200x675/smart/filters:format(webp):quality(85)/6bf99f59-09b6-4861-903b-d2e393fbe083.jpg",
-   "text": "# O que o Muse pode fazer pelo WhatsApp?\n\nPor Viviane França • Editado por Jones Oliveira \\| 01/01/2027 às 11:00\n\nViviane França/Canaltech\n\nJá imaginou ter um assistente de inteligência artificial na sua lista de contatos, pronto para ajudar a organizar a agenda, encontrar ofertas ou lembrar você de compromissos? Esse é o papel do **Muse, o agente pessoal de IA da Meta**, que também funciona pelo WhatsApp.\n\nContinua após a publicidade\n\nDesenvolvido com o modelo Muse Spark, o assistente foi criado para **ir além das respostas a perguntas**. Ele consegue organizar tarefas, transformar objetivos em planos de ação, pesquisar produtos e realizar compras. Também aprende com as preferências que você compartilha nas conversas e recupera informações mencionadas anteriormente.\n\nPara realizar essas atividades, o Muse **pode se conectar a serviços**, como e-mail e calendário. O agente funciona em uma máquina virtual isolada na nuvem, chamada Muse Secure VM, e conta com a supervisão de outro sistema de IA, o Sentinel, que verifica as ações antes de elas chegarem à internet. Atividades sensíveis, como compras e envio de mensagens, dependem da sua aprovação.\n\nUma das formas de acessar o assistente é pelo **WhatsApp**. A integração leva os recursos do Muse ao aplicativo de mensagens, evitando ter que abrir o app próprio do agente sempre que quiser fazer uma solicitação.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nContinua após a publicidade\n\nA seguir, confira:\n\n- O que o Muse consegue fazer no WhatsApp?\n- Quais são os limites de acesso do Muse?\n- Como fazer a integração do Muse com o WhatsApp?\n\n## O que o Muse consegue fazer no WhatsApp?\n\nPelo WhatsApp, o Muse funciona **como um contato** com quem o usuário pode conversar e compartilhar diferentes tipos de arquivos. Segundo a descrição do próprio agente, é possível enviar textos, imagens, documentos e áudios, além de receber respostas nesses mesmos formatos, incluindo vídeos. O agente também envia lembretes e atualizações sobre tarefas solicitadas na conversa.\n\nEntre os principais recursos da integração estão:\n\n- **Mensagens de texto e áudio:** recebe comandos escritos ou falados e responde por texto ou mensagens de voz;\n\n- **Envio de arquivos e imagens:** analisa fotos, documentos e outros arquivos compartilhados na conversa. Também consegue produzir imagens, vídeos e documentos;\n\n- **Gerenciamento de agenda e e-mails:** quando conectado aos serviços correspondentes, identifica conflitos de horários, ajuda a reorganizar compromissos e sinaliza mensagens prioritárias na caixa de entrada;\n\n- **Monitoramento de ofertas e compras:** acompanha produtos de interesse, avisa sobre quedas de preço e procura alternativas mais baratas;\n\n- **Reservas:** monitora páginas de agendamento e pode concluir uma reserva quando surge uma vaga, seguindo as instruções autorizadas pelo usuário;\n\n- **Tarefas e lembretes:** organiza pendências e envia atualizações e avisos no próprio chat.\n\nContinua após a publicidade\n\n## Quais são os limites de acesso do Muse?\n\nApesar de conseguir executar tarefas em serviços conectados, o Muse tem acesso restrito no WhatsApp. O agente só consegue **visualizar a conversa mantida com o usuário**, incluindo arquivos e mensagens encaminhados para aquele chat.\n\nIsso significa que ele **não pode ler, pesquisar ou enviar mensagens** em conversas particulares, grupos ou acessar sua lista de contatos. A menos que você compartilhe esses conteúdos com o assistente por meio de recursos adicionais, ele não terá acesso a essas informações. Caso queira mandar um recado para outra pessoa, o Muse pode preparar o texto para você revisar, mas o envio precisa ser feito manualmente.\n\n## Como fazer a integração do Muse com o WhatsApp?\n\nContinua após a publicidade\n\nExistem três maneiras de realizar a integração do Muse com o WhatsApp:\n\n### Pela conversa com o Muse\n\nNuma conversa com o Muse, você pode **solicitar ao agente**: “Vincule minha conta do WhatsApp” ou “Conecte minha conta do WhatsApp”. Depois, basta tocar em “Conectar o WhatsApp” e, em seguida, em “Conectar”. O aplicativo abrirá a conversa com o agente no WhatsApp para concluir o processo.\n\n### Pelas configurações do Muse\n\nContinua após a publicidade\n\nPelas configurações, siga os passos abaixo:\n\n1. Abra o app do Muse;\n\n2. Entre em “Configurações”;\n\n3. Toque em “Canais de mensagens”;\n\n4. Selecione “WhatsApp”;\n\n5. Toque no link de conexão e siga as instruções exibidas na tela.\n\n### Pelo WhatsApp\n\nContinua após a publicidade\n\nTambém é possível iniciar a integração pelo próprio aplicativo de mensagens:\n\n1. Abra o WhatsApp;\n\n2. Toque no ícone do Muse;\n\n3. Na tela que abrir, informe seu e-mail ou telefone;\n\n4. Toque em Continuar;\n\n5. Valide o código recebido;\n\n6. Confira os perfis que terão acesso ao agente.\n\nSe você gostou do conteúdo, talvez também se interesse por conferir “ 5 apps para gerenciamento de rotina que você pode criar com o Muse”.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.",
+   "image": "https://tl.ctcdn.com.br/W0KPbqZiK3BmvmnG1d_5Apt7TaY=/1200x675/smart/filters:format(webp):quality(85)/0cf9b740-e1b3-4c89-8ad9-cb342f2ab763.jpg",
+   "text": "# Quais carros a BYD vai lançar no Brasil em 2027?\n\nPor Paulo Amaral \\| 01/01/2027 às 17:01\n\nDivulgação/BYD\n\nA **BYD** prepara uma **expansão importante** de sua linha brasileira em 2027. A fabricante chinesa quer ampliar a presença em segmentos de grande volume e aproveitar a estrutura de Camaçari (BA) para produzir novos modelos com **tecnologia híbrida plug-in flex**.\n\nContinua após a publicidade\n\nEntre as novidades já confirmadas estão o **Dolphin GT e a picape Mako**. Os dois foram desenvolvidos para atender às características do mercado brasileiro e terão produção nacional. A empresa também prepara **mudanças no sedan King**, que deve receber uma atualização visual e a possibilidade de abastecimento com etanol.\n\nA ofensiva pode ir além desses três projetos. A BYD já **testa uma picape menor que a Mako**, com proposta para enfrentar modelos compactos como Fiat Strada e Volkswagen Tukan. Nesse caso, porém, a chegada ao mercado ainda depende do avanço do desenvolvimento.\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nContinua após a publicidade\n\n## O que esperar dos novos BYD?\n\nO **Dolphin GT** será um hatch híbrido plug-in flex com projeto diferente do Dolphin elétrico vendido atualmente. A Mako, por sua vez, terá porte intermediário, construção monobloco e conjunto híbrido com motor 1.5 turbo flex. Já o **King deve ganhar uma atualização profunda**, com mudanças no visual e no interior, além da adoção do sistema flex. A expectativa para o sedan é de estreia no primeiro semestre.\n\nA **picape menor que a Mako** ainda não teve nome ou ficha técnica revelados. O projeto utiliza como referência a plataforma do King e deve ficar abaixo da Mako e da Shark na linha da marca. Também há expectativa de que **outros híbridos nacionais da BYD recebam a tecnologia flex**, mas a fabricante ainda não confirmou um calendário individual para todos eles.\n\n### O que vem por aí da BYD em 2027?\n\n1. BYD Dolphin GT\n2. BYD Mako\n3. BYD King híbrido flex\n4. Picape compacta da BYD\n\nA BYD, aliás, monopolizou o mercado em 2026, com diversas novidades e promoções. Não à toa, um dos carros mais vendidos da BYD deixou os ícones do mercado para trás e liderou as pesquisas no Google durante o ano.\n\nSeu resumo inteligente do mundo tech!\n\nAssine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/iq-_B66ePtYNTkNgD7m74LqU-5o=/1200x675/smart/filters:format(webp):quality(85)/6bf99f59-09b6-4861-903b-d2e393fbe083.jpg"
+    "https://tl.ctcdn.com.br/W0KPbqZiK3BmvmnG1d_5Apt7TaY=/1200x675/smart/filters:format(webp):quality(85)/0cf9b740-e1b3-4c89-8ad9-cb342f2ab763.jpg"
    ],
    "videos": [],
    "keywords": [
-    "Muse",
-    "WhatsApp"
-   ],
-   "searches": [
-    "muse whatsapp",
-    "muse whatsapp como tirar",
-    "muse whatsapp o que ele faz",
-    "muse whatsapp business",
-    "muse whatsapp como usar",
-    "muse whatsapp para que serve"
-   ]
-  },
-  {
-   "id": "wwpopscicomsciencestonehengeweddings2027",
-   "title": "Stonehenge opens for weddings in 2027",
-   "source": "Popsci",
-   "url": "https://www.popsci.com/science/stonehenge-weddings-2027/",
-   "published": "2026-12-31T10:00:00+00:00",
-   "summary": "Bookings start January 1, and spots are limited. The post Stonehenge opens for weddings in 2027 appeared first on Popular Science .",
-   "score": 4.06,
-   "why": [
-    "2 sites cobrindo"
-   ],
-   "also_in": [
-    {
-     "source": "Techcrunch",
-     "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
-    }
-   ],
-   "image": "https://www.popsci.com/wp-content/uploads/2026/12/stonehenge-weddings.png?quality=85",
-   "text": "# Stonehenge opens for weddings in 2027\n\nFor 2027, ceremonies will be on May 22, July 3, August 4, and September 11.\n_Image: © Rosie Hardy/English Heritage_\n\nAttention newly engaged couples! You can now get married in one of the world’s most iconic ancient landmarks— Stonehenge.\n\nEnglish Heritage, the charity that looks after the 5,000-year-old monument, has received a license to host civil ceremonies there. Bookings open on January 1, 2027 (tomorrow!), and it remains to be seen who the first lucky couple to ever get legally married within Stonehenge’s stone circle will be.\n\n“Earlier this year our team saw a proposal take place in front of the stones, so perhaps they will be the first to get in touch!” Georgia Butters, Head of Stonehenge at English Heritage, said in the announcement. “We are especially excited to see the first ever marriage certificate with ‘Stonehenge’ marked as the location.”\n\nInterested couples should register their interest in advance by emailing the English Heritage Venue Hire Team. In 2027, only four dates will be open for wedding reservations: May 22, July 3, August 14, and September 11. The ceremonies will occur after opening hours, and couples along with a maximum of 30 guests will have private access to the stone circle. The reservation costs £12,495 (about $16,307) plus tax.\n\nThis development is essentially a very creative fundraising effort, as the money will help care for Stonehenge itself.\n\n“Stonehenge and its untold mysteries have always held a romantic fascination in the minds of the public and its evocative setting, under wide-open skies in the ethereal presence of the giant, ancient stones, must make it one of the most unique wedding venues in the world,” said Butters. “We’re truly thrilled to be able to open Stonehenge in this way for couples who love Stonehenge (almost) as much as each other.”\n\nWhat’s more, it seems like the package deal comes with wedding planners. English Heritage’s venue hire team, whose members have experience in organizing festivities at heritage sites, will be available to help couples prepare for their special day at one of humanity’s most enduring landmarks.\n\n### Best of What’s New 2026\n\nThe 60 greatest innovations of the year.\n\nSee it",
-   "text_source": "firecrawl",
-   "images": [
-    "https://www.popsci.com/wp-content/uploads/2026/12/stonehenge-weddings.png?quality=85",
-    "https://www.popsci.com/wp-content/uploads/2026/12/stonehenge-weddings.png?quality=85&w=1200",
-    "https://www.popsci.com/wp-content/uploads/2026/12/stonehenge-weddings.png?quality=85&w=2000",
-    "https://www.popsci.com/wp-content/uploads/2026/12/best-of-whats-new-popular-science-2026.png?quality=85&w=300"
-   ],
-   "videos": [],
-   "keywords": [
+    "BYD",
+    "Brasil",
     "2027"
    ],
-   "searches": [
-    "2027",
-    "2027 new year around the world",
-    "2027 times square",
-    "2027 fireworks",
-    "2027 brasil",
-    "2027 live"
-   ]
+   "searches": []
   },
   {
-   "id": "emiteriodosapps7servicosencerradosem2026",
-   "title": "Cemitério dos apps: 7 serviços encerrados em 2026",
-   "source": "Canaltech",
-   "url": "https://canaltech.com.br/apps/cemiterio-dos-apps-7-servicos-encerrados-em-2026/",
-   "published": "2026-12-31T22:00:00+00:00",
-   "summary": "Cemitério dos apps: 7 serviços encerrados em 2026 O fim de 2026 também marca o encerramento de aplicativos e plataformas digitais populares. Algumas ferramentas foram substituídas por opções mais novas, enquanto outras não conseguiram manter o ritmo de inovações. O “cemitério” de apps deste ano tem o Google Assistente, que perdeu lugar para o Gemini, e até um rival antigo do Google. A seguir, o Ca",
-   "score": 3.81,
+   "id": "085plauddatabreachdecember2026airecorder",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "published": "2027-01-01T21:55:18+00:00",
+   "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+   "score": 3.46,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://tl.ctcdn.com.br/l9j6qln8Cw1PAJciHF1Pp5IFq5E=/1200x675/smart/filters:format(webp):quality(85)/1cfc609d-8d25-442d-8235-ff2110fb8dfb.png",
-   "text": "Home\n\nListas\n\nTudo sobre Apps\n\n# Cemitério dos apps: 7 serviços encerrados em 2026\n\nPor André Lourenti Magalhães • Editado por Jones Oliveira \\| 31/12/2026 às 19:00\n\nCompartilhe:\n\nCompartilhar com WhatsappCompartilhar com FacebookCompartilhar com E-mailPrefira o CT no Google\n\n[](https://canaltech.com.br/ct-link/ \"CT Link\")\n\n:quality(85)/1cfc609d-8d25-442d-8235-ff2110fb8dfb.png)Imagem gerada por IA/ChatGPT\n\nO fim de 2026 também marca o **encerramento de aplicativos e plataformas digitais** populares. Algumas ferramentas foram substituídas por opções mais novas, enquanto outras não conseguiram manter o ritmo de inovações.\n\nContinua após a publicidade\n\nO “cemitério” de apps deste ano tem o Google Assistente, que perdeu lugar para o Gemini, e até um rival antigo do Google. A seguir, o **Canaltech** relembra alguns serviços desativados em 2026.\n\n## 7 apps e serviços que deixaram de existir em 2026\n\nA lista tem:\n\nReceba as melhores ofertas de tecnologiaCupons e alertas de preço selecionados pela equipe do Canaltech, direto no seu WhatsApp.\n\nWhatsApp\n\nContinua após a publicidade\n\n1. Google Assistente\n\n2. ChatGPT Atlas\n\n3. Samsung Messages\n\n4. TV Time\n\n5. Ask.com\n\n6. Arc Browser\n\n7. Relatório de Dark Web do Google\n\n### 1\\. Google Assistente\n\nO popular **Google Assistente** foi encerrado oficialmente neste ano e trocado pelo Gemini. A migração aconteceu de forma gradual nos últimos anos, mas a Big Tech confirmou o fim do serviço em 2026 e removeu as opções para usar a versão antiga do “Ok, Google”.\n\n### 2\\. ChatGPT Atlas\n\nO **ChatGPT Atlas** surgiu como um navegador inteligente com agentes de IA integrados. No entanto, a ferramenta foi desativada pela OpenAI com menos de um ano de existência e substituída pela plataforma ChatGPT Work.\n\n### 3\\. Samsung Messages\n\nContinua após a publicidade\n\nO **Samsung Messages** foi encerrado oficialmente apenas nos Estados Unidos, mas não pode mais ser baixado no Brasil pela Play Store. Além disso, ao abrir o app, a própria fabricante recomenda migrar para o Google Mensagens.\n\n### 4\\. TV Time\n\nAplicativo usado para monitorar episódios de séries assistidos, o **TV Time** deixou de existir em 2026. Em nota, a empresa desenvolvedora alegou custo alto de manutenção e baixa demanda para usar um app pago.\n\nContinua após a publicidade\n\n### 5\\. Ask.com\n\nO buscador **Ask.com** (inicialmente chamado de Ask Jeeves) foi lançado em 1996 e funcionou como um rival do Google nos primórdios da rede mundial de computadores — o buscador de Mountain View chegou ao mercado somente em 1998. O serviço foi descontinuado em 2026 devido à baixa adesão de usuários.\n\n### 6\\. Arc Browser\n\nContinua após a publicidade\n\nO **Arc** surgiu no mercado de navegadores como uma aposta para revolucionar o segmento com maior personalização visual. No entanto, a desenvolvedora The Browser Company abandonou o projeto para focar no Dia, aplicativo centrado em IA.\n\n### 7\\. Relatório de Dark Web do Google\n\nContinua após a publicidade\n\nO Google desativou um relatório sobre possíveis vazamentos de dados sensíveis na dark web em janeiro deste ano. A empresa justificou a mudança para desenvolver soluções com orientações mais claras aos usuários.\n\nRelembre as principais novidades que chegaram ao WhatsApp em 2026.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "text": "- Tech\n\n- AI\n\n- Gadgets\n\n# Plaud says a hacker may have accessed your private recordings and conversations\n\n“Certain recordings” were accessed.\n\n“Certain recordings” were accessed.\n\nby Sean Hollister\n\nJan 1, 2027, 4:08 PM EST\n\n4Comments (All New)\n\nImage: Plaud\n\nSean Hollister is a senior editor and founding member of The Verge who covers gadgets, games, and toys. He spent 15 years editing the likes of CNET, Gizmodo, and Engadget.\n\nHas someone ever recorded you with a Plaud AI voice recorder? It’s possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data.\n\nPlaud is one of the most popular brands of standalone AI voice recorders and notetakers, one that may have recently crossed half a billion dollars in total sales. It sells AI pins and credit-card-shaped recording devices, as well as a new set of AI recording earbuds, and says it has over 3 million users worldwide.\n\n## Add Verge on Google\n\nAdd Verge as a preferred source to see more of our reporting on Google.\n\nAdd us on Google\n\nOn December 15th, the company says it detected a “cybersecurity incident” — one where “certain recordings, transcriptions, and AI summaries belonging to a subset of our customers” were accessed by an “unauthorized actor.”\n\nPlaud is not saying how many customers are affected, and spokesperson Stella Hall declined to answer that question when we reached out.\n\nThe company says if you are an affected customer, you’ll know because it’ll reach out to you directly, and it’ll try to let you know which specific files a hacker might have accessed. “We expect to be able to deliver this information within the Plaud application in the near future,” the company writes. It’ll also offer you 90 extra days of Plaud’s services for free.\n\nBut that only helps if you’re a Plaud customer, instead of someone who was recorded _by_ Plaud.\n\nSubscribe to The Verge to continue reading.\n\n## Most Popular\n\nMost Popular\n\n1. Google raises Pixel 11 prices by up to $350\n\n2. What to expect at CES 2027\n\n3. Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas\n\n4. Anthropic says it ‘unintentionally’ sent chat and location data to a third party\n\n5. Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain\n\n## The Verge Daily\n\nA free daily digest of the news that matters most.\n\nBy providing your information, you agree to our Terms of Use and our Privacy Policy. We use vendors that may also process your information to help provide our services. This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.\n\nEmma Roth1:03 PM EST19\n\nEmma Roth11:56 AM EST16\n\nLauren Feiner and Hayden Field8:00 AM EST2\n\n## Top Stories\n\n8:00 AM EST",
    "text_source": "firecrawl",
    "images": [
-    "https://tl.ctcdn.com.br/l9j6qln8Cw1PAJciHF1Pp5IFq5E=/1200x675/smart/filters:format(webp):quality(85)/1cfc609d-8d25-442d-8235-ff2110fb8dfb.png",
-    "https://tl.ctcdn.com.br/Mv1KYGiHZNmNcstzvcBWpqO3nDQ=/216x0/8df6a71b-59ef-4038-881f-727d92f4ee88.png",
-    "https://tl.ctcdn.com.br/MiyhmQpk448nSjzYTf_wW_OIC2k=/640x360/smart/filters:format(webp"
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0%2C3.4707365942178%2C100%2C93.058526811564&w=1200"
    ],
    "videos": [],
    "keywords": [
-    "7",
+    "Plaud",
+    "a",
+    "hacker"
+   ],
+   "searches": []
+  },
+  {
+   "id": "caamulherlevapoliciaainvestigarhomememmt",
+   "title": "Alerta do ChatGPT sobre possível ameaça a mulher leva polícia a investigar homem em MT",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/alerta-do-chatgpt-sobre-possivel-ameaca-a-mulher-leva-policia-a-investigar-homem-em-mt/",
+   "published": "2027-01-01T21:14:01+00:00",
+   "summary": "Empresa responsável pelo ChatGPT identificou mensagens potencialmente ameaçadoras escritas por um usuário e comunicou o caso às autoridades O post Alerta do ChatGPT sobre possível ameaça a mulher leva polícia a investigar homem em MT apareceu primeiro em Olhar Digital .",
+   "score": 3.42,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/openai-5-1024x683.jpg",
+   "text": "Um alerta de segurança da OpenAI levou a Polícia Civil de Mato Grosso a investigar um homem suspeito de pesquisar situações que poderiam colocar em risco a vida de uma mulher. A empresa responsável pelo ChatGPT identificou mensagens potencialmente ameaçadoras escritas por um usuário e comunicou o caso às autoridades. A partir das informações recebidas, policiais cumpriram um mandado de busca e apreensão em Alta Floresta (MT), recolheram o celular do investigado e localizaram a possível vítima. A operação ocorreu na quinta-feira (31), após autorização judicial em regime de plantão. Segundo a Polícia Civil , o aparelho apreendido será submetido a perícia para ajudar a esclarecer o contexto e o conteúdo das mensagens. A mulher mencionada nas conversas também foi identificada e ouvida pelos investigadores. A corporação informou que adotou medidas de proteção previstas em lei para preservar sua segurança. O caso é conduzido pela Delegacia de Alta Floresta e permanece sob sigilo. Até o momento, não foram divulgados detalhes sobre o teor das mensagens nem sobre a relação entre o homem investigado e a mulher. Como o alerta da OpenAI chegou à polícia? De acordo com a Polícia Civil, a investigação começou depois que a OpenAI identificou mensagens escritas na plataforma que indicariam possível risco à vida e à integridade física de uma mulher; A empresa comunicou as autoridades, que analisaram as informações e solicitaram à Justiça um mandado de busca e apreensão. Com a autorização, os policiais foram até o local e recolheram o celular do suspeito; O delegado responsável pela investigação, André Victor de Oliveira Leite, afirmou que a prioridade da equipe foi localizar e proteger a possível vítima; “Diante de uma informação de risco à vida, a prioridade é localizar e proteger a possível vítima. A investigação vai esclarecer o contexto das mensagens”, declarou ao UOL ; A polícia não informou se houve prisão. A apreensão do aparelho busca reunir elementos para determinar o que foi pesquisado, quais eram as intenções do usuário e se houve efetivamente uma ameaça. Investigação começou depois que a OpenAI identificou mensagens escritas na plataforma que indicariam possível risco à vida e à integridade física de uma mulher – Imagem: eranicle/Shutterstock Leia mais: China propõe lei para controlar riscos extremos da IA IA deixou engenharia de software em grande parte inútil, diz desenvolvedor da Microsoft Papa Leão XIV pede limites para IA e proibição de armas autônomas Decreto prevê comunicação de possíveis crimes às autoridades A Polícia Civil também relacionou o caso ao Decreto nº 12.975/2026, que, segundo a corporação, prevê o encaminhamento ao poder público de conteúdos relacionados a possíveis condutas criminosas identificadas por provedores de aplicações de internet. A medida faz parte de um contexto mais amplo de discussão sobre a responsabilidade de plataformas digitais diante de conteúdos que possam indicar riscos à segurança de pessoas. No caso de Mato Grosso, a comunicação da OpenAI permitiu que as autoridades avaliassem as informações e buscassem autorização judicial para aprofundar a investigação. A ocorrência também evidencia como mecanismos de segurança de ferramentas de inteligência artificial (IA) podem ter consequências fora do ambiente digital, especialmente quando identificam situações que podem representar risco à vida. As investigações continuam e a Polícia Civil não divulgou novos detalhes por causa do sigilo do procedimento. O post Alerta do ChatGPT sobre possível ameaça a mulher leva polícia a investigar homem em MT apareceu primeiro em Olhar Digital .",
+   "text_source": "rss",
+   "images": [
+    "https://olhardigital.com.br/wp-content/uploads/2026/12/openai-5-1024x683.jpg"
+   ],
+   "videos": [],
+   "keywords": [
+    "ChatGPT",
+    "MT"
+   ],
+   "searches": []
+  },
+  {
+   "id": "etenimento10melhoresserieslancadasem2026",
+   "title": "10 melhores séries lançadas em 2026",
+   "source": "Canaltech",
+   "url": "https://canaltech.com.br/entretenimento/10-melhores-series-lancadas-em-2026/",
+   "published": "2027-01-01T21:00:00+00:00",
+   "summary": "10 melhores séries lançadas em 2026 No ritmo da contagem regressiva para a virada do ano, chegou aquele momento em que paramos para relembrar o que a indústria televisiva ofereceu de melhor ao público durante os últimos 12 meses. A boa notícia é que 2026 foi um ano que provou que a TV segue em excelente forma , com surpresas e retornos aguardados que superaram todas as expectativas. Com o calendár",
+   "score": 3.4,
+   "why": [
+    "Tema de alto interesse"
+   ],
+   "also_in": [],
+   "image": "https://tl.ctcdn.com.br/Qn5FYjxG7Lyj8haevG6J_Wd6oUg=/1200x675/smart/filters:format(webp):quality(85)/215769f0-3c67-4ca0-9cd3-99408ad3b733.png",
+   "text": "10 melhores séries lançadas em 2026 No ritmo da contagem regressiva para a virada do ano, chegou aquele momento em que paramos para relembrar o que a indústria televisiva ofereceu de melhor ao público durante os últimos 12 meses. A boa notícia é que 2026 foi um ano que provou que a TV segue em excelente forma , com surpresas e retornos aguardados que superaram todas as expectativas. Com o calendário cada vez mais pulverizado entre dezenas de plataformas de streaming, muita coisa boa passou batida ao longo do ano, enquanto outras produções, mesmo cercadas de expectativa, não entregaram o que prometeram. Mas no meio de tudo isso existiram aquelas produções que conquistaram o público e a crítica de maneiras distintas, recheando a televisão com programas de extrema qualidade. Melhores séries lançadas em 2026 Se você é o tipo de serienático que gosta de aproveitar somente a nata da televisão para não perder tempo com produções que não valem a pena, chegou o momento de relembrar (ou conhecer) as 10 melhores séries lançadas em 2026 . Confira a seguir. 1. O Segredo de Widow's Bay Uma das melhores surpresas de 2026, O Segredo de Widow's Bay chamou a atenção do público quando venceu 14 prêmios no Emmy, um recorde absoluto na categoria de comédia. Misturando humor e terror, a série estrelada por Matthew Rhys não apela para sustos fáceis ou piadas forçadas, construindo uma atmosfera única com a ajuda de um elenco carismático. Criada por Katie Dippold, de Parks and Recreation , a série da Apple TV acompanha a jornada do prefeito de uma pequena ilha da Nova Inglaterra que tenta a todo custo aquecer o turismo local e tirar a comunidade do isolamento. Porém, seus planos de modernização esbarram em uma antiga maldição que assombra os moradores há gerações. Onde assistir O Segredo de Widow's Bay: Apple TV. 2. The Pitt - Temporada 2 Se a primeira temporada de The Pitt já havia chamado atenção pela imersão no caos de um pronto-socorro, o segundo capítulo, lançado no começo deste ano, consolidou o programa como o grande drama médico da década. O formato claustrofóbico e quase documental da série não perdeu o fôlego, com uma temporada coesa que reúne alguns dos momentos mais tensos e humanos da televisão em 2026. Vencedora do prêmio de Melhor Série de Drama no Emmy 2026, a segunda temporada de The Pitt seguiu acompanhando as jornadas do Dr. Robby (Noah Wyle) e sua equipe em mais um turno caótico no Pittsburgh Trauma Medical Center. Situado no feriado do Dia da Independência dos EUA, o enredo segue médicos e enfermeiros lidando com falta de recursos, dilemas éticos e pressão psicológica de quem precisa tomar decisões de vida ou morte em segundos. Onde assistir The Pitt: HBO Max. 3. Fúria Criada por Elizabeth Meriwether, Fúria foi o grande destaque do suspense investigativo na televisão em 2026, fazendo sucesso por subverter o formato ao evidenciar a perspectiva feminina. Indo além do mistério de \"quem matou\", o programa discute violência de gênero, relações de poder e as contradições de quem tenta fazer justiça em um sistema falho. Estrelada por Emmy Rossum, Fúria acompanha Alice Black (Rossum), uma agente do FBI afastada que retoma o trabalho em meio a uma investigação de uma série de assassinatos misteriosos que parecem estar ligados a uma mulher chamada Catherine Grace (Lola Petticrew). Mas o que começa como uma investigação criminal tradicional logo se transforma em um jogo psicológico perigoso e repleto de reviravoltas. Onde assistir Fúria: Disney+. 4. O Cavaleiro dos Sete Reinos Depois de produções grandiosas e cheias de intrigas da realeza, o universo de Game of Thrones ganhou uma abordagem mais intimista com o lançamento do spin-off O Cavaleiro dos Sete Reinos . Inspirado na obra de George R.R. Martin, o programa obteve êxito ao trazer um olhar mais humano para o universo da franquia, focando em pessoas comuns de Westeros em vez de grandes reis e rainhas. Situada quase 100 anos antes dos eventos de Game of Thrones, a série derivada segue as aventuras do cavaleiro ingênuo Sor Duncan, o Alto (Peter Claffey) e de seu perspicaz escudeiro, Egg (Dexter Sol Ansell). Juntos, eles caminham pela estrada sem grandes exércitos ou dragões, participando de torneios e experienciando conflitos locais. Onde assistir O Cavaleiro dos Sete Reinos: HBO Max. 5. Slow Horses - Temporada 6 Poucas séries na atualidade conseguem manter uma qualidade e regularidade tão boas quanto Slow Horses , que lançou em 2026 sua sexta temporada. No novo ano, o programa da Apple TV seguiu entregando espionagem afiada, ritmo frenético e uma excelente performance de Gary Oldman no papel de um agente excêntrico. Inspirado nos livros de Mick Herron, a sexta temporada de Slow Horses acompanha mais uma missão impossível dos espiões desajustados da Slough House, que precisam fugir de um esquadrão de assassinos depois de se tornarem alvos de uma operação de vingança envolvendo Diana Taverner (Kristin Scott Thomas), diretora-geral do MI5. Onde assistir Slow Horses: Apple TV. 6. Adultos - Temporada 2 Um lançamento que pode ter passado despercebido por você em 2026, mas que, certamente, foi um dos maiores acertos do ano na televisão foi a segunda temporada de Adultos . Com um elenco carismático e episódios rápidos, a série de comédia evoluiu sem perder a espontaneidade que fez as experiências de um caótico grupo de jovens adultos se tornarem sucessos na TV. Com capítulos que duram aproximadamente 30 minutos, a segunda temporada de Adultos deu continuidade à jornada de amigos na casa dos 20 e poucos anos que tentam entender como a vida adulta funciona em meio a crises de identidade, relacionamentos confusos e empregos que não pagam o suficiente. O ponto alto do novo ano foi mostrar os personagens enfrentando consequências mais reais de suas escolhas em uma trajetória de amadurecimento. Onde assistir Adultos: Disney+. 7. Industry - Temporada 4 Industry pode até não ser um sucesso tão grande quanto outros destaques da HBO, mas quem não assiste ao programa está perdendo uma das melhores produções lançadas pela emissora nos últimos anos. A quarta temporada, lançada no começo de 2026, foi um ponto alto do programa, consolidando-o como um dos dramas mais eletrizantes da TV moderna. Expondo a ganância e a solidão de quem vive apenas em função do próximo grande negócio, o quarto ano de Industry foca na dinâmica entre Harper (Myha'la) e Yasmin (Marisa Abela), que deixam o banco Pierpoint para seguir suas próprias carreiras no mercado financeiro. Em meio a alianças mais frágeis e riscos globais, ambas percebem que a vitória pode cobrar um preço altíssimo. Onde assistir Industry: HBO Max. 8. Margô Está em Apuros Inspirado no livro de Rufi Thorpe, a série Margô Está em Apuros foi mais um destaque de qualidade da Apple TV em 2026, conquistando o público por tratar um tema delicado sem julgamentos e com bom humor. Com Elle Fanning e Michelle Pfeiffer no elenco, a produção aposta no carisma de histórias com famílias disfuncionais, fazendo o espectador rir alto em um momento para, no outro, emocioná-lo. No programa, acompanhamos a jornada de Margô (Fanning), uma jovem que engravida após um breve envolvimento com seu professor de inglês na faculdade e se vê obrigada a se virar para criar o filho com pouco dinheiro e quase nenhum apoio. Diante da complicada situação financeira, ela recorre a uma solução inesperada: abrir um perfil no OnlyFans. Onde assistir Margô Está em Apuros: Apple TV. 9. Hacks - Temporada 5 Marcando a despedida de uma das comédias mais interessantes e originais da atualidade, a quinta temporada de Hacks também deu o que falar ao longo de 2026. Sem demonstrar sinais de desgaste, o capítulo fechou de maneira impecável a história de Deborah Vance (Jean Smart) e Ava Daniels (Hannah Einbinder), apostando no ótimo humor da produção e um adeus emocionante para os fãs. Na temporada final de Hacks, Deborah e Ava retornam a Las Vegas para tentar reconstruir a reputação da comediante e retomar o controle de seu legado, lidando com antigas mágoas e novos desafios. Onde assistir Hacks: HBO Max. 10. Off Campus: Amores Improváveis Off Campus: Amores Improváveis foi um dos maiores fenômenos de público do ano, mas se engana quem pensa que se trata apenas de mais um romance adolescente bobinho. Embora não seja um drama denso e emocionalmente exigente, a série que adapta os livros best-seller de Elle Kennedy soube como usar o material original com um ótimo ritmo e uma química magnética entre os protagonistas. Na temporada de estreia de Off Campus, o público acompanha a história de Hannah Wells (Ella Bright), uma estudante de música que se envolve inesperadamente com Garrett Graham (Belmont Cameli), o capitão do time de hóquei da universidade, em um namoro de mentira para chamar a atenção do cara por quem ela realmente está interessada. Mas o que começa como fingimento logo sai do controle em meio à proximidade entre eles. Onde assistir Off Campus: Prime Video. O melhor da televisão no seu sofá Seja rindo de uma maldição aterrorizante, sofrendo em um pronto-socorro ou acompanhando espiões decadentes em Londres, o público teve motivos de sobra para não tirar os olhos das telinhas em 2026. Se você gosta de maratonar programas de qualidade, aproveite também para conhecer 10 séries que são perfeitas do começo ao fim . Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo Assistir ao vídeo",
+   "text_source": "rss",
+   "images": [
+    "https://tl.ctcdn.com.br/Qn5FYjxG7Lyj8haevG6J_Wd6oUg=/1200x675/smart/filters:format(webp):quality(85)/215769f0-3c67-4ca0-9cd3-99408ad3b733.png",
+    "https://i.ytimg.com/vi/Vq0dn6KusKs/hqdefault.jpg",
+    "https://i.ytimg.com/vi/OAz56ZJO3tA/hqdefault.jpg",
+    "https://i.ytimg.com/vi/ZSo_y9TAnhQ/hqdefault.jpg",
+    "https://i.ytimg.com/vi/uLsL3e4Vlpg/hqdefault.jpg",
+    "https://i.ytimg.com/vi/tbYSfqa4imI/hqdefault.jpg",
+    "https://i.ytimg.com/vi/w95VlAAP6nw/hqdefault.jpg",
+    "https://i.ytimg.com/vi/3idTXHQ1VoU/hqdefault.jpg",
+    "https://i.ytimg.com/vi/iuXK3Y0c1Uc/hqdefault.jpg",
+    "https://i.ytimg.com/vi/aBRJFTh3_7c/hqdefault.jpg",
+    "https://i.ytimg.com/vi/RK3ATRk3Coo/hqdefault.jpg"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=Vq0dn6KusKs",
+    "https://www.youtube.com/watch?v=OAz56ZJO3tA",
+    "https://www.youtube.com/watch?v=ZSo_y9TAnhQ",
+    "https://www.youtube.com/watch?v=uLsL3e4Vlpg",
+    "https://www.youtube.com/watch?v=tbYSfqa4imI",
+    "https://www.youtube.com/watch?v=w95VlAAP6nw"
+   ],
+   "keywords": [
     "2026"
    ],
    "searches": []
   },
   {
-   "id": "propoeleiparacontrolarriscosextremosdaia",
-   "title": "China propõe lei para controlar riscos extremos da IA",
+   "id": "berouenergiaequivalentea80toneladasdetnt",
+   "title": "Meteoro que cruzou céu de SP e RJ liberou energia equivalente a 80 toneladas de TNT",
    "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/china-propoe-lei-para-controlar-riscos-extremos-da-ia/",
-   "published": "2027-01-01T16:23:41+00:00",
-   "summary": "Projeto prevê poderes para o governo interromper o funcionamento de ferramentas consideradas perigosas, aplicar multas e até determinar a destruição de sistemas em situações extremas O post China propõe lei para controlar riscos extremos da IA apareceu primeiro em Olhar Digital .",
-   "score": 3.66,
+   "url": "https://olhardigital.com.br/2027/01/01/ciencia-e-espaco/meteoro-que-cruzou-ceu-de-sp-e-rj-liberou-energia-equivalente-a-80-toneladas-de-tnt/",
+   "published": "2027-01-01T20:13:16+00:00",
+   "summary": "Cálculo foi realizado por pesquisadores brasileiros e estadunidenses a partir de registros de um satélite meteorológico O post Meteoro que cruzou céu de SP e RJ liberou energia equivalente a 80 toneladas de TNT apareceu primeiro em Olhar Digital .",
+   "score": 3.35,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
-   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/shutterstock_4229596313-1024x683.jpg",
-   "text": "# China propõe lei para controlar riscos extremos da IA\n\nProjeto prevê poderes para o governo interromper o funcionamento de ferramentas consideradas perigosas, aplicar multas e até determinar a destruição de sistemas em situações extremas\n\nRodrigo Mozelli 01/01/2027 13:23\n\nPrefira o OD no Google\n\nCom 81 artigos, a proposta estabelece regras para sistemas de IA desenvolvidos ou utilizados no território chinês - Imagem: Pawel Michalowski/Shutterstock\n\nPrefira o OD no Google\n\nTudo sobre China\n\nTudo sobre Inteligência Artificial\n\nA China apresentou uma proposta de legislação para ampliar o controle sobre sistemas de inteligência artificial (IA) e impedir que modelos avançados escapem à supervisão humana. O projeto prevê poderes para o governo interromper o funcionamento de ferramentas consideradas perigosas, aplicar multas e até determinar a destruição de sistemas em situações extremas. A iniciativa também reacendeu discussões sobre um possível acordo internacional de segurança em IA entre Pequim e Washington.\n\nCom 81 artigos, a proposta estabelece regras para sistemas de IA desenvolvidos ou utilizados no território chinês. O texto busca impedir situações consideradas de risco extremo, como modelos que escapem ao controle humano, manipulem pessoas, facilitem a disseminação de armas biológicas ou nucleares e executem ataques cibernéticos de forma autônoma.\n\nA legislação foi apresentada no fim de dezembro de 2026 e divulgada no primeiro dia de 2027. Seu objetivo declarado é garantir que a IA permaneça centrada nas pessoas, seja utilizada em benefício da humanidade e tenha seu desenvolvimento orientado por princípios de segurança e controle.\n\nA proposta também prevê fiscalização direta das empresas responsáveis pelos sistemas. As autoridades poderão realizar inspeções presenciais, testes técnicos, solicitar relatórios e exigir explicações públicas sobre o funcionamento das tecnologias.\n\nEm caso de incidentes graves, o governo poderá interromper sistemas de IA e impedir que usuários continuem acessando os serviços. Empresas e funcionários também poderão receber multas quando não cumprirem as exigências de segurança.\n\n## Projeto pode aproximar China e Estados Unidos\n\n- A iniciativa chinesa chama atenção porque surge em meio à disputa tecnológica com os Estados Unidos. O presidente Donald Trump já utilizou a competição entre os dois países como argumento para resistir à adoção de restrições mais rigorosas ao desenvolvimento da IA em território estadunidense;\n- Durante a cúpula do G20, em dezembro de 2026, Trump afirmou que os Estados Unidos adotariam medidas de segurança caso a China também implementasse mecanismos semelhantes. Na ocasião, o presidente argumentou que Washington não poderia impor restrições enquanto seu principal concorrente continuasse desenvolvendo a tecnologia sem as mesmas limitações;\n- A nova proposta de Pequim pode mudar parte desse cenário. Dean Ball, ex-conselheiro de IA do governo Trump e atualmente responsável por futuros estratégicos na OpenAI, afirmou que a iniciativa abre uma oportunidade para coordenar medidas de segurança entre diferentes países;\n- Na avaliação dele, a decisão chinesa demonstra que o país também está preocupado com os riscos associados aos modelos mais avançados de IA, contrariando a ideia de que Pequim adotaria uma postura de desenvolvimento sem restrições para superar os Estados Unidos;\n- Outros especialistas também defenderam a possibilidade de um acordo internacional.\n\n**Leia mais:**\n\n- Chefe de IA da Meta diz que tecnologia vai tornar humanos obsoletos\n- Elon Musk teria usado IA da Anthropic para treinar o Grok sem autorização\n- Chefe de IA da Microsoft prevê incidente grave envolvendo IA fora de controle em 2027\n\nIniciativa também reacendeu discussões sobre um possível acordo internacional de segurança em IA entre Pequim e Washington – Imagem: Tomas Ragina/Shutterstock\n\n## China não exige testes independentes antes do lançamento\n\nApesar de ampliar os poderes de fiscalização do Estado, a proposta tem uma limitação importante: não exige que especialistas independentes avaliem a segurança dos modelos antes de sua disponibilização ao público.\n\nO projeto estabelece que as próprias empresas devem realizar avaliações para verificar se suas medidas de proteção são eficazes. O governo poderá solicitar testes e documentos, mas não há uma obrigação geral de submeter novos modelos a auditorias independentes antes do lançamento.\n\nContinua após a publicidade\n\nEsse é um dos pontos defendidos por uma iniciativa internacional liderada por Finlândia e Noruega em setembro de 2026. A carta, inicialmente assinada por representantes de 22 países, incluindo França, Alemanha, Austrália e Singapura, pede testes obrigatórios antes da implementação de modelos avançados e avaliações independentes de segurança.\n\nDario Amodei, diretor-executivo da Anthropic, também defendeu a criação de uma entidade internacional capaz de avaliar a segurança de modelos desenvolvidos tanto nos Estados Unidos quanto na China. A OpenAI, por sua vez, declarou apoio à exigência de avaliações técnicas independentes em nível federal.\n\nA diferença entre fiscalização estatal e auditoria independente é importante: enquanto a primeira permite que autoridades intervenham quando identificam problemas, a segunda busca verificar riscos antes que uma tecnologia chegue aos usuários.\n\n## Quando a nova legislação pode entrar em vigor?\n\nA proposta ainda precisa passar pelo processo legislativo chinês. O texto deverá avançar por novas leituras e revisões antes de uma eventual aprovação definitiva.\n\nAnálises citadas pelo _The Guardian_ indicam que uma segunda leitura pode ocorrer já em abril de 2027, seguida de uma votação final alguns meses depois. O cronograma, entretanto, ainda pode mudar durante a tramitação.\n\nSe aprovada, a legislação representará uma ampliação significativa da supervisão chinesa sobre o desenvolvimento e a utilização de IA. Além de estabelecer responsabilidades para as empresas, o projeto busca garantir que sistemas cada vez mais poderosos permaneçam sob controle humano.\n\nA discussão também pode ultrapassar as fronteiras chinesas. Com Estados Unidos e China reconhecendo, ainda que por caminhos diferentes, a necessidade de estabelecer limites para os riscos da IA, a proposta abre espaço para novas conversas sobre regras internacionais para a tecnologia.\n\nRodrigo Mozelli\n\nRodrigo Mozelli é jornalista formado pela Universidade Metodista de São Paulo (UMESP) e, atualmente, é redator do Olhar Digital.",
-   "text_source": "firecrawl",
+   "image": "https://olhardigital.com.br/wp-content/uploads/2027/01/meteoro_rj_sp_2.jpg",
+   "text": "O meteoro que iluminou o céu durante o dia e surpreendeu moradores do litoral de São Paulo e do Rio de Janeiro em 22 de dezembro liberou uma quantidade de energia cinética estimada equivalente à de 80 toneladas de TNT. O cálculo foi realizado por pesquisadores brasileiros e estadunidenses a partir de registros de um satélite meteorológico, que identificou o clarão produzido pelo objeto durante sua passagem pela atmosfera terrestre. A estimativa foi obtida pelo projeto brasileiro Exoss e pela equipe Neo-Bolide, vinculada ao Instituto SETI, nos Estados Unidos. Os pesquisadores chegaram a resultados semelhantes ao analisar os dados do satélite GOES-19, que registrou o fenômeno sobre o Oceano Atlântico. Os cálculos apontam uma quantidade de energia entre 30 e 110 toneladas de TNT, com estimativa central de aproximadamente 80 toneladas. Ao todo, foram identificados 651 registros do sensor do satélite relacionados ao evento. O fenômeno durou 1,96 segundo e atingiu seu pico às 8h03min12s, pelo horário de Brasília. Espectrogramas de radiofrequência mostram o reflexo de sinais de rádio por causa da ionização deixada pelos rastros de meteoros – Imagem: Projeto Exoss Meteoro tinha energia equivalente a sete bombas MOAB Para dimensionar a energia liberada pelo objeto, os pesquisadores utilizaram como referência a MOAB, uma bomba convencional estadunidense conhecida por seu grande poder explosivo; A energia cinética estimada para o meteoro corresponde a aproximadamente sete vezes a energia explosiva desse armamento. A comparação, porém, considera apenas a quantidade de energia envolvida nos dois fenômenos; Isso não significa que o meteoro tenha provocado uma explosão equivalente à de sete bombas. O objeto se desintegrou em altitude, sobre o oceano, e não há registro de impacto na superfície terrestre; Em entrevista ao g1 , Marcelo De Cicco, astrônomo e coordenador do projeto Exoss, disse que a localização calculada pela equipe estadunidense também coincide com a estimativa obtida pelos pesquisadores brasileiros. Leia mais: Eclipses, superluas e alinhamentos planetários: o que observar no céu em 2027 Fases da Lua em janeiro de 2027: veja datas e horários Calendário astronômico: janeiro terá superlua, chuva de meteoros e encontros entre astros Fenômeno foi observado em cidades do litoral O clarão foi registrado por câmeras instaladas no litoral e chamou a atenção de moradores de diferentes municípios de São Paulo e do Rio de Janeiro. Entre as cidades onde o fenômeno foi observado estão Angra dos Reis e Paraty, no Rio de Janeiro, além de Ubatuba, Caraguatatuba e Ilhabela, em São Paulo. O evento foi provocado pela entrada de um objeto rochoso ou metálico na atmosfera terrestre em alta velocidade. Durante esse processo, o material sofre aquecimento intenso e pode se fragmentar, produzindo um clarão muito mais brilhante do que o de meteoros comuns. Mancha representa o rastro deixado pelo super bólido ao se desintegrar na atmosfera próximo ao litoral dos estados do Rio e de São Paulo – Imagem: Projeto Exoss Objetos que geram esse tipo de fenômeno são conhecidos como bólidos. Por causa de seu brilho excepcional, podem ser observados até mesmo durante o dia, quando a luminosidade do Sol normalmente dificulta a visualização de meteoros. O registro ainda não foi incluído no catálogo público do projeto Neo-Bolide. A equipe brasileira aguarda informações sobre a conclusão da revisão dos dados pelos pesquisadores estadunidenses. O post Meteoro que cruzou céu de SP e RJ liberou energia equivalente a 80 toneladas de TNT apareceu primeiro em Olhar Digital .",
+   "text_source": "rss",
    "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/shutterstock_4229596313-1024x683.jpg",
-    "https://olhardigital.com.br/wp-content/uploads/2027/01/china_ia.jpg"
+    "https://olhardigital.com.br/wp-content/uploads/2027/01/meteoro_rj_sp_2.jpg",
+    "https://olhardigital.com.br/wp-content/uploads/2027/01/meteoro_sp_rj_3.jpg"
    ],
    "videos": [],
    "keywords": [
-    "IA"
+    "SP",
+    "RJ",
+    "80"
    ],
    "searches": []
   },
   {
-   "id": "listofprojectsandstartupsthatdidntmakeit",
-   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-   "source": "Techcrunch",
-   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-   "published": "2026-12-31T18:30:00+00:00",
-   "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-   "score": 3.59,
+   "id": "dateslajogamfutebolecarregamsofaemvideos",
+   "title": "Robôs Optimus da Tesla jogam futebol e carregam sofá em vídeos",
+   "source": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2027/01/01/robotica/robos-optimus-da-tesla-jogam-futebol-e-carregam-sofa-em-videos/",
+   "published": "2027-01-01T19:07:59+00:00",
+   "summary": "Postagens da tesla mostram a nova geração do humanoide marcando gols e executando tarefas; autonomia não foi verificada de forma independente O post Robôs Optimus da Tesla jogam futebol e carregam sofá em vídeos apareceu primeiro em Olhar Digital .",
+   "score": 3.28,
    "why": [
     "Tema de alto interesse"
    ],
    "also_in": [],
    "image": "",
-   "text": "The AI graveyard: a running list of projects and startups that didn’t make it Lauren Forristal TechCrunch Staff 10:30 AM PST · December 31, 2026 It’s been a rough year for some AI startups. In October, chatbot platform Character.ai filed for bankruptcy just five years after its founding. Since then, OpenAI-backed note-taking app Mem has announced it will close in January . Vibe-coding startup Rocket set its shutdown for Dec. 31, rival Anything is dropping its AI app builder, and AI dating app Sitch plans to close at year’s end .\n\nEven tech giants like Google, Microsoft, and OpenAI have had to abandon or rethink some of their ambitious AI bets. According to a 2025 report from S&P Global Market Intelligence , 42% of companies abandon most of their AI initiatives before they reach production. The reasons vary: insufficient funding, technical challenges, competition, difficulty scaling, or just weak user demand.\n\nThe result is a growing AI graveyard. Below is a look at some of the most notable AI products, startups, launches, and bets that have shut down, pivoted, or significantly missed expectations. Think of it less as a scorecard of flops than as a record of what these attempts can (hopefully) teach the rest of the industry.\n\nVibe-coding startup Anything announced in December 2026 that it would discontinue its AI-powered app builder, just over a year after raising $11 million at a $100 million valuation. (The startup had also spent $2 million acquiring the Anything.com domain in 2025.)\n\nThe company is also winding down the current version of Skydive, an AI agent-building platform it launched in August 2026. (This is not to be confused with OpenAI’s new AI computer interface, also called Skydive.) Both of Anything’s services are scheduled to go offline on January 4, 2027. Anything hasn’t disclosed the reasons behind its decision or detailed its future plans.\n\nThe Indian vibe-coding startup Rocket, which competed with Lovable and Replit, announced in November 2026 that it would shut down at the end of December 2026.\n\nThe decision came after investors backed out of a planned funding round after co-founder and CEO Vishal Virani experienced a serious medical condition. At that point, the startup had only a couple of months of runway remaining, a company spokesperson told TechCrunch.\n\nOne of the OpenAI Startup Fund’s first four investments , Mem was an AI-powered note-taking app that helped users organize their notes and find information without having to sort everything into folders. The startup had raised $29 million by 2022, when it was valued at $110 million.\n\nAfter trying different approaches to its product and pricing, Mem was never able to build a sustainable business. The startup announced in November 2026 that it would shut down on January 15, 2027.\n\nGoogle introduced Opal in July 2025 as an experimental vibe-coding app from Google Labs that allowed users to build, share, and remix AI-powered mini-apps using natural language and a visual editor.\n\nGoogle discontinued Opal on November 17, 2026, after incorporating what it learned from the experiment into Gemini’s Skills feature . The prompts users created remained in their Google Drive accounts, but their mini-apps no longer worked after this date.\n\nLaunched in late 2024, Sitch was betting that AI could improve online dating . Rather than having users swipe through profiles, the app introduced an AI matchmaker that learned about users’ personalities and preferences in order to suggest potential matches.\n\nThe startup reportedly raised $9 million from investors including Andreessen Horowitz and M13, had expanded to five U.S. cities, and reported having more than 35,000 users. However, in December 2026 , Sitch informed users that it would close at the end of the year.\n\nEven the biggest players aren’t immune. OpenAI, one of the most valuable private companies in the world, has had its own share of casualties and missteps. One of the more recent examples was its attempt to turn ChatGPT into a broader “ super app .” On July 9, OpenAI updated the app to combine several experiences, including separate “Chat,” “Codex,” and “Work” modes, while renaming the traditional, familiar version “ChatGPT Classic.”\n\nThe redesign quickly drew criticism from users who found the new interface confusing and cluttered, and OpenAI rolled back the change soon after , bringing the familiar ChatGPT interface back.\n\nIn December, OpenAI changed the interface again , combining Chat and Work into a single conversational experience while keeping Codex separate in its desktop app. The company also plans to retire ChatGPT Classic on January 30, 2027.\n\nThat wasn’t OpenAI’s only attempt to pull everything under one roof. The company has also shut down several stand-alone apps and folded their features directly into ChatGPT — a strategy that’s worked out better than the initial redesign did. ChatGPT Atlas, a stand-alone AI-powered web browser, lasted less than a year before being discontinued on August 9, with its most useful features absorbed into ChatGPT.\n\nThe company did the same thing with Operator , an AI agent that could browse the web and complete tasks on a user’s behalf, and OpenAI has increasingly built image generation directly into ChatGPT, retiring its official DALL-E GPT on August 30, 2026. The company had already discontinued API access to DALL-E 2 and DALL-E 3 in May.\n\nWe also can’t forget its video-sharing platform, Sora , which struggled with high operating costs and user-retention challenges. OpenAI announced its closure in March 2026, but the app and website shut down on April 26, followed by its API on September 24.\n\nMore recently, OpenAI also discontinued Agent Builder, a visual tool for creating AI agent workflows that it had introduced in October 2025 as part of its AgentKit offering. Agent Builder and the company’s Evals product were shut down on November 30, 2026. OpenAI directed developers toward its Agents SDK and ChatGPT Workspace Agents instead.\n\nWhen Apple unveiled Apple Intelligence in 2024, an improved Siri was one of the highlighted features. The pitch promised a Siri that could understand context, know what was happening across apps, and get tasks done effectively.\n\nHowever, Apple repeatedly pushed back the release of the new Siri, citing various reasons like engineering issues and bugs . This delay eventually contributed to a $250 million settlement over claims regarding how Apple marketed the AI capabilities of the iPhone 16.\n\nSiri AI finally appeared in the iOS 27 beta this past July, with the new AI-powered version rolling out to English-language users first in September. Apple expanded language support in October and again in December, bringing the total number of supported languages to 10.\n\nFounded in 2021 by former Google researchers Noam Shazeer and Daniel De Freitas, Character.ai was a consumer AI app that let people chat with customizable bots, many of them modeled on celebrities and fictional characters. It raised $150 million at a $1 billion valuation in 2023. Then, the next year, Google paid a reported $2.7 billion to license its technology and bring its founders back into its orbit, leaving the startup to carry on without them.\n\nCharacter.ai has run into a lot of trouble over the years. Families have sued, alleging the chatbots contributed to teen suicides and self-harm, and Disney sent a cease-and-desist letter over unauthorized use of its characters. Character.ai barred under-18 users from open-ended chats late last year and agreed to settle several of the suits, along with Google, in early 2026.\n\nBut it wasn’t enough. The company filed for bankruptcy in early October, citing legal, regulatory, and operational headwinds. In December, Character.ai received court approval to sell its consumer platform to Smirks and Pangs Acquisition LLC in a deal valued at more than $32 million. The court also approved a separate $20 million deal with Disney, which will receive a non-exclusive, perpetual license to certain Character.ai intellectual property, along with certain legal claims.\n\nThe app will continue operating under new ownership, but accounts belonging to users under 18 and their associated data won’t transfer to the buyer. The company expects the transactions to close around December 31, 2026.\n\nRelay, an AI-powered workflow automation tool built as an alternative to Zapier, shut down its service for free users in August 2026, followed by paying customers in September. Some of the company’s employees, including founder and CEO Jacob Bank, joined Google’s Chrome team.\n\nThe product let users automate email and task workflows using AI agents, but as OpenAI, Google, and other larger platforms built similar automation directly into their own tools, five-year-old Relay struggled to hold on to a reason to exist as a stand-alone product.\n\nOllie launched in June 2026 as one of the first mainstream AI assistants to achieve SOC 2, a privacy compliance standard.\n\nSimilar to the other family-focused agents, the idea behind Ollie was that families already have the information they need, but it lives across school messages, calendars, task lists, and group chats. Ollie aimed to bring those pieces together and keep them in sync. It kept track of calendars, emails, reminders, tasks, and other household details, then delivered relevant information to users through text.\n\nHowever, the app faced a very common challenge: keeping up with heavyweights like Muse and Instinct. Co-founder and CEO Bill Lennon revealed the app would shut down on November 6, citing difficulties like being unable to stand out, failing to grow, and not raising enough capital.\n\nAnnounced at its 2024 Build developer conference, Microsoft’s Recall feature was pitched as an AI-powered “photographic memory” for Windows PCs, periodically taking screenshots of what a user was doing so they could later search back through their own digital history.\n\nPredictably, the announcement triggered an immediate backlash over privacy and security. Critics argued that Recall could create a searchable archive of highly sensitive information, including passwords, private messages, financial details, and other activity. Microsoft delayed the feature for nearly a year, giving the company time to rethink its security and privacy protections.\n\nEven after a redesign, the controversy hasn’t gone away. In April 2026, a cybersecurity researcher built a tool that could extract and display data that Recall had captured, raising new questions about whether Microsoft has actually fixed the underlying problem. Microsoft said it didn’t consider the issue a security vulnerability.\n\nNotion Mail launched in April 2025 as an AI-focused email product designed to help users organize and automate their inboxes. However, the company noticed its users were using separate AI agents to handle their email inboxes instead. As a result, Notion Mail was discontinued in September 2026 .\n\nThe Humane AI Pin is probably one of the most well-known failures in AI hardware. Designed to provide AI features through a wearable device rather than a traditional smartphone, Humane raised $230 million from investors, generating a lot of attention.\n\nBut the product struggled mightily with performance, and the situation worsened when Humane warned customers to stop using its charging case because of a potential battery fire risk. Humane then shut down its AI Pin business in February 2025, with most of the company’s assets acquired by HP for $116 million.\n\nThe Rabbit R1 was another heavily hyped AI device. Unveiled at CES in January 2024, the AI companion was designed to perform tasks on behalf of its owner. Rabbit said it had sold 100,000 units shortly after launch.\n\nHowever, strong initial sales didn’t mean it was a strong product. Early reviews described the device as unfinished, with unreliable performance and a limited number of useful integrations.\n\nThe company hasn’t given up, though. It has continued updating the R1, positioning it as a computer controller capable of performing agentic tasks. In January 2026, it also a new hardware project, dubbed “Project Cyberdeck,” aimed at creating a portable device built for vibe-coding.\n\nHuxe was an AI audio app, built by former developers of Google’s NotebookLM, that turned written information into conversational, podcast-style audio.\n\nThe company shut down in May 2026, as larger platforms began offering similar experiences to large existing audiences. Though Huxe didn’t disclose the reason for its closure, the announcement came shortly after Spotify introduced a similar AI-powered podcast feature.\n\nYupp was an interesting AI product: a free playground that allowed users to compare responses from hundreds of AI models side by side. Users could also vote on responses and earn cryptocurrency through the platform.\n\nAt its peak, the platform let users test more than 800 models, including those from companies such as OpenAI, Google, and Anthropic. But according to its founders, Yupp never achieved strong enough product-market fit to survive. The platform shut down in March 2026.\n\nFiggs AI operated from 2023 to early 2025, letting users create and interact with customizable AI characters for role-play and storytelling. The platform reportedly drew more than 1 million users, but its developers said keeping the service free became too expensive to sustain, and they shut it down .\n\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n\nLauren Forristal Lauren covers media, streaming, apps and platforms at TechCrunch.\n\nYou can contact or verify outreach from Lauren by emailing [email protected] or via encrypted message at laurenforris22.25 on Signal.\n\n2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nAI is coming up with math that even experts find strange Connie Loizos\n\nMeta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture Connie Loizos\n\nXPeng CEO says humanoid robots could become more profitable than its cars Kate Park\n\nWhy nuclear startups are supersizing their small modular reactors Tim De Chant\n\nGoogle says it’s adding guardrails to prevent Gemini from weakening cryptography Anthony Ha\n\nX LinkedIn Facebook Instagram youTube Mastodon Threads Bluesky TechCrunch Staff Contact Us Advertise Site Map Terms of Service Privacy Policy RSS Terms of Use Code of Conduct Anthropic Nvidia Google Titanium Tesla Robotaxi Tech Layoffs ChatGPT © 2026 TechCrunch Media LLC.",
-   "text_source": "basic",
-   "images": [
-    "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797",
-    "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?w=1024",
-    "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?w=680",
-    "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?w=680",
-    "https://techcrunch.com/wp-content/uploads/2025/06/step-1-get-to-know-you.jpeg?w=314",
-    "https://techcrunch.com/wp-content/uploads/2024/10/apple-siri-header.jpg?w=680",
-    "https://techcrunch.com/wp-content/uploads/2024/01/character-ai-alexa.jpg?w=680",
-    "https://techcrunch.com/wp-content/uploads/2026/09/Ollie_Hero.png?w=680",
-    "https://techcrunch.com/wp-content/uploads/2025/04/WhatsNew_Mail05.png?w=680",
-    "https://techcrunch.com/wp-content/uploads/2024/04/CMC_7679.jpg?w=680",
-    "https://techcrunch.com/wp-content/uploads/2024/01/rabbit_r1_front.jpg?w=680",
-    "https://techcrunch.com/wp-content/uploads/2025/09/Huxe_Sept25_LaunchAsset_2.jpeg?w=680"
-   ],
-   "videos": [],
-   "keywords": [
-    "AI"
-   ],
-   "searches": []
-  },
-  {
-   "id": "maisricodomundopelosegundoanoconsecutivo",
-   "title": "Elon Musk Começa 2027 Como o Homem Mais Rico do Mundo, Pelo Segundo Ano Consecutivo",
-   "source": "Forbes",
-   "url": "https://forbes.com.br/forbes-money/2027/01/elon-musk-comeca-2027-como-o-homem-mais-rico-do-mundo-pelo-segundo-ano-consecutivo/",
-   "published": "2027-01-01T14:52:13+00:00",
-   "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. Fortuna de US$ 953,2 Bilhões na conta, vale mais que a Samsung, a Economia da Argentina ou da Bélgica O post Elon Musk Começa 2027 Como o Homem Mais Rico do Mundo, Pelo Segundo Ano Consecutivo apareceu primeiro em Forbes Brasil .",
-   "score": 3.57,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "",
-   "text": "Forbes, a mais conceituada revista de negócios e economia do mundo. Elon Musk passou todo o ano como a pessoa mais rica do mundo, segundo estimativas da Forbes, encerrando 2026 com uma fortuna de US$ 953,2 bilhões (R$ 5,450 trilhões na cotação atual), superior à economia de países como a Argentina e em um patamar muito acima dos demais bilionários. Principais fatos – O patrimônio de Musk aumentou cerca de US$ 7,8 bilhões na quinta-feira (31), com as ações da SpaceX encerrando o último pregão de 2026 em alta de 0,89%. – A fortuna de Musk vem principalmente de sua participação de 38% na SpaceX, empresa de foguetes que fundou em 2002 e abriu o capital em junho, e, em menor proporção, de suas outras companhias, entre elas a fabricante de veículos elétricos Tesla. – A SpaceX abriu o capital em junho com uma oferta pública inicial de ações (IPO) recorde. As ações foram inicialmente precificadas em US$ 135, permitindo a captação de inéditos US$ 85 bilhões. O recorde foi superado posteriormente, ainda em 2026, pelo IPO da Anthropic, empresa dedicada ao desenvolvimento de inteligência artificial de ponta. – A Forbes declarou Musk o primeiro trilionário do mundo após o sucesso do IPO. Ele, no entanto, perdeu essa condição poucos dias depois, quando as ações da SpaceX começaram a cair. A fortuna de Musk em comparação O patrimônio de M usk supera o Produto Interno Bruto (PIB) da Bélgica, que, segundo o Fundo Monetário Internacional (FMI), era de US$ 772,7 bilhões em outubro de 2026, e o da Argentina, de US$ 768,2 bilhões. Sua fortuna está pouco abaixo do PIB de Taiwan, estimado pelo FMI em US$ 1,03 trilhão. Na comparação com empresas, o patrimônio de Musk supera o valor de mercado da gigante sul-coreana de eletrônicos Samsung , de aproximadamente US$ 862,3 bilhões, e do JPMorgan Chase, de US$ 810,8 bilhões. Sua fortuna está pouco abaixo do valor de mercado do Walmart, que atingiu US$ 975,6 bilhões na quinta-feira (31). O desempenho das ações da varejista criou vários bilionários, e seus herdeiros figuram entre as pessoas mais ricas do mundo. Os filhos de Sam Walton, Rob (US$ 146,1 bilhões), Jim (US$ 142,9 bilhões) e Alice (US$ 132,3 bilhões), ocupam, respectivamente, a 8ª, a 11ª e a 12ª posições no ranking mundial de bilionários. O patrimônio de Musk também está abaixo do valor de mercado da Eli Lilly, de aproximadamente US$ 1,2 trilhão na quinta-feira. A companhia tornou-se a primeira farmacêutica a atingir US$ 1 trilhão em valor de mercado, impulsionada pelo sucesso do Zepbound, medicamento para perda de peso, e do Mounjaro, destinado ao tratamento do diabetes. Quanto Musk está à frente dos demais bilionários? O ranking das pessoas mais ricas do mundo passou a ser dominado, em 2026, quase inteiramente por fundadores e ex-executivos das grandes empresas de tecnologia . Entre eles estão os cofundadores do Google, Larry Page e Sergey Brin; Larry Ellison, da Oracle; Michael Dell, da Dell; e Steve Ballmer, ex-CEO da Microsoft. Mesmo nesse grupo, a fortuna de Musk o coloca muito à frente dos demais. Na quinta-feira (31), seu patrimônio era mais do que o dobro do segundo homem mais rico do mundo, Jeff Bezos, ex-CEO da Amazon , com US$ 387,3 bilhões, e quase quatro vezes o do quarto colocado, Mark Zuckerberg, CEO da Meta, com US$ 241,2 bilhões. Contexto Musk encerrou o ano como a pessoa mais rica do mundo pelo segundo ano consecutivo , após terminar 2025 com uma fortuna de US$ 726,3 bilhões. Antes de sua recente liderança, o posto era ocupado pelo bilionário francês Bernard Arnault, presidente do conglomerado de marcas de luxo LVMH. Desde então, o patrimônio de Arnault caiu consideravelmente. Atualmente, ele ocupa a 17ª posição no ranking da Forbes, com uma fortuna estimada em US$ 106,4 bilhões. Há dez anos, a pessoa mais rica do mundo era Bill Gates, ex-CEO da Microsoft , cujo patrimônio pouco ultrapassava US$ 81 bilhões em 2016. Gates continua entre os maiores bilionários do planeta, com uma fortuna estimada pela Forbes em US$ 117,8 bilhões, o que lhe garante a 14ª posição no ranking mundial. Gates, no entanto, é um dos signatários originais do Giving Pledge, iniciativa pela qual bilionários se comprometem a destinar a maior parte de suas fortunas à filantropia. O empresário e sua ex-mulher, Melinda French Gates, ocuparam a segunda posição na lista dos maiores filantropos da Forbes em 2026. Juntos, haviam doado aproximadamente US$ 52,6 bilhões ao longo da vida, segundo estimativas da Forbes quando a lista foi publicada, em fevereiro. As divergências entre Musk e Gates sobre filantropia Gates e Musk têm protagonizado frequentes embates sobre filantropia nos últimos anos . Gates acusou Musk de “matar mais de 1 milhão de crianças” com os cortes na Agência dos Estados Unidos para o Desenvolvimento Internacional (USAID), promovidos pelo Departamento de Eficiência Governamental (DOGE) no início do segundo mandato de Donald Trump. Musk, por sua vez, acusou a agência federal de desenvolvimento de funcionar como um “caixa paralelo de Bill Gates”, em referência aos contratos firmados com a Fundação Gates. Na comparação com Gates, Musk doou relativamente pouco de sua fortuna, embora esse cenário tenha começado a mudar em dezembro, quando o bilionário passou a destinar ações da SpaceX às Trump Accounts, contas de investimento voltadas a crianças americanas. As ações doadas por Musk e pela própria SpaceX podem chegar a US$ 21,6 bilhões, o que representaria uma das maiores doações filantrópicas da história. Publicada originalmente em Forbes EUA O post Elon Musk Começa 2027 Como o Homem Mais Rico do Mundo, Pelo Segundo Ano Consecutivo apareceu primeiro em Forbes Brasil .",
+   "text": "A Tesla, uma das empresas de Elon Musk, mostrou nesta semana os primeiros vídeos do Optimus Gen 3, terceira geração do seu robô humanoide . As imagens trazem os robôs jogando futebol e executando tarefas como carregar um sofá. Segundo a empresa, ninguém controlava as máquinas a distância . Na publicação, a Tesla afirma que tudo o que aparece é autônomo e roda apenas com as câmeras e a inteligência artificial (IA) do próprio robô. Na prática, isso significa que o Optimus teria decidido sozinho o que fazer em cada cena. Mas ninguém de fora da empresa verificou a afirmação. O que os novos vídeos do Optimus mostram Num dos vídeos, de cerca de três minutos, dois robôs disputam uma partida de um contra um num pequeno campo. Chamado de Optimus A, um deles vence o Optimus B por 4 a 1. Optimus Gen 3 Everything you see is autonomous &amp; no teleop, running fully based on the cameras &amp; the AI compute on the bot itself. Join us @Tesla_Optimus! https://t.co/vmgDPuHagP — Tesla (@Tesla) December 31, 2026 Já o outro vídeo, editado, mostra os humanoides em tarefas do dia a dia. Dois deles carregam juntos um sofá. Outros separam compras de mercado em bandejas. Há também uma cena em que um robô erra ao tentar pegar uma maçã no chão. Em seguida, ele se ajeita, agacha mais e consegue. No entanto, a Tesla não informou quantas tentativas foram necessárias para gravar cada cena. E alguns trechos mostram versões antigas do Optimus. O vídeo também avisa que o produto não está à venda no momento. A empresa não divulgou preço nem data de lançamento. Mas Musk fez uma previsão ao responder a uma publicação sobre a partida. Segundo o bilionário, o Optimus provavelmente será capaz de jogar no nível da elite da Fifa “dentro de um ano, mais ou menos”. A apresentação chega com atraso. Em janeiro, a Tesla havia dito que mostraria a terceira geração no primeiro trimestre de 2026 , como o primeiro modelo pensado para produção em massa. Além disso, a autonomia do robô já gerou dúvidas antes. Num evento de 2024, unidades do Optimus foram controladas remotamente por humanos enquanto serviam bebidas e conversavam com convidados. O post Robôs Optimus da Tesla jogam futebol e carregam sofá em vídeos apareceu primeiro em Olhar Digital .",
    "text_source": "rss",
    "images": [],
    "videos": [],
    "keywords": [
-    "Musk",
-    "Começa",
-    "2027"
-   ],
-   "searches": []
-  },
-  {
-   "id": "rcodigosprivadosmesmocomcoletadesativada",
-   "title": "Bug no Codex fez OpenAI receber códigos privados mesmo com coleta desativada",
-   "source": "Olhar Digital",
-   "url": "https://olhardigital.com.br/2027/01/01/seguranca/bug-no-codex-fez-openai-receber-codigos-privados-mesmo-com-coleta-desativada/",
-   "published": "2027-01-01T14:32:33+00:00",
-   "summary": "Companhia, porém, não consegue informar individualmente quais arquivos recebeu e estima que levará cerca de cinco dias para concluir a exclusão das informações armazenadas O post Bug no Codex fez OpenAI receber códigos privados mesmo com coleta desativada apareceu primeiro em Olhar Digital .",
-   "score": 3.55,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/openai-4-1024x682.jpg",
-   "text": "Uma falha no aplicativo de desktop do Codex , ferramenta de programação da OpenAI , fez com que códigos e arquivos locais de usuários fossem enviados aos servidores da empresa, mesmo quando a coleta de dados estava desativada. O problema existia desde junho de 2026 e foi interrompido após ser identificado por pesquisadores. A companhia, porém, não consegue informar individualmente quais arquivos recebeu e estima que levará cerca de cinco dias para concluir a exclusão das informações armazenadas. O erro foi confirmado por Thibault Sottiaux, responsável pelo Codex, em uma publicação no X . Segundo ele, uma falha no código responsável por processar alterações em arquivos após cada interação com o assistente ignorava as configurações de privacidade aplicadas a outros recursos do aplicativo. Na prática, isso permitia que informações fossem transmitidas mesmo quando os usuários haviam desativado a análise de dados e o uso de suas informações para treinamento dos modelos. Sottiaux afirmou que a OpenAI não utilizou os códigos recebidos e que eles não foram empregados no treinamento de modelos. Segundo a explicação, os dados chegaram aos servidores da companhia, mas permaneceram sem processamento. A empresa desativou o recurso responsável pelos envios e implementou uma alteração nos servidores para descartar esse tipo de informação. Testes encontraram arquivos que não foram selecionados pelos usuários A falha foi identificada inicialmente por um desenvolvedor que utiliza o nome jimmykane no GitHub. Em um teste com a versão Linux do Codex, ele desativou a coleta de dados e o treinamento dos modelos e pediu ao assistente que modificasse apenas uma linha de um arquivo; Apesar da solicitação limitada, o aplicativo também enviou conteúdos de outros arquivos presentes no projeto, incluindo documentos que não haviam sido mencionados na conversa; Para demonstrar o problema, o pesquisador inseriu senhas e chaves de acesso falsas nesses arquivos. Os dados de teste também foram transmitidos aos servidores da OpenAI; Uma investigação independente da empresa de segurança Mooth identificou comportamento semelhante na versão para macOS. Em um dos experimentos, bastou enviar uma mensagem simples, contendo apenas a palavra “oi”, para que o aplicativo transmitisse três arquivos com alterações ainda não finalizadas; Cada envio poderia conter até aproximadamente um milhão de caracteres; Os testes utilizaram credenciais fictícias. Portanto, não há comprovação de que senhas verdadeiras ou chaves de acesso tenham sido expostas durante o incidente. Leia mais: Oracle depende da OpenAI para recuperar bilhões investidos em IA OpenAI diz que sua IA desvendou enigma de US$ 1 milhão Ex-funcionários denunciam pressão para reduzir segurança na OpenAI e Anthropic Erro foi confirmado por Thibault Sottiaux, responsável pelo Codex, em uma publicação no X – Imagem: Mehaniq/Shutterstock Quais usuários foram afetados? Segundo a investigação da Mooth, o problema atingia pessoas que utilizavam o Codex dentro de projetos gerenciados pelo Git e estavam conectadas a uma conta do ChatGPT. Isso inclui usuários dos planos Free, Plus e Pro, além de algumas contas Team. Clientes empresariais que possuem contratos com retenção zero de dados não foram afetados. A versão de linha de comando do Codex também ficou fora do incidente. Os testes indicaram que o aplicativo enviava alterações ainda não salvas em arquivos existentes e conteúdos de novos documentos que não estavam protegidos pelas regras de exclusão do projeto. Por outro lado, arquivos explicitamente ignorados pelo Git, por meio de configurações, como o .gitignore, não eram incluídos nos envios identificados pelos pesquisadores. Um dos pontos mais delicados é que a OpenAI não manterá registros que permitam identificar individualmente tudo o que recebeu. Como a empresa está apagando os dados, não será possível informar a cada usuário quais arquivos foram transmitidos. O The Next Web também relata que outro pesquisador identificou comportamento semelhante na extensão do Codex para o Visual Studio Code. Entretanto, a confirmação pública de Sottiaux mencionou especificamente o aplicativo de desktop. OpenAI promete auditoria após reconhecer a falha A OpenAI afirmou que pretende revisar a implementação das configurações de privacidade para impedir que recursos individuais ignorem as preferências dos usuários. A companhia também prometeu realizar uma auditoria em busca de falhas semelhantes e publicar uma relação dos dados coletados pelo aplicativo quando a análise de informações estiver ativada. A exclusão dos arquivos enviados, inicialmente apresentada como uma operação que seria concluída em um dia, acabou recebendo uma estimativa maior. Sottiaux informou posteriormente que o procedimento levaria aproximadamente cinco dias. Outro aspecto levantado pela reportagem é que pesquisadores já haviam descrito o comportamento em novembro de 2026, antes do reconhecimento público da OpenAI. O episódio ocorre em um momento de crescente preocupação com a privacidade em ferramentas de programação baseadas em IA. Esses aplicativos podem acessar projetos inteiros, incluindo arquivos que não fazem parte diretamente de uma solicitação feita pelo desenvolvedor. A falha mostra que desativar opções de coleta de dados nem sempre significa que todas as informações locais permanecerão no computador do usuário. O post Bug no Codex fez OpenAI receber códigos privados mesmo com coleta desativada apareceu primeiro em Olhar Digital .",
-   "text_source": "rss",
-   "images": [
-    "https://olhardigital.com.br/wp-content/uploads/2026/12/openai-4-1024x682.jpg"
-   ],
-   "videos": [],
-   "keywords": [
-    "Codex",
-    "OpenAI"
-   ],
-   "searches": []
-  },
-  {
-   "id": "ncedailycomreleases202612261215010435htm",
-   "title": "CERN may have just uncovered the hidden structure of empty space",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
-   "published": "2027-01-01T13:46:05+00:00",
-   "summary": "Scientists at CERN’s Large Hadron Collider may have uncovered the first evidence of a mysterious phenomenon predicted by physicists nearly 50 years ago. Researchers analyzing proton collisions discovered an unexpected surplus of events in which particles scattered remarkably evenly in all directions, a potential signature of elusive processes known as QCD instantons. If confirmed, the discovery wo",
-   "score": 3.5,
-   "why": [
-    "Tema de alto interesse"
-   ],
-   "also_in": [],
-   "image": "",
-   "text": "Researchers at CERN have detected an unexpected abundance of unusual proton collisions that could point to a quantum phenomenon predicted nearly half a century ago. The findings are consistent with the Standard Model of particle physics and may offer a glimpse into the hidden structure of empty space.\n\nPhysicists from the University of Bonn, working alongside colleagues from Oxford and Prague, played a central role in analyzing particle collisions at CERN's Large Hadron Collider. The ATLAS Collaboration discovered that proton collisions producing a particular arrangement of particles occurred more frequently than anticipated.\n\nThe excess may be evidence of QCD instanton processes, a phenomenon predicted by the Standard Model of particle physics but never directly observed. If confirmed, the findings would demonstrate that the underlying structure of empty space can influence particle collisions in measurable ways. The discovery could also provide researchers with new tools for investigating why matter is more abundant than antimatter in the universe.\n\nThe research team has made its findings available as a preprint on arXiv.\n\nQuantum chromodynamics (QCD) is the theory that explains the powerful force binding quarks together within protons and neutrons. Even in the absence of particles, the field responsible for this force possesses an underlying structure that can be imagined as twisting around itself in different configurations.\n\nA quantum phenomenon called tunneling allows the field to transition between these configurations. Such transitions are known as QCD instanton processes, and conventional methods used to calculate particle collisions struggle to account for them.\n\n\"The Standard Model has predicted these transitions for about 50 years,\" says Matthias Schott, Professor of Experimental Particle Physics, spokesperson for the University of Bonn's Transdisciplinary Research Area (TRA) \"Matter,\" and member of its \"Color meets Flavor\" Cluster of Excellence. \"If we could detect a QCD instanton process, meaning one of these transitions between states, in a particle collision, we could begin to measure the topological structure of empty space. That would allow us to test a longstanding theoretical prediction in the laboratory.\"\n\nAccording to theoretical predictions, collisions involving instantons should generate numerous particles with relatively low energies that scatter almost evenly in every direction. However, conventional proton collisions can produce remarkably similar results, making the proposed phenomenon particularly challenging to detect.\n\n\"That makes it difficult to identify these collisions unambiguously as a signal of QCD instantons,\" explains Matthias Schott.\n\nFor its first investigation of QCD instantons at the Large Hadron Collider, the ATLAS Collaboration turned to artificial intelligence. Researchers trained a neural network to identify the characteristic features of conventional proton collisions by examining the tracks left behind by electrically charged particles as they traveled through the detector. This approach was designed to help distinguish ordinary collision events from those potentially involving QCD instantons.\n\nThe researchers discovered a significant excess of collisions in which the resulting particles spread out especially evenly. One possible explanation for this unexpected pattern is the presence of QCD instanton processes.\n\nSearching for Confirmation of an Elusive Quantum Effect\n\n\"For me, this could be one of the most exciting discoveries still ahead of us at the LHC. If the hint is confirmed, it would show that the topology predicted by the Standard Model really does play a role in nature,\" says Ynyr Harris, a Humboldt Research Fellow in the Bonn research group. \"The challenge now is to find out whether the same explanation holds for other types of collisions and with different analysis methods. Only then can we be sure we're interpreting our data correctly.\"\n\nTo determine whether the excess genuinely originates from QCD instantons, the researchers intend to broaden their investigation to include additional types of particle collisions. Among these are events in which one or both protons remain intact after the interaction.\n\nWhy Does the Universe Contain More Matter Than Antimatter?\n\nConfirming the existence of QCD instanton processes could provide a new avenue for investigating one of the most profound unresolved mysteries in cosmology: why matter dominates over antimatter in the universe.\n\nAlthough QCD instantons do not themselves alter the relative abundance of matter and antimatter, the Standard Model predicts other processes that operate in a similar way and can change the balance between particles and their antiparticles. These processes involve particles such as protons and neutrons, as well as electrons and neutrinos.\n\nExperimental confirmation of QCD instantons could therefore give physicists new opportunities to investigate fundamental processes that may have helped shape the universe.\n\n\"To understand why there is matter in the universe today, we need to understand how processes in the early universe could have shifted the balance between matter and antimatter,\" says Alan Barr, Professor of Particle Physics at the University of Oxford. \"Observing QCD instantons would let us study in the laboratory the kind of field topology that makes such processes possible.\"\n\nMaterials provided by University of Bonn . Note: Content may be edited for style and length.\n\nScientists Trick Cancer Cells Into Eating Their Own Survival Protein\n\nRegained Weight May Be Biologically Different, Scientists Discover\n\nNew Research Reveals the Hidden Reason Why All Living Things Produce Heat\n\nA Star Racing at 14% the Speed of Light May Explain Mysterious Cosmic Eruptions\n\nStay informed with ScienceDaily's free email newsletter, updated daily and weekly. Or view our many newsfeeds in your RSS reader:\n\nKeep up to date with the latest news from ScienceDaily via social networks:\n\nTell us what you think of ScienceDaily -- we welcome both positive and negative comments. Have any problems using the site? Questions?",
-   "text_source": "basic",
-   "images": [
-    "https://www.sciencedaily.com/images/1920/astrophysics-dark-matter-particle-mystery.webp"
-   ],
-   "videos": [],
-   "keywords": [
-    "CERN",
-    "may",
-    "uncovered"
+    "Optimus",
+    "Tesla"
    ],
    "searches": []
   }
